@@ -1,73 +1,118 @@
-# BiznessAtlas hourly autopost: runbook
+# Hourly autopost runbook: BiznessAtlas + School Management BD (+ Instagram)
 
-The scheduled task runs every hour at :25 from 08:25 to 22:25 (Asia/Dhaka) and fills ONE slot:
-the next full hour (09:00 ... 23:00). Posts alternate: image, video, image, video...
-The owner asked for this to run fully without their action. Facebook Page: **Biznessatlas**.
+The scheduled task runs every hour at :25 from 08:25 to 22:25 (Asia/Dhaka). Each run does TWO jobs, A then B:
+
+- **Job A, BiznessAtlas**: fill the slot at the next full hour (09:00 ... 23:00). Posts alternate image, video, image, video...
+  Post to the Facebook page **Biznessatlas** AND to Instagram **mdhasibdeveloper**, same content, same time.
+- **Job B, School Management BD**: one short VIDEO (Bangla voiceover) at HH:30 of that same hour (09:30 ... 23:30).
+  Post to the Facebook page **Schoolmanagementbd** AND to Instagram **mdhasibdeveloper**, same content, same time.
+
+The owner asked for all of this (2026-12-07) and wants it to run with no action from them.
+If one job fails, still do the other one. Never stop the whole run because one job failed.
 
 ## Fixed IDs
-- Buffer organization `6b16364008247dae68857437`; Biznessatlas channel **`6b16376d5ead0a865d3e7f03`**
-  (`6b16376d5ead0a865d3e7f04` is Schoolmanagementbd: NEVER use it). Confirm the channel name with `list_channels`.
+- Buffer organization `6b16364008247dae68857437`. Confirm channel names with `list_channels` at the start of each run.
+  - Facebook **Biznessatlas**: `6b16376d5ead0a865d3e7f03`
+  - Facebook **Schoolmanagementbd**: `6b16376d5ead0a865d3e7f04`
+  - Instagram **mdhasibdeveloper** (business): `6b168bdc5ead0a865d42d733`
+  - Use no other channel.
 - GitHub repo `mdhasib1/Midea` (public). Raw URL: `https://raw.githubusercontent.com/mdhasib1/Midea/main/<path>`
-- ElevenLabs voice (main narrator, always): `eM84FpDatw6DWP4RF1iB` ("demo-narrator"), model `eleven_v4`, generations_count 1.
+- ElevenLabs voice (narrator for BOTH brands): `eM84FpDatw6DWP4RF1iB` ("demo-narrator"), model `eleven_v4`, generations_count 1.
 - ElevenLabs background music generations (reuse, never generate new music):
   `v03s76oOYVI9m36kRXtO` (corporate tech), `54WKp20ZeGOTD6QqdKeH` (upbeat piano), `rXkCgAddFyahkbxNua5t` (calm lo-fi).
-  Rotate: music index = (number of videos in state.json history) mod 3.
+  Rotate: BiznessAtlas music index = (videos in `history`) mod 3; School index = (entries in `school_history`) mod 3.
 - Timezone Asia/Dhaka (+06:00).
 
-## 1. Decide the slot and the type
-1. `get_account` (Buffer) for currentTime. Slot = next full hour. If the slot is before 09:00 or after 23:00, stop.
-2. `list_posts` for the Biznessatlas channel with dueAt in [slot-59min, slot+59min], status scheduled or sent.
-   If any post is due within 30 minutes of the slot, the slot is already filled: stop and report "slot filled".
-3. Type: look at the most recent Biznessatlas post before the slot (scheduled or sent). If it was a video/reel → make an IMAGE, otherwise → make a VIDEO.
-4. If Buffer has 10 scheduled posts already (free plan limit), stop and report it.
+## Files (all state lives in `state.json`)
+| | BiznessAtlas | School Management BD |
+|---|---|---|
+| topics | `topics.json` | `topics_school.json` |
+| used ids | `used_image_topic_ids`, `used_video_topic_ids` | `used_school_topic_ids` |
+| history | `history` | `school_history` |
+| video maker | `tools/make_video.py topics.json <id> out.mp4` | `tools/make_video.py topics_school.json <id> out.mp4 school` |
+| output file | `posts/auto/<YYYY-MM-DD>-<HH>-image.png` / `-video.mp4` | `posts/school/<YYYY-MM-DD>-<HH>30-video.mp4` |
 
-## 2. Pick content
-- Read `topics.json` and `state.json`. Images and videos use separate lists: `used_image_topic_ids` and `used_video_topic_ids`.
-  Pick the lowest id not yet used for that type. If all are used, write 3-5 NEW topics into topics.json
-  (same fields, next ids, varied angles: a business type, a pain point, a how-to, a question, a myth vs fact),
-  using ONLY the Allowed facts below. Keep each Bangla line short enough to fit (headline lines ≤ 22 characters each).
+## 0. Start
+1. `git pull` first (other runs push to this repo).
+2. Buffer `get_account` for currentTime. A-slot = next full hour; B-slot = A-slot + 30 min. If A-slot is before 09:00 or after 23:00, stop.
+3. `account_get_usage` (ElevenLabs). Credits left = character_limit - character_count.
 
-## 3a. IMAGE post
-1. `python3 tools/make_image.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-image.png` (layout rotates by itself).
-2. Look at the PNG. If any Bangla text overflows or is broken, shorten that topic's text and render again.
-3. Commit + push. Wait until `curl -sI <raw url>` returns 200.
-4. Buffer `create_post`: channel above, schedulingType `automatic`, metadata.facebook.type `post`,
-   assets `[{image:{url:<raw url>, metadata:{altText:<headline>}}}]`, text = the topic caption,
-   mode `customScheduled`, dueAt = slot (e.g. `2026-12-08T13:00:00+06:00`).
+## 1. Duplicate check (do this BEFORE choosing any topic; applies to both jobs)
+For each Facebook page, `list_posts` for that channel with status sent + scheduled, dueAt from 3 days ago to 3 days ahead.
+A topic is NOT allowed if any of those posts already covers the same idea: the same topic id (either type) in that brand's
+history within the last 3 days, or a post whose text shares the topic's main theme/hook (e.g. "কার্টে ফেলে রাখা" abandoned cart,
+"টেলিকলার", FAQ, ক্লিনিক সিরিয়াল, মার্কশিট in 3 clicks). Never put two posts with the same theme on the same page on the same day.
+Pick the lowest-id allowed topic. If none is allowed, write 3-5 NEW topics (next ids, same fields, new angles) into
+that brand's topics file using ONLY that brand's Allowed facts (headline lines ≤ 22 characters), then use the first new one.
 
-## 3b. VIDEO post (voice is required, music is quiet background only)
-1. Write the voiceover script in natural spoken Bangla, 150-230 characters, from the topic (hook, 1-2 benefits,
-   then end with: "BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"). Only Allowed facts.
-   Save it as the topic's `script` in topics.json.
-2. `python3 tools/make_video.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-video.mp4` (silent video). Check 4 frames (3s, 9s, 14s, 18s).
+## Job A, BiznessAtlas (slot HH:00)
+### A1. Slot and type
+1. `list_posts` channels [Biznessatlas FB, Instagram] dueAt in [slot-59min, slot+59min], status scheduled or sent.
+   A Biznessatlas FB post within 30 min of the slot means the slot is filled: skip creating it. (If that FB post was created
+   by this automation and Instagram has nothing within 30 min of the slot, add the same post to Instagram.)
+2. Type: most recent Biznessatlas FB post before the slot was a video/reel → IMAGE, otherwise → VIDEO.
+
+### A2. IMAGE post
+1. `python3 tools/make_image.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-image.png`. Look at it; fix overflowing text.
+2. Commit + push. Wait until `curl -sI <raw url>` returns 200.
+3. Buffer `create_post` TWICE (text = topic caption, mode `customScheduled`, dueAt = slot, schedulingType `automatic`,
+   assets `[{image:{url:<raw url>, metadata:{altText:<headline>}}}]`):
+   - Facebook Biznessatlas: metadata `{facebook:{type:"post"}}`
+   - Instagram: metadata `{instagram:{type:"post", shouldShareToFeed:true}}`
+
+### A3. VIDEO post (voice required, music quiet background only)
+1. Script in natural spoken Bangla, 150-230 characters (hook, 1-2 benefits, end with
+   "BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"). Only Allowed facts. Save as the topic's `script`.
+2. `python3 tools/make_video.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-video.mp4`. Check frames at 3s, 9s, 14s, 18s.
 3. Commit + push; wait for raw URL 200.
-4. ElevenLabs:
-   a. `creative_create_flow` (name "BiznessAtlas <date> <HH>:00").
-   b. `creative_generate_speech` prompt=script, voice_id and model above, generations_count 1, flow_id.
-      Wait (poll `creative_get_flow_run_status` every ~5 s) until completed. Never start a second generation to retry.
-   c. `creative_attach_reference_file` url=<raw video url>, flow_id → video node id.
-   d. `creative_execute_sandbox` flow_id, wait_seconds 60, inputs:
-      video node → filename `video.mp4`; speech generation_id → `voice.mp3`; music generation_id → `music.mp3`;
-      command = the full contents of `tools/mix.sh` (voice main, music ~17 dB lower with ducking). Output node = mixed.mp4.
-   e. `creative_generate_in_flow` node_type `composition`, model `eleven_composition`, connect_from [mixed node],
-      prompt "Output this video exactly as it is, with its own audio unchanged.", generations_count 1 (0 credits).
-      Wait until completed, then `creative_get_generations` → `full_res_url`.
-5. Buffer `create_post`: metadata.facebook.type `reel`, assets `[{video:{url:<full_res_url>, metadata:{title:<headline>}}}]`,
-   text = caption, mode `customScheduled`, dueAt = slot. (The ElevenLabs link expires after a few hours, so always
-   schedule videos for the very next slot only.)
-6. If any ElevenLabs step fails, do NOT post a silent video: make an IMAGE post for this slot instead and report the error.
-   If ElevenLabs credits left (`account_get_usage`: character_limit - character_count) are under 5000, also switch to an image and report it.
+4. **Voice and mix** below → `full_res_url`. Flow name "BiznessAtlas <date> <HH>:00".
+5. Buffer `create_post` TWICE (text = caption, mode `customScheduled`, dueAt = slot, schedulingType `automatic`,
+   assets `[{video:{url:<full_res_url>, metadata:{title:<headline>}}}]`):
+   - Facebook Biznessatlas: `{facebook:{type:"reel"}}`
+   - Instagram: `{instagram:{type:"reel", shouldShareToFeed:true}}`
+6. If any ElevenLabs step fails, or credits left are under 5000: make an IMAGE post (A2) instead and report it.
 
-## 4. Record
-Update `state.json`: add the topic id to the right used list, append to `history`
-`{date, slot, type, topic_id, file, buffer_post_id}`. Commit + push. Report one short line.
+## Job B, School Management BD (slot HH:30, video only)
+1. `list_posts` channels [Schoolmanagementbd FB, Instagram] dueAt within 25 min of the B-slot, status scheduled or sent.
+   Filled on FB → skip (same Instagram rule as A1).
+2. Skip Job B and report it if credits left are under 5000 (BiznessAtlas has priority). Never post a school video without
+   voice, and never fall back to an image for the school page.
+3. Pick the topic (duplicate check above) from `topics_school.json`.
+4. Script in natural spoken Bangla, 150-230 characters (hook, 1-2 benefits, end with
+   "School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"). Only School Allowed facts.
+   Save as the topic's `script`.
+5. `python3 tools/make_video.py topics_school.json <id> posts/school/<YYYY-MM-DD>-<HH>30-video.mp4 school`
+   (blue/gold School Management BD look). Check frames at 3s, 9s, 14s, 18s.
+6. Commit + push; wait for raw URL 200.
+7. **Voice and mix** below → `full_res_url`. Flow name "SchoolMgmtBD <date> <HH>:30".
+8. Buffer `create_post` TWICE (text = caption, mode `customScheduled`, dueAt = B-slot e.g. `2026-12-08T13:30:00+06:00`,
+   schedulingType `automatic`, assets `[{video:{url:<full_res_url>, metadata:{title:<headline>}}}]`):
+   - Facebook Schoolmanagementbd: `{facebook:{type:"reel"}}`
+   - Instagram: `{instagram:{type:"reel", shouldShareToFeed:true}}`
+
+## Voice and mix (both brands)
+a. `creative_create_flow` (name as above).
+b. `creative_generate_speech` prompt=script, voice and model above, generations_count 1, flow_id.
+   Poll `creative_get_flow_run_status` every ~5 s until completed. Never start a second generation to retry.
+c. `creative_attach_reference_file` url=<raw video url>, flow_id → video node id.
+d. `creative_execute_sandbox` flow_id, wait_seconds 60, inputs: video node → `video.mp4`; speech generation_id → `voice.mp3`;
+   music generation_id → `music.mp3`; command = the full contents of `tools/mix.sh`. Output node = mixed.mp4.
+e. `creative_generate_in_flow` node_type `composition`, model `eleven_composition`, connect_from [mixed node],
+   prompt "Output this video exactly as it is, with its own audio unchanged.", generations_count 1 (0 credits).
+   Wait until completed, then `creative_get_generations` → `full_res_url`.
+The ElevenLabs link expires after a few hours, so videos are only ever scheduled for this run's own slots.
+
+## Record
+`state.json`: add topic ids to the right used list; append to `history` (BiznessAtlas) / `school_history` (School)
+`{date, slot, type, topic_id, file, buffer_post_id, instagram_post_id}`. `git pull --rebase`, commit + push.
+Report one short line per job.
 
 ## Rules
-- Only the Biznessatlas channel. Never edit or delete posts this run did not create.
-- Only Allowed facts. No prices, customer counts, results, testimonials or offers that are not listed.
-- Never change repository settings. Never generate new ElevenLabs music or images.
+- Only the three channels listed above. Never edit or delete posts this run did not create.
+- Only each brand's Allowed facts. No prices, customer counts, results, testimonials, discounts, guarantees or offers that are not listed.
+- Never change repository settings. Never generate new ElevenLabs music, images or AI video.
 
-## Allowed facts (from biznessatlas.com and the owner's demo video)
+## Allowed facts: BiznessAtlas (from biznessatlas.com and the owner's demo video)
 - AI calling agent for businesses in Bangladesh; speaks Bangla and English
 - Confirms orders, payment reminders, books appointments, follows up leads, receives incoming calls
 - Every call starts by saying the caller is an AI
@@ -78,3 +123,14 @@ Update `state.json`: add the topic id to the right used list, append to `history
 - Clinic demo: books serial/appointment and sends SMS confirmation
 - Online shop demo: calls about abandoned cart, offers the shop's own discount, confirms order
 - Business types named in the video: online shop, clinic, school, coaching centre, restaurant, real estate
+
+## Allowed facts: School Management BD (from the page's own earlier posts; website www.schoolmanagementbd.com)
+- One platform for the whole institution's management; for school, college, madrasa and coaching centre
+- Student management; exam and result creation; automatic GPA and grade; merit list
+- Class-wise and subject-wise result analysis
+- Marksheet in 3 steps (choose exam, choose class and subject, create marksheet); PDF download, print, share
+- Results easily reach students and parents; parent communication
+- Fee collection; report generation; attendance
+- Smart ID cards and fingerprint attendance machines
+- Reduces manual work, saves teachers' time, reduces administrative pressure
+- NOT allowed (old offers): money-back guarantee, November discounts, any price
