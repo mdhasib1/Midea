@@ -97,7 +97,15 @@
   "call_initial": "স",
   "call_name": "সুমন এন্টারপ্রাইজ",
   "result": "রাতের কলও রিসিভ হয়েছে",
-  "caption": "🌙 অফিস বন্ধ হলেও কাস্টমারের কল থামে না।\nBiznessAtlas AI দিনরাত ২৪ ঘণ্টা কল ধরে, বাংলায় কথা বলে। একটা কলও মিস হবে না। 📞\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #CustomerService #BanglaAI #SmallBusinessBD"
+  "caption": "🌙 অফিস বন্ধ হলেও কাস্টমারের কল থামে না।\nBiznessAtlas AI দিনরাত ২৪ ঘণ্টা কল ধরে, বাংলায় কথা বলে। একটা কলও মিস হবে না। 📞\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #CustomerService #BanglaAI #SmallBusinessBD",
+  "script": "ম্যানেজারকে বস বললেন, রাতের কলটা ধরোনি কেন? উত্তর, স্যার, তখন তো স্বপ্নে অর্ডার নিচ্ছিলাম! এখন আর চিন্তা নেই। BiznessAtlas-এর AI রাত বারোটাতেও কল ধরে, বাংলায় কথা বলে, দিনরাত ২৪ ঘণ্টা। BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।",
+  "funny": {
+   "a_name": "বস",
+   "a": "রাত ১২টার কলটা ধরোনি কেন?",
+   "b_name": "ম্যানেজার",
+   "b": "স্যার, তখন তো স্বপ্নে অর্ডার নিচ্ছিলাম!",
+   "punch": "চেনা চেনা লাগছে?"
+  }
  },
  {
   "id": 7,
