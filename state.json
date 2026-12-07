@@ -4,7 +4,8 @@
  ],
  "used_video_topic_ids": [
   3,
-  1
+  1,
+  2
  ],
  "history": [
   {
@@ -36,6 +37,14 @@
    "topic_id": 1,
    "file": "posts/auto/2026-12-07-14-image.png",
    "buffer_post_id": "6b165f98a5bed0ae3e4ae65c"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "15:00",
+   "type": "video",
+   "topic_id": 2,
+   "file": "posts/auto/2026-12-07-15-video.mp4",
+   "buffer_post_id": "6b166e4e01dcd974a74e1c27"
   }
  ]
 }
