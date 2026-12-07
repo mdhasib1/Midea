@@ -7,7 +7,8 @@
   3,
   1,
   2,
-  4
+  4,
+  6
  ],
  "history": [
   {
@@ -70,10 +71,20 @@
    "slot": "18:00",
    "type": "skipped",
    "note": "slot already filled by pre-scheduled FB post 6b163d89f99f6face40752d4 (not created by autopost); Instagram not added"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 6,
+   "file": "posts/auto/2026-12-07-19-video.mp4",
+   "buffer_post_id": "6b16a73002a4f87ee56ee9c8",
+   "instagram_post_id": "6b16a732ee791b4b4fca7895"
   }
  ],
  "used_school_topic_ids": [
-  1
+  1,
+  4
  ],
  "school_history": [
   {
@@ -84,6 +95,15 @@
    "file": "posts/school/2026-12-07-1830-video.mp4",
    "buffer_post_id": "6b1698857efd394917f855c1",
    "instagram_post_id": "6b1698877fdb9995a0861c29"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 4,
+   "file": "posts/school/2026-12-07-1930-video.mp4",
+   "buffer_post_id": "6b16a733992d84edac5a3c2e",
+   "instagram_post_id": "6b16a73452ce5dd71492349f"
   }
  ]
 }
