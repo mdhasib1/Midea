@@ -1,58 +1,228 @@
 [
- {"id": 1, "tag": "অনলাইন শপ", "hook": "কার্টে ফেলে রাখা অর্ডার", "hook2": "এবার বিক্রি হবে", "sub": "AI নিজেই কাস্টমারকে কল করে অর্ডার কনফার্ম করে",
-  "bullets": ["কার্টে রাখা প্রোডাক্টের ফলো-আপ কল", "আপনার দেওয়া অফার কাস্টমারকে জানায়", "সাইজ, ঠিকানা নিয়ে অর্ডার কনফার্ম"],
-  "call_initial": "ফ", "call_name": "ফ্যাশন বাজার", "result": "অর্ডার কনফার্ম হয়েছে",
-  "caption": "🛒 কাস্টমার কার্টে প্রোডাক্ট রেখে চলে গেলো? চিন্তা নেই!\nBiznessAtlas AI নিজেই কল করে, বাংলায় কথা বলে, অর্ডার কনফার্ম করে। 📞\n\n💰 যতক্ষণ কথা, ততক্ষণ খরচ\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #AICalling #OnlineShopBD #FCommerceBD #BanglaAI"},
- {"id": 2, "tag": "ক্লিনিক", "hook": "রোগীর কল আর", "hook2": "মিস হবে না", "sub": "AI কল ধরে, সিরিয়াল বুক করে, SMS পাঠায়",
-  "bullets": ["রোগীর কল সাথে সাথে রিসিভ", "ডাক্তারের খালি সময় জানিয়ে সিরিয়াল বুক", "রোগীর ফোনে SMS কনফার্মেশন"],
-  "call_initial": "শা", "call_name": "শান্তি ক্লিনিক", "result": "সিরিয়াল বুকড হয়েছে",
-  "caption": "🏥 ক্লিনিকে ফোন বাজছে, রিসেপশনে ভিড়?\nBiznessAtlas AI রোগীর কল ধরে, সিরিয়াল বুক করে, SMS-এ কনফার্মেশন পাঠায়। দিনরাত ২৪ ঘণ্টা। 📞\n\n👉 ক্লিনিকের জন্য ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #ClinicBD #HealthcareBD #AICalling #BanglaAI"},
- {"id": 3, "tag": "খরচ", "hook": "টেলিকলার রাখবেন,", "hook2": "নাকি AI?", "sub": "পুরো মাসের বেতন নয়, যতক্ষণ কথা ততক্ষণ খরচ",
-  "bullets": ["কল নেই তো খরচ নেই", "দিনরাত ২৪ ঘণ্টা কাজ করে", "একসাথে অনেক কল সামলায়"],
-  "call_initial": "ন", "call_name": "নাজমা ফ্যাশন", "result": "কল শেষ, খরচ শুধু কথার সময়ের",
-  "caption": "🤔 টেলিকলারের পুরো মাসের বেতন, কল আসুক বা না আসুক?\nBiznessAtlas AI-তে যতক্ষণ কথা, ততক্ষণ খরচ। কল নেই তো খরচ নেই। 💰\n\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #AICalling #SmallBusinessBD #BusinessAutomation #BanglaAI"},
- {"id": 4, "tag": "সহজ সেটআপ", "hook": "মাত্র ৩ ধাপে", "hook2": "AI কলিং শুরু", "sub": "কোনো কোডিং লাগবে না",
-  "bullets_title": "যেভাবে শুরু করবেন", "bullets": ["কাস্টমার লিস্ট দিন (Excel/CSV)", "AI বাংলায় কল করবে", "ফলাফল দেখুন লাইভ ড্যাশবোর্ডে"],
-  "call_initial": "র", "call_name": "রহিম স্টোর", "result": "লিস্টের সব কল সম্পন্ন",
-  "caption": "⚡ AI কলিং শুরু করা কি কঠিন? একদমই না!\n১) কাস্টমার লিস্ট দিন ২) AI বাংলায় কল করবে ৩) ফলাফল দেখুন লাইভ।\nWordPress বা Shopify-এর সাথেও যুক্ত হয়। 🔗\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #ShopifyBD #WordPress #BanglaAI"},
- {"id": 5, "tag": "পেমেন্ট রিমাইন্ডার", "hook": "বকেয়া টাকার জন্য", "hook2": "বারবার ফোন আর না", "sub": "AI ভদ্রভাবে বাংলায় মনে করিয়ে দেয়",
-  "bullets": ["নির্দিষ্ট দিনে রিমাইন্ডার কল", "বকেয়ার পরিমাণ ও তারিখ জানায়", "কে কী বললো, সব রেকর্ড থাকে"],
-  "call_initial": "ক", "call_name": "করিম ট্রেডার্স", "result": "রিমাইন্ডার কল সম্পন্ন",
-  "caption": "💸 বকেয়া টাকা চাইতে অস্বস্তি লাগে?\nBiznessAtlas AI আপনার হয়ে ভদ্রভাবে, বাংলায় পেমেন্টের কথা মনে করিয়ে দেয়। আপনি সম্পর্ক ভালো রাখুন। 💚\n\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #PaymentReminder #SmallBusinessBD #AICalling #BanglaAI"},
- {"id": 6, "tag": "২৪/৭", "hook": "রাত ১২টায় কল?", "hook2": "AI ধরবে", "sub": "অফিস বন্ধ, কিন্তু আপনার ব্যবসা চালু",
-  "bullets": ["রাতে, ছুটির দিনেও কল রিসিভ", "কাস্টমারের প্রশ্নের উত্তর দেয়", "সকালে সব তথ্য ড্যাশবোর্ডে"],
-  "call_initial": "স", "call_name": "সুমন এন্টারপ্রাইজ", "result": "রাতের কলও রিসিভ হয়েছে",
-  "caption": "🌙 অফিস বন্ধ হলেও কাস্টমারের কল থামে না।\nBiznessAtlas AI দিনরাত ২৪ ঘণ্টা কল ধরে, বাংলায় কথা বলে। একটা কলও মিস হবে না। 📞\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #CustomerService #BanglaAI #SmallBusinessBD"},
- {"id": 7, "tag": "স্বচ্ছতা", "hook": "কাস্টমার কি জানবে", "hook2": "এটা AI?", "sub": "হ্যাঁ, প্রতিটি কলের শুরুতেই জানানো হয়",
-  "bullets": ["কলের শুরুতেই AI পরিচয় দেয়", "স্বাভাবিক বাংলায় কথা বলে", "কাস্টমারের সাথে কোনো লুকোচুরি নয়"],
-  "call_initial": "আ", "call_name": "আলম বস্ত্রালয়", "result": "স্বচ্ছ ও সম্মানজনক কল",
-  "caption": "🤝 কাস্টমারের বিশ্বাস সবার আগে।\nBiznessAtlas AI প্রতিটি কলের শুরুতেই জানিয়ে দেয় যে এটি একটি AI। তারপর স্বাভাবিক বাংলায় কাজের কথা।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #BanglaAI #TrustedAI #BusinessAutomation"},
- {"id": 8, "tag": "একসাথে অনেক কল", "hook": "১০টা কল একসাথে?", "hook2": "সমস্যা নেই", "sub": "কাউকে লাইনে অপেক্ষা করতে হয় না",
-  "bullets": ["একসাথে অনেক কাস্টমারের সাথে কথা", "প্রতিটি কল আলাদা মনোযোগে", "লাইভ মনিটরিংয়ে সব দেখা যায়"],
-  "call_initial": "ত", "call_name": "তাজ মার্ট", "result": "সব কল একসাথে সম্পন্ন",
-  "caption": "📞📞📞 একসাথে অনেক কল এলে একজন মানুষ কী করবে?\nBiznessAtlas AI একসাথে অনেক কল সামলায়। কাউকে অপেক্ষা করতে হয় না।\n\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #AICalling #CallCenterBD #BanglaAI #SmallBusinessBD"},
- {"id": 9, "tag": "লিড ফলো-আপ", "hook": "আগ্রহী কাস্টমার", "hook2": "আর হারাবেন না", "sub": "AI নিজে কল করে ফলো-আপ করে",
-  "bullets": ["নতুন লিডকে দ্রুত কল", "কে আগ্রহী, আলাদা করে চিহ্নিত", "আগ্রহীদের তথ্য আপনার কাছে"],
-  "call_initial": "প্র", "call_name": "প্রপার্টি হাব", "result": "আগ্রহী কাস্টমার চিহ্নিত",
-  "caption": "🎯 বিজ্ঞাপন দিলেন, লিড এলো, কিন্তু ফলো-আপ হলো না?\nBiznessAtlas AI প্রতিটি লিডকে কল করে, কে আগ্রহী জানিয়ে দেয়।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #LeadFollowUp #AICalling #BanglaAI #SalesBD"},
- {"id": 10, "tag": "লাইভ মনিটরিং", "hook": "কোন কল চলছে?", "hook2": "সব দেখুন লাইভ", "sub": "এক ড্যাশবোর্ডে সব কলের হিসাব",
-  "bullets": ["কোন কল এখন চলছে", "কোন কাস্টমার আগ্রহী", "কোন অর্ডার কনফার্ম হলো"],
-  "call_initial": "ম", "call_name": "মেঘনা ট্রেডিং", "result": "ড্যাশবোর্ডে আপডেট হয়েছে",
-  "caption": "📊 কাস্টমারের সাথে কী কথা হলো, জানতে আর অপেক্ষা নয়।\nBiznessAtlas-এর লাইভ মনিটরিংয়ে সব কল, সব ফলাফল এক জায়গায়।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #Dashboard #BanglaAI #BusinessAutomation"},
- {"id": 11, "tag": "বাংলা ও ইংরেজি", "hook": "বাংলায় কথা বলে,", "hook2": "ইংরেজিতেও", "sub": "কাস্টমার যে ভাষায় স্বচ্ছন্দ",
-  "bullets": ["স্বাভাবিক, পরিষ্কার বাংলা", "দরকার হলে ইংরেজিতে কথা", "মানুষের মতো স্বাভাবিক কথোপকথন"],
-  "call_initial": "দ", "call_name": "দেশি কারুকাজ", "result": "কাস্টমার সন্তুষ্ট",
-  "caption": "🗣️ AI কি সত্যিই বাংলায় কথা বলতে পারে? হ্যাঁ!\nBiznessAtlas AI বাংলা ও ইংরেজি, দুই ভাষাতেই কাস্টমারের সাথে স্বাভাবিকভাবে কথা বলে।\n\n👉 ডেমো শুনতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #BanglaAI #AICalling #AIforBusiness #DigitalBangladesh"},
- {"id": 12, "tag": "অর্ডার কনফার্মেশন", "hook": "প্রতিটি নতুন অর্ডার", "hook2": "কনফার্ম করুন কলে", "sub": "ডেলিভারির আগেই নিশ্চিত হোন",
-  "bullets": ["নতুন অর্ডারে কনফার্মেশন কল", "সাইজ, ঠিকানা, পেমেন্ট যাচাই", "ফলাফল সাথে সাথে ড্যাশবোর্ডে"],
-  "call_initial": "শ", "call_name": "শপিং বিডি", "result": "অর্ডার যাচাই সম্পন্ন",
-  "caption": "📦 ডেলিভারি পাঠানোর আগে অর্ডার কনফার্ম করেছেন তো?\nBiznessAtlas AI প্রতিটি অর্ডারের জন্য কাস্টমারকে কল করে সব তথ্য যাচাই করে।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #OrderConfirmation #OnlineShopBD #FCommerceBD #BanglaAI"},
- {"id": 13, "tag": "অ্যাপয়েন্টমেন্ট", "hook": "অ্যাপয়েন্টমেন্ট বুকিং", "hook2": "এখন অটোমেটিক", "sub": "AI খালি সময় জানিয়ে বুক করে দেয়",
-  "bullets": ["খালি সময়গুলো কাস্টমারকে জানায়", "পছন্দের সময়ে বুকিং", "SMS-এ কনফার্মেশন"],
-  "call_initial": "নি", "call_name": "নিরাময় সেন্টার", "result": "অ্যাপয়েন্টমেন্ট বুকড",
-  "caption": "🗓️ ফোনে ফোনে অ্যাপয়েন্টমেন্ট নেওয়ার ঝামেলা শেষ।\nBiznessAtlas AI খালি সময় জানায়, বুক করে, SMS-এ কনফার্মেশন পাঠায়।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AppointmentBooking #AICalling #BanglaAI #ClinicBD"},
- {"id": 14, "tag": "সহজ সংযোগ", "hook": "আপনার ওয়েবসাইটের সাথে", "hook2": "সহজে যুক্ত হয়", "sub": "WordPress, Shopify বা যেকোনো ওয়েবসাইট",
-  "bullets": ["WordPress ও Shopify সাপোর্ট", "Excel/CSV লিস্টও চলে", "কোনো কোডিং লাগবে না"],
-  "call_initial": "ই", "call_name": "ইজি শপ", "result": "ওয়েবসাইট যুক্ত হয়েছে",
-  "caption": "🔗 আপনার অনলাইন স্টোর আর AI কলিং, এক সাথে।\nBiznessAtlas যুক্ত হয় WordPress, Shopify বা যেকোনো ওয়েবসাইটের সাথে।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #ShopifyBD #WordPress #AICalling #EcommerceBangladesh"}
+ {
+  "id": 1,
+  "tag": "অনলাইন শপ",
+  "hook": "কার্টে ফেলে রাখা অর্ডার",
+  "hook2": "এবার বিক্রি হবে",
+  "sub": "AI নিজেই কাস্টমারকে কল করে অর্ডার কনফার্ম করে",
+  "bullets": [
+   "কার্টে রাখা প্রোডাক্টের ফলো-আপ কল",
+   "আপনার দেওয়া অফার কাস্টমারকে জানায়",
+   "সাইজ, ঠিকানা নিয়ে অর্ডার কনফার্ম"
+  ],
+  "call_initial": "ফ",
+  "call_name": "ফ্যাশন বাজার",
+  "result": "অর্ডার কনফার্ম হয়েছে",
+  "caption": "🛒 কাস্টমার কার্টে প্রোডাক্ট রেখে চলে গেলো? চিন্তা নেই!\nBiznessAtlas AI নিজেই কল করে, বাংলায় কথা বলে, অর্ডার কনফার্ম করে। 📞\n\n💰 যতক্ষণ কথা, ততক্ষণ খরচ\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #AICalling #OnlineShopBD #FCommerceBD #BanglaAI",
+  "script": "কাস্টমার কার্টে প্রোডাক্ট রেখে চলে গেছে? চিন্তা নেই! BiznessAtlas-এর AI নিজেই কল করে, বাংলায় কথা বলে, আর অর্ডার কনফার্ম করে। BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"
+ },
+ {
+  "id": 2,
+  "tag": "ক্লিনিক",
+  "hook": "রোগীর কল আর",
+  "hook2": "মিস হবে না",
+  "sub": "AI কল ধরে, সিরিয়াল বুক করে, SMS পাঠায়",
+  "bullets": [
+   "রোগীর কল সাথে সাথে রিসিভ",
+   "ডাক্তারের খালি সময় জানিয়ে সিরিয়াল বুক",
+   "রোগীর ফোনে SMS কনফার্মেশন"
+  ],
+  "call_initial": "শা",
+  "call_name": "শান্তি ক্লিনিক",
+  "result": "সিরিয়াল বুকড হয়েছে",
+  "caption": "🏥 ক্লিনিকে ফোন বাজছে, রিসেপশনে ভিড়?\nBiznessAtlas AI রোগীর কল ধরে, সিরিয়াল বুক করে, SMS-এ কনফার্মেশন পাঠায়। দিনরাত ২৪ ঘণ্টা। 📞\n\n👉 ক্লিনিকের জন্য ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #ClinicBD #HealthcareBD #AICalling #BanglaAI"
+ },
+ {
+  "id": 3,
+  "tag": "খরচ",
+  "hook": "টেলিকলার রাখবেন,",
+  "hook2": "নাকি AI?",
+  "sub": "পুরো মাসের বেতন নয়, যতক্ষণ কথা ততক্ষণ খরচ",
+  "bullets": [
+   "কল নেই তো খরচ নেই",
+   "দিনরাত ২৪ ঘণ্টা কাজ করে",
+   "একসাথে অনেক কল সামলায়"
+  ],
+  "call_initial": "ন",
+  "call_name": "নাজমা ফ্যাশন",
+  "result": "কল শেষ, খরচ শুধু কথার সময়ের",
+  "caption": "🤔 টেলিকলারের পুরো মাসের বেতন, কল আসুক বা না আসুক?\nBiznessAtlas AI-তে যতক্ষণ কথা, ততক্ষণ খরচ। কল নেই তো খরচ নেই। 💰\n\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #AICalling #SmallBusinessBD #BusinessAutomation #BanglaAI"
+ },
+ {
+  "id": 4,
+  "tag": "সহজ সেটআপ",
+  "hook": "মাত্র ৩ ধাপে",
+  "hook2": "AI কলিং শুরু",
+  "sub": "কোনো কোডিং লাগবে না",
+  "bullets_title": "যেভাবে শুরু করবেন",
+  "bullets": [
+   "কাস্টমার লিস্ট দিন (Excel/CSV)",
+   "AI বাংলায় কল করবে",
+   "ফলাফল দেখুন লাইভ ড্যাশবোর্ডে"
+  ],
+  "call_initial": "র",
+  "call_name": "রহিম স্টোর",
+  "result": "লিস্টের সব কল সম্পন্ন",
+  "caption": "⚡ AI কলিং শুরু করা কি কঠিন? একদমই না!\n১) কাস্টমার লিস্ট দিন ২) AI বাংলায় কল করবে ৩) ফলাফল দেখুন লাইভ।\nWordPress বা Shopify-এর সাথেও যুক্ত হয়। 🔗\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #ShopifyBD #WordPress #BanglaAI"
+ },
+ {
+  "id": 5,
+  "tag": "পেমেন্ট রিমাইন্ডার",
+  "hook": "বকেয়া টাকার জন্য",
+  "hook2": "বারবার ফোন আর না",
+  "sub": "AI ভদ্রভাবে বাংলায় মনে করিয়ে দেয়",
+  "bullets": [
+   "নির্দিষ্ট দিনে রিমাইন্ডার কল",
+   "বকেয়ার পরিমাণ ও তারিখ জানায়",
+   "কে কী বললো, সব রেকর্ড থাকে"
+  ],
+  "call_initial": "ক",
+  "call_name": "করিম ট্রেডার্স",
+  "result": "রিমাইন্ডার কল সম্পন্ন",
+  "caption": "💸 বকেয়া টাকা চাইতে অস্বস্তি লাগে?\nBiznessAtlas AI আপনার হয়ে ভদ্রভাবে, বাংলায় পেমেন্টের কথা মনে করিয়ে দেয়। আপনি সম্পর্ক ভালো রাখুন। 💚\n\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #PaymentReminder #SmallBusinessBD #AICalling #BanglaAI"
+ },
+ {
+  "id": 6,
+  "tag": "২৪/৭",
+  "hook": "রাত ১২টায় কল?",
+  "hook2": "AI ধরবে",
+  "sub": "অফিস বন্ধ, কিন্তু আপনার ব্যবসা চালু",
+  "bullets": [
+   "রাতে, ছুটির দিনেও কল রিসিভ",
+   "কাস্টমারের প্রশ্নের উত্তর দেয়",
+   "সকালে সব তথ্য ড্যাশবোর্ডে"
+  ],
+  "call_initial": "স",
+  "call_name": "সুমন এন্টারপ্রাইজ",
+  "result": "রাতের কলও রিসিভ হয়েছে",
+  "caption": "🌙 অফিস বন্ধ হলেও কাস্টমারের কল থামে না।\nBiznessAtlas AI দিনরাত ২৪ ঘণ্টা কল ধরে, বাংলায় কথা বলে। একটা কলও মিস হবে না। 📞\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #CustomerService #BanglaAI #SmallBusinessBD"
+ },
+ {
+  "id": 7,
+  "tag": "স্বচ্ছতা",
+  "hook": "কাস্টমার কি জানবে",
+  "hook2": "এটা AI?",
+  "sub": "হ্যাঁ, প্রতিটি কলের শুরুতেই জানানো হয়",
+  "bullets": [
+   "কলের শুরুতেই AI পরিচয় দেয়",
+   "স্বাভাবিক বাংলায় কথা বলে",
+   "কাস্টমারের সাথে কোনো লুকোচুরি নয়"
+  ],
+  "call_initial": "আ",
+  "call_name": "আলম বস্ত্রালয়",
+  "result": "স্বচ্ছ ও সম্মানজনক কল",
+  "caption": "🤝 কাস্টমারের বিশ্বাস সবার আগে।\nBiznessAtlas AI প্রতিটি কলের শুরুতেই জানিয়ে দেয় যে এটি একটি AI। তারপর স্বাভাবিক বাংলায় কাজের কথা।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #BanglaAI #TrustedAI #BusinessAutomation"
+ },
+ {
+  "id": 8,
+  "tag": "একসাথে অনেক কল",
+  "hook": "১০টা কল একসাথে?",
+  "hook2": "সমস্যা নেই",
+  "sub": "কাউকে লাইনে অপেক্ষা করতে হয় না",
+  "bullets": [
+   "একসাথে অনেক কাস্টমারের সাথে কথা",
+   "প্রতিটি কল আলাদা মনোযোগে",
+   "লাইভ মনিটরিংয়ে সব দেখা যায়"
+  ],
+  "call_initial": "ত",
+  "call_name": "তাজ মার্ট",
+  "result": "সব কল একসাথে সম্পন্ন",
+  "caption": "📞📞📞 একসাথে অনেক কল এলে একজন মানুষ কী করবে?\nBiznessAtlas AI একসাথে অনেক কল সামলায়। কাউকে অপেক্ষা করতে হয় না।\n\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #AICalling #CallCenterBD #BanglaAI #SmallBusinessBD"
+ },
+ {
+  "id": 9,
+  "tag": "লিড ফলো-আপ",
+  "hook": "আগ্রহী কাস্টমার",
+  "hook2": "আর হারাবেন না",
+  "sub": "AI নিজে কল করে ফলো-আপ করে",
+  "bullets": [
+   "নতুন লিডকে দ্রুত কল",
+   "কে আগ্রহী, আলাদা করে চিহ্নিত",
+   "আগ্রহীদের তথ্য আপনার কাছে"
+  ],
+  "call_initial": "প্র",
+  "call_name": "প্রপার্টি হাব",
+  "result": "আগ্রহী কাস্টমার চিহ্নিত",
+  "caption": "🎯 বিজ্ঞাপন দিলেন, লিড এলো, কিন্তু ফলো-আপ হলো না?\nBiznessAtlas AI প্রতিটি লিডকে কল করে, কে আগ্রহী জানিয়ে দেয়।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #LeadFollowUp #AICalling #BanglaAI #SalesBD"
+ },
+ {
+  "id": 10,
+  "tag": "লাইভ মনিটরিং",
+  "hook": "কোন কল চলছে?",
+  "hook2": "সব দেখুন লাইভ",
+  "sub": "এক ড্যাশবোর্ডে সব কলের হিসাব",
+  "bullets": [
+   "কোন কল এখন চলছে",
+   "কোন কাস্টমার আগ্রহী",
+   "কোন অর্ডার কনফার্ম হলো"
+  ],
+  "call_initial": "ম",
+  "call_name": "মেঘনা ট্রেডিং",
+  "result": "ড্যাশবোর্ডে আপডেট হয়েছে",
+  "caption": "📊 কাস্টমারের সাথে কী কথা হলো, জানতে আর অপেক্ষা নয়।\nBiznessAtlas-এর লাইভ মনিটরিংয়ে সব কল, সব ফলাফল এক জায়গায়।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AICalling #Dashboard #BanglaAI #BusinessAutomation"
+ },
+ {
+  "id": 11,
+  "tag": "বাংলা ও ইংরেজি",
+  "hook": "বাংলায় কথা বলে,",
+  "hook2": "ইংরেজিতেও",
+  "sub": "কাস্টমার যে ভাষায় স্বচ্ছন্দ",
+  "bullets": [
+   "স্বাভাবিক, পরিষ্কার বাংলা",
+   "দরকার হলে ইংরেজিতে কথা",
+   "মানুষের মতো স্বাভাবিক কথোপকথন"
+  ],
+  "call_initial": "দ",
+  "call_name": "দেশি কারুকাজ",
+  "result": "কাস্টমার সন্তুষ্ট",
+  "caption": "🗣️ AI কি সত্যিই বাংলায় কথা বলতে পারে? হ্যাঁ!\nBiznessAtlas AI বাংলা ও ইংরেজি, দুই ভাষাতেই কাস্টমারের সাথে স্বাভাবিকভাবে কথা বলে।\n\n👉 ডেমো শুনতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #BanglaAI #AICalling #AIforBusiness #DigitalBangladesh"
+ },
+ {
+  "id": 12,
+  "tag": "অর্ডার কনফার্মেশন",
+  "hook": "প্রতিটি নতুন অর্ডার",
+  "hook2": "কনফার্ম করুন কলে",
+  "sub": "ডেলিভারির আগেই নিশ্চিত হোন",
+  "bullets": [
+   "নতুন অর্ডারে কনফার্মেশন কল",
+   "সাইজ, ঠিকানা, পেমেন্ট যাচাই",
+   "ফলাফল সাথে সাথে ড্যাশবোর্ডে"
+  ],
+  "call_initial": "শ",
+  "call_name": "শপিং বিডি",
+  "result": "অর্ডার যাচাই সম্পন্ন",
+  "caption": "📦 ডেলিভারি পাঠানোর আগে অর্ডার কনফার্ম করেছেন তো?\nBiznessAtlas AI প্রতিটি অর্ডারের জন্য কাস্টমারকে কল করে সব তথ্য যাচাই করে।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #OrderConfirmation #OnlineShopBD #FCommerceBD #BanglaAI"
+ },
+ {
+  "id": 13,
+  "tag": "অ্যাপয়েন্টমেন্ট",
+  "hook": "অ্যাপয়েন্টমেন্ট বুকিং",
+  "hook2": "এখন অটোমেটিক",
+  "sub": "AI খালি সময় জানিয়ে বুক করে দেয়",
+  "bullets": [
+   "খালি সময়গুলো কাস্টমারকে জানায়",
+   "পছন্দের সময়ে বুকিং",
+   "SMS-এ কনফার্মেশন"
+  ],
+  "call_initial": "নি",
+  "call_name": "নিরাময় সেন্টার",
+  "result": "অ্যাপয়েন্টমেন্ট বুকড",
+  "caption": "🗓️ ফোনে ফোনে অ্যাপয়েন্টমেন্ট নেওয়ার ঝামেলা শেষ।\nBiznessAtlas AI খালি সময় জানায়, বুক করে, SMS-এ কনফার্মেশন পাঠায়।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #AppointmentBooking #AICalling #BanglaAI #ClinicBD"
+ },
+ {
+  "id": 14,
+  "tag": "সহজ সংযোগ",
+  "hook": "আপনার ওয়েবসাইটের সাথে",
+  "hook2": "সহজে যুক্ত হয়",
+  "sub": "WordPress, Shopify বা যেকোনো ওয়েবসাইট",
+  "bullets": [
+   "WordPress ও Shopify সাপোর্ট",
+   "Excel/CSV লিস্টও চলে",
+   "কোনো কোডিং লাগবে না"
+  ],
+  "call_initial": "ই",
+  "call_name": "ইজি শপ",
+  "result": "ওয়েবসাইট যুক্ত হয়েছে",
+  "caption": "🔗 আপনার অনলাইন স্টোর আর AI কলিং, এক সাথে।\nBiznessAtlas যুক্ত হয় WordPress, Shopify বা যেকোনো ওয়েবসাইটের সাথে।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #ShopifyBD #WordPress #AICalling #EcommerceBangladesh"
+ }
 ]
