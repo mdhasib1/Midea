@@ -45,6 +45,33 @@ history within the last 3 days, or a post whose text shares the topic's main the
 Pick the lowest-id allowed topic. If none is allowed, write 3-5 NEW topics (next ids, same fields, new angles) into
 that brand's topics file using ONLY that brand's Allowed facts (headline lines ≤ 22 characters), then use the first new one.
 
+## Funny opening (EVERY video, both brands; owner's instruction 2026-12-07)
+Every video starts with a ~4 s funny skit before the normal scenes (make_video.py draws it when the topic has `funny`).
+- If the topic has no `funny` field, write one into the topics file BEFORE rendering:
+  `"funny": {"a_name": "<who asks>", "a": "<line, ≤ 45 chars>", "b_name": "<who answers>", "b": "<funny reply, ≤ 45 chars>", "punch": "<≤ 18 chars, e.g. চেনা চেনা লাগছে?>"}`
+- A short, clean, relatable everyday situation (boss/customer/headmaster/parent vs. a stressed staff member) that shows the
+  problem the topic solves. Light humour only: no insults, no politics/religion, no real people, no invented numbers or claims.
+- The voiceover script STARTS with the funny bit in 1 short sentence (so the voice and the skit match), then the benefit lines,
+  then the fixed ending. Script length 170-260 characters.
+- Frames to check: 1s, 3s (skit), 7s, 13s, 18s, 22s (normal scenes are shifted by 4 s; video is 24 s).
+- Vary the characters and jokes; never reuse the same joke on the same page within 7 days.
+
+## Growth monitoring (owner's instruction 2026-12-07: "your responsibility is to grow my sales and both pages")
+At the 08:25 run (A-slot 09:00) and the 20:25 run (A-slot 21:00), BEFORE Job A:
+1. Buffer `list_posts` for each Facebook page and Instagram, status sent, last 7 days, `includeMetrics: true`.
+2. Append one dated block to `growth.md`: per page, posts in the last 24 h and their reach/impressions, reactions,
+   comments, shares, video views (whatever metrics Buffer returns); the 3 best and 3 worst posts of the last 7 days
+   (topic id, type, hook); and one line of what works / what doesn't.
+3. Use it: when choosing among allowed topics, prefer the topic types, hooks and formats (image vs video) that perform
+   best for that page; write new topics in the style of the winners. Never break the duplicate check or Allowed facts.
+4. Send the owner a push notification (Bangla) ONLY if something notable happened: a post clearly outperforming the
+   rest, a sharp drop, posts failing/erroring, comments asking for price/demo (= sales leads to answer), or a
+   concrete suggestion that needs the owner (e.g. real screen recordings, a logo file, a price list).
+   Never reply to comments or messages yourself.
+
+## Language
+Every report and notification to the owner is in Bangla.
+
 ## Job A, BiznessAtlas (slot HH:00)
 ### A1. Slot and type
 1. `list_posts` channels [Biznessatlas FB, Instagram] dueAt in [slot-59min, slot+59min], status scheduled or sent.
@@ -61,9 +88,9 @@ that brand's topics file using ONLY that brand's Allowed facts (headline lines �
    - Instagram: metadata `{instagram:{type:"post", shouldShareToFeed:true}}`
 
 ### A3. VIDEO post (voice required, music quiet background only)
-1. Script in natural spoken Bangla, 150-230 characters (hook, 1-2 benefits, end with
+1. Script in natural spoken Bangla, 170-260 characters (funny opening sentence, 1-2 benefits, end with
    "BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"). Only Allowed facts. Save as the topic's `script`.
-2. `python3 tools/make_video.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-video.mp4`. Check frames at 3s, 9s, 14s, 18s.
+2. `python3 tools/make_video.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-video.mp4`. Check frames (see Funny opening).
 3. Commit + push; wait for raw URL 200.
 4. **Voice and mix** below → `full_res_url`. Flow name "BiznessAtlas <date> <HH>:00".
 5. Buffer `create_post` TWICE (text = caption, mode `customScheduled`, dueAt = slot, schedulingType `automatic`,
@@ -78,11 +105,11 @@ that brand's topics file using ONLY that brand's Allowed facts (headline lines �
 2. Skip Job B and report it if credits left are under 5000 (BiznessAtlas has priority). Never post a school video without
    voice, and never fall back to an image for the school page.
 3. Pick the topic (duplicate check above) from `topics_school.json`.
-4. Script in natural spoken Bangla, 150-230 characters (hook, 1-2 benefits, end with
+4. Script in natural spoken Bangla, 170-260 characters (funny opening sentence, 1-2 benefits, end with
    "School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"). Only School Allowed facts.
    Save as the topic's `script`.
 5. `python3 tools/make_video.py topics_school.json <id> posts/school/<YYYY-MM-DD>-<HH>30-video.mp4 school`
-   (blue/gold School Management BD look). Check frames at 3s, 9s, 14s, 18s.
+   (blue/gold School Management BD look). Check frames (see Funny opening).
 6. Commit + push; wait for raw URL 200.
 7. **Voice and mix** below → `full_res_url`. Flow name "SchoolMgmtBD <date> <HH>:30".
 8. Buffer `create_post` TWICE (text = caption, mode `customScheduled`, dueAt = B-slot e.g. `2026-12-08T13:30:00+06:00`,

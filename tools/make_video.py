@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BiznessAtlas daily short video maker.
 Usage: python3 tools/make_video.py topics.json <topic_id> out.mp4 [school]
-Renders a silent ~20 s vertical (1080x1920) animated video. Voice and music are added in ElevenLabs (see DAILY.md).
+Renders a silent ~20 s (24 s with a funny opening skit, topic["funny"]) vertical (1080x1920) animated video. Voice and music are added in ElevenLabs (see DAILY.md).
 """
 import json, sys, os, subprocess, math
 import numpy as np
@@ -56,6 +56,38 @@ def cap(d, cx, cy, size):
     d.polygon([(cx-s*0.55, cy+s*0.08), (cx+s*0.55, cy+s*0.08), (cx+s*0.55, cy+s*0.55), (cx, cy+s*0.8), (cx-s*0.55, cy+s*0.55)], fill=G)
     d.line((cx+s*0.85, cy-s*0.05, cx+s*0.85, cy+s*0.6), fill=G, width=max(3, int(size/18)))
     d.ellipse((cx+s*0.85-size/14, cy+s*0.6-size/14, cx+s*0.85+size/14, cy+s*0.6+size/14), fill=G)
+
+def face(d, cx, cy, r, mood, t=0.0):
+    """Simple cartoon face drawn here (no third-party art). mood: 'angry' | 'panic' | 'happy'."""
+    d.ellipse((cx-r, cy-r, cx+r, cy+r), fill=(255, 206, 64), outline=(60, 40, 10), width=6)
+    ex, ey, er = r*0.38, r*0.18, r*0.2
+    if mood == 'panic':
+        for sx in (-1, 1):
+            d.ellipse((cx+sx*ex-er*1.3, cy-ey-er*1.3, cx+sx*ex+er*1.3, cy-ey+er*1.3), fill=WH, outline=(60, 40, 10), width=4)
+            d.ellipse((cx+sx*ex-er*0.4, cy-ey-er*0.4, cx+sx*ex+er*0.4, cy-ey+er*0.4), fill=(30, 20, 10))
+        o = r*0.22*(1+0.15*math.sin(t*18))
+        d.ellipse((cx-o, cy+r*0.42-o*1.2, cx+o, cy+r*0.42+o*1.2), fill=(120, 30, 30))
+        dx, dy = cx+r*0.95, cy-r*0.55+((t*120) % (r*0.5))  # sliding sweat drop
+        d.polygon([(dx, dy-r*0.28), (dx-r*0.14, dy), (dx+r*0.14, dy)], fill=(90, 180, 255))
+        d.ellipse((dx-r*0.14, dy-r*0.12, dx+r*0.14, dy+r*0.16), fill=(90, 180, 255))
+    elif mood == 'angry':
+        for sx in (-1, 1):
+            d.ellipse((cx+sx*ex-er*0.6, cy-ey-er*0.6+8, cx+sx*ex+er*0.6, cy-ey+er*0.6+8), fill=(30, 20, 10))
+            d.line((cx+sx*(ex+er*1.2), cy-ey-er*1.4, cx+sx*(ex-er*1.0), cy-ey-er*0.5), fill=(60, 40, 10), width=10)
+        d.line((cx-r*0.32, cy+r*0.5, cx+r*0.32, cy+r*0.45), fill=(60, 40, 10), width=10)
+    else:
+        for sx in (-1, 1):
+            d.arc((cx+sx*ex-er, cy-ey-er, cx+sx*ex+er, cy-ey+er), 200, 340, fill=(30, 20, 10), width=9)
+        d.chord((cx-r*0.5, cy+r*0.05, cx+r*0.5, cy+r*0.7), 0, 180, fill=(120, 30, 30), outline=(60, 40, 10), width=5)
+
+def bubble(d, x0, y0, x1, y1, side, text_lines, font):
+    d.rounded_rectangle((x0, y0, x1, y1), radius=40, fill=WH)
+    my = (y0+y1)/2
+    if side == 'left': d.polygon([(x0+2, my-30), (x0+2, my+30), (x0-50, my+10)], fill=WH)
+    else: d.polygon([(x1-2, my-30), (x1-2, my+30), (x1+50, my+10)], fill=WH)
+    n = len(text_lines)
+    for j, l in enumerate(text_lines):
+        d.text(((x0+x1)/2, (y0+y1)/2 + (j-(n-1)/2)*66), l, font=font, fill=(20, 24, 40), anchor='mm')
 
 def with_alpha(img, a):
     if a >= 1: return img
@@ -168,9 +200,37 @@ def render(topic, out):
             d.text((W/2, 1450), topic.get('cta', 'বিস্তারিত জানতে ইনবক্স করুন'), font=bn('SemiBold', 44), fill=G, anchor='mm')
     CTA = layer(cta)
 
-    # timeline (seconds)
+    # funny opening skit (topic['funny'] = {a_name, a, b_name, b, punch}); always shown first when present
+    FUN = topic.get('funny')
+    F = 4.0 if FUN else 0.0
+    if FUN:
+        bf = bn('Bold', 50); nf = bn('SemiBold', 36)
+        a_lines = wrap(probe, FUN['a'], bf, W-480)[:3]; b_lines = wrap(probe, FUN['b'], bf, W-480)[:3]
+        def fun_frame(tt):
+            ly = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ly)
+            pa = ease((tt-0.15)/0.35); pb = ease((tt-1.5)/0.35); pc = ease((tt-2.8)/0.3)
+            if pa > 0:
+                fa = Image.new('RGBA', (W, H)); fd = ImageDraw.Draw(fa)
+                face(fd, 200, 660, 115, 'angry', tt)
+                fd.text((200, 820), FUN['a_name'], font=nf, fill=MUT, anchor='mm')
+                hb = 90 + 66*len(a_lines)
+                bubble(fd, 360, 660-hb/2, W-60, 660+hb/2, 'left', a_lines, bf)
+                ly.alpha_composite(with_alpha(fa, pa), (0, int((1-pa)*40)))
+            if pb > 0:
+                fb = Image.new('RGBA', (W, H)); fd = ImageDraw.Draw(fb)
+                wob = int(10*math.sin(tt*30)) if tt < 3.2 else 0  # nervous shake
+                face(fd, W-200+wob, 1170, 115, 'panic', tt)
+                fd.text((W-200, 1330), FUN['b_name'], font=nf, fill=MUT, anchor='mm')
+                hb = 90 + 66*len(b_lines)
+                bubble(fd, 60, 1170-hb/2, W-360, 1170+hb/2, 'right', b_lines, bf)
+                ly.alpha_composite(with_alpha(fb, pb), (0, int((1-pb)*40)))
+            if pc > 0:
+                d.text((W/2, 1560), FUN.get('punch', 'চেনা চেনা লাগছে?'), font=bn('Bold', int(60+12*pc)), fill=G+(int(255*pc),), anchor='mm')
+            return with_alpha(ly, min(1.0, ease((F-tt)/0.3)))
+
+    # timeline (seconds), shifted by the skit length F
     S1, S2, S3, S4, END = 0, 5.0, 11.5, 16.0, 20.0
-    total = int(END*FPS)
+    total = int((END+F)*FPS)
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-pix_fmt', 'yuv420p',
                            '-movflags', '+faststart', out], stdin=subprocess.PIPE)
@@ -184,6 +244,10 @@ def render(topic, out):
             d.ellipse((W/2-r, H*0.45-r, W/2+r, H*0.45+r), outline=G + (a,), width=3)
         fr.alpha_composite(rl)
         fr.alpha_composite(HDR)
+        if t < F:
+            fr.alpha_composite(fun_frame(t))
+            ff.stdin.write(fr.convert('RGB').tobytes()); continue
+        t = t - F
         OFF = 170 if t < S3 else (120 if t >= S4 else 60)
         put = lambda img: fr.alpha_composite(img, (0, OFF))
         def seg_alpha(start, end, tt):  # fade in at start, out at end
