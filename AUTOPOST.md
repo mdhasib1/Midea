@@ -109,7 +109,7 @@ Every report and notification to the owner is in Bangla.
    "School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"). Only School Allowed facts.
    Save as the topic's `script`.
 5. `python3 tools/make_video.py topics_school.json <id> posts/school/<YYYY-MM-DD>-<HH>30-video.mp4 school`
-   (blue/gold School Management BD look). Check frames (see Funny opening).
+   (official School Management BD look from the owner: logo `assets/school_logo.png`, light sky background, navy text, royal blue, green "BD" and buttons, yellow tag; do not change). Check frames (see Funny opening).
 6. Commit + push; wait for raw URL 200.
 7. **Voice and mix** below → `full_res_url`. Flow name "SchoolMgmtBD <date> <HH>:30".
 8. Buffer `create_post` TWICE (text = caption, mode `customScheduled`, dueAt = B-slot e.g. `2026-12-08T13:30:00+06:00`,

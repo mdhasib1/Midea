@@ -12,15 +12,21 @@ A = os.path.join(ROOT, 'assets')
 W, H, FPS = 1080, 1920, 30
 G = (40, 224, 170); WH = (255, 255, 255); MUT = (170, 195,190); DK = (6, 20, 20)
 BRAND = 'biznessatlas'
+TXT = WH; HL = G; BTN = G; BTNTX = (6, 30, 26); TAGF = None; TAGT = None
+CARDF = (255, 255, 255, 18); CARDO = None; BUBO = None; APP = (16, 28, 60); APPH = (24, 44, 92); ROWF = (31, 42, 72)
 PANEL = (14, 50, 42)
 BG_BASE = (6, 20, 20); BG_GLOW = [(0, 72, 58), (5, 60, 45), (0, 55, 48)]
 
 def set_brand(name):
-    global BRAND, G, MUT, DK, BG_BASE, BG_GLOW, PANEL
+    global BRAND, G, MUT, DK, BG_BASE, BG_GLOW, PANEL, TXT, HL, BTN, BTNTX, TAGF, TAGT, CARDF, CARDO, BUBO, APP, APPH, ROWF
     BRAND = name
     if name == 'school':
-        PANEL = (20, 36, 78); G = (255, 196, 61); MUT = (180, 196, 225); DK = (10, 20, 45)
-        BG_BASE = (8, 16, 40); BG_GLOW = [(20, 50, 120), (15, 40, 95), (12, 35, 90)]
+        # School Management BD brand (from the owner's own posts): light sky background, navy text,
+        # royal blue, green "BD"/buttons, yellow highlight, logo = assets/school_logo.png
+        TXT = (10, 22, 52); HL = (16, 80, 170); G = (5, 159, 39); DK = (255, 255, 255); MUT = (70, 88, 125)
+        PANEL = (16, 80, 170); BTN = (5, 159, 39); BTNTX = (255, 255, 255); TAGF = (253, 210, 5); TAGT = (10, 22, 52)
+        CARDF = (255, 255, 255, 235); CARDO = (16, 80, 170, 120); BUBO = (16, 80, 170); APP = (16, 80, 170); APPH = (10, 58, 140); ROWF = (44, 104, 190)
+        BG_BASE = (214, 230, 250); BG_GLOW = [(40, 25, 5), (35, 22, 5), (30, 25, 0)]
 
 def bn(w, s): return ImageFont.truetype(f'{A}/HindSiliguri-{w}.ttf', s, layout_engine=ImageFont.Layout.RAQM)
 def pp(w, s): return ImageFont.truetype(f'{A}/Poppins-{w}.ttf', s)
@@ -81,7 +87,7 @@ def face(d, cx, cy, r, mood, t=0.0):
         d.chord((cx-r*0.5, cy+r*0.05, cx+r*0.5, cy+r*0.7), 0, 180, fill=(120, 30, 30), outline=(60, 40, 10), width=5)
 
 def bubble(d, x0, y0, x1, y1, side, text_lines, font):
-    d.rounded_rectangle((x0, y0, x1, y1), radius=40, fill=WH)
+    d.rounded_rectangle((x0, y0, x1, y1), radius=40, fill=WH, outline=BUBO, width=4 if BUBO else 0)
     my = (y0+y1)/2
     if side == 'left': d.polygon([(x0+2, my-30), (x0+2, my+30), (x0-50, my+10)], fill=WH)
     else: d.polygon([(x1-2, my-30), (x1-2, my+30), (x1+50, my+10)], fill=WH)
@@ -99,6 +105,7 @@ def render(topic, out):
     L = logo.resize((84, int(84*logo.height/logo.width)), Image.LANCZOS)
     bigL = logo.resize((300, int(300*logo.height/logo.width)), Image.LANCZOS)
     probe = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
+    SL = Image.open(f'{A}/school_logo.png').convert('RGBA') if BRAND == 'school' else None
 
     def header(d, ov):
         fh = pp('Bold', 48); tw = d.textlength('BiznessAtlas', font=fh); x = int((W-(84+18+tw))/2)
@@ -109,16 +116,16 @@ def render(topic, out):
         def header(d, ov):
             fh = pp('Bold', 44); t1, t2 = 'School Management ', 'BD'
             tw = d.textlength(t1 + t2, font=fh); x = int((W-(70+18+tw))/2); cy = 162
-            cap(d, x+35, cy, 70)
-            d.text((x+88, cy), t1, font=fh, fill=WH, anchor='lm')
+            ov.alpha_composite(SL.resize((84, 84), Image.LANCZOS), (x-7, cy-42))
+            d.text((x+88, cy), t1, font=fh, fill=TXT, anchor='lm')
             d.text((x+88+d.textlength(t1, font=fh), cy), t2, font=fh, fill=G, anchor='lm')
     HDR = layer(header)
 
     # --- scene layers ---
     def tag(d, ov):
         f = bn('SemiBold', 34); pw = d.textlength(topic['tag'], font=f) + 70
-        d.rounded_rectangle(((W-pw)/2, 300, (W+pw)/2, 366), radius=33, fill=PANEL, outline=G, width=3)
-        d.text((W/2, 333), topic['tag'], font=f, fill=G, anchor='mm')
+        d.rounded_rectangle(((W-pw)/2, 300, (W+pw)/2, 366), radius=33, fill=TAGF or PANEL, outline=None if TAGF else G, width=3)
+        d.text((W/2, 333), topic['tag'], font=f, fill=TAGT or G, anchor='mm')
     TAG = layer(tag)
     hf = bn('Bold', 84)
     hook_lines = wrap(probe, topic['hook'], hf, W-140)
@@ -126,7 +133,7 @@ def render(topic, out):
     HOOK = []
     y0 = 560
     for i, ln in enumerate(hook_lines + hook2_lines):
-        col = WH if i < len(hook_lines) else G
+        col = TXT if i < len(hook_lines) else HL
         HOOK.append((layer(lambda d, ov, ln=ln, i=i, col=col: d.text((W/2, y0+i*110), ln, font=hf, fill=col, anchor='mm')), y0+i*110))
     hook_end = y0 + (len(HOOK)-1)*110
     SUB = layer(lambda d, ov: [d.text((W/2, hook_end+120+j*56), l, font=bn('Medium', 40), fill=MUT, anchor='mm')
@@ -135,15 +142,15 @@ def render(topic, out):
     def bullet_layer(i, text):
         def f(d, ov):
             y = 560 + i*250; x0, x1 = 80, W-80
-            d.rounded_rectangle((x0, y, x1, y+210), radius=36, fill=(255, 255, 255, 18), outline=G + (140,), width=3)
+            d.rounded_rectangle((x0, y, x1, y+210), radius=36, fill=CARDF, outline=CARDO or G + (140,), width=3)
             d.ellipse((x0+40, y+65, x0+120, y+145), fill=G)
             d.line((x0+60, y+105, x0+75, y+120, x0+102, y+90), fill=DK, width=9, joint='curve')
             lines = wrap(d, text, bn('SemiBold', 46), x1-x0-200)
             for j, l in enumerate(lines[:2]):
-                d.text((x0+160, y+105+(j-(len(lines[:2])-1)/2)*62), l, font=bn('SemiBold', 46), fill=WH, anchor='lm')
+                d.text((x0+160, y+105+(j-(len(lines[:2])-1)/2)*62), l, font=bn('SemiBold', 46), fill=TXT, anchor='lm')
         return layer(f)
     BUL = [bullet_layer(i, b) for i, b in enumerate(topic['bullets'][:3])]
-    BTITLE = layer(lambda d, ov: d.text((W/2, 440), topic.get('bullets_title', 'BiznessAtlas AI যা করে' if BRAND != 'school' else 'এক প্ল্যাটফর্মে সব কাজ'), font=bn('Bold', 58), fill=WH, anchor='mm'))
+    BTITLE = layer(lambda d, ov: d.text((W/2, 440), topic.get('bullets_title', 'BiznessAtlas AI যা করে' if BRAND != 'school' else 'এক প্ল্যাটফর্মে সব কাজ'), font=bn('Bold', 58), fill=TXT, anchor='mm'))
 
     def phone_static(d, ov):
         px, py, pw, ph = W/2-230, 470, 460, 860
@@ -159,13 +166,13 @@ def render(topic, out):
     if BRAND == 'school':
         def phone_static(d, ov):  # app-screen card instead of a phone call
             px, py, pw = 110, 470, W-220; ph = 190 + len(topic['rows'][:4])*150 + 20
-            d.rounded_rectangle((px, py, px+pw, py+ph), radius=44, fill=(16, 28, 60), outline=(70, 95, 150), width=5)
-            d.rounded_rectangle((px, py, px+pw, py+120), radius=44, fill=(24, 44, 92))
-            d.rectangle((px, py+80, px+pw, py+120), fill=(24, 44, 92))
+            d.rounded_rectangle((px, py, px+pw, py+ph), radius=44, fill=APP, outline=APPH, width=5)
+            d.rounded_rectangle((px, py, px+pw, py+120), radius=44, fill=APPH)
+            d.rectangle((px, py+80, px+pw, py+120), fill=APPH)
             d.text((px+50, py+62), topic['screen_title'], font=bn('Bold', 50), fill=WH, anchor='lm')
             for j, row in enumerate(topic['rows'][:4]):
                 y = py+190+j*150
-                d.rounded_rectangle((px+40, y, px+pw-40, y+120), radius=26, fill=(255, 255, 255, 16))
+                d.rounded_rectangle((px+40, y, px+pw-40, y+120), radius=26, fill=ROWF)
                 d.text((px+80, y+60), row, font=bn('SemiBold', 42), fill=WH, anchor='lm')
                 d.ellipse((px+pw-130, y+25, px+pw-60, y+95), fill=G)
                 d.line((px+pw-113, y+60, px+pw-100, y+73, px+pw-77, y+47), fill=DK, width=8, joint='curve')
@@ -188,16 +195,16 @@ def render(topic, out):
         d.text((W/2, 1450), topic.get('cta', 'ডেমো দেখতে ইনবক্স করুন'), font=bn('SemiBold', 44), fill=G, anchor='mm')
     if BRAND == 'school':
         def cta(d, ov):
-            cap(d, W/2, 640, 300)
+            ov.alpha_composite(SL.resize((330, 330), Image.LANCZOS), (int(W/2-165), 470))
             fh = pp('Bold', 78); t1, t2 = 'School Management ', 'BD'
             tw = d.textlength(t1+t2, font=fh); x = (W-tw)/2
-            d.text((x, 930), t1, font=fh, fill=WH, anchor='lm')
+            d.text((x, 930), t1, font=fh, fill=TXT, anchor='lm')
             d.text((x+d.textlength(t1, font=fh), 930), t2, font=fh, fill=G, anchor='lm')
             d.text((W/2, 1040), 'স্কুল, কলেজ, মাদ্রাসা ও কোচিংয়ের জন্য', font=bn('SemiBold', 46), fill=MUT, anchor='mm')
-            d.text((W/2, 1150), 'সব কাজ এক প্ল্যাটফর্মে', font=bn('Bold', 54), fill=WH, anchor='mm')
-            d.rounded_rectangle((W/2-380, 1250, W/2+380, 1360), radius=55, fill=G)
+            d.text((W/2, 1150), 'সব কাজ এক প্ল্যাটফর্মে', font=bn('Bold', 54), fill=HL, anchor='mm')
+            d.rounded_rectangle((W/2-380, 1250, W/2+380, 1360), radius=55, fill=BTN)
             d.text((W/2, 1305), 'schoolmanagementbd.com', font=pp('Bold', 48), fill=DK, anchor='mm')
-            d.text((W/2, 1450), topic.get('cta', 'বিস্তারিত জানতে ইনবক্স করুন'), font=bn('SemiBold', 44), fill=G, anchor='mm')
+            d.text((W/2, 1450), topic.get('cta', 'বিস্তারিত জানতে ইনবক্স করুন'), font=bn('SemiBold', 44), fill=(196, 2, 2), anchor='mm')
     CTA = layer(cta)
 
     # funny opening skit (topic['funny'] = {a_name, a, b_name, b, punch}); always shown first when present
@@ -225,7 +232,7 @@ def render(topic, out):
                 bubble(fd, 60, 1170-hb/2, W-360, 1170+hb/2, 'right', b_lines, bf)
                 ly.alpha_composite(with_alpha(fb, pb), (0, int((1-pb)*40)))
             if pc > 0:
-                d.text((W/2, 1560), FUN.get('punch', 'চেনা চেনা লাগছে?'), font=bn('Bold', int(60+12*pc)), fill=G+(int(255*pc),), anchor='mm')
+                d.text((W/2, 1560), FUN.get('punch', 'চেনা চেনা লাগছে?'), font=bn('Bold', int(60+12*pc)), fill=HL+(int(255*pc),), anchor='mm')
             return with_alpha(ly, min(1.0, ease((F-tt)/0.3)))
 
     # timeline (seconds), shifted by the skit length F
@@ -241,7 +248,7 @@ def render(topic, out):
         rl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(rl)
         for k in range(4):
             r = 300 + ((t*80 + k*160) % 640); a = int(60 * (1 - (r-300)/640))
-            d.ellipse((W/2-r, H*0.45-r, W/2+r, H*0.45+r), outline=G + (a,), width=3)
+            d.ellipse((W/2-r, H*0.45-r, W/2+r, H*0.45+r), outline=HL + (a,), width=3)
         fr.alpha_composite(rl)
         fr.alpha_composite(HDR)
         if t < F:
@@ -272,7 +279,7 @@ def render(topic, out):
                 k = min(4, int((t-S3)/0.6)+1)  # rows appear one by one
                 for j in range(max(0, len(topic['rows'][:4]) - k)):
                     y = 470+190+(k+j)*150
-                    dd.rounded_rectangle((150, y, W-150, y+120), radius=26, fill=(16, 28, 60, 255))
+                    dd.rounded_rectangle((150, y, W-150, y+120), radius=26, fill=APP + (255,))
             else:
                 sec = 5 + int(t-S3); bd = str(sec).zfill(2).translate(str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯'))
                 dd.text((W/2, 470+545), f'০০:{bd}', font=bn('Medium', 36), fill=G, anchor='mm')
