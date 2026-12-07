@@ -1,1 +1,13 @@
-{"used_topic_ids": [], "history": []}
+{
+ "used_topic_ids": [
+  3
+ ],
+ "history": [
+  {
+   "date": "2026-12-07",
+   "topic_id": 3,
+   "file": "daily/2026-12-07-test.mp4",
+   "note": "manual test"
+  }
+ ]
+}
