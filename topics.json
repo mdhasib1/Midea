@@ -137,7 +137,15 @@
   "call_initial": "ত",
   "call_name": "তাজ মার্ট",
   "result": "সব কল একসাথে সম্পন্ন",
-  "caption": "📞📞📞 একসাথে অনেক কল এলে একজন মানুষ কী করবে?\nBiznessAtlas AI একসাথে অনেক কল সামলায়। কাউকে অপেক্ষা করতে হয় না।\n\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #AICalling #CallCenterBD #BanglaAI #SmallBusinessBD"
+  "caption": "📞📞📞 একসাথে অনেক কল এলে একজন মানুষ কী করবে?\nBiznessAtlas AI একসাথে অনেক কল সামলায়। কাউকে অপেক্ষা করতে হয় না।\n\n👉 ডেমো দেখতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #AICalling #CallCenterBD #BanglaAI #SmallBusinessBD",
+  "funny": {
+   "a_name": "দোকানের মালিক",
+   "a": "তিনটা ফোন একসাথে বাজছে, ধরো!",
+   "b_name": "কর্মচারী",
+   "b": "স্যার, আমার হাত তো মাত্র দুইটা!",
+   "punch": "চেনা চেনা লাগছে?"
+  },
+  "script": "মালিক বললেন, তিনটা ফোন একসাথে বাজছে, ধরো! কর্মচারী বললেন, আমার হাত তো মাত্র দুইটা! এখন আর চিন্তা নেই। BiznessAtlas-এর AI একসাথে অনেক কল সামলায়, কাউকে লাইনে অপেক্ষা করতে হয় না। BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"
  },
  {
   "id": 9,
