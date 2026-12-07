@@ -1,7 +1,8 @@
 {
  "used_image_topic_ids": [],
  "used_video_topic_ids": [
-  3
+  3,
+  1
  ],
  "history": [
   {
@@ -17,6 +18,14 @@
    "type": "video",
    "file": "daily/2026-12-07.mp4",
    "note": "old daily task: rendered, not scheduled (Buffer limit); topic 1 still free"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 1,
+   "file": "posts/auto/2026-12-07-13-video.mp4",
+   "buffer_post_id": "6b16522e85735df2139d5637"
   }
  ]
 }
