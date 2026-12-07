@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """BiznessAtlas daily short video maker.
-Usage: python3 tools/make_video.py topics.json <topic_id> out.mp4
+Usage: python3 tools/make_video.py topics.json <topic_id> out.mp4 [school]
 Renders a silent ~20 s vertical (1080x1920) animated video. Voice and music are added in ElevenLabs (see DAILY.md).
 """
 import json, sys, os, subprocess, math
@@ -11,6 +11,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = os.path.join(ROOT, 'assets')
 W, H, FPS = 1080, 1920, 30
 G = (40, 224, 170); WH = (255, 255, 255); MUT = (170, 195,190); DK = (6, 20, 20)
+BRAND = 'biznessatlas'
+PANEL = (14, 50, 42)
+BG_BASE = (6, 20, 20); BG_GLOW = [(0, 72, 58), (5, 60, 45), (0, 55, 48)]
+
+def set_brand(name):
+    global BRAND, G, MUT, DK, BG_BASE, BG_GLOW, PANEL
+    BRAND = name
+    if name == 'school':
+        PANEL = (20, 36, 78); G = (255, 196, 61); MUT = (180, 196, 225); DK = (10, 20, 45)
+        BG_BASE = (8, 16, 40); BG_GLOW = [(20, 50, 120), (15, 40, 95), (12, 35, 90)]
 
 def bn(w, s): return ImageFont.truetype(f'{A}/HindSiliguri-{w}.ttf', s, layout_engine=ImageFont.Layout.RAQM)
 def pp(w, s): return ImageFont.truetype(f'{A}/Poppins-{w}.ttf', s)
@@ -20,8 +30,8 @@ def ease(x):
 
 def background():
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    im = np.zeros((H, W, 3), np.float32) + np.array([6, 20, 20], np.float32)
-    for cx, cy, r, c in [(W*.5, H*.45, 560, (0, 72, 58)), (W*.95, H*.05, 400, (5, 60, 45)), (W*.05, H*.95, 400, (0, 55, 48))]:
+    im = np.zeros((H, W, 3), np.float32) + np.array(BG_BASE, np.float32)
+    for (cx, cy, r), c in zip([(W*.5, H*.45, 560), (W*.95, H*.05, 400), (W*.05, H*.95, 400)], BG_GLOW):
         im += np.exp(-((xx-cx)**2 + (yy-cy)**2) / (2*r*r))[..., None] * np.array(c, np.float32)
     return Image.fromarray(np.clip(im, 0, 255).astype('uint8')).convert('RGBA')
 
@@ -39,6 +49,14 @@ def wrap(d, text, font, maxw):
 def layer(fn):
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); fn(ImageDraw.Draw(ov), ov); return ov
 
+def cap(d, cx, cy, size):
+    """Simple graduation-cap icon (drawn, no third-party art)."""
+    s = size/2
+    d.polygon([(cx-s, cy-s*0.15), (cx, cy-s*0.6), (cx+s, cy-s*0.15), (cx, cy+s*0.3)], fill=G)
+    d.polygon([(cx-s*0.55, cy+s*0.08), (cx+s*0.55, cy+s*0.08), (cx+s*0.55, cy+s*0.55), (cx, cy+s*0.8), (cx-s*0.55, cy+s*0.55)], fill=G)
+    d.line((cx+s*0.85, cy-s*0.05, cx+s*0.85, cy+s*0.6), fill=G, width=max(3, int(size/18)))
+    d.ellipse((cx+s*0.85-size/14, cy+s*0.6-size/14, cx+s*0.85+size/14, cy+s*0.6+size/14), fill=G)
+
 def with_alpha(img, a):
     if a >= 1: return img
     arr = np.array(img); arr[..., 3] = (arr[..., 3] * max(0, a)).astype('uint8'); return Image.fromarray(arr)
@@ -55,12 +73,19 @@ def render(topic, out):
         ov.alpha_composite(L, (x, 120)); cy = 120 + L.height//2
         d.text((x+102, cy), 'Bizness', font=fh, fill=WH, anchor='lm')
         d.text((x+102+d.textlength('Bizness', font=fh), cy), 'Atlas', font=fh, fill=G, anchor='lm')
+    if BRAND == 'school':
+        def header(d, ov):
+            fh = pp('Bold', 44); t1, t2 = 'School Management ', 'BD'
+            tw = d.textlength(t1 + t2, font=fh); x = int((W-(70+18+tw))/2); cy = 162
+            cap(d, x+35, cy, 70)
+            d.text((x+88, cy), t1, font=fh, fill=WH, anchor='lm')
+            d.text((x+88+d.textlength(t1, font=fh), cy), t2, font=fh, fill=G, anchor='lm')
     HDR = layer(header)
 
     # --- scene layers ---
     def tag(d, ov):
         f = bn('SemiBold', 34); pw = d.textlength(topic['tag'], font=f) + 70
-        d.rounded_rectangle(((W-pw)/2, 300, (W+pw)/2, 366), radius=33, fill=(14, 60, 48), outline=G, width=3)
+        d.rounded_rectangle(((W-pw)/2, 300, (W+pw)/2, 366), radius=33, fill=PANEL, outline=G, width=3)
         d.text((W/2, 333), topic['tag'], font=f, fill=G, anchor='mm')
     TAG = layer(tag)
     hf = bn('Bold', 84)
@@ -78,7 +103,7 @@ def render(topic, out):
     def bullet_layer(i, text):
         def f(d, ov):
             y = 560 + i*250; x0, x1 = 80, W-80
-            d.rounded_rectangle((x0, y, x1, y+210), radius=36, fill=(255, 255, 255, 18), outline=(40, 224, 170, 140), width=3)
+            d.rounded_rectangle((x0, y, x1, y+210), radius=36, fill=(255, 255, 255, 18), outline=G + (140,), width=3)
             d.ellipse((x0+40, y+65, x0+120, y+145), fill=G)
             d.line((x0+60, y+105, x0+75, y+120, x0+102, y+90), fill=DK, width=9, joint='curve')
             lines = wrap(d, text, bn('SemiBold', 46), x1-x0-200)
@@ -86,7 +111,7 @@ def render(topic, out):
                 d.text((x0+160, y+105+(j-(len(lines[:2])-1)/2)*62), l, font=bn('SemiBold', 46), fill=WH, anchor='lm')
         return layer(f)
     BUL = [bullet_layer(i, b) for i, b in enumerate(topic['bullets'][:3])]
-    BTITLE = layer(lambda d, ov: d.text((W/2, 440), topic.get('bullets_title', 'BiznessAtlas AI যা করে'), font=bn('Bold', 58), fill=WH, anchor='mm'))
+    BTITLE = layer(lambda d, ov: d.text((W/2, 440), topic.get('bullets_title', 'BiznessAtlas AI যা করে' if BRAND != 'school' else 'এক প্ল্যাটফর্মে সব কাজ'), font=bn('Bold', 58), fill=WH, anchor='mm'))
 
     def phone_static(d, ov):
         px, py, pw, ph = W/2-230, 470, 460, 860
@@ -99,9 +124,22 @@ def render(topic, out):
         d.text((W/2, py+485), 'AI সহকারী', font=bn('Regular', 32), fill=MUT, anchor='mm')
         d.ellipse((W/2-55, py+700, W/2+55, py+810), fill=(220, 60, 60))
         d.rounded_rectangle((W/2-28, py+748, W/2+28, py+762), radius=7, fill=WH)
+    if BRAND == 'school':
+        def phone_static(d, ov):  # app-screen card instead of a phone call
+            px, py, pw = 110, 470, W-220; ph = 190 + len(topic['rows'][:4])*150 + 20
+            d.rounded_rectangle((px, py, px+pw, py+ph), radius=44, fill=(16, 28, 60), outline=(70, 95, 150), width=5)
+            d.rounded_rectangle((px, py, px+pw, py+120), radius=44, fill=(24, 44, 92))
+            d.rectangle((px, py+80, px+pw, py+120), fill=(24, 44, 92))
+            d.text((px+50, py+62), topic['screen_title'], font=bn('Bold', 50), fill=WH, anchor='lm')
+            for j, row in enumerate(topic['rows'][:4]):
+                y = py+190+j*150
+                d.rounded_rectangle((px+40, y, px+pw-40, y+120), radius=26, fill=(255, 255, 255, 16))
+                d.text((px+80, y+60), row, font=bn('SemiBold', 42), fill=WH, anchor='lm')
+                d.ellipse((px+pw-130, y+25, px+pw-60, y+95), fill=G)
+                d.line((px+pw-113, y+60, px+pw-100, y+73, px+pw-77, y+47), fill=DK, width=8, joint='curve')
     PHONE = layer(phone_static)
     RES = layer(lambda d, ov: (
-        d.rounded_rectangle((140, 1390, W-140, 1530), radius=36, fill=(14, 40, 34), outline=G, width=4),
+        d.rounded_rectangle((140, 1390, W-140, 1530), radius=36, fill=PANEL, outline=G, width=4),
         d.ellipse((180, 1425, 250, 1495), fill=G),
         d.line((198, 1460, 211, 1473, 234, 1446), fill=DK, width=8, joint='curve'),
         d.text((280, 1460), topic['result'], font=bn('Bold', 44), fill=WH, anchor='lm')))
@@ -116,6 +154,18 @@ def render(topic, out):
         d.rounded_rectangle((W/2-320, 1250, W/2+320, 1360), radius=55, fill=G)
         d.text((W/2, 1305), 'biznessatlas.com', font=pp('Bold', 50), fill=(6, 30, 26), anchor='mm')
         d.text((W/2, 1450), topic.get('cta', 'ডেমো দেখতে ইনবক্স করুন'), font=bn('SemiBold', 44), fill=G, anchor='mm')
+    if BRAND == 'school':
+        def cta(d, ov):
+            cap(d, W/2, 640, 300)
+            fh = pp('Bold', 78); t1, t2 = 'School Management ', 'BD'
+            tw = d.textlength(t1+t2, font=fh); x = (W-tw)/2
+            d.text((x, 930), t1, font=fh, fill=WH, anchor='lm')
+            d.text((x+d.textlength(t1, font=fh), 930), t2, font=fh, fill=G, anchor='lm')
+            d.text((W/2, 1040), 'স্কুল, কলেজ, মাদ্রাসা ও কোচিংয়ের জন্য', font=bn('SemiBold', 46), fill=MUT, anchor='mm')
+            d.text((W/2, 1150), 'সব কাজ এক প্ল্যাটফর্মে', font=bn('Bold', 54), fill=WH, anchor='mm')
+            d.rounded_rectangle((W/2-380, 1250, W/2+380, 1360), radius=55, fill=G)
+            d.text((W/2, 1305), 'schoolmanagementbd.com', font=pp('Bold', 48), fill=DK, anchor='mm')
+            d.text((W/2, 1450), topic.get('cta', 'বিস্তারিত জানতে ইনবক্স করুন'), font=bn('SemiBold', 44), fill=G, anchor='mm')
     CTA = layer(cta)
 
     # timeline (seconds)
@@ -131,7 +181,7 @@ def render(topic, out):
         rl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(rl)
         for k in range(4):
             r = 300 + ((t*80 + k*160) % 640); a = int(60 * (1 - (r-300)/640))
-            d.ellipse((W/2-r, H*0.45-r, W/2+r, H*0.45+r), outline=(40, 224, 170, a), width=3)
+            d.ellipse((W/2-r, H*0.45-r, W/2+r, H*0.45+r), outline=G + (a,), width=3)
         fr.alpha_composite(rl)
         fr.alpha_composite(HDR)
         OFF = 170 if t < S3 else (120 if t >= S4 else 60)
@@ -154,12 +204,18 @@ def render(topic, out):
         elif t < S4:
             a = seg_alpha(S3, S4, t); put(with_alpha(PHONE, a))
             d2 = Image.new('RGBA', (W, H)); dd = ImageDraw.Draw(d2)
-            sec = 5 + int(t-S3); bd = str(sec).zfill(2).translate(str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯'))
-            dd.text((W/2, 470+545), f'০০:{bd}', font=bn('Medium', 36), fill=G, anchor='mm')
-            for j in range(17):
-                h = 20 + 70*abs(math.sin(t*6 + j*0.7)) * (0.5+0.5*math.sin(j))
-                x = W/2 - 17*14 + j*28
-                dd.rounded_rectangle((x, 470+610-h/2, x+14, 470+610+h/2), radius=7, fill=G)
+            if BRAND == 'school':
+                k = min(4, int((t-S3)/0.6)+1)  # rows appear one by one
+                for j in range(max(0, len(topic['rows'][:4]) - k)):
+                    y = 470+190+(k+j)*150
+                    dd.rounded_rectangle((150, y, W-150, y+120), radius=26, fill=(16, 28, 60, 255))
+            else:
+                sec = 5 + int(t-S3); bd = str(sec).zfill(2).translate(str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯'))
+                dd.text((W/2, 470+545), f'০০:{bd}', font=bn('Medium', 36), fill=G, anchor='mm')
+                for j in range(17):
+                    h = 20 + 70*abs(math.sin(t*6 + j*0.7)) * (0.5+0.5*math.sin(j))
+                    x = W/2 - 17*14 + j*28
+                    dd.rounded_rectangle((x, 470+610-h/2, x+14, 470+610+h/2), radius=7, fill=G)
             put(with_alpha(d2, a))
             p = ease((t-S3-1.6)/0.5)
             sh = Image.new('RGBA', (W, H)); sh.alpha_composite(RES, (0, int((1-p)*80)))
@@ -195,5 +251,6 @@ def make_audio(path, dur):
 if __name__ == '__main__':
     topics = json.load(open(sys.argv[1], encoding='utf-8'))
     tp = next(x for x in topics if str(x['id']) == sys.argv[2])
+    if len(sys.argv) > 4: set_brand(sys.argv[4])  # optional: 'school' for School Management BD
     render(tp, sys.argv[3])
     print('ok', sys.argv[3])

@@ -1,0 +1,306 @@
+[
+ {
+  "tag": "মার্কশিট",
+  "hook": "মাত্র ৩ ক্লিকে",
+  "hook2": "মার্কশিট তৈরি",
+  "sub": "ফলাফল হিসাব করবে সিস্টেম নিজেই",
+  "bullets": [
+   "পরীক্ষা নির্বাচন করুন",
+   "শ্রেণি ও বিষয় নির্বাচন করুন",
+   "মার্কশিট তৈরি করুন, ব্যস!"
+  ],
+  "bullets_title": "যেভাবে করবেন",
+  "screen_title": "মার্কশিট",
+  "rows": [
+   "পরীক্ষা নির্বাচন",
+   "শ্রেণি ও বিষয়",
+   "মার্কশিট তৈরি"
+  ],
+  "result": "মার্কশিট তৈরি হয়েছে",
+  "caption": "📄 মাত্র ৩ ক্লিকেই মার্কশিট!\n১) পরীক্ষা নির্বাচন ২) শ্রেণি ও বিষয় নির্বাচন ৩) মার্কশিট তৈরি। ফলাফল হিসাব করবে সিস্টেম নিজেই। ✅\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #মার্কশিট",
+  "id": 1
+ },
+ {
+  "tag": "GPA ও গ্রেড",
+  "hook": "GPA হিসাব নিয়ে",
+  "hook2": "আর চিন্তা নেই",
+  "sub": "GPA ও গ্রেড হিসাব হয় স্বয়ংক্রিয়ভাবে",
+  "bullets": [
+   "স্বয়ংক্রিয় GPA হিসাব",
+   "স্বয়ংক্রিয় গ্রেড",
+   "মেধাতালিকা তৈরি"
+  ],
+  "screen_title": "ফলাফল",
+  "rows": [
+   "নম্বর এন্ট্রি",
+   "GPA হিসাব",
+   "গ্রেড",
+   "মেধাতালিকা"
+  ],
+  "result": "ফলাফল প্রস্তুত",
+  "caption": "🧮 হাতে GPA হিসাব করতে করতে রাত শেষ?\nSchool Management BD-তে GPA ও গ্রেড হিসাব হয় স্বয়ংক্রিয়ভাবে, মেধাতালিকাও তৈরি হয়। 🎓\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #ResultManagement",
+  "id": 2
+ },
+ {
+  "tag": "অভিভাবক",
+  "hook": "রেজাল্ট পৌঁছে যাক",
+  "hook2": "অভিভাবকের কাছে",
+  "sub": "শিক্ষার্থী ও অভিভাবকের কাছে সহজে ফলাফল",
+  "bullets": [
+   "অভিভাবকের সাথে সহজ যোগাযোগ",
+   "ফলাফল সহজে পৌঁছে দিন",
+   "মার্কশিট শেয়ার করুন"
+  ],
+  "screen_title": "অভিভাবক যোগাযোগ",
+  "rows": [
+   "ফলাফল প্রকাশ",
+   "মার্কশিট শেয়ার",
+   "অভিভাবককে জানানো"
+  ],
+  "result": "অভিভাবকরা জেনে গেছেন",
+  "caption": "👨‍👩‍👧 ফলাফল প্রকাশের পর অভিভাবকদের একে একে জানানো? আর না!\nSchool Management BD দিয়ে শিক্ষার্থী ও অভিভাবকদের কাছে সহজেই ফলাফল পৌঁছে দিন। 📲\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
+  "id": 3
+ },
+ {
+  "tag": "উপস্থিতি",
+  "hook": "উপস্থিতির খাতা",
+  "hook2": "এখন ডিজিটাল",
+  "sub": "ফিঙ্গারপ্রিন্ট অ্যাটেনডেন্স মেশিনের সাথে",
+  "bullets": [
+   "ডিজিটাল উপস্থিতি",
+   "ফিঙ্গারপ্রিন্ট অ্যাটেনডেন্স মেশিন",
+   "উপস্থিতির রিপোর্ট"
+  ],
+  "screen_title": "আজকের উপস্থিতি",
+  "rows": [
+   "ফিঙ্গারপ্রিন্ট",
+   "উপস্থিতি এন্ট্রি",
+   "রিপোর্ট"
+  ],
+  "result": "উপস্থিতি আপডেট হয়েছে",
+  "caption": "🖐️ রোল কল আর খাতার ঝামেলা কমান।\nফিঙ্গারপ্রিন্ট অ্যাটেনডেন্স মেশিন আর ডিজিটাল উপস্থিতি, সব School Management BD-তে। 📊\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #Attendance",
+  "id": 4
+ },
+ {
+  "tag": "ফি সংগ্রহ",
+  "hook": "ফি সংগ্রহের হিসাব",
+  "hook2": "এক জায়গায়",
+  "sub": "কে দিয়েছে, কে বাকি, সব পরিষ্কার",
+  "bullets": [
+   "ফি সংগ্রহ সিস্টেমে",
+   "হিসাব থাকে এক জায়গায়",
+   "রিপোর্ট তৈরি সহজে"
+  ],
+  "screen_title": "ফি সংগ্রহ",
+  "rows": [
+   "ফি এন্ট্রি",
+   "হিসাব আপডেট",
+   "রিপোর্ট"
+  ],
+  "result": "ফি-এর হিসাব আপডেট",
+  "caption": "💰 ফি-এর খাতা, রসিদ আর হিসাব মেলানো, অনেক সময় যায় তাই না?\nSchool Management BD-তে ফি সংগ্রহ আর রিপোর্ট, সব এক প্ল্যাটফর্মে। ✅\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #FeeManagement",
+  "id": 5
+ },
+ {
+  "tag": "স্মার্ট আইডি",
+  "hook": "স্মার্ট আইডি কার্ড",
+  "hook2": "আপনার প্রতিষ্ঠানে",
+  "sub": "আধুনিক ক্যাম্পাসের জন্য",
+  "bullets": [
+   "শিক্ষার্থীদের স্মার্ট আইডি কার্ড",
+   "ফিঙ্গারপ্রিন্ট অ্যাটেনডেন্স",
+   "সহজ ব্যবস্থাপনা"
+  ],
+  "screen_title": "আইডি কার্ড",
+  "rows": [
+   "শিক্ষার্থী তথ্য",
+   "আইডি কার্ড",
+   "উপস্থিতি"
+  ],
+  "result": "আইডি কার্ড প্রস্তুত",
+  "caption": "🪪 আপনার প্রতিষ্ঠানকে করুন আরও আধুনিক।\nস্মার্ট আইডি কার্ড আর ফিঙ্গারপ্রিন্ট অ্যাটেনডেন্স মেশিন, School Management BD-এর সাথে। 🏫\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #SmartIDCard",
+  "id": 6
+ },
+ {
+  "tag": "শিক্ষকদের জন্য",
+  "hook": "শিক্ষকদের কাজ কমুক",
+  "hook2": "সময় বাঁচুক",
+  "sub": "প্রশাসনিক কাজের চাপ কমান",
+  "bullets": [
+   "ম্যানুয়াল কাজ কম",
+   "সময় বাঁচে",
+   "পড়ানোয় বেশি মনোযোগ"
+  ],
+  "screen_title": "আজকের কাজ",
+  "rows": [
+   "উপস্থিতি",
+   "ফলাফল",
+   "রিপোর্ট"
+  ],
+  "result": "কাজ শেষ, সময় বাঁচলো",
+  "caption": "👩‍🏫 শিক্ষকের আসল কাজ পড়ানো, খাতাপত্র নয়।\nSchool Management BD প্রশাসনিক কাজ সহজ করে, শিক্ষকদের সময় বাঁচায়। ⏳\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
+  "id": 7
+ },
+ {
+  "tag": "এক প্ল্যাটফর্ম",
+  "hook": "পুরো প্রতিষ্ঠান",
+  "hook2": "এক প্ল্যাটফর্মে",
+  "sub": "শিক্ষার্থী, পরীক্ষা, ফি, উপস্থিতি",
+  "bullets": [
+   "শিক্ষার্থী ব্যবস্থাপনা",
+   "পরীক্ষা ও ফলাফল",
+   "ফি সংগ্রহ ও উপস্থিতি"
+  ],
+  "screen_title": "ড্যাশবোর্ড",
+  "rows": [
+   "শিক্ষার্থী",
+   "পরীক্ষা ও ফলাফল",
+   "ফি সংগ্রহ",
+   "উপস্থিতি"
+  ],
+  "result": "সব তথ্য এক জায়গায়",
+  "caption": "🏫 আলাদা আলাদা খাতা আর ফাইল আর না।\nশিক্ষার্থী ব্যবস্থাপনা, পরীক্ষা ও ফলাফল, ফি সংগ্রহ, উপস্থিতি, রিপোর্ট, সব School Management BD-তে। 🚀\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
+  "id": 8
+ },
+ {
+  "tag": "মাদ্রাসা",
+  "hook": "মাদ্রাসার জন্যও",
+  "hook2": "উপযোগী",
+  "sub": "স্কুল, কলেজ, মাদ্রাসা ও কোচিং",
+  "bullets": [
+   "ফলাফল ও মার্কশিট",
+   "উপস্থিতি ও ফি",
+   "অভিভাবক যোগাযোগ"
+  ],
+  "screen_title": "মাদ্রাসা",
+  "rows": [
+   "শিক্ষার্থী তালিকা",
+   "পরীক্ষা",
+   "মার্কশিট"
+  ],
+  "result": "মার্কশিট তৈরি হয়েছে",
+  "caption": "🕌 মাদ্রাসার ফলাফল, উপস্থিতি আর ফি-এর হিসাব এখন ডিজিটাল।\nSchool Management BD স্কুল, কলেজ, মাদ্রাসা ও কোচিং, সবার জন্য। 🎓\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #Madrasa",
+  "id": 9
+ },
+ {
+  "tag": "কোচিং সেন্টার",
+  "hook": "কোচিং সেন্টার",
+  "hook2": "চালান স্মার্টভাবে",
+  "sub": "শিক্ষার্থী, ফি আর ফলাফল এক জায়গায়",
+  "bullets": [
+   "শিক্ষার্থীর তথ্য সংরক্ষণ",
+   "ফি সংগ্রহের হিসাব",
+   "পরীক্ষার ফলাফল"
+  ],
+  "screen_title": "কোচিং",
+  "rows": [
+   "ব্যাচের শিক্ষার্থী",
+   "ফি",
+   "পরীক্ষা"
+  ],
+  "result": "সব আপডেট হয়েছে",
+  "caption": "📚 কোচিং সেন্টারের শিক্ষার্থী, ফি আর পরীক্ষা, সব সামলান এক প্ল্যাটফর্ম থেকে।\nSchool Management BD। 🚀\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #CoachingCenter",
+  "id": 10
+ },
+ {
+  "tag": "ফলাফল বিশ্লেষণ",
+  "hook": "কোন বিষয়ে দুর্বল?",
+  "hook2": "এক নজরে দেখুন",
+  "sub": "শ্রেণি ও বিষয়ভিত্তিক ফলাফল বিশ্লেষণ",
+  "bullets": [
+   "শ্রেণিভিত্তিক বিশ্লেষণ",
+   "বিষয়ভিত্তিক বিশ্লেষণ",
+   "মেধাতালিকা"
+  ],
+  "screen_title": "ফলাফল বিশ্লেষণ",
+  "rows": [
+   "শ্রেণি",
+   "বিষয়",
+   "মেধাতালিকা"
+  ],
+  "result": "বিশ্লেষণ প্রস্তুত",
+  "caption": "📊 কোন শ্রেণি, কোন বিষয়ে শিক্ষার্থীরা পিছিয়ে, জানুন এক নজরে।\nSchool Management BD-তে শ্রেণি ও বিষয়ভিত্তিক ফলাফল বিশ্লেষণ। 🎯\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
+  "id": 11
+ },
+ {
+  "tag": "প্রিন্ট ও শেয়ার",
+  "hook": "PDF মার্কশিট",
+  "hook2": "প্রিন্ট বা শেয়ার",
+  "sub": "ডাউনলোড, প্রিন্ট, শেয়ার, সবই সহজ",
+  "bullets": [
+   "PDF মার্কশিট ডাউনলোড",
+   "সরাসরি প্রিন্ট",
+   "সহজে শেয়ার"
+  ],
+  "screen_title": "মার্কশিট",
+  "rows": [
+   "PDF ডাউনলোড",
+   "প্রিন্ট",
+   "শেয়ার"
+  ],
+  "result": "মার্কশিট শেয়ার হয়েছে",
+  "caption": "🖨️ সুন্দর, প্রফেশনাল মার্কশিট, PDF-এ ডাউনলোড, সরাসরি প্রিন্ট বা শেয়ার।\nSchool Management BD। ✅\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #মার্কশিট",
+  "id": 12
+ },
+ {
+  "tag": "রিপোর্ট",
+  "hook": "রিপোর্ট বানাতে",
+  "hook2": "আর ঘণ্টা নয়",
+  "sub": "প্রয়োজনীয় রিপোর্ট তৈরি সহজে",
+  "bullets": [
+   "উপস্থিতির রিপোর্ট",
+   "ফি-এর রিপোর্ট",
+   "ফলাফলের রিপোর্ট"
+  ],
+  "screen_title": "রিপোর্ট",
+  "rows": [
+   "উপস্থিতি",
+   "ফি",
+   "ফলাফল"
+  ],
+  "result": "রিপোর্ট তৈরি হয়েছে",
+  "caption": "📑 মিটিংয়ের আগে রিপোর্ট বানাতে হিমশিম?\nSchool Management BD-তে উপস্থিতি, ফি, ফলাফলের রিপোর্ট তৈরি হয় সহজেই। ⚡\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
+  "id": 13
+ },
+ {
+  "tag": "শিক্ষার্থী তথ্য",
+  "hook": "শিক্ষার্থীর সব তথ্য",
+  "hook2": "এক ক্লিকে",
+  "sub": "শিক্ষার্থী ব্যবস্থাপনা এখন সহজ",
+  "bullets": [
+   "শিক্ষার্থীর তথ্য সংরক্ষণ",
+   "শ্রেণিভিত্তিক তালিকা",
+   "দ্রুত খুঁজে পাওয়া"
+  ],
+  "screen_title": "শিক্ষার্থী",
+  "rows": [
+   "তথ্য সংরক্ষণ",
+   "শ্রেণি তালিকা",
+   "দ্রুত খোঁজ"
+  ],
+  "result": "তথ্য খুঁজে পাওয়া গেছে",
+  "caption": "🗂️ ফাইলের স্তূপে শিক্ষার্থীর তথ্য খোঁজা আর না।\nSchool Management BD-তে শিক্ষার্থী ব্যবস্থাপনা ডিজিটাল ও সহজ। 🔍\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
+  "id": 14
+ },
+ {
+  "tag": "ডিজিটাল ক্যাম্পাস",
+  "hook": "আপনার প্রতিষ্ঠান",
+  "hook2": "হোক আরও স্মার্ট",
+  "sub": "দ্রুত, সহজ ও ডিজিটাল ব্যবস্থাপনা",
+  "bullets": [
+   "ম্যানুয়াল কাজ কমান",
+   "সময় বাঁচান",
+   "ব্যবস্থাপনা হোক স্মার্ট"
+  ],
+  "screen_title": "School Management BD",
+  "rows": [
+   "শিক্ষার্থী",
+   "ফলাফল",
+   "ফি",
+   "উপস্থিতি"
+  ],
+  "result": "প্রতিষ্ঠান এখন ডিজিটাল",
+  "caption": "🚀 আধুনিক যুগে উন্নত টেকনোলজির সাথে এগিয়ে চলুন।\nSchool Management BD, আপনার প্রতিষ্ঠানকে করুন আরও স্মার্ট, দ্রুত ও ডিজিটাল। 🏫\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
+  "id": 15
+ }
+]
