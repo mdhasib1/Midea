@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""BiznessAtlas daily short video maker.
+Usage: python3 tools/make_video.py topics.json <topic_id> out.mp4
+Renders a ~20 s vertical (1080x1920) animated video with a synthesized ambient soundtrack.
+"""
+import json, sys, os, subprocess, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+A = os.path.join(ROOT, 'assets')
+W, H, FPS = 1080, 1920, 30
+G = (40, 224, 170); WH = (255, 255, 255); MUT = (170, 195,190); DK = (6, 20, 20)
+
+def bn(w, s): return ImageFont.truetype(f'{A}/HindSiliguri-{w}.ttf', s, layout_engine=ImageFont.Layout.RAQM)
+def pp(w, s): return ImageFont.truetype(f'{A}/Poppins-{w}.ttf', s)
+
+def ease(x):
+    x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
+
+def background():
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    im = np.zeros((H, W, 3), np.float32) + np.array([6, 20, 20], np.float32)
+    for cx, cy, r, c in [(W*.5, H*.45, 560, (0, 72, 58)), (W*.95, H*.05, 400, (5, 60, 45)), (W*.05, H*.95, 400, (0, 55, 48))]:
+        im += np.exp(-((xx-cx)**2 + (yy-cy)**2) / (2*r*r))[..., None] * np.array(c, np.float32)
+    return Image.fromarray(np.clip(im, 0, 255).astype('uint8')).convert('RGBA')
+
+def wrap(d, text, font, maxw):
+    words, lines, cur = text.split(' '), [], ''
+    for w in words:
+        t = (cur + ' ' + w).strip()
+        if d.textlength(t, font=font) <= maxw: cur = t
+        else:
+            if cur: lines.append(cur)
+            cur = w
+    if cur: lines.append(cur)
+    return lines
+
+def layer(fn):
+    ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); fn(ImageDraw.Draw(ov), ov); return ov
+
+def with_alpha(img, a):
+    if a >= 1: return img
+    arr = np.array(img); arr[..., 3] = (arr[..., 3] * max(0, a)).astype('uint8'); return Image.fromarray(arr)
+
+def render(topic, out):
+    bg = background()
+    logo = Image.open(f'{A}/logo.png').convert('RGBA').crop((0, 3, 128, 124))
+    L = logo.resize((84, int(84*logo.height/logo.width)), Image.LANCZOS)
+    bigL = logo.resize((300, int(300*logo.height/logo.width)), Image.LANCZOS)
+    probe = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
+
+    def header(d, ov):
+        fh = pp('Bold', 48); tw = d.textlength('BiznessAtlas', font=fh); x = int((W-(84+18+tw))/2)
+        ov.alpha_composite(L, (x, 120)); cy = 120 + L.height//2
+        d.text((x+102, cy), 'Bizness', font=fh, fill=WH, anchor='lm')
+        d.text((x+102+d.textlength('Bizness', font=fh), cy), 'Atlas', font=fh, fill=G, anchor='lm')
+    HDR = layer(header)
+
+    # --- scene layers ---
+    def tag(d, ov):
+        f = bn('SemiBold', 34); pw = d.textlength(topic['tag'], font=f) + 70
+        d.rounded_rectangle(((W-pw)/2, 300, (W+pw)/2, 366), radius=33, fill=(14, 60, 48), outline=G, width=3)
+        d.text((W/2, 333), topic['tag'], font=f, fill=G, anchor='mm')
+    TAG = layer(tag)
+    hf = bn('Bold', 84)
+    hook_lines = wrap(probe, topic['hook'], hf, W-140)
+    hook2_lines = wrap(probe, topic['hook2'], hf, W-140)
+    HOOK = []
+    y0 = 560
+    for i, ln in enumerate(hook_lines + hook2_lines):
+        col = WH if i < len(hook_lines) else G
+        HOOK.append((layer(lambda d, ov, ln=ln, i=i, col=col: d.text((W/2, y0+i*110), ln, font=hf, fill=col, anchor='mm')), y0+i*110))
+    hook_end = y0 + (len(HOOK)-1)*110
+    SUB = layer(lambda d, ov: [d.text((W/2, hook_end+120+j*56), l, font=bn('Medium', 40), fill=MUT, anchor='mm')
+                               for j, l in enumerate(wrap(d, topic['sub'], bn('Medium', 40), W-160))])
+
+    def bullet_layer(i, text):
+        def f(d, ov):
+            y = 560 + i*250; x0, x1 = 80, W-80
+            d.rounded_rectangle((x0, y, x1, y+210), radius=36, fill=(255, 255, 255, 18), outline=(40, 224, 170, 140), width=3)
+            d.ellipse((x0+40, y+65, x0+120, y+145), fill=G)
+            d.line((x0+60, y+105, x0+75, y+120, x0+102, y+90), fill=DK, width=9, joint='curve')
+            lines = wrap(d, text, bn('SemiBold', 46), x1-x0-200)
+            for j, l in enumerate(lines[:2]):
+                d.text((x0+160, y+105+(j-(len(lines[:2])-1)/2)*62), l, font=bn('SemiBold', 46), fill=WH, anchor='lm')
+        return layer(f)
+    BUL = [bullet_layer(i, b) for i, b in enumerate(topic['bullets'][:3])]
+    BTITLE = layer(lambda d, ov: d.text((W/2, 440), topic.get('bullets_title', 'BiznessAtlas AI যা করে'), font=bn('Bold', 58), fill=WH, anchor='mm'))
+
+    def phone_static(d, ov):
+        px, py, pw, ph = W/2-230, 470, 460, 860
+        d.rounded_rectangle((px, py, px+pw, py+ph), radius=70, fill=(14, 28, 26), outline=(70, 95, 90), width=6)
+        d.rounded_rectangle((W/2-80, py+28, W/2+80, py+62), radius=17, fill=(0, 0, 0))
+        d.text((W/2, py+130), 'কল চলছে', font=bn('Regular', 32), fill=MUT, anchor='mm')
+        d.ellipse((W/2-90, py+190, W/2+90, py+370), fill=(22, 150, 90))
+        d.text((W/2, py+280), topic['call_initial'], font=bn('Bold', 90), fill=WH, anchor='mm')
+        d.text((W/2, py+430), topic['call_name'], font=bn('Bold', 48), fill=WH, anchor='mm')
+        d.text((W/2, py+485), 'AI সহকারী', font=bn('Regular', 32), fill=MUT, anchor='mm')
+        d.ellipse((W/2-55, py+700, W/2+55, py+810), fill=(220, 60, 60))
+        d.rounded_rectangle((W/2-28, py+748, W/2+28, py+762), radius=7, fill=WH)
+    PHONE = layer(phone_static)
+    RES = layer(lambda d, ov: (
+        d.rounded_rectangle((140, 1390, W-140, 1530), radius=36, fill=(14, 40, 34), outline=G, width=4),
+        d.ellipse((180, 1425, 250, 1495), fill=G),
+        d.line((198, 1460, 211, 1473, 234, 1446), fill=DK, width=8, joint='curve'),
+        d.text((280, 1460), topic['result'], font=bn('Bold', 44), fill=WH, anchor='lm')))
+
+    def cta(d, ov):
+        ov.alpha_composite(bigL, (int((W-bigL.width)/2), 470))
+        fh = pp('Bold', 92); tw = d.textlength('BiznessAtlas', font=fh); x = (W-tw)/2
+        d.text((x, 930), 'Bizness', font=fh, fill=WH, anchor='lm')
+        d.text((x+d.textlength('Bizness', font=fh), 930), 'Atlas', font=fh, fill=G, anchor='lm')
+        d.text((W/2, 1040), 'আপনার ব্যবসার AI কণ্ঠ', font=bn('SemiBold', 46), fill=MUT, anchor='mm')
+        d.text((W/2, 1150), 'যতক্ষণ কথা, ততক্ষণ খরচ', font=bn('Bold', 54), fill=WH, anchor='mm')
+        d.rounded_rectangle((W/2-320, 1250, W/2+320, 1360), radius=55, fill=G)
+        d.text((W/2, 1305), 'biznessatlas.com', font=pp('Bold', 50), fill=(6, 30, 26), anchor='mm')
+        d.text((W/2, 1450), topic.get('cta', 'ডেমো দেখতে ইনবক্স করুন'), font=bn('SemiBold', 44), fill=G, anchor='mm')
+    CTA = layer(cta)
+
+    # timeline (seconds)
+    S1, S2, S3, S4, END = 0, 5.0, 11.5, 16.0, 20.0
+    total = int(END*FPS)
+    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                           '-i', out + '.wav', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-pix_fmt', 'yuv420p',
+                           '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+    make_audio(out + '.wav', END)
+    for fi in range(total):
+        t = fi / FPS
+        fr = bg.copy()
+        # subtle pulsing rings
+        rl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(rl)
+        for k in range(4):
+            r = 300 + ((t*80 + k*160) % 640); a = int(60 * (1 - (r-300)/640))
+            d.ellipse((W/2-r, H*0.45-r, W/2+r, H*0.45+r), outline=(40, 224, 170, a), width=3)
+        fr.alpha_composite(rl)
+        fr.alpha_composite(HDR)
+        OFF = 170 if t < S3 else (120 if t >= S4 else 60)
+        put = lambda img: fr.alpha_composite(img, (0, OFF))
+        def seg_alpha(start, end, tt):  # fade in at start, out at end
+            return min(ease((tt-start)/0.45), ease((end-tt)/0.35))
+        if t < S2:
+            a = seg_alpha(S1, S2, t); put(with_alpha(TAG, a))
+            for i, (ly, y) in enumerate(HOOK):
+                p = ease((t-0.25-i*0.35)/0.5)
+                sh = Image.new('RGBA', (W, H)); sh.alpha_composite(ly, (0, int((1-p)*60)))
+                put(with_alpha(sh, min(p, a)))
+            put(with_alpha(SUB, min(ease((t-1.6)/0.5), a)))
+        elif t < S3:
+            a = seg_alpha(S2, S3, t); put(with_alpha(BTITLE, a))
+            for i, ly in enumerate(BUL):
+                p = ease((t-S2-0.4-i*1.3)/0.5)
+                sh = Image.new('RGBA', (W, H)); sh.alpha_composite(ly, (int((1-p)*-120), 0))
+                put(with_alpha(sh, min(p, a)))
+        elif t < S4:
+            a = seg_alpha(S3, S4, t); put(with_alpha(PHONE, a))
+            d2 = Image.new('RGBA', (W, H)); dd = ImageDraw.Draw(d2)
+            sec = 5 + int(t-S3); bd = str(sec).zfill(2).translate(str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯'))
+            dd.text((W/2, 470+545), f'০০:{bd}', font=bn('Medium', 36), fill=G, anchor='mm')
+            for j in range(17):
+                h = 20 + 70*abs(math.sin(t*6 + j*0.7)) * (0.5+0.5*math.sin(j))
+                x = W/2 - 17*14 + j*28
+                dd.rounded_rectangle((x, 470+610-h/2, x+14, 470+610+h/2), radius=7, fill=G)
+            put(with_alpha(d2, a))
+            p = ease((t-S3-1.6)/0.5)
+            sh = Image.new('RGBA', (W, H)); sh.alpha_composite(RES, (0, int((1-p)*80)))
+            put(with_alpha(sh, min(p, a)))
+        else:
+            p = ease((t-S4)/0.6)
+            sc = Image.new('RGBA', (W, H)); sc.alpha_composite(CTA, (0, int((1-p)*50)))
+            put(with_alpha(sc, p))
+        ff.stdin.write(fr.convert('RGB').tobytes())
+    ff.stdin.close(); ff.wait(); os.remove(out + '.wav')
+    if ff.returncode != 0: sys.exit('ffmpeg failed')
+
+def make_audio(path, dur):
+    """Soft synthesized ambient pad (generated here, no third-party music)."""
+    sr = 44100; t = np.arange(int(sr*dur)) / sr
+    chords = [[220.0, 277.18, 329.63], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63], [196.0, 246.94, 329.63]]
+    sig = np.zeros_like(t)
+    seg = dur / len(chords)
+    for i, ch in enumerate(chords):
+        env = np.clip(1 - np.abs((t - (i+0.5)*seg) / (seg*0.75)), 0, 1) ** 0.8
+        for f in ch:
+            sig += env * (np.sin(2*np.pi*f*t) + 0.3*np.sin(2*np.pi*2*f*t)) / 3
+    beat = (np.sin(2*np.pi*t*2) > 0.995).astype(float)
+    sig += np.convolve(beat, np.exp(-np.arange(2000)/300) * np.sin(2*np.pi*880*np.arange(2000)/sr), 'same') * 0.15
+    fade = np.minimum(1, np.minimum(t/1.0, (dur-t)/1.5))
+    sig = sig * fade; sig = sig / (np.abs(sig).max() + 1e-9) * 0.35
+    st = np.stack([sig, sig], 1)
+    import wave
+    with wave.open(path, 'wb') as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((st*32767).astype('<i2').tobytes())
+
+if __name__ == '__main__':
+    topics = json.load(open(sys.argv[1], encoding='utf-8'))
+    tp = next(x for x in topics if str(x['id']) == sys.argv[2])
+    render(tp, sys.argv[3])
+    print('ok', sys.argv[3])
