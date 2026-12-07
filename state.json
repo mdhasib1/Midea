@@ -7,14 +7,16 @@
   {
    "date": "2026-12-07",
    "topic_id": 3,
+   "type": "video",
    "file": "daily/2026-12-07-test.mp4",
    "note": "manual test"
   },
   {
    "date": "2026-12-07",
    "topic_id": 1,
+   "type": "video",
    "file": "daily/2026-12-07.mp4",
-   "note": "rendered, NOT scheduled: Buffer already had 10 scheduled posts (free-plan limit); topic left unused for retry"
+   "note": "old daily task: rendered, not scheduled (Buffer limit); topic 1 still free"
   }
  ]
 }
