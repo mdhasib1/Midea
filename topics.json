@@ -153,7 +153,15 @@
   "call_initial": "প্র",
   "call_name": "প্রপার্টি হাব",
   "result": "আগ্রহী কাস্টমার চিহ্নিত",
-  "caption": "🎯 বিজ্ঞাপন দিলেন, লিড এলো, কিন্তু ফলো-আপ হলো না?\nBiznessAtlas AI প্রতিটি লিডকে কল করে, কে আগ্রহী জানিয়ে দেয়।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #LeadFollowUp #AICalling #BanglaAI #SalesBD"
+  "caption": "🎯 বিজ্ঞাপন দিলেন, লিড এলো, কিন্তু ফলো-আপ হলো না?\nBiznessAtlas AI প্রতিটি লিডকে কল করে, কে আগ্রহী জানিয়ে দেয়।\n\n👉 biznessatlas.com\n\n#BiznessAtlas #LeadFollowUp #AICalling #BanglaAI #SalesBD",
+  "funny": {
+   "a_name": "বস",
+   "a": "আগ্রহী কাস্টমারদের ফোন করেছো?",
+   "b_name": "সেলস অফিসার",
+   "b": "লিস্টটা তো চায়ের কাপের নিচে, স্যার!",
+   "punch": "আপনারও এমন হয়?"
+  },
+  "script": "বস জিজ্ঞেস করলেন, আগ্রহী কাস্টমারদের ফোন করেছো? উত্তর এলো, লিস্টটা তো চায়ের কাপের নিচে! এখন আর চিন্তা নেই। BiznessAtlas-এর AI নিজেই নতুন লিডকে কল করে, আর কে আগ্রহী তা আলাদা করে জানায়। BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"
  },
  {
   "id": 10,
