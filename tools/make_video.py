@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BiznessAtlas daily short video maker.
 Usage: python3 tools/make_video.py topics.json <topic_id> out.mp4
-Renders a ~20 s vertical (1080x1920) animated video with a synthesized ambient soundtrack.
+Renders a silent ~20 s vertical (1080x1920) animated video. Voice and music are added in ElevenLabs (see DAILY.md).
 """
 import json, sys, os, subprocess, math
 import numpy as np
@@ -122,9 +122,8 @@ def render(topic, out):
     S1, S2, S3, S4, END = 0, 5.0, 11.5, 16.0, 20.0
     total = int(END*FPS)
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-i', out + '.wav', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-pix_fmt', 'yuv420p',
-                           '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
-    make_audio(out + '.wav', END)
+                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-pix_fmt', 'yuv420p',
+                           '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     for fi in range(total):
         t = fi / FPS
         fr = bg.copy()
@@ -170,7 +169,7 @@ def render(topic, out):
             sc = Image.new('RGBA', (W, H)); sc.alpha_composite(CTA, (0, int((1-p)*50)))
             put(with_alpha(sc, p))
         ff.stdin.write(fr.convert('RGB').tobytes())
-    ff.stdin.close(); ff.wait(); os.remove(out + '.wav')
+    ff.stdin.close(); ff.wait()
     if ff.returncode != 0: sys.exit('ffmpeg failed')
 
 def make_audio(path, dur):
