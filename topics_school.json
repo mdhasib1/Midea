@@ -359,8 +359,26 @@
    "ফলাফল"
   ],
   "result": "রিপোর্ট তৈরি হয়েছে",
-  "caption": "📑 মিটিংয়ের আগে রিপোর্ট বানাতে হিমশিম?\nSchool Management BD-তে উপস্থিতি, ফি, ফলাফলের রিপোর্ট তৈরি হয় সহজেই। ⚡\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
-  "id": 13
+  "caption": "📑 মিটিংয়ের আগে রিপোর্ট বানাতে এমন হিমশিম হয়?\nSchool Management BD-তে উপস্থিতি, ফি আর ফলাফলের রিপোর্ট তৈরি হয় সহজেই।\nম্যানুয়াল কাজ কমান, শিক্ষকদের সময় বাঁচান। ⚡\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 schoolmanagementbd.com\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #SchoolReport",
+  "id": 13,
+  "funny": {
+   "a_name": "হেড স্যার",
+   "a_role": "প্রধান শিক্ষক",
+   "a_voice": "male",
+   "a": "মিজান, কাল সকালে কমিটির মিটিং! উপস্থিতির রিপোর্টটা কই?",
+   "a_say": "[impatient] মিজান, কাল সকালে কমিটির মিটিং! উপস্থিতির রিপোর্টটা কই?",
+   "b_name": "অফিস সহকারী",
+   "b": "স্যার, তিন মাসের খাতা যোগ করতেছি... এখনো জানুয়ারিতে!",
+   "b_say": "[nervous laugh] স্যার, তিন মাসের খাতা যোগ করতেছি... এখনো জানুয়ারিতে!",
+   "punch": "আপনার অফিসেও?",
+   "hook": "মিটিংয়ের আগে এমন হয়?",
+   "a_dur": 3.76,
+   "a_lead": 0.08,
+   "b_lead": 0.88,
+   "b_dur": 5.44,
+   "voice_total": 18.0
+  },
+  "script": "[nervous laugh] স্যার, তিন মাসের খাতা যোগ করতেছি... এখনো জানুয়ারিতে! এখন School Management BD-তে উপস্থিতি, ফি আর ফলাফলের রিপোর্ট তৈরি হয় সহজেই, সময়ও বাঁচে। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "tag": "শিক্ষার্থী তথ্য",
