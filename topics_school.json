@@ -397,8 +397,28 @@
    "দ্রুত খোঁজ"
   ],
   "result": "তথ্য খুঁজে পাওয়া গেছে",
-  "caption": "🗂️ ফাইলের স্তূপে শিক্ষার্থীর তথ্য খোঁজা আর না।\nSchool Management BD-তে শিক্ষার্থী ব্যবস্থাপনা ডিজিটাল ও সহজ। 🔍\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation",
-  "id": 14
+  "caption": "🗂️ শিক্ষার্থীর তথ্য খুঁজতে আপনার অফিসেও এমন হয়?\nSchool Management BD-তে শিক্ষার্থী ব্যবস্থাপনা ডিজিটাল: সব তথ্য এক জায়গায়, শ্রেণিভিত্তিক তালিকা, দ্রুত খোঁজ।\nম্যানুয়াল কাজ কমান, শিক্ষকদের সময় বাঁচান। ⚡\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 schoolmanagementbd.com\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #StudentManagement",
+  "id": 14,
+  "funny": {
+   "a_name": "রুমানা আপা",
+   "a_role": "অভিভাবক",
+   "a_voice": "female",
+   "a": "ভাই, আমার ছেলের রোল নাম্বারটা একটু বলেন তো, ফর্মে লাগবে!",
+   "a_say": "[hurried] ভাই, আমার ছেলের রোল নাম্বারটা একটু বলেন তো, ফর্মে লাগবে!",
+   "b_name": "অফিস সহকারী",
+   "b": "আপা, ফাইলের স্তূপে খুঁজতেছি... এখন আমি নিজেই হারায় গেছি!",
+   "b_say": "[sheepish laugh] আপা, ফাইলের স্তূপে খুঁজতেছি... এখন আমি নিজেই হারায় গেছি!",
+   "punch": "চেনা চেনা লাগছে?",
+   "hook_say": "[curious] আপনার স্কুলেও কি এমন হয়? শেষটা দেখুন!",
+   "hook": "তথ্য খুঁজতে এমন হয়?",
+   "h_dur": 2.96,
+   "a_dur": 3.84,
+   "a_lead": 0.24,
+   "b_lead": 0.96,
+   "b_dur": 5.36,
+   "voice_total": 17.6
+  },
+  "script": "[sheepish laugh] আপা, ফাইলের স্তূপে খুঁজতেছি... এখন আমি নিজেই হারায় গেছি! School Management BD-তে শিক্ষার্থীর সব তথ্য এক জায়গায়, শ্রেণি ধরে খুঁজে পান দ্রুত। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "tag": "ডিজিটাল ক্যাম্পাস",
