@@ -77,7 +77,25 @@ At the 08:25 run (A-slot 09:00) and the 20:25 run (A-slot 21:00), BEFORE Job A:
 4. Send the owner a push notification (Bangla) ONLY if something notable happened: a post clearly outperforming the
    rest, a sharp drop, posts failing/erroring, comments asking for price/demo (= sales leads to answer), or a
    concrete suggestion that needs the owner (e.g. real screen recordings, a logo file, a price list).
-   Never reply to comments or messages yourself.
+   Also read follower counts with Windsor `facebook_organic` get_data fields `page_follows`, `page_daily_follows_unique`.
+
+## Comments and inbox (owner's instruction 2026-12-08: "comment reply and inbox, everything you need maintain")
+Tool: Windsor.ai for Social Media, connector `facebook_organic`, accounts Biznessatlas `1420993784440445`,
+Schoolmanagementbd `1182393088292879`. Do this EVERY run, after Job B.
+1. Comments: get_data fields `account_name, comment_id, comment_parent_id, comment_text, comment_timestamp, comment_reply_count`,
+   date_preset `last_3dT`. Keep the ids already handled in `state.json` -> `handled_comment_ids`; only look at new ones.
+   Windsor has NO action to reply to a comment (checked 2026-12-08), so comments cannot be answered from here.
+   If a new comment asks about price, demo, setup, "inbox", a phone number, or shows buying interest: send the owner a push
+   notification in Bangla with the page, the comment text and a suggested reply (built only from Allowed facts/prices below).
+   Plain praise ("Good solution", "Amazing") needs nothing.
+2. Messenger: get_data fields `account_name, conversation_id, message_from_id, message_from_name, message_text, message_timestamp`.
+   As of 2026-12-08 this FAILS: Meta has not granted Windsor `pages_messaging` (error #200). If it still fails, skip quietly
+   (the owner has been told; do not notify every hour). If it works: for each new message from a person (not the Page) within
+   the last 24 h that has no Page reply after it, `execute_action` `send_message` (recipient_id = message_from_id) in Bangla, polite,
+   short, using ONLY that brand's Allowed facts and prices; ask for their business/institution name and phone number for a demo.
+   Never promise discounts, results, dates or anything not listed. If someone gives a phone number or asks for a call/demo,
+   push-notify the owner (Bangla) with name, page and message. Record handled ids in `state.json` -> `handled_message_ids`.
+3. Never post, edit or delete anything with Windsor (Buffer does the posting).
 
 ## Language
 Every report and notification to the owner is in Bangla.
@@ -160,7 +178,10 @@ Report one short line per job.
 - Confirms orders, payment reminders, books appointments, follows up leads, receives incoming calls
 - Every call starts by saying the caller is an AI
 - Works 24 hours, handles many calls at once
-- Pricing model: pay only for talk time ("যতক্ষণ কথা, ততক্ষণ খরচ"), no calls means no cost
+- Pricing model: pay for talk time ("যতক্ষণ কথা, ততক্ষণ খরচ"). Do NOT say "no calls means no cost" (there is a setup fee).
+- Prices (owner, 2026-12-08), BDT: setup fee ৳15,000; packages: 75 minutes ৳1,990; 200 minutes ৳3,990; 500 minutes ৳6,990;
+  1000 minutes ৳12,990. Billing period (monthly?) and minute validity not confirmed yet: do not call them monthly until the owner
+  confirms. Use prices in inbox replies and suggested comment replies; do not put them in post captions or videos unless the owner asks.
 - Setup: upload customer list (Excel/CSV) or connect website (WordPress, Shopify)
 - Live monitoring dashboard: calls in progress, interested customers, confirmed orders
 - Clinic demo: books serial/appointment and sends SMS confirmation
@@ -176,4 +197,5 @@ Report one short line per job.
 - Fee collection; report generation; attendance
 - Smart ID cards and fingerprint attendance machines
 - Reduces manual work, saves teachers' time, reduces administrative pressure
-- NOT allowed (old offers): money-back guarantee, November discounts, any price
+- Prices: all prices are on the website (owner, 2026-12-08). Never quote a number; say "দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com".
+- NOT allowed (old offers): money-back guarantee, November discounts
