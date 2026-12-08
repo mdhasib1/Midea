@@ -56,7 +56,11 @@ captions, then a meme-style zoom with the punchline. Then the normal scenes. No 
   `"funny": {"a_name": "<caller's name, e.g. রফিক সাহেব>", "a_role": "<অভিভাবক/কাস্টমার/বস/রোগী...>", "a_voice": "male|female",
   "a": "<caller line as shown, ≤ 70 chars>", "a_say": "<same line with v4 tags, e.g. [annoyed] ...>",
   "b_name": "<who answers, e.g. অফিস সহকারী>", "b": "<reply as shown, ≤ 60 chars>", "b_say": "<same with tags, e.g. [nervous laugh] ...>",
-  "punch": "<≤ 18 chars>"}`
+  "punch": "<≤ 18 chars>", "hook": "<≤ 26 chars, the big yellow banner on top for the whole skit and the reel cover>"}`
+- `hook` (owner 2026-12-08: reels need a hook and a thumbnail): a short question that stops the scroll and names the viewer's
+  pain, e.g. "রেস্টুরেন্টে এমন কল আসে?", "আপনার স্কুলেও এমন হয়?", "অর্ডার কনফার্মের কল কে করে?". make_video.py prints
+  `THUMB_MS: <ms>` (frame with hook banner + punchline). Pass it as `thumbnailOffset` in the video asset metadata of BOTH
+  Buffer create_post calls: `{video:{url:..., metadata:{title:<headline>, thumbnailOffset:<THUMB_MS>}}}`.
 - How to write it (like real Bangla funny reels): a real everyday phone call, spoken Dhaka-style colloquial Bangla
   (দিছি, ক্যান, পাইতেছি, আরে ভাই, আপা, জি স্যার), never bookish, never "X বললেন". Setup = an annoyed/impatient caller with a
   very common real problem (lost order, fee confusion, result delay, serial not booked, call not answered). Punchline = the
@@ -96,6 +100,11 @@ Schoolmanagementbd `1182393088292879`. Do this EVERY run, after Job B.
    Never promise discounts, results, dates or anything not listed. If someone gives a phone number or asks for a call/demo,
    push-notify the owner (Bangla) with name, page and message. Record handled ids in `state.json` -> `handled_message_ids`.
 3. Never post, edit or delete anything with Windsor (Buffer does the posting).
+
+## Captions (owner 2026-12-08: get customers from Facebook)
+Every new caption (video and image, both brands): line 1 = the same question hook as the video (with 1 emoji); line 2-3 = what
+it does (Allowed facts only); then the CTA "👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন" and the website; 4-6 hashtags.
+Comments are checked every run (see Comments and inbox) and buying comments are sent to the owner at once.
 
 ## Language
 Every report and notification to the owner is in Bangla.

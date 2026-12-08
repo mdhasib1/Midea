@@ -220,6 +220,8 @@ def render(topic, out):
         RING, A_AT = 1.0, 1.2
         B_AT = round(A_AT + a_dur + 0.3, 2); P = round(B_AT + b_dur + 0.15, 2); F = round(P + 1.2, 2)
         print(f'MIXENV: A_AT={A_AT} B_AT={B_AT} M_AT={F}')
+        print(f'THUMB_MS: {int((P + 0.6)*1000)}')  # cover frame for Buffer thumbnailOffset: hook banner + punchline
+        SKIT_HOOK = FUN.get('hook') or (topic.get('hook', '') + ' ' + topic.get('hook2', '')).strip()
         a_name = FUN['a_name']; a_role = FUN.get('a_role', ''); b_name = FUN['b_name']
         hue = [(46, 125, 230), (225, 90, 70), (40, 160, 110), (150, 90, 210), (230, 140, 30)][zlib.crc32(a_name.encode()) % 5]
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -274,7 +276,7 @@ def render(topic, out):
             d.rounded_rectangle((W-120, 56, W-60, 82), radius=6, outline=WH, width=3); d.rectangle((W-115, 61, W-80, 77), fill=WH)
             ringing = tt < RING
             st = 'ইনকামিং কল...' if ringing else 'কল চলছে  ' + bnum('00:%02d' % int(tt-RING))
-            d.text((W/2, 250), st, font=bn('Medium', 40), fill=(190, 200, 215), anchor='mm')
+            d.text((W/2, 365), st, font=bn('Medium', 40), fill=(190, 200, 215), anchor='mm')
             if ringing:
                 for k in range(3):
                     r = 150 + ((tt*160 + k*60) % 180); a = int(110*(1-(r-150)/180))
@@ -309,6 +311,12 @@ def render(topic, out):
                 pf = bn('Bold', int(92 + 14*q)); txt = FUN.get('punch', 'চেনা চেনা লাগছে?')
                 d.text((W/2+5, 980+5), txt, font=pf, fill=(0, 0, 0, int(255*q)), anchor='mm')
                 d.text((W/2, 980), txt, font=pf, fill=(255, 214, 0, int(255*q)), anchor='mm'); fr.alpha_composite(po)
+            # big hook banner on top for the whole skit (first-second hook + reel cover), see AUTOPOST.md
+            hb = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(hb); hf = bn('Bold', 66)
+            hl = wrap(d, SKIT_HOOK, hf, W-200)[:2]; hh = 40 + 82*len(hl)
+            d.rounded_rectangle((60, 120, W-60, 120+hh), radius=30, fill=(255, 214, 0, 245))
+            for j, ln in enumerate(hl): d.text((W/2, 120+20+41+82*j), ln, font=hf, fill=(15, 15, 15), anchor='mm')
+            fr.alpha_composite(hb)
             return with_alpha(fr, min(1.0, ease((F-tt)/0.3)))
 
     # timeline (seconds), shifted by the skit length F
