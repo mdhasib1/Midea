@@ -201,7 +201,15 @@
   "call_initial": "দ",
   "call_name": "দেশি কারুকাজ",
   "result": "কাস্টমার সন্তুষ্ট",
-  "caption": "🗣️ AI কি সত্যিই বাংলায় কথা বলতে পারে? হ্যাঁ!\nBiznessAtlas AI বাংলা ও ইংরেজি, দুই ভাষাতেই কাস্টমারের সাথে স্বাভাবিকভাবে কথা বলে।\n\n👉 ডেমো শুনতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #BanglaAI #AICalling #AIforBusiness #DigitalBangladesh"
+  "caption": "🗣️ AI কি সত্যিই বাংলায় কথা বলতে পারে? হ্যাঁ!\nBiznessAtlas AI বাংলা ও ইংরেজি, দুই ভাষাতেই কাস্টমারের সাথে স্বাভাবিকভাবে কথা বলে।\n\n👉 ডেমো শুনতে ইনবক্স করুন | biznessatlas.com\n\n#BiznessAtlas #BanglaAI #AICalling #AIforBusiness #DigitalBangladesh",
+  "funny": {
+   "a_name": "কাস্টমার",
+   "a": "Hello, can I ask in English?",
+   "b_name": "নতুন কর্মচারী",
+   "b": "ইয়েস... নো... ভেরি গুড!",
+   "punch": "চেনা চেনা লাগছে?"
+  },
+  "script": "কাস্টমার ইংরেজিতে প্রশ্ন করলেন, কর্মচারী বললেন ইয়েস, নো, ভেরি গুড! BiznessAtlas AI বাংলা আর ইংরেজি, দুই ভাষাতেই স্বাভাবিকভাবে কথা বলে। BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"
  },
  {
   "id": 12,
