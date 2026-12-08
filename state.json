@@ -1,208 +1,230 @@
 {
- "used_image_topic_ids": [
-  1,
-  2,
-  7,
-  10
- ],
- "used_video_topic_ids": [
-  3,
-  1,
-  2,
-  4,
-  6,
-  9,
-  8
- ],
- "history": [
-  {
-   "date": "2026-12-07",
-   "topic_id": 3,
-   "type": "video",
-   "file": "daily/2026-12-07-test.mp4",
-   "note": "manual test"
-  },
-  {
-   "date": "2026-12-07",
-   "topic_id": 1,
-   "type": "video",
-   "file": "daily/2026-12-07.mp4",
-   "note": "old daily task: rendered, not scheduled (Buffer limit); topic 1 still free"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "13:00",
-   "type": "video",
-   "topic_id": 1,
-   "file": "posts/auto/2026-12-07-13-video.mp4",
-   "buffer_post_id": "6b16522e85735df2139d5637"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "14:00",
-   "type": "image",
-   "topic_id": 1,
-   "file": "posts/auto/2026-12-07-14-image.png",
-   "buffer_post_id": "6b165f98a5bed0ae3e4ae65c"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "15:00",
-   "type": "video",
-   "topic_id": 2,
-   "file": "posts/auto/2026-12-07-15-video.mp4",
-   "buffer_post_id": "6b166e4e01dcd974a74e1c27"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "16:00",
-   "type": "video",
-   "topic_id": 4,
-   "file": "posts/auto/2026-12-07-16-video.mp4",
-   "buffer_post_id": "6b167c5fa91e37290dd4d198"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "17:00",
-   "type": "image",
-   "topic_id": 2,
-   "file": "posts/auto/2026-12-07-17-image.png",
-   "buffer_post_id": "6b1689cb6a04f8c9505c6d44",
-   "instagram_post_id": "6b168dcfb3c8e8b86bb71917"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "18:00",
-   "type": "skipped",
-   "note": "slot already filled by pre-scheduled FB post 6b163d89f99f6face40752d4 (not created by autopost); Instagram not added"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "19:00",
-   "type": "video",
-   "topic_id": 6,
-   "file": "posts/auto/2026-12-07-19-video.mp4",
-   "buffer_post_id": "6b16a73002a4f87ee56ee9c8",
-   "instagram_post_id": "6b16a732ee791b4b4fca7895"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "20:00",
-   "type": "image",
-   "topic_id": 7,
-   "file": "posts/auto/2026-12-07-20-image.png",
-   "buffer_post_id": "6b16b43f3dd5cc99737203a2",
-   "instagram_post_id": "6b16b43fc611582b05c49b03"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "21:00",
-   "type": "video",
-   "topic_id": 9,
-   "file": "posts/auto/2026-12-07-21-video.mp4",
-   "buffer_post_id": "6b16c36b47b9bc0d1dc95569",
-   "instagram_post_id": "6b16c36c27136c9b544eb539"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "22:00",
-   "type": "skipped",
-   "note": "slot already filled by pre-scheduled FB post 6b163d8bf99f6face40755a6 (not created by autopost); Instagram not added"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "23:00",
-   "type": "video",
-   "topic_id": 8,
-   "file": "posts/auto/2026-12-07-23-video.mp4",
-   "buffer_post_id": "6b16df49d9995ed1b155954b",
-   "instagram_post_id": "6b16df4bcde26374dda8c3b6",
-   "note": "Instagram channel shows disconnected in Buffer; IG post may error until reconnected"
-  },
-  {
-   "date": "2026-12-08",
-   "slot": "09:00",
-   "type": "image",
-   "topic_id": 10,
-   "file": "posts/auto/2026-12-08-09-image.png",
-   "buffer_post_id": "6b176b15633bd0885ba2dd37",
-   "instagram_post_id": "6b176b16fefd84487b33131d",
-   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-  }
- ],
- "used_school_topic_ids": [
-  1,
-  4,
-  3,
-  2,
-  5,
-  7,
-  8
- ],
- "school_history": [
-  {
-   "date": "2026-12-07",
-   "slot": "18:30",
-   "type": "video",
-   "topic_id": 1,
-   "file": "posts/school/2026-12-07-1830-video.mp4",
-   "buffer_post_id": "6b1698857efd394917f855c1",
-   "instagram_post_id": "6b1698877fdb9995a0861c29"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "19:30",
-   "type": "video",
-   "topic_id": 4,
-   "file": "posts/school/2026-12-07-1930-video.mp4",
-   "buffer_post_id": "6b16a733992d84edac5a3c2e",
-   "instagram_post_id": "6b16a73452ce5dd71492349f"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "20:30",
-   "type": "video",
-   "topic_id": 3,
-   "file": "posts/school/2026-12-07-2030-video.mp4",
-   "buffer_post_id": "6b16b4c5c611582b05c4e9a6",
-   "instagram_post_id": "6b16b4c73dd5cc997372482a"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "21:30",
-   "type": "video",
-   "topic_id": 2,
-   "file": "posts/school/2026-12-07-2130-video.mp4",
-   "buffer_post_id": "6b16c35b47b9bc0d1dc94091",
-   "instagram_post_id": "6b16c35d27136c9b544eac65"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "22:30",
-   "type": "video",
-   "topic_id": 5,
-   "file": "posts/school/2026-12-07-2230-video.mp4",
-   "buffer_post_id": "6b16d0f01aabade460da717f",
-   "instagram_post_id": "6b16d0f261e966098b09aa02"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "23:30",
-   "type": "video",
-   "topic_id": 7,
-   "file": "posts/school/2026-12-07-2330-video.mp4",
-   "buffer_post_id": "6b16df4c6adf7a9748bf0838",
-   "instagram_post_id": "6b16df4eb0836c702c0301a8"
-  },
-  {
-   "date": "2026-12-08",
-   "slot": "09:30",
-   "type": "video",
-   "topic_id": 8,
-   "file": "posts/school/2026-12-08-0930-video.mp4",
-   "buffer_post_id": "6b176b7b2b7208a761392341",
-   "instagram_post_id": "6b176b7c633bd0885ba30bee",
-   "note": "Instagram channel disconnected in Buffer"
-  }
- ]
+  "used_image_topic_ids": [
+    1,
+    2,
+    7,
+    10
+  ],
+  "used_video_topic_ids": [
+    3,
+    1,
+    2,
+    4,
+    6,
+    9,
+    8,
+    11
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "topic_id": 3,
+      "type": "video",
+      "file": "daily/2026-12-07-test.mp4",
+      "note": "manual test"
+    },
+    {
+      "date": "2026-12-07",
+      "topic_id": 1,
+      "type": "video",
+      "file": "daily/2026-12-07.mp4",
+      "note": "old daily task: rendered, not scheduled (Buffer limit); topic 1 still free"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "13:00",
+      "type": "video",
+      "topic_id": 1,
+      "file": "posts/auto/2026-12-07-13-video.mp4",
+      "buffer_post_id": "6b16522e85735df2139d5637"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "14:00",
+      "type": "image",
+      "topic_id": 1,
+      "file": "posts/auto/2026-12-07-14-image.png",
+      "buffer_post_id": "6b165f98a5bed0ae3e4ae65c"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "15:00",
+      "type": "video",
+      "topic_id": 2,
+      "file": "posts/auto/2026-12-07-15-video.mp4",
+      "buffer_post_id": "6b166e4e01dcd974a74e1c27"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "16:00",
+      "type": "video",
+      "topic_id": 4,
+      "file": "posts/auto/2026-12-07-16-video.mp4",
+      "buffer_post_id": "6b167c5fa91e37290dd4d198"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "17:00",
+      "type": "image",
+      "topic_id": 2,
+      "file": "posts/auto/2026-12-07-17-image.png",
+      "buffer_post_id": "6b1689cb6a04f8c9505c6d44",
+      "instagram_post_id": "6b168dcfb3c8e8b86bb71917"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "18:00",
+      "type": "skipped",
+      "note": "slot already filled by pre-scheduled FB post 6b163d89f99f6face40752d4 (not created by autopost); Instagram not added"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "19:00",
+      "type": "video",
+      "topic_id": 6,
+      "file": "posts/auto/2026-12-07-19-video.mp4",
+      "buffer_post_id": "6b16a73002a4f87ee56ee9c8",
+      "instagram_post_id": "6b16a732ee791b4b4fca7895"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "20:00",
+      "type": "image",
+      "topic_id": 7,
+      "file": "posts/auto/2026-12-07-20-image.png",
+      "buffer_post_id": "6b16b43f3dd5cc99737203a2",
+      "instagram_post_id": "6b16b43fc611582b05c49b03"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "21:00",
+      "type": "video",
+      "topic_id": 9,
+      "file": "posts/auto/2026-12-07-21-video.mp4",
+      "buffer_post_id": "6b16c36b47b9bc0d1dc95569",
+      "instagram_post_id": "6b16c36c27136c9b544eb539"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "22:00",
+      "type": "skipped",
+      "note": "slot already filled by pre-scheduled FB post 6b163d8bf99f6face40755a6 (not created by autopost); Instagram not added"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "23:00",
+      "type": "video",
+      "topic_id": 8,
+      "file": "posts/auto/2026-12-07-23-video.mp4",
+      "buffer_post_id": "6b16df49d9995ed1b155954b",
+      "instagram_post_id": "6b16df4bcde26374dda8c3b6",
+      "note": "Instagram channel shows disconnected in Buffer; IG post may error until reconnected"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "09:00",
+      "type": "image",
+      "topic_id": 10,
+      "file": "posts/auto/2026-12-08-09-image.png",
+      "buffer_post_id": "6b176b15633bd0885ba2dd37",
+      "instagram_post_id": "6b176b16fefd84487b33131d",
+      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "10:00",
+      "type": "video",
+      "topic_id": 11,
+      "file": "posts/auto/2026-12-08-10-video.mp4",
+      "buffer_post_id": "6b1779cffefd84487b3a7025",
+      "instagram_post_id": "6b1779d02b7208a761403c55",
+      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+    }
+  ],
+  "used_school_topic_ids": [
+    1,
+    4,
+    3,
+    2,
+    5,
+    7,
+    8,
+    9
+  ],
+  "school_history": [
+    {
+      "date": "2026-12-07",
+      "slot": "18:30",
+      "type": "video",
+      "topic_id": 1,
+      "file": "posts/school/2026-12-07-1830-video.mp4",
+      "buffer_post_id": "6b1698857efd394917f855c1",
+      "instagram_post_id": "6b1698877fdb9995a0861c29"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "19:30",
+      "type": "video",
+      "topic_id": 4,
+      "file": "posts/school/2026-12-07-1930-video.mp4",
+      "buffer_post_id": "6b16a733992d84edac5a3c2e",
+      "instagram_post_id": "6b16a73452ce5dd71492349f"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "20:30",
+      "type": "video",
+      "topic_id": 3,
+      "file": "posts/school/2026-12-07-2030-video.mp4",
+      "buffer_post_id": "6b16b4c5c611582b05c4e9a6",
+      "instagram_post_id": "6b16b4c73dd5cc997372482a"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "21:30",
+      "type": "video",
+      "topic_id": 2,
+      "file": "posts/school/2026-12-07-2130-video.mp4",
+      "buffer_post_id": "6b16c35b47b9bc0d1dc94091",
+      "instagram_post_id": "6b16c35d27136c9b544eac65"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "22:30",
+      "type": "video",
+      "topic_id": 5,
+      "file": "posts/school/2026-12-07-2230-video.mp4",
+      "buffer_post_id": "6b16d0f01aabade460da717f",
+      "instagram_post_id": "6b16d0f261e966098b09aa02"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "23:30",
+      "type": "video",
+      "topic_id": 7,
+      "file": "posts/school/2026-12-07-2330-video.mp4",
+      "buffer_post_id": "6b16df4c6adf7a9748bf0838",
+      "instagram_post_id": "6b16df4eb0836c702c0301a8"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "09:30",
+      "type": "video",
+      "topic_id": 8,
+      "file": "posts/school/2026-12-08-0930-video.mp4",
+      "buffer_post_id": "6b176b7b2b7208a761392341",
+      "instagram_post_id": "6b176b7c633bd0885ba30bee",
+      "note": "Instagram channel disconnected in Buffer"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "10:30",
+      "type": "video",
+      "topic_id": 9,
+      "file": "posts/school/2026-12-08-1030-video.mp4",
+      "buffer_post_id": "6b1779d12b7208a761403cd3",
+      "instagram_post_id": "6b1779d3b0e92e6cb1bb61a5",
+      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+    }
+  ]
 }
