@@ -16,7 +16,8 @@
   9,
   8,
   11,
-  15
+  15,
+  16
  ],
  "history": [
   {
@@ -184,6 +185,16 @@
    "buffer_post_id": "6b17bf5ce60438a1a8891478",
    "instagram_post_id": "6b17bf5d5ad44baf0b338128",
    "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected. Topic 13 skipped (appointment/clinic theme within 3 days)."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "16:00",
+   "type": "video",
+   "topic_id": 16,
+   "file": "posts/auto/2026-12-08-16-video.mp4",
+   "buffer_post_id": "6b17ce9fda1cd13e1097800c",
+   "instagram_post_id": "6b17cea1da1cd13e10978095",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected."
   }
  ],
  "used_school_topic_ids": [
@@ -199,7 +210,8 @@
   6,
   10,
   13,
-  14
+  14,
+  16
  ],
  "school_history": [
   {
@@ -325,6 +337,16 @@
    "buffer_post_id": "6b17c03e3f1118fb37a840c1",
    "instagram_post_id": "6b17c03f3c2ea77645f6401d",
    "note": "Topic 12 skipped (marksheet theme within 3 days). Instagram channel disconnected in Buffer."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "16:30",
+   "type": "video",
+   "topic_id": 16,
+   "file": "posts/school/2026-12-08-1630-video.mp4",
+   "buffer_post_id": "6b17cea2f2d1e54d1c77f80e",
+   "instagram_post_id": "6b17cea3da1cd13e1097822c",
+   "note": "New topics 16-18 written (all older school topics within 3 days). Instagram channel disconnected in Buffer; IG post will error until reconnected."
   }
  ],
  "handled_comment_ids": [
