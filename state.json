@@ -7,7 +7,8 @@
   12,
   14,
   17,
-  21
+  21,
+  27
  ],
  "used_video_topic_ids": [
   3,
@@ -239,6 +240,16 @@
    "buffer_post_id": "6b180711c8594894df8020e6",
    "instagram_post_id": "6b1807138a30e5efa6d1eb0c",
    "note": "All earlier topic themes within 3 days (19 payment reminder, 20 real estate, 22 incoming calls/coaching, 23 restaurant today); wrote new topics 24-26, used 24 (English-speaking customer calls). Music index 0 (corporate tech). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "21:00",
+   "type": "image",
+   "topic_id": 27,
+   "file": "posts/auto/2026-12-08-21-image.png",
+   "buffer_post_id": "6b1813d09f209fd9845d9536",
+   "instagram_post_id": "6b1813d1ab139e14435b370c",
+   "note": "All earlier themes within 3 days; wrote new topics 27-29, used 27 (business types roundup). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
   }
  ],
  "used_school_topic_ids": [
@@ -259,7 +270,8 @@
   19,
   20,
   22,
-  25
+  25,
+  28
  ],
  "school_history": [
   {
@@ -435,6 +447,16 @@
    "buffer_post_id": "6b1807144ae38077d6965a1c",
    "instagram_post_id": "6b1807160e7fb9834d41c540",
    "note": "All older themes within 3 days (21 marksheet, 23 fee, 24 student info/ID); wrote new topics 25-27, used 25 (exam creation). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 28,
+   "file": "posts/school/2026-12-08-2130-video.mp4",
+   "buffer_post_id": "6b1814a1b21dd8adab7d1f00",
+   "instagram_post_id": "6b1814a3b560f0d30db8c58d",
+   "note": "All older themes within 3 days; wrote new topics 28-29, used 28 (new academic year prep). Music index 0 (corporate tech). Instagram channel disconnected in Buffer."
   }
  ],
  "handled_comment_ids": [
