@@ -2,7 +2,7 @@
 
 The scheduled task runs every hour at :25 from 08:25 to 22:25 (Asia/Dhaka). Each run does TWO jobs, A then B:
 
-- **Job A, BiznessAtlas**: fill the slot at the next full hour (09:00 ... 23:00). Posts alternate image, video, image, video...
+- **Job A, BiznessAtlas**: fill the slot at the next full hour (09:00 ... 23:00). Every post is a VIDEO (owner 2026-12-08: "biznessatlas also use video"; images reached only 1-8 people vs 130-255 for videos). Image (A2) is only the fallback when the video cannot be made.
   Post to the Facebook page **Biznessatlas** AND to Instagram **mdhasibdeveloper**, same content, same time.
 - **Job B, School Management BD**: one short VIDEO (Bangla voiceover) at HH:30 of that same hour (09:30 ... 23:30).
   Post to the Facebook page **Schoolmanagementbd** AND to Instagram **mdhasibdeveloper**, same content, same time.
@@ -118,7 +118,7 @@ Every report and notification to the owner is in Bangla.
 1. `list_posts` channels [Biznessatlas FB, Instagram] dueAt in [slot-59min, slot+59min], status scheduled or sent.
    A Biznessatlas FB post within 30 min of the slot means the slot is filled: skip creating it. (If that FB post was created
    by this automation and Instagram has nothing within 30 min of the slot, add the same post to Instagram.)
-2. Type: most recent Biznessatlas FB post before the slot was a video/reel → IMAGE, otherwise → VIDEO.
+2. Type: always VIDEO (A3). Use A2 (IMAGE) only as the fallback in A3 step 6.
 
 ### A2. IMAGE post
 1. `python3 tools/make_image.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-image.png`. Look at it; fix overflowing text.
