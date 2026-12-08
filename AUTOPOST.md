@@ -56,10 +56,14 @@ captions, then a meme-style zoom with the punchline. Then the normal scenes. No 
   `"funny": {"a_name": "<caller's name, e.g. রফিক সাহেব>", "a_role": "<অভিভাবক/কাস্টমার/বস/রোগী...>", "a_voice": "male|female",
   "a": "<caller line as shown, ≤ 70 chars>", "a_say": "<same line with v4 tags, e.g. [annoyed] ...>",
   "b_name": "<who answers, e.g. অফিস সহকারী>", "b": "<reply as shown, ≤ 60 chars>", "b_say": "<same with tags, e.g. [nervous laugh] ...>",
-  "punch": "<≤ 18 chars>", "hook": "<≤ 26 chars, the big yellow banner on top for the whole skit and the reel cover>"}`
+  "punch": "<≤ 18 chars>", "hook_say": "<spoken hook with a v4 tag>", "hook": "<≤ 26 chars, the big yellow banner on top for the whole skit and the reel cover>"}`
+- VOICE HOOK (owner 2026-12-08: "I need voice hook ... that will stop scroll"): every video now OPENS with the narrator saying
+  `funny.hook_say` over a full-screen pop-up card of `hook` (big yellow text + ringing green phone), THEN the phone rings.
+  `hook_say` = one breath, max ~45 characters, 1.5-2.5 s, curiosity + the viewer's pain, ends with a reason to keep watching,
+  e.g. "[excited] রেস্টুরেন্টে এমন কল আসে? শেষটা দেখুন!", "[curious] আপনার স্কুলেও কি এমন হয়? দেখুন!". No claims, no numbers.
 - `hook` (owner 2026-12-08: reels need a hook and a thumbnail): a short question that stops the scroll and names the viewer's
   pain, e.g. "রেস্টুরেন্টে এমন কল আসে?", "আপনার স্কুলেও এমন হয়?", "অর্ডার কনফার্মের কল কে করে?". make_video.py prints
-  `THUMB_MS: <ms>` (frame with hook banner + punchline). Pass it as `thumbnailOffset` in the video asset metadata of BOTH
+  `THUMB_MS: <ms>` (the big hook card). Pass it as `thumbnailOffset` in the video asset metadata of BOTH
   Buffer create_post calls: `{video:{url:..., metadata:{title:<headline>, thumbnailOffset:<THUMB_MS>}}}`.
 - How to write it (like real Bangla funny reels): a real everyday phone call, spoken Dhaka-style colloquial Bangla
   (দিছি, ক্যান, পাইতেছি, আরে ভাই, আপা, জি স্যার), never bookish, never "X বললেন". Setup = an annoyed/impatient caller with a
@@ -159,12 +163,14 @@ Every report and notification to the owner is in Bangla.
 
 ## Voice and mix (both brands)
 a. `creative_create_flow` (name as above).
-b. TWO `creative_generate_speech` calls (start both, then poll), model `eleven_v4`, generations_count 1, flow_id:
-   caller: prompt = `funny.a_say`, caller voice by `a_voice`; narrator: prompt = `script`, narrator voice.
+b. THREE `creative_generate_speech` calls (start all, then poll), model `eleven_v4`, generations_count 1, flow_id:
+   hook: prompt = `funny.hook_say`, narrator voice; caller: prompt = `funny.a_say`, caller voice by `a_voice`;
+   narrator: prompt = `script`, narrator voice. Write `h_dur` = hook duration_secs into `funny` before make_video.py.
    Poll `creative_get_flow_run_status` until completed. Never start a second generation of the same line to retry.
 c. `creative_attach_reference_file` url=<raw video url>, flow_id → video node id.
 d. `creative_execute_sandbox` flow_id, wait_seconds 60, inputs: video node → `video.mp4`; narrator generation_id → `voice.mp3`;
-   caller generation_id → `voice_a.mp3`; music generation_id → `music.mp3`; command = `export A_AT=.. B_AT=.. M_AT=..;` (values from
+   caller generation_id → `voice_a.mp3`; hook generation_id → `voice_h.mp3`; music generation_id → `music.mp3`;
+   command = `export H_AT=.. R_AT=.. A_AT=.. B_AT=.. M_AT=..;` (all values from
    the MIXENV line) followed by the full contents of `tools/mix.sh`. Output node = mixed.mp4. (The caller gets a phone-line
    filter, a ringtone plays during the ring, music starts only after the skit.)
 e. `creative_generate_in_flow` node_type `composition`, model `eleven_composition`, connect_from [mixed node],

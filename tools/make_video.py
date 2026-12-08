@@ -217,10 +217,13 @@ def render(topic, out):
         clean = lambda s: re.sub(r'\[[^\]]*\]', '', s).replace('  ', ' ').strip()
         a_txt = clean(FUN.get('a_say', FUN['a'])); b_txt = clean(FUN.get('b_say', FUN['b']))
         a_dur = float(FUN.get('a_dur') or 0.07*len(a_txt)+0.4); b_dur = float(FUN.get('b_dur') or 0.07*len(b_txt)+0.4)
-        RING, A_AT = 1.0, 1.2
+        # spoken scroll-stopping hook first (funny.hook_say -> voice_h.mp3, length h_dur), then the phone rings
+        H0 = round(float(FUN['h_dur']) + 0.35, 2) if FUN.get('h_dur') else 0.0
+        RING, A_AT = round(H0 + 1.0, 2), round(H0 + 1.2, 2)
         B_AT = round(A_AT + a_dur + 0.3, 2); P = round(B_AT + b_dur + 0.15, 2); F = round(P + 1.2, 2)
-        print(f'MIXENV: A_AT={A_AT} B_AT={B_AT} M_AT={F}')
-        print(f'THUMB_MS: {int((P + 0.6)*1000)}')  # cover frame for Buffer thumbnailOffset: hook banner + punchline
+        print(f'MIXENV: H_AT=0.15 R_AT={round(H0 + 0.1, 2)} A_AT={A_AT} B_AT={B_AT} M_AT={F}')
+        # cover frame for Buffer thumbnailOffset: the big hook card (or hook banner + punchline when there is no spoken hook)
+        print(f'THUMB_MS: {int(H0*0.6*1000) if H0 else int((P + 0.6)*1000)}')
         SKIT_HOOK = FUN.get('hook') or (topic.get('hook', '') + ' ' + topic.get('hook2', '')).strip()
         a_name = FUN['a_name']; a_role = FUN.get('a_role', ''); b_name = FUN['b_name']
         hue = [(46, 125, 230), (225, 90, 70), (40, 160, 110), (150, 90, 210), (230, 140, 30)][zlib.crc32(a_name.encode()) % 5]
@@ -269,12 +272,27 @@ def render(topic, out):
             hs = Image.new('RGBA', (120, 120)); hd = ImageDraw.Draw(hs)
             hd.arc((20, 20, 100, 100), 200, 340, fill=WH, width=16); hd.ellipse((14, 44, 40, 70), fill=WH); hd.ellipse((80, 44, 106, 70), fill=WH)
             return hs.rotate(ang, resample=Image.BICUBIC)
+        def hook_card(tt):
+            fr = CALLBG.copy(); ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+            q = ease(tt/0.28); sc = 1.35 - 0.35*q; sh = int(10*math.sin(tt*55)*(1-q))
+            hf = bn('Bold', int(104*sc)); lines = wrap(d, SKIT_HOOK, hf, W-120)[:3]
+            y0 = 760 - (len(lines)-1)*int(65*sc)
+            for j, ln in enumerate(lines):
+                y = y0 + j*int(130*sc)
+                d.text((W/2+6+sh, y+6), ln, font=hf, fill=(0, 0, 0, 230), anchor='mm')
+                d.text((W/2+sh, y), ln, font=hf, fill=(255, 214, 0), anchor='mm')
+            pr = 95 + 10*math.sin(tt*10)
+            d.ellipse((W/2-pr-30, 1350-pr-30, W/2+pr+30, 1350+pr+30), outline=(40, 185, 90, 120), width=6)
+            d.ellipse((W/2-pr, 1350-pr, W/2+pr, 1350+pr), fill=(40, 185, 90))
+            ov.alpha_composite(handset(d, W/2, 1350, int(12*math.sin(tt*40))), (int(W/2-60), 1290))
+            fr.alpha_composite(ov); return fr
         def fun_frame(tt):
+            if tt < H0: return hook_card(tt)
             fr = CALLBG.copy(); ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
             d.text((70, 62), bnum('10:42'), font=bn('SemiBold', 36), fill=WH, anchor='lm')
             for k in range(4): d.rectangle((W-210+k*18, 78-10-k*8, W-198+k*18, 78), fill=WH)
             d.rounded_rectangle((W-120, 56, W-60, 82), radius=6, outline=WH, width=3); d.rectangle((W-115, 61, W-80, 77), fill=WH)
-            ringing = tt < RING
+            ringing = H0 <= tt < RING
             st = 'ইনকামিং কল...' if ringing else 'কল চলছে  ' + bnum('00:%02d' % int(tt-RING))
             d.text((W/2, 365), st, font=bn('Medium', 40), fill=(190, 200, 215), anchor='mm')
             if ringing:
