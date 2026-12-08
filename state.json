@@ -150,6 +150,12 @@
    "buffer_post_id": "6b17872e633bd0885bb05389",
    "instagram_post_id": "6b17872ffefd84487b406c64",
    "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "12:00",
+   "type": "skipped",
+   "note": "slot already filled by pre-scheduled FB image post (not created by autopost); Instagram not added"
   }
  ],
  "used_school_topic_ids": [
@@ -161,7 +167,8 @@
   7,
   8,
   9,
-  11
+  11,
+  6
  ],
  "school_history": [
   {
@@ -246,6 +253,16 @@
    "file": "posts/school/2026-12-08-1130-video.mp4",
    "buffer_post_id": "6b1787b8fefd84487b409210",
    "instagram_post_id": "6b1787b9ca111b1e872d1ee8",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "12:30",
+   "type": "video",
+   "topic_id": 6,
+   "file": "posts/school/2026-12-08-1230-video.mp4",
+   "buffer_post_id": "6b1795e094f7f1d40f718bce",
+   "instagram_post_id": "6b1795e2ee2d0d488212d03a",
    "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
   }
  ]
