@@ -22,7 +22,8 @@
   15,
   16,
   18,
-  24
+  24,
+  30
  ],
  "history": [
   {
@@ -250,6 +251,16 @@
    "buffer_post_id": "6b1813d09f209fd9845d9536",
    "instagram_post_id": "6b1813d1ab139e14435b370c",
    "note": "All earlier themes within 3 days; wrote new topics 27-29, used 27 (business types roundup). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "22:00",
+   "type": "video",
+   "topic_id": 30,
+   "file": "posts/auto/2026-12-08-22-video.mp4",
+   "buffer_post_id": "6b1823b5e263ac2910e2c01d",
+   "instagram_post_id": "6b1823b7e263ac2910e2c3ca",
+   "note": "All existing topic themes within 3 days (25 order confirm, 26 AI disclosure/trust, 28 talk-time pricing, 29 list setup); wrote new topics 30-32, used 30 (old customer list re-engagement). Music index 1 (upbeat piano). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
   }
  ],
  "used_school_topic_ids": [
@@ -271,7 +282,8 @@
   20,
   22,
   25,
-  12
+  12,
+  30
  ],
  "school_history": [
   {
@@ -457,6 +469,16 @@
    "buffer_post_id": "6b1815a4b21dd8adab7dc33a",
    "instagram_post_id": "6b1815a69f209fd9845ee4c8",
    "note": "First made topic 28 (new academic year) but deleted those 2 own posts: same-day theme overlap with topic 14 (student info, 15:30). Used topic 12 (marksheet PDF print/share; last marksheet post 12-07 18:30). Music index 0. Instagram channel disconnected in Buffer."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "22:30",
+   "type": "video",
+   "topic_id": 30,
+   "file": "posts/school/2026-12-08-2230-video.mp4",
+   "buffer_post_id": "6b1823b9c338e54a8c6888c6",
+   "instagram_post_id": "6b1823bbc338e54a8c68897f",
+   "note": "All existing school themes within 3 days; wrote new topics 30-32, used 30 (fee receipt; no fee post today, last fee post 12-07 22:30). Music index 1 (upbeat piano). Instagram channel disconnected in Buffer."
   }
  ],
  "handled_comment_ids": [
