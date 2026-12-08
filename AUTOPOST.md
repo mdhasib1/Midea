@@ -18,6 +18,8 @@ If one job fails, still do the other one. Never stop the whole run because one j
   - Use no other channel.
 - GitHub repo `mdhasib1/Midea` (public). Raw URL: `https://raw.githubusercontent.com/mdhasib1/Midea/main/<path>`
 - ElevenLabs voice (narrator for BOTH brands): `eM84FpDatw6DWP4RF1iB` ("demo-narrator"), model `eleven_v4`, generations_count 1.
+- Caller voices for the phone-call skit (owner approved a second voice 2026-12-08), model `eleven_v4`, generations_count 1:
+  male `M1KiKiMnzMhC9Ud1juCH` ("demo-customer"), female `Y73apF7VBIxZDCwVSD19` ("demo-caller"). Pick by `funny.a_voice`.
 - ElevenLabs background music generations (reuse, never generate new music):
   `v03s76oOYVI9m36kRXtO` (corporate tech), `54WKp20ZeGOTD6QqdKeH` (upbeat piano), `rXkCgAddFyahkbxNua5t` (calm lo-fi).
   Rotate: BiznessAtlas music index = (videos in `history`) mod 3; School index = (entries in `school_history`) mod 3.
@@ -45,16 +47,24 @@ history within the last 3 days, or a post whose text shares the topic's main the
 Pick the lowest-id allowed topic. If none is allowed, write 3-5 NEW topics (next ids, same fields, new angles) into
 that brand's topics file using ONLY that brand's Allowed facts (headline lines ≤ 22 characters), then use the first new one.
 
-## Funny opening (EVERY video, both brands; owner's instruction 2026-12-07)
-Every video starts with a ~4 s funny skit before the normal scenes (make_video.py draws it when the topic has `funny`).
-- If the topic has no `funny` field, write one into the topics file BEFORE rendering:
-  `"funny": {"a_name": "<who asks>", "a": "<line, ≤ 45 chars>", "b_name": "<who answers>", "b": "<funny reply, ≤ 45 chars>", "punch": "<≤ 18 chars, e.g. চেনা চেনা লাগছে?>"}`
-- A short, clean, relatable everyday situation (boss/customer/headmaster/parent vs. a stressed staff member) that shows the
-  problem the topic solves. Light humour only: no insults, no politics/religion, no real people, no invented numbers or claims.
-- The voiceover script STARTS with the funny bit in 1 short sentence (so the voice and the skit match), then the benefit lines,
-  then the fixed ending. Script length 170-260 characters.
-- Frames to check: 1s, 3s (skit), 7s, 13s, 18s, 22s (normal scenes are shifted by 4 s; video is 24 s).
-- Vary the characters and jokes; never reuse the same joke on the same page within 7 days.
+## Funny opening = realistic phone-call skit (EVERY video, both brands; owner's instruction 2026-12-08)
+The owner said the old skit (emoji faces + narrator saying "X বললেন...") looked fake and was not funny. It must feel like a
+real Bangla funny reel / YouTube natok clip. make_video.py now draws a realistic phone-call screen: phone rings, call is
+answered, the CALLER speaks (second voice, phone-line sound), the STAFF replies (narrator voice), live word-by-word
+captions, then a meme-style zoom with the punchline. Then the normal scenes. No AI video, no AI images.
+- Topic field (write it into the topics file; replace an old-style `funny` that has no `a_say`):
+  `"funny": {"a_name": "<caller's name, e.g. রফিক সাহেব>", "a_role": "<অভিভাবক/কাস্টমার/বস/রোগী...>", "a_voice": "male|female",
+  "a": "<caller line as shown, ≤ 70 chars>", "a_say": "<same line with v4 tags, e.g. [annoyed] ...>",
+  "b_name": "<who answers, e.g. অফিস সহকারী>", "b": "<reply as shown, ≤ 60 chars>", "b_say": "<same with tags, e.g. [nervous laugh] ...>",
+  "punch": "<≤ 18 chars>"}`
+- How to write it (like real Bangla funny reels): a real everyday phone call, spoken Dhaka-style colloquial Bangla
+  (দিছি, ক্যান, পাইতেছি, আরে ভাই, আপা, জি স্যার), never bookish, never "X বললেন". Setup = an annoyed/impatient caller with a
+  very common real problem (lost order, fee confusion, result delay, serial not booked, call not answered). Punchline = the
+  staff's honest, self-roasting, unexpected reply that exposes the manual chaos (খাতাটাই খুঁজে পাইতেছি না!, ভাই আমি একা ৩টা
+  ফোন ধরতেছি..., স্যার, ক্যালকুলেটরটাই হ্যাং!). Short: each line 1 breath. Punch ideas: চেনা চেনা লাগছে?, আপনার অফিসেও?,
+  এটা কি আপনিও?, রিয়েল লাইফ 😅 (no emoji in the video text). Clean humour only: no insults, body shaming, politics,
+  religion, real people, or invented numbers/claims. The joke must show the problem the topic solves.
+- Vary names, roles, male/female callers and jokes; never reuse a joke on the same page within 7 days.
 
 ## Growth monitoring (owner's instruction 2026-12-07: "your responsibility is to grow my sales and both pages")
 At the 08:25 run (A-slot 09:00) and the 20:25 run (A-slot 21:00), BEFORE Job A:
@@ -88,11 +98,14 @@ Every report and notification to the owner is in Bangla.
    - Instagram: metadata `{instagram:{type:"post", shouldShareToFeed:true}}`
 
 ### A3. VIDEO post (voice required, music quiet background only)
-1. Script in natural spoken Bangla, 170-260 characters (funny opening sentence, 1-2 benefits, end with
-   "BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"). Only Allowed facts. Save as the topic's `script`.
-2. `python3 tools/make_video.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-video.mp4`. Check frames (see Funny opening).
-3. Commit + push; wait for raw URL 200.
-4. **Voice and mix** below → `full_res_url`. Flow name "BiznessAtlas <date> <HH>:00".
+1. Write/refresh the topic's `funny` (see Funny opening). Narrator `script` = `b_say` + 1-2 benefit sentences + the ending
+   "BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।" (170-260 characters in total). Only Allowed facts.
+2. **Voices** (steps a-b of Voice and mix below) FIRST, then write the timings into `funny` from the status `words`/`duration_secs`:
+   `a_dur` = caller duration_secs, `a_lead` = start of the first real word (not a [tag]), `b_lead` = start of the first real word
+   of the narrator, `b_dur` = END time of the last word of `b_say` in the narrator audio, `voice_total` = narrator duration_secs.
+3. `python3 tools/make_video.py topics.json <id> posts/auto/<YYYY-MM-DD>-<HH>-video.mp4`. Note the printed `MIXENV:` line.
+   Check frames at 0.5 s (ringing), 3 s (caller caption), B_AT+1 s (reply caption), M_AT-0.5 s (punch), and 3 later scenes.
+4. Commit + push; wait for raw URL 200. Then steps c-e of Voice and mix → `full_res_url`. Flow name "BiznessAtlas <date> <HH>:00".
 5. Buffer `create_post` TWICE (text = caption, mode `customScheduled`, dueAt = slot, schedulingType `automatic`,
    assets `[{video:{url:<full_res_url>, metadata:{title:<headline>}}}]`):
    - Facebook Biznessatlas: `{facebook:{type:"reel"}}`
@@ -105,13 +118,13 @@ Every report and notification to the owner is in Bangla.
 2. Skip Job B and report it if credits left are under 5000 (BiznessAtlas has priority). Never post a school video without
    voice, and never fall back to an image for the school page.
 3. Pick the topic (duplicate check above) from `topics_school.json`.
-4. Script in natural spoken Bangla, 170-260 characters (funny opening sentence, 1-2 benefits, end with
-   "School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"). Only School Allowed facts.
-   Save as the topic's `script`.
-5. `python3 tools/make_video.py topics_school.json <id> posts/school/<YYYY-MM-DD>-<HH>30-video.mp4 school`
-   (official School Management BD look from the owner: logo `assets/school_logo.png`, light sky background, navy text, royal blue, green "BD" and buttons, yellow tag; do not change). Check frames (see Funny opening).
-6. Commit + push; wait for raw URL 200.
-7. **Voice and mix** below → `full_res_url`. Flow name "SchoolMgmtBD <date> <HH>:30".
+4. Write/refresh the topic's `funny` (see Funny opening). Narrator `script` = `b_say` + 1-2 benefit sentences + the ending
+   "School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।" (170-260 characters). Only School Allowed facts.
+5. **Voices** first and timings into `funny`, exactly as A3 step 2.
+6. `python3 tools/make_video.py topics_school.json <id> posts/school/<YYYY-MM-DD>-<HH>30-video.mp4 school`
+   (official School Management BD look from the owner for the main scenes: logo `assets/school_logo.png`, light sky background,
+   navy text, royal blue, green "BD" and buttons, yellow tag; do not change). Note `MIXENV:`; check frames as in A3 step 3.
+7. Commit + push; wait for raw URL 200. Then steps c-e of Voice and mix → `full_res_url`. Flow name "SchoolMgmtBD <date> <HH>:30".
 8. Buffer `create_post` TWICE (text = caption, mode `customScheduled`, dueAt = B-slot e.g. `2026-12-08T13:30:00+06:00`,
    schedulingType `automatic`, assets `[{video:{url:<full_res_url>, metadata:{title:<headline>}}}]`):
    - Facebook Schoolmanagementbd: `{facebook:{type:"reel"}}`
@@ -119,11 +132,14 @@ Every report and notification to the owner is in Bangla.
 
 ## Voice and mix (both brands)
 a. `creative_create_flow` (name as above).
-b. `creative_generate_speech` prompt=script, voice and model above, generations_count 1, flow_id.
-   Poll `creative_get_flow_run_status` every ~5 s until completed. Never start a second generation to retry.
+b. TWO `creative_generate_speech` calls (start both, then poll), model `eleven_v4`, generations_count 1, flow_id:
+   caller: prompt = `funny.a_say`, caller voice by `a_voice`; narrator: prompt = `script`, narrator voice.
+   Poll `creative_get_flow_run_status` until completed. Never start a second generation of the same line to retry.
 c. `creative_attach_reference_file` url=<raw video url>, flow_id → video node id.
-d. `creative_execute_sandbox` flow_id, wait_seconds 60, inputs: video node → `video.mp4`; speech generation_id → `voice.mp3`;
-   music generation_id → `music.mp3`; command = the full contents of `tools/mix.sh`. Output node = mixed.mp4.
+d. `creative_execute_sandbox` flow_id, wait_seconds 60, inputs: video node → `video.mp4`; narrator generation_id → `voice.mp3`;
+   caller generation_id → `voice_a.mp3`; music generation_id → `music.mp3`; command = `export A_AT=.. B_AT=.. M_AT=..;` (values from
+   the MIXENV line) followed by the full contents of `tools/mix.sh`. Output node = mixed.mp4. (The caller gets a phone-line
+   filter, a ringtone plays during the ring, music starts only after the skit.)
 e. `creative_generate_in_flow` node_type `composition`, model `eleven_composition`, connect_from [mixed node],
    prompt "Output this video exactly as it is, with its own audio unchanged.", generations_count 1 (0 credits).
    Wait until completed, then `creative_get_generations` → `full_res_url`.
@@ -137,7 +153,7 @@ Report one short line per job.
 ## Rules
 - Only the three channels listed above. Never edit or delete posts this run did not create.
 - Only each brand's Allowed facts. No prices, customer counts, results, testimonials, discounts, guarantees or offers that are not listed.
-- Never change repository settings. Never generate new ElevenLabs music, images or AI video.
+- Never change repository settings. Never generate new ElevenLabs music, images or AI video (owner chose no AI video 2026-12-08).
 
 ## Allowed facts: BiznessAtlas (from biznessatlas.com and the owner's demo video)
 - AI calling agent for businesses in Bangladesh; speaks Bangla and English

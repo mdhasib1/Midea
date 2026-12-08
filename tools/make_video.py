@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BiznessAtlas daily short video maker.
 Usage: python3 tools/make_video.py topics.json <topic_id> out.mp4 [school]
-Renders a silent ~20 s (24 s with a funny opening skit, topic["funny"]) vertical (1080x1920) animated video. Voice and music are added in ElevenLabs (see DAILY.md).
+Renders a silent ~20 s (+ a realistic phone-call funny skit when topic["funny"] is set; prints MIXENV offsets) vertical (1080x1920) animated video. Voice and music are added in ElevenLabs (see DAILY.md).
 """
 import json, sys, os, subprocess, math
 import numpy as np
@@ -207,36 +207,115 @@ def render(topic, out):
             d.text((W/2, 1450), topic.get('cta', 'বিস্তারিত জানতে ইনবক্স করুন'), font=bn('SemiBold', 44), fill=(196, 2, 2), anchor='mm')
     CTA = layer(cta)
 
-    # funny opening skit (topic['funny'] = {a_name, a, b_name, b, punch}); always shown first when present
+    # funny opening skit = a realistic phone call (topic['funny'], see AUTOPOST.md "Funny opening").
+    # Timing comes from the real voice files: a_dur = caller line length, b_dur = end of the reply inside the
+    # narrator audio. Mixing offsets are printed as MIXENV for tools/mix.sh.
     FUN = topic.get('funny')
-    F = 4.0 if FUN else 0.0
+    F = 0.0
     if FUN:
-        bf = bn('Bold', 50); nf = bn('SemiBold', 36)
-        a_lines = wrap(probe, FUN['a'], bf, W-480)[:3]; b_lines = wrap(probe, FUN['b'], bf, W-480)[:3]
+        import re, zlib
+        clean = lambda s: re.sub(r'\[[^\]]*\]', '', s).replace('  ', ' ').strip()
+        a_txt = clean(FUN.get('a_say', FUN['a'])); b_txt = clean(FUN.get('b_say', FUN['b']))
+        a_dur = float(FUN.get('a_dur') or 0.07*len(a_txt)+0.4); b_dur = float(FUN.get('b_dur') or 0.07*len(b_txt)+0.4)
+        RING, A_AT = 1.0, 1.2
+        B_AT = round(A_AT + a_dur + 0.3, 2); P = round(B_AT + b_dur + 0.15, 2); F = round(P + 1.2, 2)
+        print(f'MIXENV: A_AT={A_AT} B_AT={B_AT} M_AT={F}')
+        a_name = FUN['a_name']; a_role = FUN.get('a_role', ''); b_name = FUN['b_name']
+        hue = [(46, 125, 230), (225, 90, 70), (40, 160, 110), (150, 90, 210), (230, 140, 30)][zlib.crc32(a_name.encode()) % 5]
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        cb = np.zeros((H, W, 3), np.float32) + np.array((12, 16, 24), np.float32)
+        cb += (yy/H)[..., None]*np.array((10, 14, 22), np.float32)
+        cb += np.exp(-((xx-W/2)**2 + (yy-560)**2)/(2*330**2))[..., None]*np.array(hue, np.float32)*0.45
+        CALLBG = Image.fromarray(np.clip(cb, 0, 255).astype('uint8')).convert('RGBA')
+        bnum = lambda s: s.translate(str.maketrans('0123456789', '০১২৩৪৫৬৭৮৯'))
+        cf = bn('Bold', 60); lf = bn('SemiBold', 34)
+        def words_timed(txt, at, dur):
+            ws = txt.split(' '); tot = sum(len(w)+1 for w in ws); out = []; c = 0
+            for w in ws:
+                s = at + dur*c/tot; c += len(w)+1; out.append((w, s, at + dur*c/tot))
+            return out
+        al, bl = float(FUN.get('a_lead', 0)), float(FUN.get('b_lead', 0))
+        AW = words_timed(a_txt, A_AT+al, a_dur-al); BW = words_timed(b_txt, B_AT+bl, b_dur-bl)
+        def caption(d, words, tt, label, lcol, y0):
+            lines, cur = [], []
+            for w in words:
+                if cur and d.textlength(' '.join(x[0] for x in cur+[w]), font=cf) > W-200: lines.append(cur); cur = []
+                cur.append(w)
+            if cur: lines.append(cur)
+            lines = lines[:4]; bh = 70 + 84*len(lines)
+            d.rounded_rectangle((60, y0, W-60, y0+bh), radius=34, fill=(0, 0, 0, 170))
+            lw = d.textlength(label, font=lf) + 50
+            d.rounded_rectangle((90, y0-30, 90+lw, y0+30), radius=30, fill=lcol)
+            d.text((90+lw/2, y0), label, font=lf, fill=WH, anchor='mm')
+            for j, ln in enumerate(lines):
+                tw = d.textlength(' '.join(x[0] for x in ln), font=cf); x = (W-tw)/2; y = y0+70+j*84
+                for (w, s, e) in ln:
+                    col = (255, 214, 0, 255) if s <= tt < e + 0.05 else ((255, 255, 255, 255) if tt >= s else (255, 255, 255, 90))
+                    d.text((x, y), w, font=cf, fill=col, anchor='lm'); x += d.textlength(w + ' ', font=cf)
+        def icon_btn(d, cx, cy, kind, label):
+            d.ellipse((cx-62, cy-62, cx+62, cy+62), fill=(255, 255, 255, 40))
+            if kind == 'mic':
+                d.rounded_rectangle((cx-14, cy-34, cx+14, cy+8), radius=14, outline=WH, width=6); d.arc((cx-26, cy-18, cx+26, cy+22), 0, 180, fill=WH, width=6); d.line((cx, cy+22, cx, cy+34), fill=WH, width=6)
+            elif kind == 'pad':
+                for i in range(3):
+                    for j in range(3): d.ellipse((cx-30+i*30-7, cy-30+j*30-7, cx-30+i*30+7, cy-30+j*30+7), fill=WH)
+            else:
+                d.polygon([(cx-30, cy-12), (cx-14, cy-12), (cx+6, cy-30), (cx+6, cy+30), (cx-14, cy+12), (cx-30, cy+12)], fill=WH)
+                d.arc((cx-4, cy-24, cx+30, cy+24), 300, 60, fill=WH, width=5)
+            d.text((cx, cy+95), label, font=bn('Medium', 32), fill=(200, 205, 215), anchor='mm')
+        def handset(d, cx, cy, ang):
+            hs = Image.new('RGBA', (120, 120)); hd = ImageDraw.Draw(hs)
+            hd.arc((20, 20, 100, 100), 200, 340, fill=WH, width=16); hd.ellipse((14, 44, 40, 70), fill=WH); hd.ellipse((80, 44, 106, 70), fill=WH)
+            return hs.rotate(ang, resample=Image.BICUBIC)
         def fun_frame(tt):
-            ly = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ly)
-            pa = ease((tt-0.15)/0.35); pb = ease((tt-1.5)/0.35); pc = ease((tt-2.8)/0.3)
-            if pa > 0:
-                fa = Image.new('RGBA', (W, H)); fd = ImageDraw.Draw(fa)
-                face(fd, 200, 660, 115, 'angry', tt)
-                fd.text((200, 820), FUN['a_name'], font=nf, fill=MUT, anchor='mm')
-                hb = 90 + 66*len(a_lines)
-                bubble(fd, 360, 660-hb/2, W-60, 660+hb/2, 'left', a_lines, bf)
-                ly.alpha_composite(with_alpha(fa, pa), (0, int((1-pa)*40)))
-            if pb > 0:
-                fb = Image.new('RGBA', (W, H)); fd = ImageDraw.Draw(fb)
-                wob = int(10*math.sin(tt*30)) if tt < 3.2 else 0  # nervous shake
-                face(fd, W-200+wob, 1170, 115, 'panic', tt)
-                fd.text((W-200, 1330), FUN['b_name'], font=nf, fill=MUT, anchor='mm')
-                hb = 90 + 66*len(b_lines)
-                bubble(fd, 60, 1170-hb/2, W-360, 1170+hb/2, 'right', b_lines, bf)
-                ly.alpha_composite(with_alpha(fb, pb), (0, int((1-pb)*40)))
-            if pc > 0:
-                d.text((W/2, 1560), FUN.get('punch', 'চেনা চেনা লাগছে?'), font=bn('Bold', int(60+12*pc)), fill=HL+(int(255*pc),), anchor='mm')
-            return with_alpha(ly, min(1.0, ease((F-tt)/0.3)))
+            fr = CALLBG.copy(); ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+            d.text((70, 62), bnum('10:42'), font=bn('SemiBold', 36), fill=WH, anchor='lm')
+            for k in range(4): d.rectangle((W-210+k*18, 78-10-k*8, W-198+k*18, 78), fill=WH)
+            d.rounded_rectangle((W-120, 56, W-60, 82), radius=6, outline=WH, width=3); d.rectangle((W-115, 61, W-80, 77), fill=WH)
+            ringing = tt < RING
+            st = 'ইনকামিং কল...' if ringing else 'কল চলছে  ' + bnum('00:%02d' % int(tt-RING))
+            d.text((W/2, 250), st, font=bn('Medium', 40), fill=(190, 200, 215), anchor='mm')
+            if ringing:
+                for k in range(3):
+                    r = 150 + ((tt*160 + k*60) % 180); a = int(110*(1-(r-150)/180))
+                    d.ellipse((W/2-r, 560-r, W/2+r, 560+r), outline=hue+(a,), width=5)
+            d.ellipse((W/2-150, 410, W/2+150, 710), fill=hue)
+            d.text((W/2, 560), a_name[0], font=bn('Bold', 150), fill=WH, anchor='mm')
+            d.text((W/2, 800), a_name, font=bn('Bold', 70), fill=WH, anchor='mm')
+            d.text((W/2, 875), 'মোবাইল' + (' • ' + a_role if a_role else ''), font=bn('Regular', 38), fill=(170, 180, 195), anchor='mm')
+            if ringing:
+                for cx, colr, ang in ((W/2-230, (225, 55, 55), 135), (W/2+230, (40, 185, 90), int(12*math.sin(tt*40)))):
+                    pr = 90 + (8*math.sin(tt*12) if colr[1] > 100 else 0)
+                    d.ellipse((cx-pr, 1600-pr, cx+pr, 1600+pr), fill=colr)
+                    hs = handset(d, cx, 1600, ang); ov.alpha_composite(hs, (int(cx-60), 1540))
+                d.text((W/2-230, 1730), 'কেটে দিন', font=bn('Medium', 34), fill=(200, 205, 215), anchor='mm')
+                d.text((W/2+230, 1730), 'ধরুন', font=bn('Medium', 34), fill=(200, 205, 215), anchor='mm')
+            else:
+                for cx, kind, lb in ((W/2-280, 'mic', 'মিউট'), (W/2, 'pad', 'কিপ্যাড'), (W/2+280, 'spk', 'স্পিকার')): icon_btn(d, cx, 1450, kind, lb)
+                d.ellipse((W/2-85, 1680, W/2+85, 1850), fill=(225, 55, 55)); ov.alpha_composite(handset(d, W/2, 1765, 135), (int(W/2-60), 1705))
+                if A_AT - 0.1 <= tt < B_AT - 0.1: caption(d, AW, tt, a_name, hue, 1050)
+                elif tt >= B_AT - 0.1: caption(d, BW, tt, b_name, (40, 150, 90), 1050)
+                spk = (A_AT <= tt < A_AT + a_dur) or (B_AT <= tt < B_AT + b_dur)
+                if spk:
+                    for j in range(9):
+                        h = 12 + 46*abs(math.sin(tt*9 + j*0.8))
+                        x = W/2 - 9*13 + j*26; d.rounded_rectangle((x, 960-h/2, x+12, 960+h/2), radius=6, fill=(255, 214, 0))
+            fr.alpha_composite(ov)
+            if tt >= P:  # meme-style dramatic zoom + punchline
+                q = ease((tt-P)/0.35); z = 1 + 0.12*q
+                zw, zh = int(W*z), int(H*z); big = fr.resize((zw, zh), Image.BILINEAR)
+                ox, oy = (zw-W)//2 + int(6*math.sin(tt*60)*(1-q)), int((zh-H)*0.42)
+                fr = big.crop((ox, oy, ox+W, oy+H)); po = Image.new('RGBA', (W, H), (0, 0, 0, int(120*q))); d = ImageDraw.Draw(po)
+                pf = bn('Bold', int(92 + 14*q)); txt = FUN.get('punch', 'চেনা চেনা লাগছে?')
+                d.text((W/2+5, 980+5), txt, font=pf, fill=(0, 0, 0, int(255*q)), anchor='mm')
+                d.text((W/2, 980), txt, font=pf, fill=(255, 214, 0, int(255*q)), anchor='mm'); fr.alpha_composite(po)
+            return with_alpha(fr, min(1.0, ease((F-tt)/0.3)))
 
     # timeline (seconds), shifted by the skit length F
     S1, S2, S3, S4, END = 0, 5.0, 11.5, 16.0, 20.0
+    if FUN and FUN.get('voice_total'):  # fit the main scenes to the rest of the narrator audio (14-20 s)
+        k = max(14.0, min(20.0, B_AT + float(FUN['voice_total']) - F + 2.0)) / END
+        S2, S3, S4, END = S2*k, S3*k, S4*k, END*k
     total = int((END+F)*FPS)
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-pix_fmt', 'yuv420p',
@@ -252,7 +331,7 @@ def render(topic, out):
         fr.alpha_composite(rl)
         fr.alpha_composite(HDR)
         if t < F:
-            fr.alpha_composite(fun_frame(t))
+            fr = fun_frame(t) if t < F - 0.3 else Image.alpha_composite(fr, fun_frame(t))
             ff.stdin.write(fr.convert('RGB').tobytes()); continue
         t = t - F
         OFF = 170 if t < S3 else (120 if t >= S4 else 60)
