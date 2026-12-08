@@ -20,3 +20,14 @@ Source: Buffer list_posts (sent/scheduled/error, last 7 days, includeMetrics).
   - Works: AI-voice video and the "missed calls" pain hook. Doesn't: very dense posting (2 posts in the same hour on 12-07 15:00/18:00) — likely splits reach.
 - **Facebook Schoolmanagementbd**: 6 autopost videos on 12-07 (marksheet, attendance, parent result, GPA, fee, teachers); all metrics 0 so far. No comments.
 - Leads: no comments asking for price/demo.
+
+## 2026-12-08 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (sent, last 7 days, includeMetrics). Posts from 12-08 still show 0 (Buffer metrics lag ~1 day).
+- **Facebook Biznessatlas**: 13 posts in the last 24 h (all metrics 0 so far). 12-07 numbers now in:
+  - Best (7 d): 12-07 18:45 video "অফিস বন্ধ হলেও কাস্টমারের কল থামে না" (topic 6, reach 255, impr 281); 12-07 16:00 video "AI কলিং শুরু করা কি কঠিন?" (topic 4, reach 242); 12-07 11:40 video "টেলিকলার রাখবেন, নাকি AI?" (reach 221) / 12-07 21:00 video lead follow-up (topic 9, reach 221).
+  - Worst (7 d): 12-07 image posts: 15:00 "ব্যবসা যেটাই হোক" (reach 1), 09:46 abandoned cart (reach 1), 12:00 cart image (reach 1-2).
+  - Works: VIDEOS/REELS get ~130-255 reach each; images get 1-8 reach (≈50x less). Images do get a higher eng. rate on the few who see them (1 comment on the 12-07 22:00 image). Doesn't: image posts barely reach anyone.
+- **Facebook Schoolmanagementbd** (all videos): best 12-07 21:30 GPA video (topic 2, reach 187, 1 comment); others on 12-07 reach 5-21. 12-08 metrics not in yet.
+- **Instagram**: still disconnected in Buffer (IG posts error "lost authorization").
+- Comments (Windsor, last 3 days): 7 new on Biznessatlas, all praise ("Good solution", "Amazing", "Awesome work"); no price/demo requests. Messenger still blocked (#200 pages_messaging).
+- Action: BiznessAtlas alternates image/video per AUTOPOST.md; images reach ~1-8 people. Suggest owner consider video-only for BiznessAtlas.

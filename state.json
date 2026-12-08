@@ -271,7 +271,7 @@
   20,
   22,
   25,
-  28
+  12
  ],
  "school_history": [
   {
@@ -452,11 +452,11 @@
    "date": "2026-12-08",
    "slot": "21:30",
    "type": "video",
-   "topic_id": 28,
-   "file": "posts/school/2026-12-08-2130-video.mp4",
-   "buffer_post_id": "6b1814a1b21dd8adab7d1f00",
-   "instagram_post_id": "6b1814a3b560f0d30db8c58d",
-   "note": "All older themes within 3 days; wrote new topics 28-29, used 28 (new academic year prep). Music index 0 (corporate tech). Instagram channel disconnected in Buffer."
+   "topic_id": 12,
+   "file": "posts/school/2026-12-08-2130-video-v2.mp4",
+   "buffer_post_id": "6b1815a4b21dd8adab7dc33a",
+   "instagram_post_id": "6b1815a69f209fd9845ee4c8",
+   "note": "First made topic 28 (new academic year) but deleted those 2 own posts: same-day theme overlap with topic 14 (student info, 15:30). Used topic 12 (marksheet PDF print/share; last marksheet post 12-07 18:30). Music index 0. Instagram channel disconnected in Buffer."
   }
  ],
  "handled_comment_ids": [
