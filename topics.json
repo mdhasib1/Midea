@@ -460,5 +460,73 @@
   "call_name": "ধানসিঁড়ি রেস্তোরাঁ",
   "result": "বুকিং সম্পন্ন",
   "caption": "🍽️ ভিড়ের সন্ধ্যায় টেবিল বুকিংয়ের কল ধরবে কে?\nBiznessAtlas-এর AI কল রিসিভ করে, বাংলায় কথা বলে বুকিং নেয়, ২৪ ঘণ্টা।\nসব বুকিং দেখুন লাইভ ড্যাশবোর্ডে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 biznessatlas.com\n\n#BiznessAtlas #RestaurantBD #AICalling #BanglaAI #TableBooking"
+ },
+ {
+  "id": 24,
+  "tag": "অনলাইন শপ",
+  "hook": "ইংরেজিতে কল এলে?",
+  "hook2": "AI দুই ভাষাতেই",
+  "sub": "বাংলা ও ইংরেজিতে অর্ডার কনফার্ম কল",
+  "bullets": [
+   "বাংলা ও ইংরেজিতে কথা",
+   "অর্ডার কনফার্ম",
+   "একসাথে অনেক কল"
+  ],
+  "call_initial": "রং",
+  "call_name": "রংধনু গিফট শপ",
+  "result": "অর্ডার কনফার্ম হয়েছে",
+  "caption": "🌍 ইংরেজিতে কাস্টমার কল দিলে আপনার অফিসে কী হয়?\nBiznessAtlas-এর AI বাংলা আর ইংরেজি, দুই ভাষাতেই কথা বলে, অর্ডার কনফার্ম করে, একসাথে অনেক কল সামলায়।\nসব কলের তথ্য দেখুন লাইভ মনিটরিং ড্যাশবোর্ডে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 biznessatlas.com\n\n#BiznessAtlas #OnlineShopBD #AICalling #BanglaAI #EnglishCalls",
+  "funny": {
+   "a_name": "মিস্টার করিম",
+   "a_role": "কাস্টমার",
+   "a_voice": "male",
+   "a": "Hello, I want to confirm my order for Dhaka delivery, please.",
+   "a_say": "[polite, slightly impatient] Hello, I want to confirm my order for Dhaka delivery, please.",
+   "b_name": "শপের সহকারী",
+   "b": "জি... ইয়েস স্যার... আমার ইংরেজি তো ক্লাস এইটেই রইয়া গেছে!",
+   "b_say": "[nervous laugh] জি... ইয়েস স্যার... মানে, আমার ইংরেজি তো ক্লাস এইটেই রইয়া গেছে!",
+   "punch": "আপনার অফিসেও?",
+   "hook_say": "[curious] ইংরেজিতে কল এলে কী হয়? শেষটা দেখুন!",
+   "hook": "ইংরেজিতে কল এলে কী করেন?",
+   "h_dur": 3.2,
+   "a_dur": 3.84,
+   "a_lead": 0.08,
+   "b_lead": 0.96,
+   "b_dur": 6.16,
+   "voice_total": 18.8
+  },
+  "script": "[nervous laugh] জি... ইয়েস স্যার... মানে, আমার ইংরেজি তো ক্লাস এইটেই রইয়া গেছে! BiznessAtlas-এর AI বাংলা আর ইংরেজি, দুই ভাষাতেই কথা বলে, অর্ডার কনফার্ম করে, একসাথে অনেক কল সামলায়। BiznessAtlas, আপনার ব্যবসার AI কণ্ঠ। ডেমো দেখতে আজই ইনবক্স করুন।"
+ },
+ {
+  "id": 25,
+  "tag": "অনলাইন শপ",
+  "hook": "সেলের দিনে অর্ডারের",
+  "hook2": "পাহাড়? AI আছে",
+  "sub": "একসাথে অনেক অর্ডার কনফার্ম কল",
+  "bullets": [
+   "একসাথে অনেক কল",
+   "বাংলায় অর্ডার কনফার্ম",
+   "লাইভ ড্যাশবোর্ড"
+  ],
+  "call_initial": "শা",
+  "call_name": "শাড়িঘর অনলাইন",
+  "result": "অর্ডার কনফার্ম হয়েছে",
+  "caption": "🛍️ সেলের দিনে অর্ডারের পাহাড়, কনফার্ম কল দেবে কে?\nBiznessAtlas-এর AI একসাথে অনেক কাস্টমারকে বাংলায় কল করে অর্ডার কনফার্ম করে।\nকনফার্ম অর্ডার দেখুন লাইভ ড্যাশবোর্ডে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 biznessatlas.com\n\n#BiznessAtlas #FCommerceBD #OrderConfirmation #AICalling #BanglaAI"
+ },
+ {
+  "id": 26,
+  "tag": "রেস্টুরেন্ট",
+  "hook": "AI নিজেই বলে",
+  "hook2": "সে AI",
+  "sub": "প্রতিটি কলের শুরুতেই স্বচ্ছতা",
+  "bullets": [
+   "শুরুতেই জানায় AI",
+   "বাংলা ও ইংরেজি",
+   "২৪ ঘণ্টা কল রিসিভ"
+  ],
+  "call_initial": "ক",
+  "call_name": "কাচ্চি কর্নার",
+  "result": "কল সম্পন্ন",
+  "caption": "🤖 কাস্টমার কি বুঝবে কল করছে AI? হ্যাঁ, কারণ AI নিজেই শুরুতে বলে দেয়!\nBiznessAtlas-এর প্রতিটি কল শুরু হয় এটি AI জানিয়ে, তারপর বাংলায় কথা, ২৪ ঘণ্টা।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 biznessatlas.com\n\n#BiznessAtlas #RestaurantBD #AICalling #BanglaAI #Transparency"
  }
 ]
