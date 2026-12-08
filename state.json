@@ -18,7 +18,8 @@
   8,
   11,
   15,
-  16
+  16,
+  18
  ],
  "history": [
   {
@@ -206,6 +207,16 @@
    "buffer_post_id": "6b17db90d6ddc93db1e53b86",
    "instagram_post_id": "6b17db919f44aac86c4e5cf8",
    "note": "Topics 1-16 all within 3 days; used topic 17 (real estate). Instagram channel disconnected in Buffer; IG post will error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "18:00",
+   "type": "video",
+   "topic_id": 18,
+   "file": "posts/auto/2026-12-08-18-video.mp4",
+   "buffer_post_id": "6b17eb0d07c0aaa851dcde20",
+   "instagram_post_id": "6b17eb0ef8ddceb224c9dcd2",
+   "note": "Topics 1-17 all within 3 days; wrote new topics 18-20, used 18 (inbox lead follow-up). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
   }
  ],
  "used_school_topic_ids": [
@@ -223,7 +234,8 @@
   13,
   14,
   16,
-  19
+  19,
+  20
  ],
  "school_history": [
   {
@@ -369,6 +381,16 @@
    "buffer_post_id": "6b17dc7307c0aaa851d43775",
    "instagram_post_id": "6b17dc75d6ddc93db1e5d05d",
    "note": "New topics 19-21 written (17 results and 18 parent communication themes within 3 days). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "18:30",
+   "type": "video",
+   "topic_id": 20,
+   "file": "posts/school/2026-12-08-1830-video.mp4",
+   "buffer_post_id": "6b17eb10f8ddceb224c9dd5c",
+   "instagram_post_id": "6b17eb112ad9763be73a59fa",
+   "note": "Topic 20 (headmaster file pile); 12/21 marksheet, 15 modernize, 17 results, 18 parent comm themes within 3 days. Music index 0 (corporate tech). Instagram channel disconnected in Buffer."
   }
  ],
  "handled_comment_ids": [
