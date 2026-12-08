@@ -339,8 +339,28 @@
    "শেয়ার"
   ],
   "result": "মার্কশিট শেয়ার হয়েছে",
-  "caption": "🖨️ সুন্দর, প্রফেশনাল মার্কশিট, PDF-এ ডাউনলোড, সরাসরি প্রিন্ট বা শেয়ার।\nSchool Management BD। ✅\n🌐 schoolmanagementbd.com\n📩 বিস্তারিত জানতে ইনবক্স করুন\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #মার্কশিট",
-  "id": 12
+  "caption": "🖨️ মার্কশিট নিতে আপনার স্কুলেও কি এমন ঝামেলা?\nSchool Management BD-তে মার্কশিট তৈরি হয় ৩ ধাপে, তারপর PDF ডাউনলোড, প্রিন্ট বা শেয়ার সহজেই।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #DigitalEducation #Marksheet #BangladeshEducation #SchoolSoftware",
+  "id": 12,
+  "funny": {
+   "a_name": "শাহনাজ বেগম",
+   "a_role": "অভিভাবক",
+   "a_voice": "female",
+   "a": "ভাই, আমার মেয়ের মার্কশিট নাকি রেডি, তাইলে দিতেছেন না ক্যান?",
+   "a_say": "[annoyed] ভাই, আমার মেয়ের মার্কশিট নাকি রেডি, তাইলে দিতেছেন না ক্যান?",
+   "b_name": "অফিস সহকারী",
+   "b": "আপা, রেডি তো আছে... প্রিন্টারে কাগজ আটকাইয়া বইসা আছে!",
+   "b_say": "[nervous laugh] আপা, রেডি তো আছে... প্রিন্টারে কাগজ আটকাইয়া বইসা আছে!",
+   "punch": "চেনা চেনা লাগছে?",
+   "hook_say": "[curious] মার্কশিট নিয়ে স্কুলে এমন হয়? দেখুন!",
+   "hook": "মার্কশিট নিতে এমন ঝামেলা?",
+   "h_dur": 3.04,
+   "a_dur": 4.48,
+   "a_lead": 0.16,
+   "b_lead": 0.8,
+   "b_dur": 5.36,
+   "voice_total": 18.0
+  },
+  "script": "[nervous laugh] আপা, রেডি তো আছে... প্রিন্টারে কাগজ আটকাইয়া বইসা আছে! School Management BD-তে মার্কশিট তৈরি হয় ৩ ধাপে, তারপর PDF ডাউনলোড, প্রিন্ট বা শেয়ার করুন সহজেই। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "tag": "রিপোর্ট",
