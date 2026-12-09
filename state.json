@@ -27,7 +27,8 @@
   33,
   36,
   37,
-  39
+  39,
+  42
  ],
  "history": [
   {
@@ -305,6 +306,16 @@
    "buffer_post_id": "6b18d9c4e1411cd087771854",
    "instagram_post_id": "6b18d9c6ee4647a4ea5981c6",
    "note": "All unused BA themes posted within 3 days or same-day (38 incoming calls = same theme as 37 today, 13/34 clinic scheduled 12:00); wrote new topics 39-41, used 39 (busy line / many calls at once, last many-calls post 12-07 23:00). Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 42,
+   "file": "posts/auto/2026-12-09-13-video.mp4",
+   "buffer_post_id": "6b18f63be4418da6b9f37087",
+   "instagram_post_id": "6b18f63c485da12a24fa69de",
+   "note": "All unused BA themes posted within 3 days or same-day; wrote new topics 42-44, used 42 (seasonal staffing + talk-time pricing; last pricing post 12-07). Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -332,7 +343,8 @@
   32,
   33,
   28,
-  36
+  36,
+  39
  ],
  "school_history": [
   {
@@ -578,6 +590,16 @@
    "buffer_post_id": "6b18e79b9deff8d778eed47c",
    "instagram_post_id": "6b18e79d6c8b830c750119ed",
    "note": "All unused school themes posted within 3 days; wrote new topics 36-38, used 36 (teacher time / Friday ledger joke; last teacher-time post 12-07 23:30). Music index 0 (corporate tech). BA 12:00 skipped: pre-scheduled manual clinic post (6b163d8f214dac02093f62db)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 39,
+   "file": "posts/school/2026-12-09-1330-video.mp4",
+   "buffer_post_id": "6b18f63ee863bd92c5fd0eb8",
+   "instagram_post_id": "6b18f63f638e076e19a301bb",
+   "note": "All unused school themes posted within 3 days or same-day; wrote new topics 39-41, used 39 (one platform: fee/attendance/result in three rooms; last one-platform post 12-08 09:30). Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
