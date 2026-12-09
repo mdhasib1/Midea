@@ -31,7 +31,8 @@
   42,
   19,
   44,
-  38
+  38,
+  35
  ],
  "history": [
   {
@@ -349,6 +350,16 @@
    "buffer_post_id": "6b19204d2a493b5414db805f",
    "instagram_post_id": "6b19204f1e49d360850a0550",
    "note": "Topic 38 (same-question incoming calls) never posted; no FAQ/same-question theme on page in 3 days. New male-caller joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "17:00",
+   "type": "video",
+   "topic_id": 35,
+   "file": "posts/auto/2026-12-09-17-video.mp4",
+   "buffer_post_id": "6b192e68d1bbd1ce43138a30",
+   "instagram_post_id": "6b192e69d1bbd1ce43138a81",
+   "note": "All BA themes posted within 3 days; used 35 (night orders / 24h order-confirm call; 24h theme last 12-07, order-confirm last 12-08, none today). Male caller. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -380,7 +391,8 @@
   39,
   42,
   38,
-  45
+  45,
+  26
  ],
  "school_history": [
   {
@@ -666,6 +678,16 @@
    "buffer_post_id": "6b19205126ae418dcf5a13ce",
    "instagram_post_id": "6b1920522a493b5414db8450",
    "note": "All school themes posted within 3 days; wrote new topics 45-47 and used 45 (merit list, oldest theme: last 12-08 17:30). New tie/toss joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "17:30",
+   "type": "video",
+   "topic_id": 26,
+   "file": "posts/school/2026-12-09-1730-video.mp4",
+   "buffer_post_id": "6b192e6b0f245079dc37a907",
+   "instagram_post_id": "6b192e6cd1bbd1ce43138bc7",
+   "note": "All school themes posted within 3 days; used 26 (coaching weekly exam results; coaching theme oldest, last 12-08 13:30). New female-parent joke 'next week's exam already here'. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
