@@ -699,7 +699,27 @@
   ],
   "result": "রিপোর্ট প্রস্তুত",
   "id": 23,
-  "caption": "💳 কে বেতন দিল আর কে দিল না, খাতা ঘেঁটে খুঁজছেন?\nSchool Management BD-তে ফি সংগ্রহ আর রিপোর্ট এক প্ল্যাটফর্মে, হিসাব থাকে গোছানো।\nম্যানুয়াল কাজ কমান, শিক্ষকদের সময় বাঁচান। ⚡\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #FeeCollection"
+  "caption": "💳 কে বেতন দিল, কে দিল না? খাতা ঘেঁটে খুঁজছেন?\nSchool Management BD-তে ফি সংগ্রহ আর রিপোর্ট এক প্ল্যাটফর্মে, হিসাব থাকে গোছানো।\nম্যানুয়াল কাজ কমান, শিক্ষকদের সময় বাঁচান। ⚡\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #FeeCollection",
+  "funny": {
+   "a_name": "হাসান সাহেব",
+   "a_role": "অভিভাবক",
+   "a_voice": "male",
+   "a": "বেতন তো দিছি, তাও আবার নোটিশ পাঠাইলেন ক্যান?",
+   "a_say": "[annoyed] বেতন তো দিছি, তাও আবার নোটিশ পাঠাইলেন ক্যান?",
+   "b_name": "হিসাব সহকারী",
+   "b": "স্যার, খাতায় আপনার নাম দুইবার... একবার দিছেন, একবার না!",
+   "b_say": "[nervous laugh] স্যার, খাতায় আপনার নাম দুইবার... একবার দিছেন, একবার দেন নাই!",
+   "punch": "এটা কি আপনিও?",
+   "hook_say": "[curious] বেতনের হিসাবে এমন গোলমাল হয়? দেখুন!",
+   "hook": "কে বেতন দিল, কে দিল না?",
+   "h_dur": 3.44,
+   "a_dur": 3.44,
+   "a_lead": 0.24,
+   "b_lead": 1.04,
+   "b_dur": 6.6,
+   "voice_total": 18.48
+  },
+  "script": "[nervous laugh] স্যার, খাতায় আপনার নাম দুইবার... একবার দিছেন, একবার দেন নাই! School Management BD-তে ফি সংগ্রহ আর রিপোর্ট এক প্ল্যাটফর্মে, হিসাব থাকে গোছানো। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "tag": "নতুন ভর্তি",
