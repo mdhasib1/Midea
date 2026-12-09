@@ -33,7 +33,8 @@
   44,
   38,
   35,
-  26
+  26,
+  40
  ],
  "history": [
   {
@@ -371,6 +372,16 @@
    "buffer_post_id": "6b193c98f7caff549d0169b0",
    "instagram_post_id": "6b193c996143ac6c0cc3b279",
    "note": "All BA themes posted within 3 days; used 26 (AI says it is AI at call start; trust/AI-disclosure theme last 12-07 20:00, none today). New female-caller 'four of us called' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 40,
+   "file": "posts/auto/2026-12-09-19-video.mp4",
+   "buffer_post_id": "6b194a69237d669810dcb33b",
+   "instagram_post_id": "6b194a6a2640f681d1fe1b9d",
+   "note": "All BA themes posted within 3 days; used 40 (telecaller hiring; telecaller theme last 12-07 topic 3, none today). New female-caller 'job interview tomorrow' joke. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -404,7 +415,8 @@
   38,
   45,
   26,
-  23
+  23,
+  44
  ],
  "school_history": [
   {
@@ -710,6 +722,16 @@
    "buffer_post_id": "6b193c9b6143ac6c0cc3b2f9",
    "instagram_post_id": "6b193c9c6143ac6c0cc3b350",
    "note": "All school themes posted within 3 days; used 23 (fee collection: who paid / who didn't; fee theme last 12-08 22:30, none today as main theme). New male-guardian 'name twice in ledger' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 44,
+   "file": "posts/school/2026-12-09-1930-video.mp4",
+   "buffer_post_id": "6b194a6c2640f681d1fe1c58",
+   "instagram_post_id": "6b194a6d237d669810dcb49b",
+   "note": "All school themes posted within 3 days; used 44 (marksheet PDF share; marksheet theme last 12-08 21:30, none today). New male-guardian 'photocopy shop owner at in-laws' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
