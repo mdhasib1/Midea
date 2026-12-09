@@ -779,7 +779,27 @@
   ],
   "result": "ফলাফল প্রকাশিত",
   "id": 26,
-  "caption": "📚 কোচিংয়ের পরীক্ষার ফলাফল বানাতে প্রতি সপ্তাহে রাত জাগেন?\nSchool Management BD-তে পরীক্ষা, ফলাফল আর মেধাতালিকা তৈরি সহজে, ফলাফল পৌঁছায় শিক্ষার্থী ও অভিভাবকের কাছে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #CoachingCenter #DigitalEducation #BangladeshEducation #ResultManagement"
+  "caption": "📚 কোচিংয়ের সাপ্তাহিক পরীক্ষার রেজাল্ট দিতে দেরি হয়?\nSchool Management BD-তে পরীক্ষা, ফলাফল আর মেধাতালিকা তৈরি সহজে, ফলাফল পৌঁছায় শিক্ষার্থী ও অভিভাবকের কাছে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #CoachingCenter #DigitalEducation #BangladeshEducation #ResultManagement",
+  "funny": {
+   "a_name": "শাহানা আপা",
+   "a_role": "অভিভাবক",
+   "a_voice": "female",
+   "a": "গত সপ্তাহের পরীক্ষার রেজাল্ট কই? ছেলে বলে এখনো দেয় নাই!",
+   "a_say": "[annoyed] গত সপ্তাহের পরীক্ষার রেজাল্ট কই? ছেলে বলে এখনো দেয় নাই!",
+   "b_name": "কোচিং স্যার",
+   "b": "আপা, এই সপ্তাহের পরীক্ষাও তো চইলা আসলো!",
+   "b_say": "[nervous laugh] আপা... এই সপ্তাহের পরীক্ষাও তো চইলা আসলো!",
+   "punch": "আপনার কোচিংয়েও?",
+   "hook_say": "[curious] কোচিংয়ের রেজাল্ট দিতে দেরি হয়? দেখুন!",
+   "hook": "সাপ্তাহিক রেজাল্ট কই?",
+   "h_dur": 3.2,
+   "a_dur": 4.4,
+   "a_lead": 0.16,
+   "b_lead": 0.96,
+   "b_dur": 3.84,
+   "voice_total": 18.64
+  },
+  "script": "[nervous laugh] আপা... এই সপ্তাহের পরীক্ষাও তো চইলা আসলো! School Management BD-তে পরীক্ষা, ফলাফল আর মেধাতালিকা তৈরি হয় সহজে, ফলাফল পৌঁছায় শিক্ষার্থী ও অভিভাবকের কাছে। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "tag": "শিক্ষকের সময়",
