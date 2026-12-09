@@ -331,7 +331,8 @@
   31,
   32,
   33,
-  28
+  28,
+  36
  ],
  "school_history": [
   {
@@ -567,6 +568,16 @@
    "buffer_post_id": "6b18d9c76c8b830c75fb085e",
    "instagram_post_id": "6b18d9c803621d50716940ff",
    "note": "Topic 28 (new academic year; never posted, no student-info post today). Rewrote its joke (old 'three almirahs' joke duplicated today's 10:30 post) to termite-eaten register. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "12:30",
+   "type": "video",
+   "topic_id": 36,
+   "file": "posts/school/2026-12-09-1230-video.mp4",
+   "buffer_post_id": "6b18e79b9deff8d778eed47c",
+   "instagram_post_id": "6b18e79d6c8b830c750119ed",
+   "note": "All unused school themes posted within 3 days; wrote new topics 36-38, used 36 (teacher time / Friday ledger joke; last teacher-time post 12-07 23:30). Music index 0 (corporate tech). BA 12:00 skipped: pre-scheduled manual clinic post (6b163d8f214dac02093f62db)."
   }
  ],
  "handled_comment_ids": [
