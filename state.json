@@ -35,7 +35,8 @@
   35,
   26,
   40,
-  34
+  34,
+  28
  ],
  "history": [
   {
@@ -393,6 +394,16 @@
    "buffer_post_id": "6b195891413e1cefeb0d6c55",
    "instagram_post_id": "6b19589239b2f95cd67db489",
    "note": "All BA themes posted within 3 days; used 34 (clinic follow-up checkup serial; clinic theme last 12-07, none today). New male-caller 'calendar is last year's' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 28,
+   "file": "posts/auto/2026-12-09-21-video.mp4",
+   "buffer_post_id": "6b1966dd7bca07b7db032e96",
+   "instagram_post_id": "6b1966df1cbe600c37d080a0",
+   "note": "Lowest unused topic with no same-theme post today: 28 (talk-time pricing, never posted). New female-caller 'paid full month, few calls' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -428,7 +439,8 @@
   26,
   23,
   44,
-  17
+  17,
+  48
  ],
  "school_history": [
   {
@@ -754,6 +766,16 @@
    "buffer_post_id": "6b19589439b2f95cd67db51f",
    "instagram_post_id": "6b1958962fefbc4a91e19107",
    "note": "All school themes posted within 3 days; used 17 (exam creation to result; exam theme last 12-08 20:30, none today). New female-parent 'only the adding is left' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 48,
+   "file": "posts/school/2026-12-09-2130-video.mp4",
+   "buffer_post_id": "6b1966e080fb2e9b88a69e7b",
+   "instagram_post_id": "6b1966e2ccf7978651fd9303",
+   "note": "All unused school topics overlap a theme already posted today; wrote NEW topic 48 (report generation + class-wise analysis for committee meeting; report theme last 12-08 14:30). New male caller 'pen ink ran out' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [

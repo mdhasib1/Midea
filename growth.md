@@ -42,3 +42,13 @@ Source: Buffer list_posts (sent/error, last 7 days, includeMetrics) + Windsor fa
 - **Facebook Schoolmanagementbd**: 15 videos in the last 24 h (metrics not in yet). Followers 12-15. Best: 12-07 21:30 GPA video (reach 187, 1 comment); 12-07 17:37 marksheet (reach 21, 1 comment); 12-07 22:30 fee / 23:30 teachers (reach 12, 1 comment each). Worst: 12-07 20:30 parent-result video (reach 5).
 - Comments (Windsor, last 3 days): no new comments since the last check; all earlier ones are praise. Messenger still blocked (#200 pages_messaging).
 - Note: every topic theme of both brands has now been posted within 3 days (≈16 posts/day/page); new topics need new angles each run.
+
+## 2026-12-09 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (sent/error, 12-08 08:00 – 12-09 21:00, includeMetrics; first 100 posts) + Windsor facebook_organic. 12-09 posts still show 0 (Buffer metrics lag ~1 day).
+- **Facebook Biznessatlas**: ~13 videos in the last 24 h (metrics not in yet). Followers 48 (+3 today; 45 on 12-08, 41 on 12-07).
+  - Best (12-08): 22:00 video old customer list (reach 238, 2 reactions, 2 clicks); 20:00 video English calls (reach 243); 23:00 video parent-meeting calls (reach 222); 10:00 video bilingual (reach 191); 16:00 video coaching admission (reach 143).
+  - Worst (12-08): 21:00 image business list (reach 1); 19:00 image "ফোন ধরতেই দিন শেষ" (reach 2); 15:00/17:00 images (reach 2-3); 13:00 restaurant video only reach 6.
+  - Works: videos with a clear everyday pain (old customers, English calls, parent meetings) get 140-245 reach. Doesn't: images (1-3 reach).
+- **Facebook Schoolmanagementbd**: 12-08 videos reach only 1-43 (best: 10:30 college results 39, 08:30 report 25, 13:30 attendance 27, 09:30 student info 24; worst: 16:30 fee receipt / 15:30 marksheet / 17:30 GPA reach 1). Followers 15 (no new today). School page reach is ~5-10x lower than Biznessatlas.
+- **Instagram**: connected; 12-09 reels sent normally (no errors). 12-08 IG posts until 22:30 stay in error (old lost-authorization period).
+- Comments (Windsor, last 3 days): no new comments with text since the last check; all are praise. Messenger still blocked (#200 pages_messaging).
