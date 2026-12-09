@@ -31,3 +31,14 @@ Source: Buffer list_posts (sent, last 7 days, includeMetrics). Posts from 12-08 
 - **Instagram**: still disconnected in Buffer (IG posts error "lost authorization").
 - Comments (Windsor, last 3 days): 7 new on Biznessatlas, all praise ("Good solution", "Amazing", "Awesome work"); no price/demo requests. Messenger still blocked (#200 pages_messaging).
 - Action: BiznessAtlas alternates image/video per AUTOPOST.md; images reach ~1-8 people. Suggest owner consider video-only for BiznessAtlas.
+
+## 2026-12-09 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (sent/error, last 7 days, includeMetrics) + Windsor facebook_organic. All 12-08 posts still show 0 (Buffer metrics lag ~1 day).
+- **Instagram mdhasibdeveloper**: channel is **connected again** in Buffer; the 12-08 23:00 and 23:31 IG reels were sent. 12-07 20:30 – 12-08 22:30 IG posts stay in error (lost authorization at that time). IG metrics: only 12-07 posts have numbers (reach 1-7).
+- **Facebook Biznessatlas**: 16 posts in the last 24 h (metrics not in yet). Followers (Windsor page_follows): 41-45 (was 0-2 before 12-06; +35 on 12-06, +7 on 12-07, +4 on 12-08).
+  - Best (7 d): 12-07 18:45 video "অফিস বন্ধ হলেও কাস্টমারের কল থামে না" (reach 255); 12-07 16:00 video "AI কলিং শুরু করা কি কঠিন?" (reach 242); 12-07 21:00 video lead follow-up (reach 221) / 12-07 11:40 telecaller video (reach 221). 12-07 23:00 video "একসাথে অনেক কল" reach 191 + 1 comment.
+  - Worst (7 d): 12-07 15:00 image "ব্যবসা যেটাই হোক" (reach 1); 12-07 09:46 image abandoned cart (reach 1); 12-07 12:00 images (reach 1-2).
+  - Works: videos/reels (130-255 reach). Doesn't: images (1-8 reach) — already video-only since 12-08.
+- **Facebook Schoolmanagementbd**: 15 videos in the last 24 h (metrics not in yet). Followers 12-15. Best: 12-07 21:30 GPA video (reach 187, 1 comment); 12-07 17:37 marksheet (reach 21, 1 comment); 12-07 22:30 fee / 23:30 teachers (reach 12, 1 comment each). Worst: 12-07 20:30 parent-result video (reach 5).
+- Comments (Windsor, last 3 days): no new comments since the last check; all earlier ones are praise. Messenger still blocked (#200 pages_messaging).
+- Note: every topic theme of both brands has now been posted within 3 days (≈16 posts/day/page); new topics need new angles each run.

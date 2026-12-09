@@ -24,7 +24,8 @@
   18,
   24,
   30,
-  33
+  33,
+  36
  ],
  "history": [
   {
@@ -272,6 +273,16 @@
    "buffer_post_id": "6b18317325226b948ef89997",
    "instagram_post_id": "6b183175618abf9020b9f1ec",
    "note": "All unused topics (25,26,28,29,31,32) shared a theme posted within 3 days; wrote new topics 33-35, used 33 (school parent-meeting appointment booking). Music index 2. Instagram channel still disconnected in Buffer; IG post will likely error."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 36,
+   "file": "posts/auto/2026-12-09-09-video.mp4",
+   "buffer_post_id": "6b18bde86c8b830c75edaad8",
+   "instagram_post_id": "6b18bdea03621d50715bd990",
+   "note": "All existing BA themes posted within 3 days (12-09 12:00 clinic manual post also scheduled); wrote new topics 36-38, used 36 (interested-customer dashboard). Music index 0 (corporate tech). Instagram channel reconnected in Buffer."
   }
  ],
  "used_school_topic_ids": [
@@ -295,7 +306,8 @@
   25,
   12,
   30,
-  31
+  31,
+  32
  ],
  "school_history": [
   {
@@ -501,6 +513,16 @@
    "buffer_post_id": "6b183176618abf9020b9f2f2",
    "instagram_post_id": "6b183177618abf9020b9f412",
    "note": "Topic 31 (auto GPA, night calculation angle); last GPA post 12-07 21:30. Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 32,
+   "file": "posts/school/2026-12-09-0930-video.mp4",
+   "buffer_post_id": "6b18bdeb9deff8d778daee08",
+   "instagram_post_id": "6b18bded94ff62185630d0f4",
+   "note": "Every school feature posted within 3 days; used topic 32 (result-day crowd at office), oldest theme (parent result last 12-07 20:30), new angle. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
