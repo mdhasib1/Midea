@@ -26,7 +26,8 @@
   30,
   33,
   36,
-  37
+  37,
+  39
  ],
  "history": [
   {
@@ -294,6 +295,16 @@
    "buffer_post_id": "6b18cbec94ff621856378944",
    "instagram_post_id": "6b18cbed03621d5071628099",
    "note": "Topic 37 (staff on leave, incoming calls; new angle from 12-09 batch). Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "11:00",
+   "type": "video",
+   "topic_id": 39,
+   "file": "posts/auto/2026-12-09-11-video.mp4",
+   "buffer_post_id": "6b18d9c4e1411cd087771854",
+   "instagram_post_id": "6b18d9c6ee4647a4ea5981c6",
+   "note": "All unused BA themes posted within 3 days or same-day (38 incoming calls = same theme as 37 today, 13/34 clinic scheduled 12:00); wrote new topics 39-41, used 39 (busy line / many calls at once, last many-calls post 12-07 23:00). Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -319,7 +330,8 @@
   30,
   31,
   32,
-  33
+  33,
+  28
  ],
  "school_history": [
   {
@@ -545,6 +557,16 @@
    "buffer_post_id": "6b18cbef03621d50716281a8",
    "instagram_post_id": "6b18cbf06c8b830c75f416c3",
    "note": "All unused school themes posted within 3 days; wrote new topics 33-35, used 33 (smart ID card angle; last ID/fingerprint post 12-08 12:30). Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 28,
+   "file": "posts/school/2026-12-09-1130-video.mp4",
+   "buffer_post_id": "6b18d9c76c8b830c75fb085e",
+   "instagram_post_id": "6b18d9c803621d50716940ff",
+   "note": "Topic 28 (new academic year; never posted, no student-info post today). Rewrote its joke (old 'three almirahs' joke duplicated today's 10:30 post) to termite-eaten register. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
