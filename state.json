@@ -29,7 +29,8 @@
   37,
   39,
   42,
-  19
+  19,
+  44
  ],
  "history": [
   {
@@ -327,6 +328,16 @@
    "buffer_post_id": "6b19043f3c1a4a5b6b5eef4d",
    "instagram_post_id": "6b190441485da12a240230e5",
    "note": "All unused BA topics shared a theme posted within 3 days or today; used 19 (school fee reminder to guardians; payment-reminder theme last 12-08 12:00 with a different hook, no school post today). Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "15:00",
+   "type": "video",
+   "topic_id": 44,
+   "file": "posts/auto/2026-12-09-15-video.mp4",
+   "buffer_post_id": "6b1912640604ac486e25a8da",
+   "instagram_post_id": "6b1912653ea3c8f9dc372f0f",
+   "note": "All BA themes posted within 3 days; used 44 (real estate flat-visit follow-up; last real-estate post 12-08 17:00, none today). New female-caller joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -356,7 +367,8 @@
   28,
   36,
   39,
-  42
+  42,
+  38
  ],
  "school_history": [
   {
@@ -622,6 +634,16 @@
    "buffer_post_id": "6b190442638e076e19aae446",
    "instagram_post_id": "6b19044422af886300ef45b9",
    "note": "All school themes posted within 3 days; wrote new topics 42-44, used 42 (madrasa exam result, staff totals disagree joke; last madrasa post 12-08 10:30). Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "15:30",
+   "type": "video",
+   "topic_id": 38,
+   "file": "posts/school/2026-12-09-1530-video.mp4",
+   "buffer_post_id": "6b1912663ea3c8f9dc372f81",
+   "instagram_post_id": "6b191267308d8eee182aaff9",
+   "note": "All school themes posted within 3 days; used 38 (class/subject result analysis; oldest theme, last 12-08 11:30). Rewrote its joke/hook (old 'file pile'/'meeting' hook repeated earlier posts). Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
