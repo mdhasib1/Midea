@@ -37,7 +37,8 @@
   40,
   34,
   28,
-  31
+  31,
+  23
  ],
  "history": [
   {
@@ -415,6 +416,16 @@
    "buffer_post_id": "6b1974b11494594d43955103",
    "instagram_post_id": "6b1974b3ddf2565586f7ae2a",
    "note": "All BA themes posted within 3 days; used 31 (coaching lead follow-up; coaching last 12-08 16:00, lead follow-up last 12-07 21:00, none today). Male caller 'number paper used for singara' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "23:00",
+   "type": "video",
+   "topic_id": 23,
+   "file": "posts/auto/2026-12-09-23-video.mp4",
+   "buffer_post_id": "6b1982f77ffccfe61dd99b1d",
+   "instagram_post_id": "6b1982faefb7062ee515a15b",
+   "note": "All BA themes posted within 3 days; used 23 (restaurant table booking; table-booking theme never posted, restaurant last 12-09 18:00 with AI-disclosure theme). Female caller 'booking written on tissue' joke. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -452,7 +463,8 @@
   44,
   17,
   48,
-  29
+  29,
+  49
  ],
  "school_history": [
   {
@@ -798,6 +810,16 @@
    "buffer_post_id": "6b1974b5ddf2565586f7af5d",
    "instagram_post_id": "6b1974b620c8418ff30d7e76",
    "note": "All school themes posted within 3 days; used 29 (fingerprint attendance; attendance last 12-08 19:30, none today). Female teacher 'roll 42 present for tomorrow' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "23:30",
+   "type": "video",
+   "topic_id": 49,
+   "file": "posts/school/2026-12-09-2330-video.mp4",
+   "buffer_post_id": "6b19830dd8cbf9aed435f1b0",
+   "instagram_post_id": "6b19830ffbd0a011a21a97d8",
+   "note": "All unused school topics overlap a theme posted today; wrote NEW topics 49-51 (auto GPA, college, headmaster), used 49 (GPA; last GPA post 12-08 23:30). Male guardian / 'A vs A-minus staffroom fight' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
