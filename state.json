@@ -25,7 +25,8 @@
   24,
   30,
   33,
-  36
+  36,
+  37
  ],
  "history": [
   {
@@ -283,6 +284,16 @@
    "buffer_post_id": "6b18bde86c8b830c75edaad8",
    "instagram_post_id": "6b18bdea03621d50715bd990",
    "note": "All existing BA themes posted within 3 days (12-09 12:00 clinic manual post also scheduled); wrote new topics 36-38, used 36 (interested-customer dashboard). Music index 0 (corporate tech). Instagram channel reconnected in Buffer."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "10:00",
+   "type": "video",
+   "topic_id": 37,
+   "file": "posts/auto/2026-12-09-10-video.mp4",
+   "buffer_post_id": "6b18cbec94ff621856378944",
+   "instagram_post_id": "6b18cbed03621d5071628099",
+   "note": "Topic 37 (staff on leave, incoming calls; new angle from 12-09 batch). Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -307,7 +318,8 @@
   12,
   30,
   31,
-  32
+  32,
+  33
  ],
  "school_history": [
   {
@@ -523,6 +535,16 @@
    "buffer_post_id": "6b18bdeb9deff8d778daee08",
    "instagram_post_id": "6b18bded94ff62185630d0f4",
    "note": "Every school feature posted within 3 days; used topic 32 (result-day crowd at office), oldest theme (parent result last 12-07 20:30), new angle. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "10:30",
+   "type": "video",
+   "topic_id": 33,
+   "file": "posts/school/2026-12-09-1030-video.mp4",
+   "buffer_post_id": "6b18cbef03621d50716281a8",
+   "instagram_post_id": "6b18cbf06c8b830c75f416c3",
+   "note": "All unused school themes posted within 3 days; wrote new topics 33-35, used 33 (smart ID card angle; last ID/fingerprint post 12-08 12:30). Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
