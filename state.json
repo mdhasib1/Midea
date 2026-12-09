@@ -28,7 +28,8 @@
   36,
   37,
   39,
-  42
+  42,
+  19
  ],
  "history": [
   {
@@ -316,6 +317,16 @@
    "buffer_post_id": "6b18f63be4418da6b9f37087",
    "instagram_post_id": "6b18f63c485da12a24fa69de",
    "note": "All unused BA themes posted within 3 days or same-day; wrote new topics 42-44, used 42 (seasonal staffing + talk-time pricing; last pricing post 12-07). Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "14:00",
+   "type": "video",
+   "topic_id": 19,
+   "file": "posts/auto/2026-12-09-14-video.mp4",
+   "buffer_post_id": "6b19043f3c1a4a5b6b5eef4d",
+   "instagram_post_id": "6b190441485da12a240230e5",
+   "note": "All unused BA topics shared a theme posted within 3 days or today; used 19 (school fee reminder to guardians; payment-reminder theme last 12-08 12:00 with a different hook, no school post today). Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -344,7 +355,8 @@
   33,
   28,
   36,
-  39
+  39,
+  42
  ],
  "school_history": [
   {
@@ -600,6 +612,16 @@
    "buffer_post_id": "6b18f63ee863bd92c5fd0eb8",
    "instagram_post_id": "6b18f63f638e076e19a301bb",
    "note": "All unused school themes posted within 3 days or same-day; wrote new topics 39-41, used 39 (one platform: fee/attendance/result in three rooms; last one-platform post 12-08 09:30). Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "14:30",
+   "type": "video",
+   "topic_id": 42,
+   "file": "posts/school/2026-12-09-1430-video.mp4",
+   "buffer_post_id": "6b190442638e076e19aae446",
+   "instagram_post_id": "6b19044422af886300ef45b9",
+   "note": "All school themes posted within 3 days; wrote new topics 42-44, used 42 (madrasa exam result, staff totals disagree joke; last madrasa post 12-08 10:30). Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
