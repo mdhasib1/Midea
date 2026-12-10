@@ -559,7 +559,27 @@
   ],
   "result": "অভিভাবক জেনে গেছেন",
   "id": 18,
-  "caption": "📲 অভিভাবকদের একে একে ফোন করতে করতে ক্লান্ত?\nSchool Management BD-তে অভিভাবক যোগাযোগ সহজ, ফলাফল পৌঁছে যায় সহজেই।\nম্যানুয়াল কাজ কমান, শিক্ষকদের সময় বাঁচান। ⚡\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 schoolmanagementbd.com\n\n#SchoolManagementBD #DigitalEducation #EducationTechnology #BangladeshEducation #ParentCommunication"
+  "caption": "📲 রেজাল্টের দিন সব অভিভাবককে একে একে ফোন?\nSchool Management BD-তে ফলাফল সহজেই পৌঁছে যায় শিক্ষার্থী ও অভিভাবকের কাছে। অভিভাবক যোগাযোগ সহজ, ম্যানুয়াল কাজ কম, শিক্ষকদের সময় বাঁচে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #ParentCommunication #SmartSchool #DigitalEducation #BangladeshEducation",
+  "funny": {
+   "a_name": "করিম সাহেব",
+   "a_role": "অভিভাবক",
+   "a_voice": "male",
+   "a": "রেজাল্ট দিছে শুনলাম, আমার ছেলের খবর তো কেউ দিলো না!",
+   "a_say": "[annoyed] রেজাল্ট দিছে শুনলাম... আমার ছেলের খবর তো কেউ দিলো না!",
+   "b_name": "ক্লাস টিচার",
+   "b": "স্যার, সবাইরে ফোন দিতে দিতে আমার ফোনের চার্জই শেষ!",
+   "b_say": "[tired laugh] স্যার, সবাইরে ফোন দিতে দিতে... আমার ফোনের চার্জই শেষ!",
+   "punch": "চেনা চেনা লাগছে?",
+   "hook_say": "[curious] সব অভিভাবককে একে একে ফোন? শেষটা দেখুন!",
+   "hook": "অভিভাবককে ফোন দেবে কে?",
+   "h_dur": 3.92,
+   "a_dur": 3.6,
+   "a_lead": 0.16,
+   "b_lead": 1.04,
+   "b_dur": 5.52,
+   "voice_total": 18.88
+  },
+  "script": "[tired laugh] স্যার, সবাইরে ফোন দিতে দিতে... আমার ফোনের চার্জই শেষ! School Management BD-তে ফলাফল সহজেই পৌঁছে যায় শিক্ষার্থী ও অভিভাবকের কাছে, অভিভাবক যোগাযোগও সহজ। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "tag": "মেধাতালিকা",
