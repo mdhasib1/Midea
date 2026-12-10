@@ -1,885 +1,885 @@
 {
-  "used_image_topic_ids": [
-    1,
-    2,
-    7,
-    10,
-    12,
-    14,
-    17,
-    21,
-    27
-  ],
-  "used_video_topic_ids": [
-    3,
-    1,
-    2,
-    4,
-    6,
-    9,
-    8,
-    11,
-    15,
-    16,
-    18,
-    24,
-    30,
-    33,
-    36,
-    37,
-    39,
-    42,
-    19,
-    44,
-    38,
-    35,
-    26,
-    40,
-    34,
-    28,
-    31,
-    23,
-    45,
-    46
-  ],
-  "history": [
-    {
-      "date": "2026-12-07",
-      "topic_id": 3,
-      "type": "video",
-      "file": "daily/2026-12-07-test.mp4",
-      "note": "manual test"
-    },
-    {
-      "date": "2026-12-07",
-      "topic_id": 1,
-      "type": "video",
-      "file": "daily/2026-12-07.mp4",
-      "note": "old daily task: rendered, not scheduled (Buffer limit); topic 1 still free"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "13:00",
-      "type": "video",
-      "topic_id": 1,
-      "file": "posts/auto/2026-12-07-13-video.mp4",
-      "buffer_post_id": "6b16522e85735df2139d5637"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "14:00",
-      "type": "image",
-      "topic_id": 1,
-      "file": "posts/auto/2026-12-07-14-image.png",
-      "buffer_post_id": "6b165f98a5bed0ae3e4ae65c"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "15:00",
-      "type": "video",
-      "topic_id": 2,
-      "file": "posts/auto/2026-12-07-15-video.mp4",
-      "buffer_post_id": "6b166e4e01dcd974a74e1c27"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "16:00",
-      "type": "video",
-      "topic_id": 4,
-      "file": "posts/auto/2026-12-07-16-video.mp4",
-      "buffer_post_id": "6b167c5fa91e37290dd4d198"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "17:00",
-      "type": "image",
-      "topic_id": 2,
-      "file": "posts/auto/2026-12-07-17-image.png",
-      "buffer_post_id": "6b1689cb6a04f8c9505c6d44",
-      "instagram_post_id": "6b168dcfb3c8e8b86bb71917"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "18:00",
-      "type": "skipped",
-      "note": "slot already filled by pre-scheduled FB post 6b163d89f99f6face40752d4 (not created by autopost); Instagram not added"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "19:00",
-      "type": "video",
-      "topic_id": 6,
-      "file": "posts/auto/2026-12-07-19-video.mp4",
-      "buffer_post_id": "6b16a73002a4f87ee56ee9c8",
-      "instagram_post_id": "6b16a732ee791b4b4fca7895"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "20:00",
-      "type": "image",
-      "topic_id": 7,
-      "file": "posts/auto/2026-12-07-20-image.png",
-      "buffer_post_id": "6b16b43f3dd5cc99737203a2",
-      "instagram_post_id": "6b16b43fc611582b05c49b03"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "21:00",
-      "type": "video",
-      "topic_id": 9,
-      "file": "posts/auto/2026-12-07-21-video.mp4",
-      "buffer_post_id": "6b16c36b47b9bc0d1dc95569",
-      "instagram_post_id": "6b16c36c27136c9b544eb539"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "22:00",
-      "type": "skipped",
-      "note": "slot already filled by pre-scheduled FB post 6b163d8bf99f6face40755a6 (not created by autopost); Instagram not added"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "23:00",
-      "type": "video",
-      "topic_id": 8,
-      "file": "posts/auto/2026-12-07-23-video.mp4",
-      "buffer_post_id": "6b16df49d9995ed1b155954b",
-      "instagram_post_id": "6b16df4bcde26374dda8c3b6",
-      "note": "Instagram channel shows disconnected in Buffer; IG post may error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "09:00",
-      "type": "image",
-      "topic_id": 10,
-      "file": "posts/auto/2026-12-08-09-image.png",
-      "buffer_post_id": "6b176b15633bd0885ba2dd37",
-      "instagram_post_id": "6b176b16fefd84487b33131d",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "10:00",
-      "type": "video",
-      "topic_id": 11,
-      "file": "posts/auto/2026-12-08-10-video.mp4",
-      "buffer_post_id": "6b1779cffefd84487b3a7025",
-      "instagram_post_id": "6b1779d02b7208a761403c55",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "11:00",
-      "type": "image",
-      "topic_id": 12,
-      "file": "posts/auto/2026-12-08-11-image.png",
-      "buffer_post_id": "6b17872e633bd0885bb05389",
-      "instagram_post_id": "6b17872ffefd84487b406c64",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "12:00",
-      "type": "skipped",
-      "note": "slot already filled by pre-scheduled FB image post (not created by autopost); Instagram not added"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "13:00",
-      "type": "video",
-      "topic_id": 15,
-      "file": "posts/auto/2026-12-08-13-video.mp4",
-      "buffer_post_id": "6b17a4b27206e7ff620effe5",
-      "instagram_post_id": "6b17a4b3ee2d0d48821a1c83",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "14:00",
-      "type": "skipped",
-      "note": "slot already filled by pre-scheduled FB video post 6b163d8d214dac02093f602e (not created by autopost); Instagram not added | That pre-scheduled post failed on Facebook (media not processed, GitHub raw URL). Owner asked to retry: re-posted now via ElevenLabs URL as FB reel 6b17c16b3a424db25f23a15b (sent 14:36)."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "15:00",
-      "type": "image",
-      "topic_id": 14,
-      "file": "posts/auto/2026-12-08-15-image.png",
-      "buffer_post_id": "6b17bf5ce60438a1a8891478",
-      "instagram_post_id": "6b17bf5d5ad44baf0b338128",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected. Topic 13 skipped (appointment/clinic theme within 3 days)."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "16:00",
-      "type": "video",
-      "topic_id": 16,
-      "file": "posts/auto/2026-12-08-16-video.mp4",
-      "buffer_post_id": "6b17ce9fda1cd13e1097800c",
-      "instagram_post_id": "6b17cea1da1cd13e10978095",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "17:00",
-      "type": "image",
-      "topic_id": 17,
-      "file": "posts/auto/2026-12-08-17-image.png",
-      "buffer_post_id": "6b17db90d6ddc93db1e53b86",
-      "instagram_post_id": "6b17db919f44aac86c4e5cf8",
-      "note": "Topics 1-16 all within 3 days; used topic 17 (real estate). Instagram channel disconnected in Buffer; IG post will error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "18:00",
-      "type": "video",
-      "topic_id": 18,
-      "file": "posts/auto/2026-12-08-18-video.mp4",
-      "buffer_post_id": "6b17eb0d07c0aaa851dcde20",
-      "instagram_post_id": "6b17eb0ef8ddceb224c9dcd2",
-      "note": "Topics 1-17 all within 3 days; wrote new topics 18-20, used 18 (inbox lead follow-up). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "19:00",
-      "type": "image",
-      "topic_id": 21,
-      "file": "posts/auto/2026-12-08-19-image.png",
-      "buffer_post_id": "6b17f7cfa4ce09588b1fdc1e",
-      "instagram_post_id": "6b17f7cfa3f379b28c9b265e",
-      "note": "All topics 1-20 within 3 days (5/19 payment reminder, 13 clinic, 17/20 real estate today); wrote new topics 21-23, used 21 (owner's phone time). Instagram channel disconnected in Buffer; IG post will error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "20:00",
-      "type": "video",
-      "topic_id": 24,
-      "file": "posts/auto/2026-12-08-20-video.mp4",
-      "buffer_post_id": "6b180711c8594894df8020e6",
-      "instagram_post_id": "6b1807138a30e5efa6d1eb0c",
-      "note": "All earlier topic themes within 3 days (19 payment reminder, 20 real estate, 22 incoming calls/coaching, 23 restaurant today); wrote new topics 24-26, used 24 (English-speaking customer calls). Music index 0 (corporate tech). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "21:00",
-      "type": "image",
-      "topic_id": 27,
-      "file": "posts/auto/2026-12-08-21-image.png",
-      "buffer_post_id": "6b1813d09f209fd9845d9536",
-      "instagram_post_id": "6b1813d1ab139e14435b370c",
-      "note": "All earlier themes within 3 days; wrote new topics 27-29, used 27 (business types roundup). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "22:00",
-      "type": "video",
-      "topic_id": 30,
-      "file": "posts/auto/2026-12-08-22-video.mp4",
-      "buffer_post_id": "6b1823b5e263ac2910e2c01d",
-      "instagram_post_id": "6b1823b7e263ac2910e2c3ca",
-      "note": "All existing topic themes within 3 days (25 order confirm, 26 AI disclosure/trust, 28 talk-time pricing, 29 list setup); wrote new topics 30-32, used 30 (old customer list re-engagement). Music index 1 (upbeat piano). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "23:00",
-      "type": "video",
-      "topic_id": 33,
-      "file": "posts/auto/2026-12-08-23-video.mp4",
-      "buffer_post_id": "6b18317325226b948ef89997",
-      "instagram_post_id": "6b183175618abf9020b9f1ec",
-      "note": "All unused topics (25,26,28,29,31,32) shared a theme posted within 3 days; wrote new topics 33-35, used 33 (school parent-meeting appointment booking). Music index 2. Instagram channel still disconnected in Buffer; IG post will likely error."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "09:00",
-      "type": "video",
-      "topic_id": 36,
-      "file": "posts/auto/2026-12-09-09-video.mp4",
-      "buffer_post_id": "6b18bde86c8b830c75edaad8",
-      "instagram_post_id": "6b18bdea03621d50715bd990",
-      "note": "All existing BA themes posted within 3 days (12-09 12:00 clinic manual post also scheduled); wrote new topics 36-38, used 36 (interested-customer dashboard). Music index 0 (corporate tech). Instagram channel reconnected in Buffer."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "10:00",
-      "type": "video",
-      "topic_id": 37,
-      "file": "posts/auto/2026-12-09-10-video.mp4",
-      "buffer_post_id": "6b18cbec94ff621856378944",
-      "instagram_post_id": "6b18cbed03621d5071628099",
-      "note": "Topic 37 (staff on leave, incoming calls; new angle from 12-09 batch). Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "11:00",
-      "type": "video",
-      "topic_id": 39,
-      "file": "posts/auto/2026-12-09-11-video.mp4",
-      "buffer_post_id": "6b18d9c4e1411cd087771854",
-      "instagram_post_id": "6b18d9c6ee4647a4ea5981c6",
-      "note": "All unused BA themes posted within 3 days or same-day (38 incoming calls = same theme as 37 today, 13/34 clinic scheduled 12:00); wrote new topics 39-41, used 39 (busy line / many calls at once, last many-calls post 12-07 23:00). Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "13:00",
-      "type": "video",
-      "topic_id": 42,
-      "file": "posts/auto/2026-12-09-13-video.mp4",
-      "buffer_post_id": "6b18f63be4418da6b9f37087",
-      "instagram_post_id": "6b18f63c485da12a24fa69de",
-      "note": "All unused BA themes posted within 3 days or same-day; wrote new topics 42-44, used 42 (seasonal staffing + talk-time pricing; last pricing post 12-07). Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "14:00",
-      "type": "video",
-      "topic_id": 19,
-      "file": "posts/auto/2026-12-09-14-video.mp4",
-      "buffer_post_id": "6b19043f3c1a4a5b6b5eef4d",
-      "instagram_post_id": "6b190441485da12a240230e5",
-      "note": "All unused BA topics shared a theme posted within 3 days or today; used 19 (school fee reminder to guardians; payment-reminder theme last 12-08 12:00 with a different hook, no school post today). Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "15:00",
-      "type": "video",
-      "topic_id": 44,
-      "file": "posts/auto/2026-12-09-15-video.mp4",
-      "buffer_post_id": "6b1912640604ac486e25a8da",
-      "instagram_post_id": "6b1912653ea3c8f9dc372f0f",
-      "note": "All BA themes posted within 3 days; used 44 (real estate flat-visit follow-up; last real-estate post 12-08 17:00, none today). New female-caller joke. Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "16:00",
-      "type": "video",
-      "topic_id": 38,
-      "file": "posts/auto/2026-12-09-16-video.mp4",
-      "buffer_post_id": "6b19204d2a493b5414db805f",
-      "instagram_post_id": "6b19204f1e49d360850a0550",
-      "note": "Topic 38 (same-question incoming calls) never posted; no FAQ/same-question theme on page in 3 days. New male-caller joke. Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "17:00",
-      "type": "video",
-      "topic_id": 35,
-      "file": "posts/auto/2026-12-09-17-video.mp4",
-      "buffer_post_id": "6b192e68d1bbd1ce43138a30",
-      "instagram_post_id": "6b192e69d1bbd1ce43138a81",
-      "note": "All BA themes posted within 3 days; used 35 (night orders / 24h order-confirm call; 24h theme last 12-07, order-confirm last 12-08, none today). Male caller. Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "18:00",
-      "type": "video",
-      "topic_id": 26,
-      "file": "posts/auto/2026-12-09-18-video.mp4",
-      "buffer_post_id": "6b193c98f7caff549d0169b0",
-      "instagram_post_id": "6b193c996143ac6c0cc3b279",
-      "note": "All BA themes posted within 3 days; used 26 (AI says it is AI at call start; trust/AI-disclosure theme last 12-07 20:00, none today). New female-caller 'four of us called' joke. Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "19:00",
-      "type": "video",
-      "topic_id": 40,
-      "file": "posts/auto/2026-12-09-19-video.mp4",
-      "buffer_post_id": "6b194a69237d669810dcb33b",
-      "instagram_post_id": "6b194a6a2640f681d1fe1b9d",
-      "note": "All BA themes posted within 3 days; used 40 (telecaller hiring; telecaller theme last 12-07 topic 3, none today). New female-caller 'job interview tomorrow' joke. Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "20:00",
-      "type": "video",
-      "topic_id": 34,
-      "file": "posts/auto/2026-12-09-20-video.mp4",
-      "buffer_post_id": "6b195891413e1cefeb0d6c55",
-      "instagram_post_id": "6b19589239b2f95cd67db489",
-      "note": "All BA themes posted within 3 days; used 34 (clinic follow-up checkup serial; clinic theme last 12-07, none today). New male-caller 'calendar is last year's' joke. Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "21:00",
-      "type": "video",
-      "topic_id": 28,
-      "file": "posts/auto/2026-12-09-21-video.mp4",
-      "buffer_post_id": "6b1966dd7bca07b7db032e96",
-      "instagram_post_id": "6b1966df1cbe600c37d080a0",
-      "note": "Lowest unused topic with no same-theme post today: 28 (talk-time pricing, never posted). New female-caller 'paid full month, few calls' joke. Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "22:00",
-      "type": "video",
-      "topic_id": 31,
-      "file": "posts/auto/2026-12-09-22-video.mp4",
-      "buffer_post_id": "6b1974b11494594d43955103",
-      "instagram_post_id": "6b1974b3ddf2565586f7ae2a",
-      "note": "All BA themes posted within 3 days; used 31 (coaching lead follow-up; coaching last 12-08 16:00, lead follow-up last 12-07 21:00, none today). Male caller 'number paper used for singara' joke. Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "23:00",
-      "type": "video",
-      "topic_id": 23,
-      "file": "posts/auto/2026-12-09-23-video.mp4",
-      "buffer_post_id": "6b1982f77ffccfe61dd99b1d",
-      "instagram_post_id": "6b1982faefb7062ee515a15b",
-      "note": "All BA themes posted within 3 days; used 23 (restaurant table booking; table-booking theme never posted, restaurant last 12-09 18:00 with AI-disclosure theme). Female caller 'booking written on tissue' joke. Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "09:00",
-      "type": "video",
-      "topic_id": 45,
-      "file": "posts/auto/2026-12-10-09-video.mp4",
-      "buffer_post_id": "6b1a0f74e5ae130049b223bb",
-      "instagram_post_id": "6b1a0f76a80305c0eb70d3bd",
-      "note": "All unused BA topics shared a theme posted within 3 days; wrote NEW topics 45-47 (live dashboard for owner away, lunch-break missed calls, WordPress/Shopify order calls), used 45. Male owner 'ledger is in your bag' joke. Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "10:00",
-      "type": "video",
-      "topic_id": 46,
-      "file": "posts/auto/2026-12-10-10-video.mp4",
-      "buffer_post_id": "6b1a1d44563a660e2796c98f",
-      "instagram_post_id": "6b1a1d45e61d3cb91f2d31b9",
-      "note": "All BA themes posted within 3 days; used 46 (lunch-break missed incoming calls; written at 09:00 as new angle, not posted before; today only dashboard 45). Female caller 'everyone went to eat rice... phone too' joke. Music index 0 (corporate tech)."
-    }
-  ],
-  "used_school_topic_ids": [
-    1,
-    4,
-    3,
-    2,
-    5,
-    7,
-    8,
-    9,
-    11,
-    6,
-    10,
-    13,
-    14,
-    16,
-    19,
-    20,
-    22,
-    25,
-    12,
-    30,
-    31,
-    32,
-    33,
-    28,
-    36,
-    39,
-    42,
-    38,
-    45,
-    26,
-    23,
-    44,
-    17,
-    48,
-    29,
-    49,
-    52,
-    50
-  ],
-  "school_history": [
-    {
-      "date": "2026-12-07",
-      "slot": "18:30",
-      "type": "video",
-      "topic_id": 1,
-      "file": "posts/school/2026-12-07-1830-video.mp4",
-      "buffer_post_id": "6b1698857efd394917f855c1",
-      "instagram_post_id": "6b1698877fdb9995a0861c29"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "19:30",
-      "type": "video",
-      "topic_id": 4,
-      "file": "posts/school/2026-12-07-1930-video.mp4",
-      "buffer_post_id": "6b16a733992d84edac5a3c2e",
-      "instagram_post_id": "6b16a73452ce5dd71492349f"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "20:30",
-      "type": "video",
-      "topic_id": 3,
-      "file": "posts/school/2026-12-07-2030-video.mp4",
-      "buffer_post_id": "6b16b4c5c611582b05c4e9a6",
-      "instagram_post_id": "6b16b4c73dd5cc997372482a"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "21:30",
-      "type": "video",
-      "topic_id": 2,
-      "file": "posts/school/2026-12-07-2130-video.mp4",
-      "buffer_post_id": "6b16c35b47b9bc0d1dc94091",
-      "instagram_post_id": "6b16c35d27136c9b544eac65"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "22:30",
-      "type": "video",
-      "topic_id": 5,
-      "file": "posts/school/2026-12-07-2230-video.mp4",
-      "buffer_post_id": "6b16d0f01aabade460da717f",
-      "instagram_post_id": "6b16d0f261e966098b09aa02"
-    },
-    {
-      "date": "2026-12-07",
-      "slot": "23:30",
-      "type": "video",
-      "topic_id": 7,
-      "file": "posts/school/2026-12-07-2330-video.mp4",
-      "buffer_post_id": "6b16df4c6adf7a9748bf0838",
-      "instagram_post_id": "6b16df4eb0836c702c0301a8"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "09:30",
-      "type": "video",
-      "topic_id": 8,
-      "file": "posts/school/2026-12-08-0930-video.mp4",
-      "buffer_post_id": "6b176b7b2b7208a761392341",
-      "instagram_post_id": "6b176b7c633bd0885ba30bee",
-      "note": "Instagram channel disconnected in Buffer"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "10:30",
-      "type": "video",
-      "topic_id": 9,
-      "file": "posts/school/2026-12-08-1030-video.mp4",
-      "buffer_post_id": "6b1779d12b7208a761403cd3",
-      "instagram_post_id": "6b1779d3b0e92e6cb1bb61a5",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "11:30",
-      "type": "video",
-      "topic_id": 11,
-      "file": "posts/school/2026-12-08-1130-video.mp4",
-      "buffer_post_id": "6b1787b8fefd84487b409210",
-      "instagram_post_id": "6b1787b9ca111b1e872d1ee8",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "12:30",
-      "type": "video",
-      "topic_id": 6,
-      "file": "posts/school/2026-12-08-1230-video.mp4",
-      "buffer_post_id": "6b1795e094f7f1d40f718bce",
-      "instagram_post_id": "6b1795e2ee2d0d488212d03a",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "13:30",
-      "type": "video",
-      "topic_id": 10,
-      "file": "posts/school/2026-12-08-1330-video.mp4",
-      "buffer_post_id": "6b17a4b5ee2d0d48821a1e69",
-      "instagram_post_id": "6b17a4b6ee2d0d48821a1f41",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "14:30",
-      "type": "video",
-      "topic_id": 13,
-      "file": "posts/school/2026-12-08-1430-video.mp4",
-      "buffer_post_id": "6b17b1c17206e7ff6215c2e2",
-      "instagram_post_id": "6b17b1c27206e7ff6215c374",
-      "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "15:30",
-      "type": "video",
-      "topic_id": 14,
-      "file": "posts/school/2026-12-08-1530-video.mp4",
-      "buffer_post_id": "6b17c03e3f1118fb37a840c1",
-      "instagram_post_id": "6b17c03f3c2ea77645f6401d",
-      "note": "Topic 12 skipped (marksheet theme within 3 days). Instagram channel disconnected in Buffer."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "16:30",
-      "type": "video",
-      "topic_id": 16,
-      "file": "posts/school/2026-12-08-1630-video.mp4",
-      "buffer_post_id": "6b17cea2f2d1e54d1c77f80e",
-      "instagram_post_id": "6b17cea3da1cd13e1097822c",
-      "note": "New topics 16-18 written (all older school topics within 3 days). Instagram channel disconnected in Buffer; IG post will error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "17:30",
-      "type": "video",
-      "topic_id": 19,
-      "file": "posts/school/2026-12-08-1730-video.mp4",
-      "buffer_post_id": "6b17dc7307c0aaa851d43775",
-      "instagram_post_id": "6b17dc75d6ddc93db1e5d05d",
-      "note": "New topics 19-21 written (17 results and 18 parent communication themes within 3 days). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "18:30",
-      "type": "video",
-      "topic_id": 20,
-      "file": "posts/school/2026-12-08-1830-video.mp4",
-      "buffer_post_id": "6b17eb10f8ddceb224c9dd5c",
-      "instagram_post_id": "6b17eb112ad9763be73a59fa",
-      "note": "Topic 20 (headmaster file pile); 12/21 marksheet, 15 modernize, 17 results, 18 parent comm themes within 3 days. Music index 0 (corporate tech). Instagram channel disconnected in Buffer."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "19:30",
-      "type": "video",
-      "topic_id": 22,
-      "file": "posts/school/2026-12-08-1930-video.mp4",
-      "buffer_post_id": "6b17f8a603b357dfaca0a2cb",
-      "instagram_post_id": "6b17f8a7a4ce09588b207695",
-      "note": "New topics 22-24 written (all older themes within 3 days); used 22 (month-end attendance report). Music index 1 (upbeat piano). Instagram channel disconnected in Buffer; IG post will error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "20:30",
-      "type": "video",
-      "topic_id": 25,
-      "file": "posts/school/2026-12-08-2030-video.mp4",
-      "buffer_post_id": "6b1807144ae38077d6965a1c",
-      "instagram_post_id": "6b1807160e7fb9834d41c540",
-      "note": "All older themes within 3 days (21 marksheet, 23 fee, 24 student info/ID); wrote new topics 25-27, used 25 (exam creation). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "21:30",
-      "type": "video",
-      "topic_id": 12,
-      "file": "posts/school/2026-12-08-2130-video-v2.mp4",
-      "buffer_post_id": "6b1815a4b21dd8adab7dc33a",
-      "instagram_post_id": "6b1815a69f209fd9845ee4c8",
-      "note": "First made topic 28 (new academic year) but deleted those 2 own posts: same-day theme overlap with topic 14 (student info, 15:30). Used topic 12 (marksheet PDF print/share; last marksheet post 12-07 18:30). Music index 0. Instagram channel disconnected in Buffer."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "22:30",
-      "type": "video",
-      "topic_id": 30,
-      "file": "posts/school/2026-12-08-2230-video.mp4",
-      "buffer_post_id": "6b1823b9c338e54a8c6888c6",
-      "instagram_post_id": "6b1823bbc338e54a8c68897f",
-      "note": "All existing school themes within 3 days; wrote new topics 30-32, used 30 (fee receipt; no fee post today, last fee post 12-07 22:30). Music index 1 (upbeat piano). Instagram channel disconnected in Buffer."
-    },
-    {
-      "date": "2026-12-08",
-      "slot": "23:30",
-      "type": "video",
-      "topic_id": 31,
-      "file": "posts/school/2026-12-08-2330-video.mp4",
-      "buffer_post_id": "6b183176618abf9020b9f2f2",
-      "instagram_post_id": "6b183177618abf9020b9f412",
-      "note": "Topic 31 (auto GPA, night calculation angle); last GPA post 12-07 21:30. Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "09:30",
-      "type": "video",
-      "topic_id": 32,
-      "file": "posts/school/2026-12-09-0930-video.mp4",
-      "buffer_post_id": "6b18bdeb9deff8d778daee08",
-      "instagram_post_id": "6b18bded94ff62185630d0f4",
-      "note": "Every school feature posted within 3 days; used topic 32 (result-day crowd at office), oldest theme (parent result last 12-07 20:30), new angle. Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "10:30",
-      "type": "video",
-      "topic_id": 33,
-      "file": "posts/school/2026-12-09-1030-video.mp4",
-      "buffer_post_id": "6b18cbef03621d50716281a8",
-      "instagram_post_id": "6b18cbf06c8b830c75f416c3",
-      "note": "All unused school themes posted within 3 days; wrote new topics 33-35, used 33 (smart ID card angle; last ID/fingerprint post 12-08 12:30). Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "11:30",
-      "type": "video",
-      "topic_id": 28,
-      "file": "posts/school/2026-12-09-1130-video.mp4",
-      "buffer_post_id": "6b18d9c76c8b830c75fb085e",
-      "instagram_post_id": "6b18d9c803621d50716940ff",
-      "note": "Topic 28 (new academic year; never posted, no student-info post today). Rewrote its joke (old 'three almirahs' joke duplicated today's 10:30 post) to termite-eaten register. Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "12:30",
-      "type": "video",
-      "topic_id": 36,
-      "file": "posts/school/2026-12-09-1230-video.mp4",
-      "buffer_post_id": "6b18e79b9deff8d778eed47c",
-      "instagram_post_id": "6b18e79d6c8b830c750119ed",
-      "note": "All unused school themes posted within 3 days; wrote new topics 36-38, used 36 (teacher time / Friday ledger joke; last teacher-time post 12-07 23:30). Music index 0 (corporate tech). BA 12:00 skipped: pre-scheduled manual clinic post (6b163d8f214dac02093f62db)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "13:30",
-      "type": "video",
-      "topic_id": 39,
-      "file": "posts/school/2026-12-09-1330-video.mp4",
-      "buffer_post_id": "6b18f63ee863bd92c5fd0eb8",
-      "instagram_post_id": "6b18f63f638e076e19a301bb",
-      "note": "All unused school themes posted within 3 days or same-day; wrote new topics 39-41, used 39 (one platform: fee/attendance/result in three rooms; last one-platform post 12-08 09:30). Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "14:30",
-      "type": "video",
-      "topic_id": 42,
-      "file": "posts/school/2026-12-09-1430-video.mp4",
-      "buffer_post_id": "6b190442638e076e19aae446",
-      "instagram_post_id": "6b19044422af886300ef45b9",
-      "note": "All school themes posted within 3 days; wrote new topics 42-44, used 42 (madrasa exam result, staff totals disagree joke; last madrasa post 12-08 10:30). Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "15:30",
-      "type": "video",
-      "topic_id": 38,
-      "file": "posts/school/2026-12-09-1530-video.mp4",
-      "buffer_post_id": "6b1912663ea3c8f9dc372f81",
-      "instagram_post_id": "6b191267308d8eee182aaff9",
-      "note": "All school themes posted within 3 days; used 38 (class/subject result analysis; oldest theme, last 12-08 11:30). Rewrote its joke/hook (old 'file pile'/'meeting' hook repeated earlier posts). Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "16:30",
-      "type": "video",
-      "topic_id": 45,
-      "file": "posts/school/2026-12-09-1630-video.mp4",
-      "buffer_post_id": "6b19205126ae418dcf5a13ce",
-      "instagram_post_id": "6b1920522a493b5414db8450",
-      "note": "All school themes posted within 3 days; wrote new topics 45-47 and used 45 (merit list, oldest theme: last 12-08 17:30). New tie/toss joke. Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "17:30",
-      "type": "video",
-      "topic_id": 26,
-      "file": "posts/school/2026-12-09-1730-video.mp4",
-      "buffer_post_id": "6b192e6b0f245079dc37a907",
-      "instagram_post_id": "6b192e6cd1bbd1ce43138bc7",
-      "note": "All school themes posted within 3 days; used 26 (coaching weekly exam results; coaching theme oldest, last 12-08 13:30). New female-parent joke 'next week's exam already here'. Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "18:30",
-      "type": "video",
-      "topic_id": 23,
-      "file": "posts/school/2026-12-09-1830-video.mp4",
-      "buffer_post_id": "6b193c9b6143ac6c0cc3b2f9",
-      "instagram_post_id": "6b193c9c6143ac6c0cc3b350",
-      "note": "All school themes posted within 3 days; used 23 (fee collection: who paid / who didn't; fee theme last 12-08 22:30, none today as main theme). New male-guardian 'name twice in ledger' joke. Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "19:30",
-      "type": "video",
-      "topic_id": 44,
-      "file": "posts/school/2026-12-09-1930-video.mp4",
-      "buffer_post_id": "6b194a6c2640f681d1fe1c58",
-      "instagram_post_id": "6b194a6d237d669810dcb49b",
-      "note": "All school themes posted within 3 days; used 44 (marksheet PDF share; marksheet theme last 12-08 21:30, none today). New male-guardian 'photocopy shop owner at in-laws' joke. Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "20:30",
-      "type": "video",
-      "topic_id": 17,
-      "file": "posts/school/2026-12-09-2030-video.mp4",
-      "buffer_post_id": "6b19589439b2f95cd67db51f",
-      "instagram_post_id": "6b1958962fefbc4a91e19107",
-      "note": "All school themes posted within 3 days; used 17 (exam creation to result; exam theme last 12-08 20:30, none today). New female-parent 'only the adding is left' joke. Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "21:30",
-      "type": "video",
-      "topic_id": 48,
-      "file": "posts/school/2026-12-09-2130-video.mp4",
-      "buffer_post_id": "6b1966e080fb2e9b88a69e7b",
-      "instagram_post_id": "6b1966e2ccf7978651fd9303",
-      "note": "All unused school topics overlap a theme already posted today; wrote NEW topic 48 (report generation + class-wise analysis for committee meeting; report theme last 12-08 14:30). New male caller 'pen ink ran out' joke. Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "22:30",
-      "type": "video",
-      "topic_id": 29,
-      "file": "posts/school/2026-12-09-2230-video.mp4",
-      "buffer_post_id": "6b1974b5ddf2565586f7af5d",
-      "instagram_post_id": "6b1974b620c8418ff30d7e76",
-      "note": "All school themes posted within 3 days; used 29 (fingerprint attendance; attendance last 12-08 19:30, none today). Female teacher 'roll 42 present for tomorrow' joke. Music index 1 (upbeat piano)."
-    },
-    {
-      "date": "2026-12-09",
-      "slot": "23:30",
-      "type": "video",
-      "topic_id": 49,
-      "file": "posts/school/2026-12-09-2330-video.mp4",
-      "buffer_post_id": "6b19830dd8cbf9aed435f1b0",
-      "instagram_post_id": "6b19830ffbd0a011a21a97d8",
-      "note": "All unused school topics overlap a theme posted today; wrote NEW topics 49-51 (auto GPA, college, headmaster), used 49 (GPA; last GPA post 12-08 23:30). Male guardian / 'A vs A-minus staffroom fight' joke. Music index 2 (calm lo-fi)."
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "09:30",
-      "type": "video",
-      "topic_id": 52,
-      "file": "posts/school/2026-12-10-0930-video.mp4",
-      "buffer_post_id": "6b1a0f7850a80a4ca8e6aea2",
-      "instagram_post_id": "6b1a0f79a80305c0eb70d3bf",
-      "note": "All unused school topics shared a theme posted within 3 days; wrote NEW topics 52-54 (parents' meeting subject analysis, new-session student info, result-day calls), used 52. Female parent 'meeting ended while searching the register' joke. Music index 0 (corporate tech)."
-    },
-    {
-      "date": "2026-12-10",
-      "slot": "10:30",
-      "type": "video",
-      "topic_id": 50,
-      "file": "posts/school/2026-12-10-1030-video.mp4",
-      "buffer_post_id": "6b1a1d47ea9a707d393fa57e",
-      "instagram_post_id": "6b1a1d48e61d3cb91f2d31bd",
-      "note": "All school themes posted within 3 days; used 50 (college sections results in one place; college theme last 12-08 16:30, none today). Wrote funny: female principal / 'register in three teachers' bags, all on leave' joke. Music index 1 (upbeat piano)."
-    }
-  ],
-  "handled_comment_ids": [
-    "122096022309579722_2141094759852253",
-    "122096022309579722_2578517259225784",
-    "122096100045579722_1697859588667139",
-    "122096123319579722_1739284337822712",
-    "122096160741579722_1141845801891003",
-    "122096414925579722_1848021783013936",
-    "122096486691579722_1878802236601783",
-    "122128442937367000_2092424584873236",
-    "122128464129367000_1131085763091232",
-    "122128467453367000_1234560575581738",
-    "122128472535367000_1868924077755098",
-    "122128515747367000_29416523591309598",
-    "122128519527367000_932126209892766"
-  ],
-  "handled_message_ids": []
+ "used_image_topic_ids": [
+  1,
+  2,
+  7,
+  10,
+  12,
+  14,
+  17,
+  21,
+  27
+ ],
+ "used_video_topic_ids": [
+  3,
+  1,
+  2,
+  4,
+  6,
+  9,
+  8,
+  11,
+  15,
+  16,
+  18,
+  24,
+  30,
+  33,
+  36,
+  37,
+  39,
+  42,
+  19,
+  44,
+  38,
+  35,
+  26,
+  40,
+  34,
+  28,
+  31,
+  23,
+  45,
+  46
+ ],
+ "history": [
+  {
+   "date": "2026-12-07",
+   "topic_id": 3,
+   "type": "video",
+   "file": "daily/2026-12-07-test.mp4",
+   "note": "manual test"
+  },
+  {
+   "date": "2026-12-07",
+   "topic_id": 1,
+   "type": "video",
+   "file": "daily/2026-12-07.mp4",
+   "note": "old daily task: rendered, not scheduled (Buffer limit); topic 1 still free"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 1,
+   "file": "posts/auto/2026-12-07-13-video.mp4",
+   "buffer_post_id": "6b16522e85735df2139d5637"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "14:00",
+   "type": "image",
+   "topic_id": 1,
+   "file": "posts/auto/2026-12-07-14-image.png",
+   "buffer_post_id": "6b165f98a5bed0ae3e4ae65c"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "15:00",
+   "type": "video",
+   "topic_id": 2,
+   "file": "posts/auto/2026-12-07-15-video.mp4",
+   "buffer_post_id": "6b166e4e01dcd974a74e1c27"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "16:00",
+   "type": "video",
+   "topic_id": 4,
+   "file": "posts/auto/2026-12-07-16-video.mp4",
+   "buffer_post_id": "6b167c5fa91e37290dd4d198"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "17:00",
+   "type": "image",
+   "topic_id": 2,
+   "file": "posts/auto/2026-12-07-17-image.png",
+   "buffer_post_id": "6b1689cb6a04f8c9505c6d44",
+   "instagram_post_id": "6b168dcfb3c8e8b86bb71917"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "18:00",
+   "type": "skipped",
+   "note": "slot already filled by pre-scheduled FB post 6b163d89f99f6face40752d4 (not created by autopost); Instagram not added"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 6,
+   "file": "posts/auto/2026-12-07-19-video.mp4",
+   "buffer_post_id": "6b16a73002a4f87ee56ee9c8",
+   "instagram_post_id": "6b16a732ee791b4b4fca7895"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "20:00",
+   "type": "image",
+   "topic_id": 7,
+   "file": "posts/auto/2026-12-07-20-image.png",
+   "buffer_post_id": "6b16b43f3dd5cc99737203a2",
+   "instagram_post_id": "6b16b43fc611582b05c49b03"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 9,
+   "file": "posts/auto/2026-12-07-21-video.mp4",
+   "buffer_post_id": "6b16c36b47b9bc0d1dc95569",
+   "instagram_post_id": "6b16c36c27136c9b544eb539"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "22:00",
+   "type": "skipped",
+   "note": "slot already filled by pre-scheduled FB post 6b163d8bf99f6face40755a6 (not created by autopost); Instagram not added"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "23:00",
+   "type": "video",
+   "topic_id": 8,
+   "file": "posts/auto/2026-12-07-23-video.mp4",
+   "buffer_post_id": "6b16df49d9995ed1b155954b",
+   "instagram_post_id": "6b16df4bcde26374dda8c3b6",
+   "note": "Instagram channel shows disconnected in Buffer; IG post may error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "09:00",
+   "type": "image",
+   "topic_id": 10,
+   "file": "posts/auto/2026-12-08-09-image.png",
+   "buffer_post_id": "6b176b15633bd0885ba2dd37",
+   "instagram_post_id": "6b176b16fefd84487b33131d",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "10:00",
+   "type": "video",
+   "topic_id": 11,
+   "file": "posts/auto/2026-12-08-10-video.mp4",
+   "buffer_post_id": "6b1779cffefd84487b3a7025",
+   "instagram_post_id": "6b1779d02b7208a761403c55",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "11:00",
+   "type": "image",
+   "topic_id": 12,
+   "file": "posts/auto/2026-12-08-11-image.png",
+   "buffer_post_id": "6b17872e633bd0885bb05389",
+   "instagram_post_id": "6b17872ffefd84487b406c64",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "12:00",
+   "type": "skipped",
+   "note": "slot already filled by pre-scheduled FB image post (not created by autopost); Instagram not added"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 15,
+   "file": "posts/auto/2026-12-08-13-video.mp4",
+   "buffer_post_id": "6b17a4b27206e7ff620effe5",
+   "instagram_post_id": "6b17a4b3ee2d0d48821a1c83",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "14:00",
+   "type": "skipped",
+   "note": "slot already filled by pre-scheduled FB video post 6b163d8d214dac02093f602e (not created by autopost); Instagram not added | That pre-scheduled post failed on Facebook (media not processed, GitHub raw URL). Owner asked to retry: re-posted now via ElevenLabs URL as FB reel 6b17c16b3a424db25f23a15b (sent 14:36)."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "15:00",
+   "type": "image",
+   "topic_id": 14,
+   "file": "posts/auto/2026-12-08-15-image.png",
+   "buffer_post_id": "6b17bf5ce60438a1a8891478",
+   "instagram_post_id": "6b17bf5d5ad44baf0b338128",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected. Topic 13 skipped (appointment/clinic theme within 3 days)."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "16:00",
+   "type": "video",
+   "topic_id": 16,
+   "file": "posts/auto/2026-12-08-16-video.mp4",
+   "buffer_post_id": "6b17ce9fda1cd13e1097800c",
+   "instagram_post_id": "6b17cea1da1cd13e10978095",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "17:00",
+   "type": "image",
+   "topic_id": 17,
+   "file": "posts/auto/2026-12-08-17-image.png",
+   "buffer_post_id": "6b17db90d6ddc93db1e53b86",
+   "instagram_post_id": "6b17db919f44aac86c4e5cf8",
+   "note": "Topics 1-16 all within 3 days; used topic 17 (real estate). Instagram channel disconnected in Buffer; IG post will error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "18:00",
+   "type": "video",
+   "topic_id": 18,
+   "file": "posts/auto/2026-12-08-18-video.mp4",
+   "buffer_post_id": "6b17eb0d07c0aaa851dcde20",
+   "instagram_post_id": "6b17eb0ef8ddceb224c9dcd2",
+   "note": "Topics 1-17 all within 3 days; wrote new topics 18-20, used 18 (inbox lead follow-up). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "19:00",
+   "type": "image",
+   "topic_id": 21,
+   "file": "posts/auto/2026-12-08-19-image.png",
+   "buffer_post_id": "6b17f7cfa4ce09588b1fdc1e",
+   "instagram_post_id": "6b17f7cfa3f379b28c9b265e",
+   "note": "All topics 1-20 within 3 days (5/19 payment reminder, 13 clinic, 17/20 real estate today); wrote new topics 21-23, used 21 (owner's phone time). Instagram channel disconnected in Buffer; IG post will error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "20:00",
+   "type": "video",
+   "topic_id": 24,
+   "file": "posts/auto/2026-12-08-20-video.mp4",
+   "buffer_post_id": "6b180711c8594894df8020e6",
+   "instagram_post_id": "6b1807138a30e5efa6d1eb0c",
+   "note": "All earlier topic themes within 3 days (19 payment reminder, 20 real estate, 22 incoming calls/coaching, 23 restaurant today); wrote new topics 24-26, used 24 (English-speaking customer calls). Music index 0 (corporate tech). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "21:00",
+   "type": "image",
+   "topic_id": 27,
+   "file": "posts/auto/2026-12-08-21-image.png",
+   "buffer_post_id": "6b1813d09f209fd9845d9536",
+   "instagram_post_id": "6b1813d1ab139e14435b370c",
+   "note": "All earlier themes within 3 days; wrote new topics 27-29, used 27 (business types roundup). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "22:00",
+   "type": "video",
+   "topic_id": 30,
+   "file": "posts/auto/2026-12-08-22-video.mp4",
+   "buffer_post_id": "6b1823b5e263ac2910e2c01d",
+   "instagram_post_id": "6b1823b7e263ac2910e2c3ca",
+   "note": "All existing topic themes within 3 days (25 order confirm, 26 AI disclosure/trust, 28 talk-time pricing, 29 list setup); wrote new topics 30-32, used 30 (old customer list re-engagement). Music index 1 (upbeat piano). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "23:00",
+   "type": "video",
+   "topic_id": 33,
+   "file": "posts/auto/2026-12-08-23-video.mp4",
+   "buffer_post_id": "6b18317325226b948ef89997",
+   "instagram_post_id": "6b183175618abf9020b9f1ec",
+   "note": "All unused topics (25,26,28,29,31,32) shared a theme posted within 3 days; wrote new topics 33-35, used 33 (school parent-meeting appointment booking). Music index 2. Instagram channel still disconnected in Buffer; IG post will likely error."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 36,
+   "file": "posts/auto/2026-12-09-09-video.mp4",
+   "buffer_post_id": "6b18bde86c8b830c75edaad8",
+   "instagram_post_id": "6b18bdea03621d50715bd990",
+   "note": "All existing BA themes posted within 3 days (12-09 12:00 clinic manual post also scheduled); wrote new topics 36-38, used 36 (interested-customer dashboard). Music index 0 (corporate tech). Instagram channel reconnected in Buffer."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "10:00",
+   "type": "video",
+   "topic_id": 37,
+   "file": "posts/auto/2026-12-09-10-video.mp4",
+   "buffer_post_id": "6b18cbec94ff621856378944",
+   "instagram_post_id": "6b18cbed03621d5071628099",
+   "note": "Topic 37 (staff on leave, incoming calls; new angle from 12-09 batch). Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "11:00",
+   "type": "video",
+   "topic_id": 39,
+   "file": "posts/auto/2026-12-09-11-video.mp4",
+   "buffer_post_id": "6b18d9c4e1411cd087771854",
+   "instagram_post_id": "6b18d9c6ee4647a4ea5981c6",
+   "note": "All unused BA themes posted within 3 days or same-day (38 incoming calls = same theme as 37 today, 13/34 clinic scheduled 12:00); wrote new topics 39-41, used 39 (busy line / many calls at once, last many-calls post 12-07 23:00). Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 42,
+   "file": "posts/auto/2026-12-09-13-video.mp4",
+   "buffer_post_id": "6b18f63be4418da6b9f37087",
+   "instagram_post_id": "6b18f63c485da12a24fa69de",
+   "note": "All unused BA themes posted within 3 days or same-day; wrote new topics 42-44, used 42 (seasonal staffing + talk-time pricing; last pricing post 12-07). Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "14:00",
+   "type": "video",
+   "topic_id": 19,
+   "file": "posts/auto/2026-12-09-14-video.mp4",
+   "buffer_post_id": "6b19043f3c1a4a5b6b5eef4d",
+   "instagram_post_id": "6b190441485da12a240230e5",
+   "note": "All unused BA topics shared a theme posted within 3 days or today; used 19 (school fee reminder to guardians; payment-reminder theme last 12-08 12:00 with a different hook, no school post today). Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "15:00",
+   "type": "video",
+   "topic_id": 44,
+   "file": "posts/auto/2026-12-09-15-video.mp4",
+   "buffer_post_id": "6b1912640604ac486e25a8da",
+   "instagram_post_id": "6b1912653ea3c8f9dc372f0f",
+   "note": "All BA themes posted within 3 days; used 44 (real estate flat-visit follow-up; last real-estate post 12-08 17:00, none today). New female-caller joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "16:00",
+   "type": "video",
+   "topic_id": 38,
+   "file": "posts/auto/2026-12-09-16-video.mp4",
+   "buffer_post_id": "6b19204d2a493b5414db805f",
+   "instagram_post_id": "6b19204f1e49d360850a0550",
+   "note": "Topic 38 (same-question incoming calls) never posted; no FAQ/same-question theme on page in 3 days. New male-caller joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "17:00",
+   "type": "video",
+   "topic_id": 35,
+   "file": "posts/auto/2026-12-09-17-video.mp4",
+   "buffer_post_id": "6b192e68d1bbd1ce43138a30",
+   "instagram_post_id": "6b192e69d1bbd1ce43138a81",
+   "note": "All BA themes posted within 3 days; used 35 (night orders / 24h order-confirm call; 24h theme last 12-07, order-confirm last 12-08, none today). Male caller. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "18:00",
+   "type": "video",
+   "topic_id": 26,
+   "file": "posts/auto/2026-12-09-18-video.mp4",
+   "buffer_post_id": "6b193c98f7caff549d0169b0",
+   "instagram_post_id": "6b193c996143ac6c0cc3b279",
+   "note": "All BA themes posted within 3 days; used 26 (AI says it is AI at call start; trust/AI-disclosure theme last 12-07 20:00, none today). New female-caller 'four of us called' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 40,
+   "file": "posts/auto/2026-12-09-19-video.mp4",
+   "buffer_post_id": "6b194a69237d669810dcb33b",
+   "instagram_post_id": "6b194a6a2640f681d1fe1b9d",
+   "note": "All BA themes posted within 3 days; used 40 (telecaller hiring; telecaller theme last 12-07 topic 3, none today). New female-caller 'job interview tomorrow' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "20:00",
+   "type": "video",
+   "topic_id": 34,
+   "file": "posts/auto/2026-12-09-20-video.mp4",
+   "buffer_post_id": "6b195891413e1cefeb0d6c55",
+   "instagram_post_id": "6b19589239b2f95cd67db489",
+   "note": "All BA themes posted within 3 days; used 34 (clinic follow-up checkup serial; clinic theme last 12-07, none today). New male-caller 'calendar is last year's' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 28,
+   "file": "posts/auto/2026-12-09-21-video.mp4",
+   "buffer_post_id": "6b1966dd7bca07b7db032e96",
+   "instagram_post_id": "6b1966df1cbe600c37d080a0",
+   "note": "Lowest unused topic with no same-theme post today: 28 (talk-time pricing, never posted). New female-caller 'paid full month, few calls' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "22:00",
+   "type": "video",
+   "topic_id": 31,
+   "file": "posts/auto/2026-12-09-22-video.mp4",
+   "buffer_post_id": "6b1974b11494594d43955103",
+   "instagram_post_id": "6b1974b3ddf2565586f7ae2a",
+   "note": "All BA themes posted within 3 days; used 31 (coaching lead follow-up; coaching last 12-08 16:00, lead follow-up last 12-07 21:00, none today). Male caller 'number paper used for singara' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "23:00",
+   "type": "video",
+   "topic_id": 23,
+   "file": "posts/auto/2026-12-09-23-video.mp4",
+   "buffer_post_id": "6b1982f77ffccfe61dd99b1d",
+   "instagram_post_id": "6b1982faefb7062ee515a15b",
+   "note": "All BA themes posted within 3 days; used 23 (restaurant table booking; table-booking theme never posted, restaurant last 12-09 18:00 with AI-disclosure theme). Female caller 'booking written on tissue' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 45,
+   "file": "posts/auto/2026-12-10-09-video.mp4",
+   "buffer_post_id": "6b1a0f74e5ae130049b223bb",
+   "instagram_post_id": "6b1a0f76a80305c0eb70d3bd",
+   "note": "All unused BA topics shared a theme posted within 3 days; wrote NEW topics 45-47 (live dashboard for owner away, lunch-break missed calls, WordPress/Shopify order calls), used 45. Male owner 'ledger is in your bag' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "10:00",
+   "type": "video",
+   "topic_id": 46,
+   "file": "posts/auto/2026-12-10-10-video.mp4",
+   "buffer_post_id": "6b1a1d44563a660e2796c98f",
+   "instagram_post_id": "6b1a1d45e61d3cb91f2d31b9",
+   "note": "All BA themes posted within 3 days; used 46 (lunch-break missed incoming calls; written at 09:00 as new angle, not posted before; today only dashboard 45). Female caller 'everyone went to eat rice... phone too' joke. Music index 0 (corporate tech)."
+  }
+ ],
+ "used_school_topic_ids": [
+  1,
+  4,
+  3,
+  2,
+  5,
+  7,
+  8,
+  9,
+  11,
+  6,
+  10,
+  13,
+  14,
+  16,
+  19,
+  20,
+  22,
+  25,
+  12,
+  30,
+  31,
+  32,
+  33,
+  28,
+  36,
+  39,
+  42,
+  38,
+  45,
+  26,
+  23,
+  44,
+  17,
+  48,
+  29,
+  49,
+  52,
+  50
+ ],
+ "school_history": [
+  {
+   "date": "2026-12-07",
+   "slot": "18:30",
+   "type": "video",
+   "topic_id": 1,
+   "file": "posts/school/2026-12-07-1830-video.mp4",
+   "buffer_post_id": "6b1698857efd394917f855c1",
+   "instagram_post_id": "6b1698877fdb9995a0861c29"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 4,
+   "file": "posts/school/2026-12-07-1930-video.mp4",
+   "buffer_post_id": "6b16a733992d84edac5a3c2e",
+   "instagram_post_id": "6b16a73452ce5dd71492349f"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "20:30",
+   "type": "video",
+   "topic_id": 3,
+   "file": "posts/school/2026-12-07-2030-video.mp4",
+   "buffer_post_id": "6b16b4c5c611582b05c4e9a6",
+   "instagram_post_id": "6b16b4c73dd5cc997372482a"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 2,
+   "file": "posts/school/2026-12-07-2130-video.mp4",
+   "buffer_post_id": "6b16c35b47b9bc0d1dc94091",
+   "instagram_post_id": "6b16c35d27136c9b544eac65"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "22:30",
+   "type": "video",
+   "topic_id": 5,
+   "file": "posts/school/2026-12-07-2230-video.mp4",
+   "buffer_post_id": "6b16d0f01aabade460da717f",
+   "instagram_post_id": "6b16d0f261e966098b09aa02"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "23:30",
+   "type": "video",
+   "topic_id": 7,
+   "file": "posts/school/2026-12-07-2330-video.mp4",
+   "buffer_post_id": "6b16df4c6adf7a9748bf0838",
+   "instagram_post_id": "6b16df4eb0836c702c0301a8"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 8,
+   "file": "posts/school/2026-12-08-0930-video.mp4",
+   "buffer_post_id": "6b176b7b2b7208a761392341",
+   "instagram_post_id": "6b176b7c633bd0885ba30bee",
+   "note": "Instagram channel disconnected in Buffer"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "10:30",
+   "type": "video",
+   "topic_id": 9,
+   "file": "posts/school/2026-12-08-1030-video.mp4",
+   "buffer_post_id": "6b1779d12b7208a761403cd3",
+   "instagram_post_id": "6b1779d3b0e92e6cb1bb61a5",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 11,
+   "file": "posts/school/2026-12-08-1130-video.mp4",
+   "buffer_post_id": "6b1787b8fefd84487b409210",
+   "instagram_post_id": "6b1787b9ca111b1e872d1ee8",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "12:30",
+   "type": "video",
+   "topic_id": 6,
+   "file": "posts/school/2026-12-08-1230-video.mp4",
+   "buffer_post_id": "6b1795e094f7f1d40f718bce",
+   "instagram_post_id": "6b1795e2ee2d0d488212d03a",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 10,
+   "file": "posts/school/2026-12-08-1330-video.mp4",
+   "buffer_post_id": "6b17a4b5ee2d0d48821a1e69",
+   "instagram_post_id": "6b17a4b6ee2d0d48821a1f41",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "14:30",
+   "type": "video",
+   "topic_id": 13,
+   "file": "posts/school/2026-12-08-1430-video.mp4",
+   "buffer_post_id": "6b17b1c17206e7ff6215c2e2",
+   "instagram_post_id": "6b17b1c27206e7ff6215c374",
+   "note": "Instagram channel disconnected in Buffer; IG post will error until reconnected"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "15:30",
+   "type": "video",
+   "topic_id": 14,
+   "file": "posts/school/2026-12-08-1530-video.mp4",
+   "buffer_post_id": "6b17c03e3f1118fb37a840c1",
+   "instagram_post_id": "6b17c03f3c2ea77645f6401d",
+   "note": "Topic 12 skipped (marksheet theme within 3 days). Instagram channel disconnected in Buffer."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "16:30",
+   "type": "video",
+   "topic_id": 16,
+   "file": "posts/school/2026-12-08-1630-video.mp4",
+   "buffer_post_id": "6b17cea2f2d1e54d1c77f80e",
+   "instagram_post_id": "6b17cea3da1cd13e1097822c",
+   "note": "New topics 16-18 written (all older school topics within 3 days). Instagram channel disconnected in Buffer; IG post will error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "17:30",
+   "type": "video",
+   "topic_id": 19,
+   "file": "posts/school/2026-12-08-1730-video.mp4",
+   "buffer_post_id": "6b17dc7307c0aaa851d43775",
+   "instagram_post_id": "6b17dc75d6ddc93db1e5d05d",
+   "note": "New topics 19-21 written (17 results and 18 parent communication themes within 3 days). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "18:30",
+   "type": "video",
+   "topic_id": 20,
+   "file": "posts/school/2026-12-08-1830-video.mp4",
+   "buffer_post_id": "6b17eb10f8ddceb224c9dd5c",
+   "instagram_post_id": "6b17eb112ad9763be73a59fa",
+   "note": "Topic 20 (headmaster file pile); 12/21 marksheet, 15 modernize, 17 results, 18 parent comm themes within 3 days. Music index 0 (corporate tech). Instagram channel disconnected in Buffer."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 22,
+   "file": "posts/school/2026-12-08-1930-video.mp4",
+   "buffer_post_id": "6b17f8a603b357dfaca0a2cb",
+   "instagram_post_id": "6b17f8a7a4ce09588b207695",
+   "note": "New topics 22-24 written (all older themes within 3 days); used 22 (month-end attendance report). Music index 1 (upbeat piano). Instagram channel disconnected in Buffer; IG post will error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "20:30",
+   "type": "video",
+   "topic_id": 25,
+   "file": "posts/school/2026-12-08-2030-video.mp4",
+   "buffer_post_id": "6b1807144ae38077d6965a1c",
+   "instagram_post_id": "6b1807160e7fb9834d41c540",
+   "note": "All older themes within 3 days (21 marksheet, 23 fee, 24 student info/ID); wrote new topics 25-27, used 25 (exam creation). Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer; IG post will likely error until reconnected."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 12,
+   "file": "posts/school/2026-12-08-2130-video-v2.mp4",
+   "buffer_post_id": "6b1815a4b21dd8adab7dc33a",
+   "instagram_post_id": "6b1815a69f209fd9845ee4c8",
+   "note": "First made topic 28 (new academic year) but deleted those 2 own posts: same-day theme overlap with topic 14 (student info, 15:30). Used topic 12 (marksheet PDF print/share; last marksheet post 12-07 18:30). Music index 0. Instagram channel disconnected in Buffer."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "22:30",
+   "type": "video",
+   "topic_id": 30,
+   "file": "posts/school/2026-12-08-2230-video.mp4",
+   "buffer_post_id": "6b1823b9c338e54a8c6888c6",
+   "instagram_post_id": "6b1823bbc338e54a8c68897f",
+   "note": "All existing school themes within 3 days; wrote new topics 30-32, used 30 (fee receipt; no fee post today, last fee post 12-07 22:30). Music index 1 (upbeat piano). Instagram channel disconnected in Buffer."
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "23:30",
+   "type": "video",
+   "topic_id": 31,
+   "file": "posts/school/2026-12-08-2330-video.mp4",
+   "buffer_post_id": "6b183176618abf9020b9f2f2",
+   "instagram_post_id": "6b183177618abf9020b9f412",
+   "note": "Topic 31 (auto GPA, night calculation angle); last GPA post 12-07 21:30. Music index 2 (calm lo-fi). Instagram channel disconnected in Buffer."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 32,
+   "file": "posts/school/2026-12-09-0930-video.mp4",
+   "buffer_post_id": "6b18bdeb9deff8d778daee08",
+   "instagram_post_id": "6b18bded94ff62185630d0f4",
+   "note": "Every school feature posted within 3 days; used topic 32 (result-day crowd at office), oldest theme (parent result last 12-07 20:30), new angle. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "10:30",
+   "type": "video",
+   "topic_id": 33,
+   "file": "posts/school/2026-12-09-1030-video.mp4",
+   "buffer_post_id": "6b18cbef03621d50716281a8",
+   "instagram_post_id": "6b18cbf06c8b830c75f416c3",
+   "note": "All unused school themes posted within 3 days; wrote new topics 33-35, used 33 (smart ID card angle; last ID/fingerprint post 12-08 12:30). Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 28,
+   "file": "posts/school/2026-12-09-1130-video.mp4",
+   "buffer_post_id": "6b18d9c76c8b830c75fb085e",
+   "instagram_post_id": "6b18d9c803621d50716940ff",
+   "note": "Topic 28 (new academic year; never posted, no student-info post today). Rewrote its joke (old 'three almirahs' joke duplicated today's 10:30 post) to termite-eaten register. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "12:30",
+   "type": "video",
+   "topic_id": 36,
+   "file": "posts/school/2026-12-09-1230-video.mp4",
+   "buffer_post_id": "6b18e79b9deff8d778eed47c",
+   "instagram_post_id": "6b18e79d6c8b830c750119ed",
+   "note": "All unused school themes posted within 3 days; wrote new topics 36-38, used 36 (teacher time / Friday ledger joke; last teacher-time post 12-07 23:30). Music index 0 (corporate tech). BA 12:00 skipped: pre-scheduled manual clinic post (6b163d8f214dac02093f62db)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 39,
+   "file": "posts/school/2026-12-09-1330-video.mp4",
+   "buffer_post_id": "6b18f63ee863bd92c5fd0eb8",
+   "instagram_post_id": "6b18f63f638e076e19a301bb",
+   "note": "All unused school themes posted within 3 days or same-day; wrote new topics 39-41, used 39 (one platform: fee/attendance/result in three rooms; last one-platform post 12-08 09:30). Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "14:30",
+   "type": "video",
+   "topic_id": 42,
+   "file": "posts/school/2026-12-09-1430-video.mp4",
+   "buffer_post_id": "6b190442638e076e19aae446",
+   "instagram_post_id": "6b19044422af886300ef45b9",
+   "note": "All school themes posted within 3 days; wrote new topics 42-44, used 42 (madrasa exam result, staff totals disagree joke; last madrasa post 12-08 10:30). Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "15:30",
+   "type": "video",
+   "topic_id": 38,
+   "file": "posts/school/2026-12-09-1530-video.mp4",
+   "buffer_post_id": "6b1912663ea3c8f9dc372f81",
+   "instagram_post_id": "6b191267308d8eee182aaff9",
+   "note": "All school themes posted within 3 days; used 38 (class/subject result analysis; oldest theme, last 12-08 11:30). Rewrote its joke/hook (old 'file pile'/'meeting' hook repeated earlier posts). Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "16:30",
+   "type": "video",
+   "topic_id": 45,
+   "file": "posts/school/2026-12-09-1630-video.mp4",
+   "buffer_post_id": "6b19205126ae418dcf5a13ce",
+   "instagram_post_id": "6b1920522a493b5414db8450",
+   "note": "All school themes posted within 3 days; wrote new topics 45-47 and used 45 (merit list, oldest theme: last 12-08 17:30). New tie/toss joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "17:30",
+   "type": "video",
+   "topic_id": 26,
+   "file": "posts/school/2026-12-09-1730-video.mp4",
+   "buffer_post_id": "6b192e6b0f245079dc37a907",
+   "instagram_post_id": "6b192e6cd1bbd1ce43138bc7",
+   "note": "All school themes posted within 3 days; used 26 (coaching weekly exam results; coaching theme oldest, last 12-08 13:30). New female-parent joke 'next week's exam already here'. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "18:30",
+   "type": "video",
+   "topic_id": 23,
+   "file": "posts/school/2026-12-09-1830-video.mp4",
+   "buffer_post_id": "6b193c9b6143ac6c0cc3b2f9",
+   "instagram_post_id": "6b193c9c6143ac6c0cc3b350",
+   "note": "All school themes posted within 3 days; used 23 (fee collection: who paid / who didn't; fee theme last 12-08 22:30, none today as main theme). New male-guardian 'name twice in ledger' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 44,
+   "file": "posts/school/2026-12-09-1930-video.mp4",
+   "buffer_post_id": "6b194a6c2640f681d1fe1c58",
+   "instagram_post_id": "6b194a6d237d669810dcb49b",
+   "note": "All school themes posted within 3 days; used 44 (marksheet PDF share; marksheet theme last 12-08 21:30, none today). New male-guardian 'photocopy shop owner at in-laws' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "20:30",
+   "type": "video",
+   "topic_id": 17,
+   "file": "posts/school/2026-12-09-2030-video.mp4",
+   "buffer_post_id": "6b19589439b2f95cd67db51f",
+   "instagram_post_id": "6b1958962fefbc4a91e19107",
+   "note": "All school themes posted within 3 days; used 17 (exam creation to result; exam theme last 12-08 20:30, none today). New female-parent 'only the adding is left' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 48,
+   "file": "posts/school/2026-12-09-2130-video.mp4",
+   "buffer_post_id": "6b1966e080fb2e9b88a69e7b",
+   "instagram_post_id": "6b1966e2ccf7978651fd9303",
+   "note": "All unused school topics overlap a theme already posted today; wrote NEW topic 48 (report generation + class-wise analysis for committee meeting; report theme last 12-08 14:30). New male caller 'pen ink ran out' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "22:30",
+   "type": "video",
+   "topic_id": 29,
+   "file": "posts/school/2026-12-09-2230-video.mp4",
+   "buffer_post_id": "6b1974b5ddf2565586f7af5d",
+   "instagram_post_id": "6b1974b620c8418ff30d7e76",
+   "note": "All school themes posted within 3 days; used 29 (fingerprint attendance; attendance last 12-08 19:30, none today). Female teacher 'roll 42 present for tomorrow' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "23:30",
+   "type": "video",
+   "topic_id": 49,
+   "file": "posts/school/2026-12-09-2330-video.mp4",
+   "buffer_post_id": "6b19830dd8cbf9aed435f1b0",
+   "instagram_post_id": "6b19830ffbd0a011a21a97d8",
+   "note": "All unused school topics overlap a theme posted today; wrote NEW topics 49-51 (auto GPA, college, headmaster), used 49 (GPA; last GPA post 12-08 23:30). Male guardian / 'A vs A-minus staffroom fight' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 52,
+   "file": "posts/school/2026-12-10-0930-video.mp4",
+   "buffer_post_id": "6b1a0f7850a80a4ca8e6aea2",
+   "instagram_post_id": "6b1a0f79a80305c0eb70d3bf",
+   "note": "All unused school topics shared a theme posted within 3 days; wrote NEW topics 52-54 (parents' meeting subject analysis, new-session student info, result-day calls), used 52. Female parent 'meeting ended while searching the register' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "10:30",
+   "type": "video",
+   "topic_id": 50,
+   "file": "posts/school/2026-12-10-1030-video.mp4",
+   "buffer_post_id": "6b1a1d47ea9a707d393fa57e",
+   "instagram_post_id": "6b1a1d48e61d3cb91f2d31bd",
+   "note": "All school themes posted within 3 days; used 50 (college sections results in one place; college theme last 12-08 16:30, none today). Wrote funny: female principal / 'register in three teachers' bags, all on leave' joke. Music index 1 (upbeat piano)."
+  }
+ ],
+ "handled_comment_ids": [
+  "122096022309579722_2141094759852253",
+  "122096022309579722_2578517259225784",
+  "122096100045579722_1697859588667139",
+  "122096123319579722_1739284337822712",
+  "122096160741579722_1141845801891003",
+  "122096414925579722_1848021783013936",
+  "122096486691579722_1878802236601783",
+  "122128442937367000_2092424584873236",
+  "122128464129367000_1131085763091232",
+  "122128467453367000_1234560575581738",
+  "122128472535367000_1868924077755098",
+  "122128515747367000_29416523591309598",
+  "122128519527367000_932126209892766"
+ ],
+ "handled_message_ids": []
 }
