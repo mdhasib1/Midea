@@ -51,7 +51,8 @@
   49,
   50,
   4,
-  52
+  52,
+  55
  ],
  "history": [
   {
@@ -578,6 +579,16 @@
    "buffer_post_id": "6b1ac69c1d992dce05cd6b48",
    "instagram_post_id": "6b1ac69e3d1ab2ccc370f292",
    "note": "All BA topics' themes ran within 3 days; wrote new topics 52-54 (live-sale call storm, real-estate installment reminder, coaching demo-class follow-up), used 52 (many calls at once; last 12-09 11:00 Dhaka). Female customer 'calling half an hour for the red dress from the live' / owner 'I do the live, the phone and the packing' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "23:00",
+   "type": "video",
+   "topic_id": 55,
+   "file": "posts/auto/2026-12-10-23-video.mp4",
+   "buffer_post_id": "6b1ad45adebf858b01a8d848",
+   "instagram_post_id": "6b1ad45bc5714f8d6e1b400f",
+   "note": "All BA topic themes ran within 3 days (53 real-estate/payment and 54 coaching clash with today's posts); wrote new topics 55-57 (returned parcel/order confirm before courier, owner stuck in traffic, fair leads follow-up), used 55 (order-confirm-before-delivery last 12-08 11:00 Dhaka, none today). Courier 'customer says never ordered' / owner 'how do I call, I pack all day' joke. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -630,7 +641,8 @@
   18,
   61,
   62,
-  65
+  65,
+  68
  ],
  "school_history": [
   {
@@ -1125,6 +1137,16 @@
    "buffer_post_id": "6b1ac69fa001f2f92d7f2538",
    "instagram_post_id": "6b1ac6a1b7365a90c6c1a4d7",
    "note": "All school themes posted within 3 days; wrote new topics 65-67 (committee wants report today, ID card gate rush, teacher paperwork time), used 65 (report generation; last 12-09 21:30 Dhaka). Male committee chairman / head teacher 'first tell me which register is right' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "23:30",
+   "type": "video",
+   "topic_id": 68,
+   "file": "posts/school/2026-12-10-2330-video.mp4",
+   "buffer_post_id": "6b1ad45c800fdb40647f3870",
+   "instagram_post_id": "6b1ad45e8ca816b7a630555d",
+   "note": "All school themes posted within 3 days (66 ID card, 67 teacher time both today); wrote new topics 68-70 (who is first in class/merit list, expat father wants marksheet, subject-wise weakness before meeting), used 68 (merit list last 12-09 16:30 Dhaka, none today). Female guardian 'both kids say they're first' / teacher 'both first in two registers, searching the third' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
