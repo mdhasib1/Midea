@@ -48,7 +48,8 @@
   29,
   13,
   6,
-  49
+  49,
+  50
  ],
  "history": [
   {
@@ -545,6 +546,16 @@
    "buffer_post_id": "6b1a9c079f7d1d9d61acf859",
    "instagram_post_id": "6b1a9c094b3ea34360cab924",
    "note": "All BA topics/themes posted within 3 days (5 payment, 25 order-confirm, 32 website, 41 night, 43 AI-disclosure all clash); wrote new topics 49-51 (restaurant phone orders, coaching batch inquiries, new business setup), used 49 (restaurant last 12-09 23:00 table booking, none today). Female customer 'onion in one hand, phone in other' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "20:00",
+   "type": "video",
+   "topic_id": 50,
+   "file": "posts/auto/2026-12-10-20-video.mp4",
+   "buffer_post_id": "6b1aaa2f10743a008f0301a5",
+   "instagram_post_id": "6b1aaa3159c3064330a48b4e",
+   "note": "All BA themes posted within 3 days; used 50 (coaching batch inquiry calls during class; never posted; coaching last 12-09 22:00 admission follow-up, none today; closest overlap 12-08 admission-season calls). Female student 'teacher answering with chalk in hand' joke. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -594,7 +605,8 @@
   59,
   27,
   46,
-  18
+  18,
+  61
  ],
  "school_history": [
   {
@@ -1059,6 +1071,16 @@
    "buffer_post_id": "6b1a9c0a75b17ec85487ffbc",
    "instagram_post_id": "6b1a9c0c0cf73148a377b540",
    "note": "All school themes posted within 3 days; used 18 (parent communication: phoning parents one by one; never posted; results-to-parents last 12-09, none today). Male guardian 'phone battery died calling everyone' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "20:30",
+   "type": "video",
+   "topic_id": 61,
+   "file": "posts/school/2026-12-10-2030-video.mp4",
+   "buffer_post_id": "6b1aaa3210743a008f0303a5",
+   "instagram_post_id": "6b1aaa3405aece22e38669c0",
+   "note": "Used 61 (new teacher can't read old register; never posted; no teacher-handover theme within 3 days). Female guardian 'need a dictionary to read old sir's handwriting' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
