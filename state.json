@@ -38,7 +38,8 @@
   34,
   28,
   31,
-  23
+  23,
+  45
  ],
  "history": [
   {
@@ -426,6 +427,16 @@
    "buffer_post_id": "6b1982f77ffccfe61dd99b1d",
    "instagram_post_id": "6b1982faefb7062ee515a15b",
    "note": "All BA themes posted within 3 days; used 23 (restaurant table booking; table-booking theme never posted, restaurant last 12-09 18:00 with AI-disclosure theme). Female caller 'booking written on tissue' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 45,
+   "file": "posts/auto/2026-12-10-09-video.mp4",
+   "buffer_post_id": "6b1a0f74e5ae130049b223bb",
+   "instagram_post_id": "6b1a0f76a80305c0eb70d3bd",
+   "note": "All unused BA topics shared a theme posted within 3 days; wrote NEW topics 45-47 (live dashboard for owner away, lunch-break missed calls, WordPress/Shopify order calls), used 45. Male owner 'ledger is in your bag' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -464,7 +475,8 @@
   17,
   48,
   29,
-  49
+  49,
+  52
  ],
  "school_history": [
   {
@@ -820,6 +832,16 @@
    "buffer_post_id": "6b19830dd8cbf9aed435f1b0",
    "instagram_post_id": "6b19830ffbd0a011a21a97d8",
    "note": "All unused school topics overlap a theme posted today; wrote NEW topics 49-51 (auto GPA, college, headmaster), used 49 (GPA; last GPA post 12-08 23:30). Male guardian / 'A vs A-minus staffroom fight' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 52,
+   "file": "posts/school/2026-12-10-0930-video.mp4",
+   "buffer_post_id": "6b1a0f7850a80a4ca8e6aea2",
+   "instagram_post_id": "6b1a0f79a80305c0eb70d3bf",
+   "note": "All unused school topics shared a theme posted within 3 days; wrote NEW topics 52-54 (parents' meeting subject analysis, new-session student info, result-day calls), used 52. Female parent 'meeting ended while searching the register' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
