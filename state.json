@@ -45,7 +45,8 @@
   48,
   20,
   22,
-  29
+  29,
+  13
  ],
  "history": [
   {
@@ -512,6 +513,16 @@
    "buffer_post_id": "6b1a71489e60d6d5f6947535",
    "instagram_post_id": "6b1a7149ededef7c06f036f1",
    "note": "Topic 29 (customer list Excel/CSV upload; never posted; no list-upload theme within 3 days). Male boss 'still on the first page of the list' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "17:00",
+   "type": "video",
+   "topic_id": 13,
+   "file": "posts/auto/2026-12-10-17-video.mp4",
+   "buffer_post_id": "6b1a7fe176a667c5365fbd09",
+   "instagram_post_id": "6b1a7fe203a432177a975fe4",
+   "note": "All BA themes posted within 3 days; used 13 (clinic appointment booking + SMS; never posted; clinic last 12-09 20:00 follow-up checkup, none today). Female patient 'doctor took the serial book into the chamber' joke. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -558,7 +569,8 @@
   41,
   40,
   56,
-  59
+  59,
+  27
  ],
  "school_history": [
   {
@@ -993,6 +1005,16 @@
    "buffer_post_id": "6b1a71b81c984e8abe18cc72",
    "instagram_post_id": "6b1a71b99e60d6d5f6948bde",
    "note": "All school themes posted within 3 days; wrote new topics 59-61 (annual exam result season, fee receipt book, new teacher register), used 59. Male guardian 'searching whose exam script is whose' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "17:30",
+   "type": "video",
+   "topic_id": 27,
+   "file": "posts/school/2026-12-10-1730-video.mp4",
+   "buffer_post_id": "6b1a7fe4b22625cef2b297e3",
+   "instagram_post_id": "6b1a7fe5d9fea6d0382fddec",
+   "note": "All school themes posted within 3 days; used 27 (teachers' time; never posted; teacher-time last 12-09 12:30, none today). Male headmaster 'which class was it today?' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
