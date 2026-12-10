@@ -44,7 +44,8 @@
   47,
   48,
   20,
-  22
+  22,
+  29
  ],
  "history": [
   {
@@ -501,6 +502,16 @@
    "buffer_post_id": "6b1a63fa5249862a548ffe4d",
    "instagram_post_id": "6b1a63fbededef7c06ec36e3",
    "note": "Topic 1 abandoned cart allowed (last on page 12-07 14:00, outside 3 days); refreshed funny/caption/script. Female boss + staff 'searching the cart in the godown' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "16:00",
+   "type": "video",
+   "topic_id": 29,
+   "file": "posts/auto/2026-12-10-16-video.mp4",
+   "buffer_post_id": "6b1a71489e60d6d5f6947535",
+   "instagram_post_id": "6b1a7149ededef7c06f036f1",
+   "note": "Topic 29 (customer list Excel/CSV upload; never posted; no list-upload theme within 3 days). Male boss 'still on the first page of the list' joke. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -546,7 +557,8 @@
   55,
   41,
   40,
-  56
+  56,
+  59
  ],
  "school_history": [
   {
@@ -971,6 +983,16 @@
    "buffer_post_id": "6b1a63fd65cd15da0350ee9f",
    "instagram_post_id": "6b1a63fe9e60d6d5f6907f82",
    "note": "All school topics/themes posted within 3 days; wrote new topics 56-58; used 56 (smart ID card, new angle: glued photo fell off; ID card last 12-09 10:30 Dhaka, none today). Female guardian joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "16:30",
+   "type": "video",
+   "topic_id": 59,
+   "file": "posts/school/2026-12-10-1630-video.mp4",
+   "buffer_post_id": "6b1a71b81c984e8abe18cc72",
+   "instagram_post_id": "6b1a71b99e60d6d5f6948bde",
+   "note": "All school themes posted within 3 days; wrote new topics 59-61 (annual exam result season, fee receipt book, new teacher register), used 59. Male guardian 'searching whose exam script is whose' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
