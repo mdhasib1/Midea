@@ -50,7 +50,8 @@
   6,
   49,
   50,
-  4
+  4,
+  52
  ],
  "history": [
   {
@@ -567,6 +568,16 @@
    "buffer_post_id": "6b1ab84785ec0adc29ce06f7",
    "instagram_post_id": "6b1ab849ad261314e4873e7b",
    "note": "Used 4 (easy setup: list Excel/CSV or website; setup theme last 12-07 16:00, outside 3 days; lower ids 2 clinic/3 telecaller clash). Male boss 'need to hire an engineer?' / manager 'I still can't run the office printer' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "22:00",
+   "type": "video",
+   "topic_id": 52,
+   "file": "posts/auto/2026-12-10-22-video.mp4",
+   "buffer_post_id": "6b1ac69c1d992dce05cd6b48",
+   "instagram_post_id": "6b1ac69e3d1ab2ccc370f292",
+   "note": "All BA topics' themes ran within 3 days; wrote new topics 52-54 (live-sale call storm, real-estate installment reminder, coaching demo-class follow-up), used 52 (many calls at once; last 12-09 11:00 Dhaka). Female customer 'calling half an hour for the red dress from the live' / owner 'I do the live, the phone and the packing' joke. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -618,7 +629,8 @@
   46,
   18,
   61,
-  62
+  62,
+  65
  ],
  "school_history": [
   {
@@ -1103,6 +1115,16 @@
    "buffer_post_id": "6b1ab84a3980f490790b1131",
    "instagram_post_id": "6b1ab84cad261314e4873e7f",
    "note": "All school themes posted within 3 days; wrote new topics 62-64 (tea-soaked register, student count mismatch, old result records), used 62. Male guardian asks birth date from admission form / 'only tea stain is visible' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "22:30",
+   "type": "video",
+   "topic_id": 65,
+   "file": "posts/school/2026-12-10-2230-video.mp4",
+   "buffer_post_id": "6b1ac69fa001f2f92d7f2538",
+   "instagram_post_id": "6b1ac6a1b7365a90c6c1a4d7",
+   "note": "All school themes posted within 3 days; wrote new topics 65-67 (committee wants report today, ID card gate rush, teacher paperwork time), used 65 (report generation; last 12-09 21:30 Dhaka). Male committee chairman / head teacher 'first tell me which register is right' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
