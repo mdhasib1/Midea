@@ -46,7 +46,8 @@
   20,
   22,
   29,
-  13
+  13,
+  6
  ],
  "history": [
   {
@@ -523,6 +524,16 @@
    "buffer_post_id": "6b1a7fe176a667c5365fbd09",
    "instagram_post_id": "6b1a7fe203a432177a975fe4",
    "note": "All BA themes posted within 3 days; used 13 (clinic appointment booking + SMS; never posted; clinic last 12-09 20:00 follow-up checkup, none today). Female patient 'doctor took the serial book into the chamber' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "18:00",
+   "type": "video",
+   "topic_id": 6,
+   "file": "posts/auto/2026-12-10-18-video.mp4",
+   "buffer_post_id": "6b1a8e18ed59ea56ee9fe884",
+   "instagram_post_id": "6b1a8e1966e1be5098ed6c86",
+   "note": "All BA themes posted within 3 days; used 6 (24/7 late-night incoming calls; last 12-07 19:00; no night-call theme today). Male customer 'I'm the guard, phone was ringing so I picked up' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -570,7 +581,8 @@
   40,
   56,
   59,
-  27
+  27,
+  46
  ],
  "school_history": [
   {
@@ -1015,6 +1027,16 @@
    "buffer_post_id": "6b1a7fe4b22625cef2b297e3",
    "instagram_post_id": "6b1a7fe5d9fea6d0382fddec",
    "note": "All school themes posted within 3 days; used 27 (teachers' time; never posted; teacher-time last 12-09 12:30, none today). Male headmaster 'which class was it today?' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "18:30",
+   "type": "video",
+   "topic_id": 46,
+   "file": "posts/school/2026-12-10-1830-video.mp4",
+   "buffer_post_id": "6b1a8e1b08f0356dba3fa597",
+   "instagram_post_id": "6b1a8e1c17557ea6e972fd29",
+   "note": "All school themes posted within 3 days; used 46 (monthly fee report; never posted; fee last 12-09 18:30 who-paid, none today). Female committee chair 'added three times, three different totals' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
