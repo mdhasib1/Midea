@@ -52,3 +52,15 @@ Source: Buffer list_posts (sent/error, 12-08 08:00 – 12-09 21:00, includeMetri
 - **Facebook Schoolmanagementbd**: 12-08 videos reach only 1-43 (best: 10:30 college results 39, 08:30 report 25, 13:30 attendance 27, 09:30 student info 24; worst: 16:30 fee receipt / 15:30 marksheet / 17:30 GPA reach 1). Followers 15 (no new today). School page reach is ~5-10x lower than Biznessatlas.
 - **Instagram**: connected; 12-09 reels sent normally (no errors). 12-08 IG posts until 22:30 stay in error (old lost-authorization period).
 - Comments (Windsor, last 3 days): no new comments with text since the last check; all are praise. Messenger still blocked (#200 pages_messaging).
+
+## 2026-12-10 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (sent, 12-09, includeMetrics; error status 12-09 → 12-10 09:00) + Windsor facebook_organic. Run did Job A/B first (09:00 slot was 35 min away), this check right after.
+- **Facebook Biznessatlas** (12-09, 15 videos; times Dhaka):
+  - Best: 19:00 telecaller hiring (topic 40, reach 253, 1 reaction, 1 click); 16:00 same-question calls (38, reach 228); 17:00 night orders (35, reach 225); 14:00 school fee reminder (19, reach 212); 15:00 real-estate follow-up (44, reach 193); 18:00 AI-disclosure (26, reach 143).
+  - Worst: 09:00–13:00 videos (topics 36, 37, 39, 34-clinic area, 42) reach only 1-4; 20:00-23:00 metrics not in yet.
+  - Works: afternoon/evening reels (14:00-19:00) with an everyday pain hook get 140-250 reach. Morning reels (09:00-13:00) got almost no reach on 12-09 (also seen 12-08 13:00 reach 6) — possibly Facebook spreading reach across ~16 reels/day.
+- **Facebook Schoolmanagementbd** (12-09): best 17:30 weekly coaching results (26, reach 78), 16:30 merit list (45, reach 69), 18:30 fee (23, reach 39), 15:30 subject analysis (38, reach 25); worst 09:30-13:30 (reach 1-3). Same morning-low pattern.
+- Followers (Windsor page_follows): Biznessatlas 45 (12-08) → 47 (12-09) → 45 today so far; Schoolmanagementbd 15 → 16 → 15.
+- Instagram: no error posts since 12-09.
+- Comments (last 3 days): 4, all praise (no price/demo). Messenger still blocked (#200 pages_messaging).
+- Use: prefer clear everyday-pain hooks (hiring, same questions, night orders, fees) — the 09:00 BA topic 45 (owner away / live dashboard) and school 52 (parents' meeting) follow that style.
