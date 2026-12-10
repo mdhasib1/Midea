@@ -859,7 +859,27 @@
   ],
   "result": "কাজ শেষ",
   "id": 27,
-  "caption": "👩‍🏫 ক্লাস নেবেন, নাকি খাতা মেলাবেন?\nSchool Management BD-তে GPA, উপস্থিতি আর রিপোর্টের কাজ হয় সহজে, শিক্ষকের সময় বাঁচে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #DigitalEducation #Teachers #BangladeshEducation #SchoolSoftware"
+  "caption": "👩‍🏫 ক্লাস নেবেন, না খাতা মেলাবেন?\nSchool Management BD-তে GPA ও গ্রেড অটোমেটিক, উপস্থিতি আর রিপোর্ট তৈরি সহজ। ম্যানুয়াল কাজ কমে, শিক্ষকের সময় বাঁচে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #DigitalEducation #Teachers #SmartSchool #BangladeshEducation",
+  "funny": {
+   "a_name": "রহমান স্যার",
+   "a_role": "প্রধান শিক্ষক",
+   "a_voice": "male",
+   "a": "আপনার ক্লাসে ছাত্ররা বইসা আছে, আপনি কই?",
+   "a_say": "[annoyed] আপনার ক্লাসে ছাত্ররা বইসা আছে... আপনি কই?",
+   "b_name": "শ্রেণি শিক্ষক",
+   "b": "স্যার, খাতা মেলাইতেছি... আজকে কোন ক্লাস ছিল যেন?",
+   "b_say": "[nervous laugh] স্যার, খাতা মেলাইতেছি... আজকে কোন ক্লাস ছিল যেন?",
+   "punch": "আপনার স্কুলেও?",
+   "hook_say": "[curious] শিক্ষক ক্লাসে, না খাতায়? শেষটা দেখুন!",
+   "hook": "ক্লাস নেবেন, না খাতা?",
+   "h_dur": 4.0,
+   "a_dur": 3.28,
+   "a_lead": 0.08,
+   "b_lead": 0.96,
+   "b_dur": 5.04,
+   "voice_total": 18.96
+  },
+  "script": "[nervous laugh] স্যার, খাতা মেলাইতেছি... আজকে কোন ক্লাস ছিল যেন? School Management BD-তে GPA ও গ্রেড অটোমেটিক, উপস্থিতি আর রিপোর্টের কাজও সহজ, তাই শিক্ষকের সময় বাঁচে। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "tag": "নতুন শিক্ষাবর্ষ",
