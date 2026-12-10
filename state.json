@@ -491,6 +491,16 @@
    "buffer_post_id": "6b1a55e6daef79825d85f834",
    "instagram_post_id": "6b1a55e8c0e3979f17d0eeeb",
    "note": "All BA topics/themes posted within 3 days; used 22 (school-office incoming calls; never posted; school on BA last 12-09 14:00 fee-reminder outbound, none today). Male guardian 'phone in office, I'm ringing the bell' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "15:00",
+   "type": "video",
+   "topic_id": 1,
+   "file": "posts/auto/2026-12-10-15-video.mp4",
+   "buffer_post_id": "6b1a63fa5249862a548ffe4d",
+   "instagram_post_id": "6b1a63fbededef7c06ec36e3",
+   "note": "Topic 1 abandoned cart allowed (last on page 12-07 14:00, outside 3 days); refreshed funny/caption/script. Female boss + staff 'searching the cart in the godown' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -535,7 +545,8 @@
   53,
   55,
   41,
-  40
+  40,
+  56
  ],
  "school_history": [
   {
@@ -950,6 +961,16 @@
    "buffer_post_id": "6b1a55e9eaf8fcd7acaf9cc0",
    "instagram_post_id": "6b1a55eb263843d08b49f809",
    "note": "All school themes posted within 3 days; used 40 (madrasa marksheet in 3 steps; never posted; madrasa last 12-09 14:30 result-calc, marksheet last 12-09 19:30 share; none today). Male guardian 'pen ink ran out' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "15:30",
+   "type": "video",
+   "topic_id": 56,
+   "file": "posts/school/2026-12-10-1530-video.mp4",
+   "buffer_post_id": "6b1a63fd65cd15da0350ee9f",
+   "instagram_post_id": "6b1a63fe9e60d6d5f6907f82",
+   "note": "All school topics/themes posted within 3 days; wrote new topics 56-58; used 56 (smart ID card, new angle: glued photo fell off; ID card last 12-09 10:30 Dhaka, none today). Female guardian joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
