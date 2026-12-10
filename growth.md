@@ -64,3 +64,11 @@ Source: Buffer list_posts (sent, 12-09, includeMetrics; error status 12-09 → 1
 - Instagram: no error posts since 12-09.
 - Comments (last 3 days): 4, all praise (no price/demo). Messenger still blocked (#200 pages_messaging).
 - Use: prefer clear everyday-pain hooks (hiring, same questions, night orders, fees) — the 09:00 BA topic 45 (owner away / live dashboard) and school 52 (parents' meeting) follow that style.
+
+## 2026-12-10 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (12-07 → 12-10, includeMetrics) + Windsor facebook_organic. All 12-10 posts still show 0 (Buffer metrics lag ~1 day).
+- **Facebook Biznessatlas** (12-09): best 19:00 telecaller hiring (reach 253), 16:00 same-question calls (228), 17:00 night orders (225), 14:00 school fee reminder (212), 15:00 real-estate follow-up (193), 18:00 AI-disclosure (143). Worst: 09:00-13:00 (reach 1-4) AND now 20:00-23:00 too (clinic follow-up 3, pay-for-talk-time 1, coaching admission 1, restaurant table booking 0).
+- **Facebook Schoolmanagementbd** (12-09): best 17:30 coaching weekly results (78), 16:30 merit list (69), 18:30 fee (39); worst 09:30-13:30 and 20:30-23:30 (reach 1-3).
+- Works: 14:00-19:00 reels with an everyday pain hook (140-255 reach on BA). Doesn't: morning and late-night reels get almost no reach on both pages — Facebook seems to give reach to only ~5-6 reels/day/page.
+- Followers (Windsor page_follows): Biznessatlas 45 → 47 → 47 (12-08..12-10); Schoolmanagementbd 15 → 16 → 18.
+- Instagram: no error posts since 12-09. Comments (last 3 days): 4, all already handled praise. Messenger still blocked (#200 pages_messaging).

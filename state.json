@@ -49,7 +49,8 @@
   13,
   6,
   49,
-  50
+  50,
+  4
  ],
  "history": [
   {
@@ -556,6 +557,16 @@
    "buffer_post_id": "6b1aaa2f10743a008f0301a5",
    "instagram_post_id": "6b1aaa3159c3064330a48b4e",
    "note": "All BA themes posted within 3 days; used 50 (coaching batch inquiry calls during class; never posted; coaching last 12-09 22:00 admission follow-up, none today; closest overlap 12-08 admission-season calls). Female student 'teacher answering with chalk in hand' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 4,
+   "file": "posts/auto/2026-12-10-21-video.mp4",
+   "buffer_post_id": "6b1ab84785ec0adc29ce06f7",
+   "instagram_post_id": "6b1ab849ad261314e4873e7b",
+   "note": "Used 4 (easy setup: list Excel/CSV or website; setup theme last 12-07 16:00, outside 3 days; lower ids 2 clinic/3 telecaller clash). Male boss 'need to hire an engineer?' / manager 'I still can't run the office printer' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -606,7 +617,8 @@
   27,
   46,
   18,
-  61
+  61,
+  62
  ],
  "school_history": [
   {
@@ -1081,6 +1093,16 @@
    "buffer_post_id": "6b1aaa3210743a008f0303a5",
    "instagram_post_id": "6b1aaa3405aece22e38669c0",
    "note": "Used 61 (new teacher can't read old register; never posted; no teacher-handover theme within 3 days). Female guardian 'need a dictionary to read old sir's handwriting' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 62,
+   "file": "posts/school/2026-12-10-2130-video.mp4",
+   "buffer_post_id": "6b1ab84a3980f490790b1131",
+   "instagram_post_id": "6b1ab84cad261314e4873e7f",
+   "note": "All school themes posted within 3 days; wrote new topics 62-64 (tea-soaked register, student count mismatch, old result records), used 62. Male guardian asks birth date from admission form / 'only tea stain is visible' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
