@@ -40,7 +40,8 @@
   31,
   23,
   45,
-  46
+  46,
+  47
  ],
  "history": [
   {
@@ -448,6 +449,16 @@
    "buffer_post_id": "6b1a1d44563a660e2796c98f",
    "instagram_post_id": "6b1a1d45e61d3cb91f2d31b9",
    "note": "All BA themes posted within 3 days; used 46 (lunch-break missed incoming calls; written at 09:00 as new angle, not posted before; today only dashboard 45). Female caller 'everyone went to eat rice... phone too' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "11:00",
+   "type": "video",
+   "topic_id": 47,
+   "file": "posts/auto/2026-12-10-11-video.mp4",
+   "buffer_post_id": "6b1a2aefea9a707d39433aed",
+   "instagram_post_id": "6b1a2af1ea9a707d39433aef",
+   "note": "All BA themes posted within 3 days; used 47 (WordPress/Shopify website order calls; written at 09:00 as new angle, never posted; website theme last 12-08 15:00, none today). Male boss 'still copying orders by hand' joke. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -488,7 +499,8 @@
   29,
   49,
   52,
-  50
+  50,
+  53
  ],
  "school_history": [
   {
@@ -864,6 +876,16 @@
    "buffer_post_id": "6b1a1d47ea9a707d393fa57e",
    "instagram_post_id": "6b1a1d48e61d3cb91f2d31bd",
    "note": "All school themes posted within 3 days; used 50 (college sections results in one place; college theme last 12-08 16:30, none today). Wrote funny: female principal / 'register in three teachers' bags, all on leave' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 53,
+   "file": "posts/school/2026-12-10-1130-video.mp4",
+   "buffer_post_id": "6b1a2b00563a660e279a57d9",
+   "instagram_post_id": "6b1a2b01ea9a707d39433e29",
+   "note": "All school themes posted within 3 days; used 53 (new-session student info; written at 09:30 as new angle; student-info last 12-09 11:30, none today; 54 skipped because 2 result posts already today). Male guardian 'name not in new register yet' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
