@@ -1361,7 +1361,27 @@
    "ফলাফল"
   ],
   "result": "রিপোর্ট তৈরি",
-  "caption": "📚 কোচিংয়ে কে এলো, কে এলো না, হিসাব রাখা ঝামেলা?\nSchool Management BD-তে হাজিরা, ফি আর ফলাফল এক প্ল্যাটফর্মে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #CoachingCenter #Attendance #DigitalEducation #BangladeshEducation"
+  "caption": "📚 কোচিংয়ে কে আসলো, কে না? হিসাব রাখা ঝামেলা?\nSchool Management BD-তে হাজিরা, ফি আর ফলাফল এক প্ল্যাটফর্মে।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #CoachingCenter #Attendance #DigitalEducation #BangladeshEducation",
+  "funny": {
+   "a_name": "রুমানা আপা",
+   "a_role": "অভিভাবক",
+   "a_voice": "female",
+   "a": "স্যার, আমার ছেলে নাকি রোজ কোচিংয়ে আসে, সত্যি?",
+   "a_say": "[suspicious] স্যার, আমার ছেলে নাকি রোজ কোচিংয়ে আসে... সত্যি?",
+   "b_name": "কোচিং শিক্ষক",
+   "b": "আপা, খাতায় তো প্রেজেন্ট, কিন্তু সইটা ওর বন্ধুর!",
+   "b_say": "[awkward laugh] আপা, খাতায় তো প্রেজেন্ট... কিন্তু সইটা ওর বন্ধুর!",
+   "punch": "আপনার কোচিংয়েও?",
+   "hook_say": "[curious] আপনার কোচিংয়েও কি এমন হয়? দেখুন!",
+   "hook": "কোচিংয়ে কে আসলো, কে না?",
+   "h_dur": 2.96,
+   "a_dur": 4.96,
+   "a_lead": 0.24,
+   "b_lead": 0.96,
+   "b_dur": 5.48,
+   "voice_total": 18.24
+  },
+  "script": "[awkward laugh] আপা, খাতায় তো প্রেজেন্ট... কিন্তু সইটা ওর বন্ধুর! School Management BD-তে কোচিংয়ের হাজিরা, ফি আর ফলাফল এক প্ল্যাটফর্মে, অভিভাবকের সাথে যোগাযোগও সহজ। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "id": 42,
