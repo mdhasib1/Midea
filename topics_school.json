@@ -1341,7 +1341,27 @@
    "মার্কশিট"
   ],
   "result": "মার্কশিট তৈরি",
-  "caption": "🕌 মাদ্রাসার মার্কশিট হাতে লিখতে লিখতে রাত পার?\nSchool Management BD-তে ৩ ধাপে মার্কশিট: পরীক্ষা, শ্রেণি ও বিষয় বাছাই, তারপর তৈরি। PDF ডাউনলোড, প্রিন্ট, শেয়ার।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #Madrasa #Marksheet #DigitalEducation #BangladeshEducation"
+  "caption": "🕌 মাদ্রাসার মার্কশিট লিখতে লিখতে রাত পার?\nSchool Management BD-তে ৩ ধাপে মার্কশিট: পরীক্ষা, শ্রেণি ও বিষয় বাছাই, তারপর তৈরি। PDF ডাউনলোড, প্রিন্ট, শেয়ার।\n\n👇 কমেন্টে \"ডেমো\" লিখুন বা ইনবক্স করুন\n🌐 দাম ও প্যাকেজ দেখুন: schoolmanagementbd.com\n\n#SchoolManagementBD #Madrasa #Marksheet #DigitalEducation #BangladeshEducation",
+  "funny": {
+   "a_name": "করিম সাহেব",
+   "a_role": "অভিভাবক",
+   "a_voice": "male",
+   "a": "হুজুর, ছেলের মার্কশিট তো এখনো পাইলাম না!",
+   "a_say": "[impatient] হুজুর, ছেলের মার্কশিট তো... এখনো পাইলাম না!",
+   "b_name": "মাদ্রাসা শিক্ষক",
+   "b": "জি, লিখতেছি... কলমের কালিটাই শেষ!",
+   "b_say": "[nervous laugh] জি, লিখতেছি... কলমের কালিটাই শেষ!",
+   "punch": "চেনা চেনা লাগছে?",
+   "hook_say": "[curious] মার্কশিট লিখতে রাত পার? দেখুন!",
+   "hook": "মার্কশিট লিখতে রাত পার?",
+   "h_dur": 3.2,
+   "a_dur": 3.36,
+   "a_lead": 0.08,
+   "b_lead": 1.04,
+   "b_dur": 4.8,
+   "voice_total": 17.2
+  },
+  "script": "[nervous laugh] জি, লিখতেছি... কলমের কালিটাই শেষ! School Management BD-তে মাদ্রাসার মার্কশিট ৩ ধাপে তৈরি, PDF ডাউনলোড, প্রিন্ট বা শেয়ার। School Management BD, আপনার প্রতিষ্ঠান হোক স্মার্ট ও ডিজিটাল। বিস্তারিত জানতে ইনবক্স করুন।"
  },
  {
   "id": 41,
