@@ -47,7 +47,8 @@
   22,
   29,
   13,
-  6
+  6,
+  49
  ],
  "history": [
   {
@@ -534,6 +535,16 @@
    "buffer_post_id": "6b1a8e18ed59ea56ee9fe884",
    "instagram_post_id": "6b1a8e1966e1be5098ed6c86",
    "note": "All BA themes posted within 3 days; used 6 (24/7 late-night incoming calls; last 12-07 19:00; no night-call theme today). Male customer 'I'm the guard, phone was ringing so I picked up' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 49,
+   "file": "posts/auto/2026-12-10-19-video.mp4",
+   "buffer_post_id": "6b1a9c079f7d1d9d61acf859",
+   "instagram_post_id": "6b1a9c094b3ea34360cab924",
+   "note": "All BA topics/themes posted within 3 days (5 payment, 25 order-confirm, 32 website, 41 night, 43 AI-disclosure all clash); wrote new topics 49-51 (restaurant phone orders, coaching batch inquiries, new business setup), used 49 (restaurant last 12-09 23:00 table booking, none today). Female customer 'onion in one hand, phone in other' joke. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -582,7 +593,8 @@
   56,
   59,
   27,
-  46
+  46,
+  18
  ],
  "school_history": [
   {
@@ -1037,6 +1049,16 @@
    "buffer_post_id": "6b1a8e1b08f0356dba3fa597",
    "instagram_post_id": "6b1a8e1c17557ea6e972fd29",
    "note": "All school themes posted within 3 days; used 46 (monthly fee report; never posted; fee last 12-09 18:30 who-paid, none today). Female committee chair 'added three times, three different totals' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 18,
+   "file": "posts/school/2026-12-10-1930-video.mp4",
+   "buffer_post_id": "6b1a9c0a75b17ec85487ffbc",
+   "instagram_post_id": "6b1a9c0c0cf73148a377b540",
+   "note": "All school themes posted within 3 days; used 18 (parent communication: phoning parents one by one; never posted; results-to-parents last 12-09, none today). Male guardian 'phone battery died calling everyone' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
