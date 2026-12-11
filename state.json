@@ -61,7 +61,8 @@
   70,
   51,
   73,
-  76
+  76,
+  69
  ],
  "history": [
   {
@@ -688,6 +689,16 @@
    "buffer_post_id": "6b1bd1c3dbdd42ce3adc7f9f",
    "instagram_post_id": "6b1bd1c49ec8fcea655f9c43",
    "note": "All unused BA topics clash with themes within 3 days (clinic and real estate today, order confirm today, payment 12-10, lead follow-up 12-10, night calls 12-10, AI disclosure 12-09, busy lines 12-10); wrote new topics 76-78 (shop crowd vs ringing phone, rainy-day restaurant order rush, clinic night serial + SMS), used 76 (incoming calls / many calls at once; closest overlap whole-day phone 12-08 19:00, lunch missed calls 12-10 10:00). Male customer on hold / salesman 'the customer in front of me is now calling me too' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "18:00",
+   "type": "video",
+   "topic_id": 69,
+   "file": "posts/auto/2026-12-11-18-video.mp4",
+   "buffer_post_id": "6b1bdf3fbaead1aa1b0041f4",
+   "instagram_post_id": "6b1bdf417b7f7683b5f99df5",
+   "note": "All unused BA topics clash with themes within 3 days; used older unused 69 (live dashboard; last dashboard post 12-10 09:00, none today, oldest overlap). Male boss / staff 'fingers ran out, now counting on toes' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -750,7 +761,8 @@
   80,
   78,
   81,
-  79
+  79,
+  24
  ],
  "school_history": [
   {
@@ -1345,6 +1357,16 @@
    "buffer_post_id": "6b1bd1c63075f3a7d0288e63",
    "instagram_post_id": "6b1bd1c73075f3a7d0288e66",
    "note": "All unused school topics overlap themes within 3 days; used 79 (printer out of ink / marksheet 3 steps + PDF share; marksheet theme last 12-10 14:30, oldest overlap, none today). Male guardian / assistant 'printer ink finished, writing by hand, beautifully' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "18:30",
+   "type": "video",
+   "topic_id": 24,
+   "file": "posts/school/2026-12-11-1830-video.mp4",
+   "buffer_post_id": "6b1bdf4294a7ff696d73e584",
+   "instagram_post_id": "6b1bdf437b7f7683b5f99e46",
+   "note": "All unused school topics overlap themes within 3 days; used older 24 (new admission / student info + smart ID + attendance; closest overlap new-session student info 12-10 11:30, oldest overlap, none today). Wrote its funny. Female guardian / office assistant 'admission forms in a sack, looking for the sack' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
