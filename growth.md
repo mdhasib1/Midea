@@ -72,3 +72,12 @@ Source: Buffer list_posts (12-07 → 12-10, includeMetrics) + Windsor facebook_o
 - Works: 14:00-19:00 reels with an everyday pain hook (140-255 reach on BA). Doesn't: morning and late-night reels get almost no reach on both pages — Facebook seems to give reach to only ~5-6 reels/day/page.
 - Followers (Windsor page_follows): Biznessatlas 45 → 47 → 47 (12-08..12-10); Schoolmanagementbd 15 → 16 → 18.
 - Instagram: no error posts since 12-09. Comments (last 3 days): 4, all already handled praise. Messenger still blocked (#200 pages_messaging).
+
+## 2026-12-11 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (12-08 → 12-11, includeMetrics) + Windsor facebook_organic. Job A/B (09:00/09:30) done first, this check after.
+- **Facebook Biznessatlas** (12-10, 15 reels): best 16:00 customer list lying unused (topic 29, reach 242, 1 reaction); 19:00 restaurant rush-hour orders (49, reach 162, 2 reactions, 2 clicks); 14:00 school phone nobody picks up (22, reach 134); 15:00 abandoned cart (1, reach 127). Worst: 09:00-13:00 (reach 1-4), 17:00 clinic serial (3), 18:00 night calls (1), 20:00-23:00 (0-2).
+- **Facebook Schoolmanagementbd** (12-10): best 16:30 annual exam result delay (59, reach 189, 1 reaction, 1 click — best school post so far); 19:30 phoning every parent on result day (18, reach 96); 17:30 teacher paperwork (17) and 18:30 fee (17). Worst: 09:30-13:30 (1-5) and 20:30-23:30 (0-3).
+- **Instagram**: almost no reach except 12-10 09:30 school parents'-meeting reel (reach 87, 115 views). No error posts since 12-08.
+- Followers (Windsor page_follows): Biznessatlas 47 (12-09) → 51 (12-10, +4); Schoolmanagementbd 16 → 20 (+4). (12-11 row incomplete.)
+- Comments (last 3 days): none new. Messenger still blocked (#200 pages_messaging).
+- Works: 14:00-19:00 reels with a sharp everyday pain (unused customer list, restaurant rush, exam result delay). Doesn't: morning and late-night reels on both pages (same pattern for the 3rd day). Result/exam themes are the school page's strongest.

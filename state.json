@@ -52,7 +52,8 @@
   50,
   4,
   52,
-  55
+  55,
+  58
  ],
  "history": [
   {
@@ -589,6 +590,16 @@
    "buffer_post_id": "6b1ad45adebf858b01a8d848",
    "instagram_post_id": "6b1ad45bc5714f8d6e1b400f",
    "note": "All BA topic themes ran within 3 days (53 real-estate/payment and 54 coaching clash with today's posts); wrote new topics 55-57 (returned parcel/order confirm before courier, owner stuck in traffic, fair leads follow-up), used 55 (order-confirm-before-delivery last 12-08 11:00 Dhaka, none today). Courier 'customer says never ordered' / owner 'how do I call, I pack all day' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 58,
+   "file": "posts/auto/2026-12-11-09-video.mp4",
+   "buffer_post_id": "6b1b60ee8c76380bdda63a2a",
+   "instagram_post_id": "6b1b60ef9b8eb9c2dd0c8380",
+   "note": "All BA topic themes ran within 3 days (56 owner-away clashes 12-10 10:00 lunch missed calls; 57 lead list clashes 12-10 16:00); wrote new topics 58-60 (restock follow-up, coaching fee reminder, restaurant bulk order confirm), used 58 (restock call to interested customers; never posted). Female customer 'you said you'd call when the blue dress came' / owner 'it came the day before yesterday... sold out again today' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -642,7 +653,8 @@
   61,
   62,
   65,
-  68
+  68,
+  71
  ],
  "school_history": [
   {
@@ -1147,6 +1159,16 @@
    "buffer_post_id": "6b1ad45c800fdb40647f3870",
    "instagram_post_id": "6b1ad45e8ca816b7a630555d",
    "note": "All school themes posted within 3 days (66 ID card, 67 teacher time both today); wrote new topics 68-70 (who is first in class/merit list, expat father wants marksheet, subject-wise weakness before meeting), used 68 (merit list last 12-09 16:30 Dhaka, none today). Female guardian 'both kids say they're first' / teacher 'both first in two registers, searching the third' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 71,
+   "file": "posts/school/2026-12-11-0930-video.mp4",
+   "buffer_post_id": "6b1b60f1898034b4522e7bd1",
+   "instagram_post_id": "6b1b60f2a46e408d2099904b",
+   "note": "All school themes posted within 3 days; wrote new topics 71-73 (exam marks entry / exam & result creation, coaching batch list, year-end report), used 71 (exam-creation theme last 12-08 20:30, oldest). Female maths teacher 'which register for class 8 marks?' / office assistant 'red one for now, the blue one is lost' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
