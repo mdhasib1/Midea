@@ -64,7 +64,8 @@
   76,
   69,
   43,
-  57
+  57,
+  53
  ],
  "history": [
   {
@@ -721,6 +722,16 @@
    "buffer_post_id": "6b1bfb9884fb75f544021c60",
    "instagram_post_id": "6b1bfb99bb52d4a6e665d8e1",
    "note": "All unused BA topics overlap themes within 3 days; used 57 (fair/expo leads follow-up from Excel/CSV list; last lead-list post 12-10 16:00, none today). Female boss / sales officer 'number paper was under the tea cup' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 53,
+   "file": "posts/auto/2026-12-11-21-video.mp4",
+   "buffer_post_id": "6b1c09e1acf568b9ba374663",
+   "instagram_post_id": "6b1c09e236ed94699255215e",
+   "note": "All unused BA topics overlap themes within 3 days; used 53 (real-estate installment reminder; last payment-reminder 12-10 12:00 and real-estate 12-10 13:00, none today). Wrote its funny. Male boss / accounts officer 'he said call later... that was six months ago' joke. Timings measured with sandbox silencedetect. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -786,7 +797,8 @@
   79,
   24,
   5,
-  76
+  76,
+  51
  ],
  "school_history": [
   {
@@ -1411,6 +1423,16 @@
    "buffer_post_id": "6b1bfb85eadb57b0699af91a",
    "instagram_post_id": "6b1bfb86660174a97ebc7587",
    "note": "All unused school topics overlap themes within 3 days; used 76 (automatic GPA/grade; last GPA post 12-09 23:30, oldest overlap, none today). Male guardian / class teacher 'calculated three times, got three answers' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 51,
+   "file": "posts/school/2026-12-11-2130-video.mp4",
+   "buffer_post_id": "6b1c09e436ed946992552161",
+   "instagram_post_id": "6b1c09e5eadb57b0699f6264",
+   "note": "Unused head-teacher topic 51 (last head-teacher theme 12-08 18:30, outside 3 days). Wrote its funny. Male guardian / head teacher 'signing files since morning, pen finished, hand finished' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
