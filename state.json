@@ -63,7 +63,8 @@
   73,
   76,
   69,
-  43
+  43,
+  57
  ],
  "history": [
   {
@@ -710,6 +711,16 @@
    "buffer_post_id": "6b1bed2da2410f7c170825a9",
    "instagram_post_id": "6b1bed2e3cb2c55640dc332c",
    "note": "All unused BA topics overlap themes within 3 days; used 43 (AI transparency; last transparency post 12-09 18:00, oldest overlap, none today). Female customer / shop owner 'I am owner, call centre and delivery' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "20:00",
+   "type": "video",
+   "topic_id": 57,
+   "file": "posts/auto/2026-12-11-20-video.mp4",
+   "buffer_post_id": "6b1bfb9884fb75f544021c60",
+   "instagram_post_id": "6b1bfb99bb52d4a6e665d8e1",
+   "note": "All unused BA topics overlap themes within 3 days; used 57 (fair/expo leads follow-up from Excel/CSV list; last lead-list post 12-10 16:00, none today). Female boss / sales officer 'number paper was under the tea cup' joke. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -774,7 +785,8 @@
   81,
   79,
   24,
-  5
+  5,
+  76
  ],
  "school_history": [
   {
@@ -1389,6 +1401,16 @@
    "buffer_post_id": "6b1bed303cb2c55640dc3331",
    "instagram_post_id": "6b1bed31640e74ab1bc745c0",
    "note": "All unused school topics overlap themes within 3 days; used 5 (fee collection; last fee post 12-10 18:30, none today). Wrote new-style funny. Male guardian / accountant 'three receipt books' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "20:30",
+   "type": "video",
+   "topic_id": 76,
+   "file": "posts/school/2026-12-11-2030-video.mp4",
+   "buffer_post_id": "6b1bfb85eadb57b0699af91a",
+   "instagram_post_id": "6b1bfb86660174a97ebc7587",
+   "note": "All unused school topics overlap themes within 3 days; used 76 (automatic GPA/grade; last GPA post 12-09 23:30, oldest overlap, none today). Male guardian / class teacher 'calculated three times, got three answers' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
