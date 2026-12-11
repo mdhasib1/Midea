@@ -58,7 +58,8 @@
   64,
   65,
   67,
-  70
+  70,
+  51
  ],
  "history": [
   {
@@ -655,6 +656,16 @@
    "buffer_post_id": "6b1ba776d26164b7b9f28b36",
    "instagram_post_id": "6b1ba7778bef3245b362e452",
    "note": "All unused BA topics overlap themes posted within 3 days; wrote new topics 70-72 (expat real-estate buyer 24h incoming calls, many calls at once, catering lead follow-up), used 70 (closest overlaps: night calls 12-10 18:00, real estate site visit 12-10 13:00, English calls today 12:00). Male expat buyer from America / sales officer 'it's noon there, we're snoring' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "15:00",
+   "type": "video",
+   "topic_id": 51,
+   "file": "posts/auto/2026-12-11-15-video.mp4",
+   "buffer_post_id": "6b1bb52ce7ce130975e37519",
+   "instagram_post_id": "6b1bb52d4e88544f8593b6e7",
+   "note": "Used older unused topic 51 (new business launch: list upload / website connect, order confirm); lower unused ids and 71/72 clash with themes within 3 days (payment 12-10, night calls 12-10, AI disclosure 12-09, lines busy 12-09/live storm 12-10, lead follow-up 12-09/12-10). No 'new business' theme on the page within 3 days. Male new owner / younger brother 'I only run the Facebook page' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -714,7 +725,8 @@
   77,
   64,
   72,
-  80
+  80,
+  78
  ],
  "school_history": [
   {
@@ -1279,6 +1291,16 @@
    "buffer_post_id": "6b1ba779661563a3c28ea2cd",
    "instagram_post_id": "6b1ba77a8bef3245b362e4bc",
    "note": "All unused school topics overlap themes within 3 days; wrote new topics 80-82 (holiday notice / parent communication, exam roll list, attendance report for committee), used 80 (closest overlap: result-day calling parents 12-10 19:30). Female guardian / assistant 'notice blew away in the wind' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "15:30",
+   "type": "video",
+   "topic_id": 78,
+   "file": "posts/school/2026-12-11-1530-video.mp4",
+   "buffer_post_id": "6b1bb52ee7ce130975e3751e",
+   "instagram_post_id": "6b1bb5304e88544f8593b885",
+   "note": "All unused school topics overlap themes within 3 days; used 78 (subject-wise result analysis before test exam; closest overlap 12-09 15:30 class/subject analysis, oldest overlap and no analysis post today). Female class teacher / assistant 'I became weak in maths making the list' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
