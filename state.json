@@ -60,7 +60,8 @@
   67,
   70,
   51,
-  73
+  73,
+  76
  ],
  "history": [
   {
@@ -677,6 +678,16 @@
    "buffer_post_id": "6b1bc340fed779e3434a6473",
    "instagram_post_id": "6b1bc3415e6bcb8550abe384",
    "note": "All unused BA topics clash with themes within 3 days (payment, lead follow-up, night calls, AI disclosure 12-09 18:00, busy lines, order confirm today); wrote new topics 73-75 (school admission calls + appointment booking, clinic serial + SMS confirmation, to-let real estate many calls + visit booking), used 73 (closest overlap: school phone 12-10 14:00, no school/admission post today). Female guardian 'calling since morning to fix a time' / office assistant 'I'm also waiting for the principal's time' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "17:00",
+   "type": "video",
+   "topic_id": 76,
+   "file": "posts/auto/2026-12-11-17-video.mp4",
+   "buffer_post_id": "6b1bd1c3dbdd42ce3adc7f9f",
+   "instagram_post_id": "6b1bd1c49ec8fcea655f9c43",
+   "note": "All unused BA topics clash with themes within 3 days (clinic and real estate today, order confirm today, payment 12-10, lead follow-up 12-10, night calls 12-10, AI disclosure 12-09, busy lines 12-10); wrote new topics 76-78 (shop crowd vs ringing phone, rainy-day restaurant order rush, clinic night serial + SMS), used 76 (incoming calls / many calls at once; closest overlap whole-day phone 12-08 19:00, lunch missed calls 12-10 10:00). Male customer on hold / salesman 'the customer in front of me is now calling me too' joke. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -738,7 +749,8 @@
   72,
   80,
   78,
-  81
+  81,
+  79
  ],
  "school_history": [
   {
@@ -1323,6 +1335,16 @@
    "buffer_post_id": "6b1bc3434e88544f85989dac",
    "instagram_post_id": "6b1bc34460700427ded51974",
    "note": "Used topic 81 (exam roll list / student management; no roll-list theme within 3 days; closest overlap exam rush 12-08 20:30). Male headmaster / assistant 'wrote the rolls upside down' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "17:30",
+   "type": "video",
+   "topic_id": 79,
+   "file": "posts/school/2026-12-11-1730-video.mp4",
+   "buffer_post_id": "6b1bd1c63075f3a7d0288e63",
+   "instagram_post_id": "6b1bd1c73075f3a7d0288e66",
+   "note": "All unused school topics overlap themes within 3 days; used 79 (printer out of ink / marksheet 3 steps + PDF share; marksheet theme last 12-10 14:30, oldest overlap, none today). Male guardian / assistant 'printer ink finished, writing by hand, beautifully' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
