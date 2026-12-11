@@ -65,7 +65,8 @@
   69,
   43,
   57,
-  53
+  53,
+  54
  ],
  "history": [
   {
@@ -732,6 +733,16 @@
    "buffer_post_id": "6b1c09e1acf568b9ba374663",
    "instagram_post_id": "6b1c09e236ed94699255215e",
    "note": "All unused BA topics overlap themes within 3 days; used 53 (real-estate installment reminder; last payment-reminder 12-10 12:00 and real-estate 12-10 13:00, none today). Wrote its funny. Male boss / accounts officer 'he said call later... that was six months ago' joke. Timings measured with sandbox silencedetect. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "22:00",
+   "type": "video",
+   "topic_id": 54,
+   "file": "posts/auto/2026-12-11-22-video.mp4",
+   "buffer_post_id": "6b1c17f99c37ae59d60a7344",
+   "instagram_post_id": "6b1c17fb412261e960651ccb",
+   "note": "All unused BA topics overlap themes within 3 days; used 54 (coaching demo-class lead follow-up; last coaching posts 12-10 20:00 and 12-09 22:00, none today). Wrote its funny. Female coaching director / teacher 'chalk in one hand, duster in the other, which hand for the phone' joke. Timings via sandbox silencedetect. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -798,7 +809,8 @@
   24,
   5,
   76,
-  51
+  51,
+  34
  ],
  "school_history": [
   {
@@ -1433,6 +1445,16 @@
    "buffer_post_id": "6b1c09e436ed946992552161",
    "instagram_post_id": "6b1c09e5eadb57b0699f6264",
    "note": "Unused head-teacher topic 51 (last head-teacher theme 12-08 18:30, outside 3 days). Wrote its funny. Male guardian / head teacher 'signing files since morning, pen finished, hand finished' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "22:30",
+   "type": "video",
+   "topic_id": 34,
+   "file": "posts/school/2026-12-11-2230-video.mp4",
+   "buffer_post_id": "6b1c17fcacf568b9ba3be898",
+   "instagram_post_id": "6b1c17fe13cdc940ebc35688",
+   "note": "Unused madrasa topic 34 (results/attendance/fee one platform; last madrasa post 12-10 14:30, none today). Rewrote its funny (old 'khata missing' joke too close to recent ones). Female guardian / office assistant 'matching ledgers raised my glasses power' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
