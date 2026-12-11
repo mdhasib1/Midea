@@ -53,7 +53,8 @@
   4,
   52,
   55,
-  58
+  58,
+  61
  ],
  "history": [
   {
@@ -600,6 +601,16 @@
    "buffer_post_id": "6b1b60ee8c76380bdda63a2a",
    "instagram_post_id": "6b1b60ef9b8eb9c2dd0c8380",
    "note": "All BA topic themes ran within 3 days (56 owner-away clashes 12-10 10:00 lunch missed calls; 57 lead list clashes 12-10 16:00); wrote new topics 58-60 (restock follow-up, coaching fee reminder, restaurant bulk order confirm), used 58 (restock call to interested customers; never posted). Female customer 'you said you'd call when the blue dress came' / owner 'it came the day before yesterday... sold out again today' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "10:00",
+   "type": "video",
+   "topic_id": 61,
+   "file": "posts/auto/2026-12-11-10-video.mp4",
+   "buffer_post_id": "6b1b6f7c8c76380bddaa03f3",
+   "instagram_post_id": "6b1b6f7e8c76380bddaa0442",
+   "note": "All BA topic themes ran within 3 days (59 payment reminder clashes 12-10 12:00; 60 restaurant/order-confirm clashes 12-10 19:00/23:00); wrote new topics 61-63 (Friday holiday incoming calls, English table booking, pre-order advance reminder), used 61 (holiday angle; closest overlap topic 37 staff holiday 12-09 10:00 and night calls 12-10 18:00). Male customer 'is the phone on holiday too?' / owner's brother-in-law 'I only came for biryani' joke. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -654,7 +665,8 @@
   62,
   65,
   68,
-  71
+  71,
+  74
  ],
  "school_history": [
   {
@@ -1169,6 +1181,16 @@
    "buffer_post_id": "6b1b60f1898034b4522e7bd1",
    "instagram_post_id": "6b1b60f2a46e408d2099904b",
    "note": "All school themes posted within 3 days; wrote new topics 71-73 (exam marks entry / exam & result creation, coaching batch list, year-end report), used 71 (exam-creation theme last 12-08 20:30, oldest). Female maths teacher 'which register for class 8 marks?' / office assistant 'red one for now, the blue one is lost' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "10:30",
+   "type": "video",
+   "topic_id": 74,
+   "file": "posts/school/2026-12-11-1030-video.mp4",
+   "buffer_post_id": "6b1b6f7f9b8eb9c2dd109d35",
+   "instagram_post_id": "6b1b6f808c76380bddaa0588",
+   "note": "All school themes posted within 3 days (72 student info/coaching, 73 report clash 12-10); wrote new topics 74-76 (foggy-morning arrival/attendance, smart ID card at gate, GPA mismatch), used 74 (fingerprint attendance + parent communication; closest overlap coaching attendance 12-10 13:30). Female guardian 'did my daughter reach school in this fog?' / assistant 'can't find the attendance register in the fog either' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
