@@ -56,7 +56,8 @@
   58,
   61,
   64,
-  65
+  65,
+  67
  ],
  "history": [
   {
@@ -633,6 +634,16 @@
    "buffer_post_id": "6b1b8ad3f8a960ad80ecd164",
    "instagram_post_id": "6b1b8ad58bef3245b35ab14d",
    "note": "Used ready topic 65 (English-language order calls; no language/English theme on the page within 3 days, older unused topics all overlap recent themes). Female caller in English / owner 'please say it in Bangla' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 67,
+   "file": "posts/auto/2026-12-11-13-video.mp4",
+   "buffer_post_id": "6b1b99408bef3245b35ee7b7",
+   "instagram_post_id": "6b1b9941d26164b7b9ee8129",
+   "note": "All unused topics overlap themes on the page within 3 days; wrote new topics 67-69 and used 67 (birthday-cake order confirmation; order slip used to wrap the box joke). Female caller. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -690,7 +701,8 @@
   71,
   74,
   77,
-  64
+  64,
+  72
  ],
  "school_history": [
   {
@@ -1235,6 +1247,16 @@
    "buffer_post_id": "6b1b8ad6d26164b7b9eac40f",
    "instagram_post_id": "6b1b8ad8d26164b7b9eac413",
    "note": "Used topic 64 (former student asks for old result / records archive; no archive or old-result theme within 3 days). Female ex-student / assistant 'cockroaches holding a meeting in the storeroom' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 72,
+   "file": "posts/school/2026-12-11-1330-video.mp4",
+   "buffer_post_id": "6b1b994304d05f6a73748b80",
+   "instagram_post_id": "6b1b9944623bb285404fb40d",
+   "note": "Used topic 72 (coaching batch roster; no batch-list theme within 3 days, no coaching post today). Male parent / manager 'name in both batch registers' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
