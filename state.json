@@ -59,7 +59,8 @@
   65,
   67,
   70,
-  51
+  51,
+  73
  ],
  "history": [
   {
@@ -666,6 +667,16 @@
    "buffer_post_id": "6b1bb52ce7ce130975e37519",
    "instagram_post_id": "6b1bb52d4e88544f8593b6e7",
    "note": "Used older unused topic 51 (new business launch: list upload / website connect, order confirm); lower unused ids and 71/72 clash with themes within 3 days (payment 12-10, night calls 12-10, AI disclosure 12-09, lines busy 12-09/live storm 12-10, lead follow-up 12-09/12-10). No 'new business' theme on the page within 3 days. Male new owner / younger brother 'I only run the Facebook page' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "16:00",
+   "type": "video",
+   "topic_id": 73,
+   "file": "posts/auto/2026-12-11-16-video.mp4",
+   "buffer_post_id": "6b1bc340fed779e3434a6473",
+   "instagram_post_id": "6b1bc3415e6bcb8550abe384",
+   "note": "All unused BA topics clash with themes within 3 days (payment, lead follow-up, night calls, AI disclosure 12-09 18:00, busy lines, order confirm today); wrote new topics 73-75 (school admission calls + appointment booking, clinic serial + SMS confirmation, to-let real estate many calls + visit booking), used 73 (closest overlap: school phone 12-10 14:00, no school/admission post today). Female guardian 'calling since morning to fix a time' / office assistant 'I'm also waiting for the principal's time' joke. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -726,7 +737,8 @@
   64,
   72,
   80,
-  78
+  78,
+  81
  ],
  "school_history": [
   {
@@ -1301,6 +1313,16 @@
    "buffer_post_id": "6b1bb52ee7ce130975e3751e",
    "instagram_post_id": "6b1bb5304e88544f8593b885",
    "note": "All unused school topics overlap themes within 3 days; used 78 (subject-wise result analysis before test exam; closest overlap 12-09 15:30 class/subject analysis, oldest overlap and no analysis post today). Female class teacher / assistant 'I became weak in maths making the list' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "16:30",
+   "type": "video",
+   "topic_id": 81,
+   "file": "posts/school/2026-12-11-1630-video.mp4",
+   "buffer_post_id": "6b1bc3434e88544f85989dac",
+   "instagram_post_id": "6b1bc34460700427ded51974",
+   "note": "Used topic 81 (exam roll list / student management; no roll-list theme within 3 days; closest overlap exam rush 12-08 20:30). Male headmaster / assistant 'wrote the rolls upside down' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
