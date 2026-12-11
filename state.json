@@ -55,7 +55,8 @@
   55,
   58,
   61,
-  64
+  64,
+  65
  ],
  "history": [
   {
@@ -622,6 +623,16 @@
    "buffer_post_id": "6b1b7d5df8a960ad80e99d65",
    "instagram_post_id": "6b1b7d5e661563a3c28373f1",
    "note": "All BA topic themes ran within 3 days (62 table booking 12-09 23:00, 63 payment 12-10 12:00); wrote new topics 64-66 (clinic doctor-absent rebooking + SMS, English order calls, coaching lead follow-up), used 64 (clinic angle; last clinic 12-10 17:00 serial, none today). Male patient 'waiting since morning, where is the doctor?' / receptionist 'calling everyone, I became the patient' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "12:00",
+   "type": "video",
+   "topic_id": 65,
+   "file": "posts/auto/2026-12-11-12-video.mp4",
+   "buffer_post_id": "6b1b8ad3f8a960ad80ecd164",
+   "instagram_post_id": "6b1b8ad58bef3245b35ab14d",
+   "note": "Used ready topic 65 (English-language order calls; no language/English theme on the page within 3 days, older unused topics all overlap recent themes). Female caller in English / owner 'please say it in Bangla' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -678,7 +689,8 @@
   68,
   71,
   74,
-  77
+  77,
+  64
  ],
  "school_history": [
   {
@@ -1213,6 +1225,16 @@
    "buffer_post_id": "6b1b7d5f04d05f6a736d78c0",
    "instagram_post_id": "6b1b7d61623bb28540487415",
    "note": "All school themes posted within 3 days (75 ID card 12-10 15:30, 76 GPA 12-09 23:30); wrote new topics 77-79 (morning/day shift one platform, class-wise subject analysis before test exam, printer out of ink / PDF marksheet), used 77 (one-platform theme last 12-09 13:30). Male headmaster 'total students of both shifts now!' / assistant 'day-shift register went for tiffin' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "12:30",
+   "type": "video",
+   "topic_id": 64,
+   "file": "posts/school/2026-12-11-1230-video.mp4",
+   "buffer_post_id": "6b1b8ad6d26164b7b9eac40f",
+   "instagram_post_id": "6b1b8ad8d26164b7b9eac413",
+   "note": "Used topic 64 (former student asks for old result / records archive; no archive or old-result theme within 3 days). Female ex-student / assistant 'cockroaches holding a meeting in the storeroom' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
