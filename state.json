@@ -54,7 +54,8 @@
   52,
   55,
   58,
-  61
+  61,
+  64
  ],
  "history": [
   {
@@ -611,6 +612,16 @@
    "buffer_post_id": "6b1b6f7c8c76380bddaa03f3",
    "instagram_post_id": "6b1b6f7e8c76380bddaa0442",
    "note": "All BA topic themes ran within 3 days (59 payment reminder clashes 12-10 12:00; 60 restaurant/order-confirm clashes 12-10 19:00/23:00); wrote new topics 61-63 (Friday holiday incoming calls, English table booking, pre-order advance reminder), used 61 (holiday angle; closest overlap topic 37 staff holiday 12-09 10:00 and night calls 12-10 18:00). Male customer 'is the phone on holiday too?' / owner's brother-in-law 'I only came for biryani' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "11:00",
+   "type": "video",
+   "topic_id": 64,
+   "file": "posts/auto/2026-12-11-11-video.mp4",
+   "buffer_post_id": "6b1b7d5df8a960ad80e99d65",
+   "instagram_post_id": "6b1b7d5e661563a3c28373f1",
+   "note": "All BA topic themes ran within 3 days (62 table booking 12-09 23:00, 63 payment 12-10 12:00); wrote new topics 64-66 (clinic doctor-absent rebooking + SMS, English order calls, coaching lead follow-up), used 64 (clinic angle; last clinic 12-10 17:00 serial, none today). Male patient 'waiting since morning, where is the doctor?' / receptionist 'calling everyone, I became the patient' joke. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -666,7 +677,8 @@
   65,
   68,
   71,
-  74
+  74,
+  77
  ],
  "school_history": [
   {
@@ -1191,6 +1203,16 @@
    "buffer_post_id": "6b1b6f7f9b8eb9c2dd109d35",
    "instagram_post_id": "6b1b6f808c76380bddaa0588",
    "note": "All school themes posted within 3 days (72 student info/coaching, 73 report clash 12-10); wrote new topics 74-76 (foggy-morning arrival/attendance, smart ID card at gate, GPA mismatch), used 74 (fingerprint attendance + parent communication; closest overlap coaching attendance 12-10 13:30). Female guardian 'did my daughter reach school in this fog?' / assistant 'can't find the attendance register in the fog either' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 77,
+   "file": "posts/school/2026-12-11-1130-video.mp4",
+   "buffer_post_id": "6b1b7d5f04d05f6a736d78c0",
+   "instagram_post_id": "6b1b7d61623bb28540487415",
+   "note": "All school themes posted within 3 days (75 ID card 12-10 15:30, 76 GPA 12-09 23:30); wrote new topics 77-79 (morning/day shift one platform, class-wise subject analysis before test exam, printer out of ink / PDF marksheet), used 77 (one-platform theme last 12-09 13:30). Male headmaster 'total students of both shifts now!' / assistant 'day-shift register went for tiffin' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
