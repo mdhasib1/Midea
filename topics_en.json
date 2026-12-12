@@ -1572,7 +1572,7 @@
   "category": "mlm",
   "title": "Custom MLM Software Development | Network Marketing Software",
   "cta": "MLM",
-  "script": "[confident] Still running your network marketing business on spreadsheets? When your team grows, manual tracking turns into mistakes, delays and unhappy members. Here's what custom MLM software can do for you. It shows your entire genealogy tree, from you to every level of your downline. It calculates commissions automatically, based on your own compensation plan: binary, unilevel, matrix, or something custom. We build it around your plan, your brand and your rules. No more late nights checking numbers by hand. Every member gets their own dashboard, and you get clear reports in one place. Members can see their team, their earnings and their progress anytime, from any device. And as your network grows, the system grows with you. [warm] Before, you had spreadsheets, manual payouts and endless questions. After, you have one system that keeps everything organized. [excited] Ready to scale your MLM business? Send us a message with the word MLM, and let's build your platform.",
+  "script": "[confident] Most network marketing companies make this one mistake with commissions. [curious] Stay till the end, because here's the fix. They still run the whole team on spreadsheets. When the team grows, manual tracking turns into mistakes, late payouts and unhappy members. And every wrong payout costs you trust. [confident] Here's what custom MLM software does for you. First, it shows your entire genealogy tree, from you down to every level of your downline. Next, it calculates commissions automatically, based on your own compensation plan: binary, unilevel, matrix, or something custom. Then every member gets their own dashboard to see their team, their earnings and their progress, anytime, on any device. And you get clear reports in one place. We build it around your plan, your brand and your rules, not a template. As your network grows, the system grows with you. No more late nights checking numbers by hand. [warm] One team takes you from idea to launch. We also build websites, web apps, AI social media management and any custom software. [excited] Ready to scale your MLM business? Send us a message with the word MLM, and let's build your platform.",
   "scenes": [
    {
     "type": "hook",
@@ -1649,8 +1649,456 @@
     "icon": "network"
    }
   ],
-  "caption": "Still running your MLM on spreadsheets? 📊\nWe build custom MLM software: genealogy tree, automatic commissions for your own compensation plan, member dashboards and clear reports.\n\n✅ Binary, unilevel, matrix or custom plans\n✅ Automatic commission calculation\n✅ Member dashboards & genealogy view\n✅ Built for your business, not a template\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MLM\" to get started.\n\nMLM software | network marketing software | MLM software development | direct sales software\n\n#MLMSoftware #NetworkMarketing #MLMBusiness #DirectSales #SoftwareDevelopment",
-  "words": 154
+  "caption": "Most MLM companies make this one mistake with commissions 📊\nThey still run the whole team on spreadsheets. We build custom MLM software around your own compensation plan, so commissions, genealogy and reports run on their own.\n\n✅ Genealogy tree for every level of your downline\n✅ Automatic commissions for binary, unilevel, matrix or custom plans\n✅ Member dashboards for team, earnings & progress on any device\n✅ Built around your plan, your brand and your rules\n\nFor network marketing companies, direct sales brands & startups in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MLM\" to get started.\n\nMLM software | network marketing software | MLM commission software | direct sales software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #MLMBusiness #SoftwareDevelopment",
+  "words": 188,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "MLM OWNERS",
+      "c": "w"
+     },
+     {
+      "t": "COMMISSION",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKES?",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "they still run",
+    "bg": "red",
+    "echo": "EXCEL",
+    "screen": "list",
+    "title": "Team.xlsx",
+    "rows": [
+     "Payout - check",
+     "Level 3 - ???",
+     "Bonus - wrong",
+     "Rank - missing"
+    ],
+    "flat": true,
+    "lines": [
+     {
+      "t": "STILL ON",
+      "c": "w"
+     },
+     {
+      "t": "SPREADSHEETS?",
+      "c": "y",
+      "at": "spreadsheets"
+     }
+    ],
+    "label": "MANUAL",
+    "label_c": "r",
+    "label_at": "spreadsheets"
+   },
+   {
+    "type": "headline",
+    "at": "when the team grows",
+    "bg": "red",
+    "echo": "ERRORS",
+    "lines": [
+     {
+      "t": "MISTAKES",
+      "c": "w",
+      "at": "mistakes"
+     },
+     {
+      "t": "LATE PAYOUTS",
+      "c": "y",
+      "at": "late"
+     },
+     {
+      "t": "UNHAPPY TEAM",
+      "c": "r",
+      "at": "unhappy"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "x",
+    "icon_at": "mistakes"
+   },
+   {
+    "type": "headline",
+    "at": "and every wrong",
+    "bg": "red",
+    "echo": "TRUST",
+    "lines": [
+     {
+      "t": "WRONG PAYOUT",
+      "c": "w"
+     },
+     {
+      "t": "= LOST TRUST",
+      "c": "y",
+      "at": "trust"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "shield",
+    "icon_at": "trust"
+   },
+   {
+    "type": "headline",
+    "at": "here's what",
+    "bg": "blue",
+    "echo": "FIX",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "MLM SOFTWARE",
+      "c": "y",
+      "at": "mlm"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "network",
+    "icon_at": "software"
+   },
+   {
+    "type": "tree",
+    "at": "first",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "YOUR WHOLE",
+      "c": "w"
+     },
+     {
+      "t": "NETWORK",
+      "c": "y",
+      "at": "genealogy"
+     }
+    ],
+    "root": "You",
+    "at_l2": "every",
+    "at_l3": "downline",
+    "features": [
+     {
+      "label": "Genealogy tree",
+      "icon": "network",
+      "at": "genealogy"
+     },
+     {
+      "label": "Every level",
+      "icon": "layers",
+      "at": "level"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "next it calculates",
+    "bg": "teal",
+    "echo": "PAY",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "y"
+     },
+     {
+      "t": "COMMISSIONS",
+      "c": "w",
+      "at": "commissions"
+     }
+    ],
+    "root": {
+     "label": "Your plan",
+     "icon": "wallet"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "link",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Custom plan",
+      "at": "custom"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every member",
+    "bg": "purple",
+    "echo": "MEMBER",
+    "screen": "dashboard",
+    "title": "My Team",
+    "kpis": [
+     "Team",
+     "Earnings",
+     "Progress"
+    ],
+    "lines": [
+     {
+      "t": "MEMBER",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARDS",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "ANY DEVICE",
+    "label_c": "g",
+    "label_at": "device"
+   },
+   {
+    "type": "headline",
+    "at": "and you get clear",
+    "bg": "navy",
+    "echo": "REPORTS",
+    "lines": [
+     {
+      "t": "CLEAR REPORTS",
+      "c": "y",
+      "at": "reports"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "w",
+      "at": "place"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "chart",
+    "icon_at": "reports"
+   },
+   {
+    "type": "hub",
+    "at": "we build it",
+    "bg": "blue",
+    "echo": "YOURS",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR PLAN",
+      "c": "y",
+      "at": "plan"
+     }
+    ],
+    "center": "Your MLM",
+    "center_icon": "network",
+    "nodes": [
+     {
+      "label": "Your plan",
+      "icon": "target",
+      "at": "plan"
+     },
+     {
+      "label": "Your brand",
+      "icon": "star",
+      "at": "brand"
+     },
+     {
+      "label": "Your rules",
+      "icon": "shield",
+      "at": "rules"
+     },
+     {
+      "label": "No template",
+      "icon": "code",
+      "at": "template"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "as your network",
+    "bg": "teal",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "GROWS",
+      "c": "y"
+     },
+     {
+      "t": "WITH YOU",
+      "c": "w",
+      "at": "with"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Start",
+      "icon": "rocket",
+      "at": "network"
+     },
+     {
+      "label": "Grow",
+      "icon": "users",
+      "at": "grows"
+     },
+     {
+      "label": "Scale",
+      "icon": "trend",
+      "at": "system"
+     },
+     {
+      "label": "Expand",
+      "icon": "globe",
+      "at": "you"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "no more late",
+    "bg": "red",
+    "echo": "NO",
+    "lines": [
+     {
+      "t": "NO MORE",
+      "c": "w"
+     },
+     {
+      "t": "LATE NIGHTS",
+      "c": "y",
+      "at": "nights"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "clock",
+    "icon_at": "hand"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "purple",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "IDEA → LAUNCH",
+      "c": "w",
+      "at": "launch"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "cards",
+    "at": "we also build",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO BUILD",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web Apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "AI Social Media",
+      "icon": "bot",
+      "at": "social"
+     },
+     {
+      "label": "Custom Software",
+      "icon": "code",
+      "at": "custom"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to scale",
+    "bg": "blue",
+    "echo": "MLM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "READY TO",
+      "c": "w"
+     },
+     {
+      "t": "SCALE YOUR MLM",
+      "c": "y",
+      "at": "scale"
+     }
+    ],
+    "word": "MLM"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 5,
