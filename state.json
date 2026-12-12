@@ -71,7 +71,8 @@
   62,
   32,
   74,
-  71
+  71,
+  3
  ],
  "history": [
   {
@@ -798,6 +799,16 @@
    "buffer_post_id": "6b1cdc67eb81417f37ef2a94",
    "instagram_post_id": null,
    "note": "All unused BA topics overlap themes within 3 days; used 71 (busy lines / many calls at once, online shop; busy-line theme last 12-09 11:00, many-calls 12-10 22:00, none today). Female customer / shop owner 'two phones on one ear, no third ear' joke. Facebook only (Instagram English-only since 12-12). Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 3,
+   "file": "posts/auto/2026-12-12-13-video.mp4",
+   "buffer_post_id": "6b1cea8e669944ad5fba957c",
+   "instagram_post_id": null,
+   "note": "All unused BA topics overlap themes within 3 days; used 3 (telecaller vs AI, pay for talk time; pricing theme last 12-09 21:00, oldest overlap, none today). Removed old 'কল নেই তো খরচ নেই' line (not allowed). New funny: male boss / telecaller 'three calls, all three to my mom' joke. Facebook only. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -870,7 +881,8 @@
   75,
   67,
   73,
-  58
+  58,
+  16
  ],
  "school_history": [
   {
@@ -1565,6 +1577,16 @@
    "buffer_post_id": "6b1cdc69669944ad5fb6ee41",
    "instagram_post_id": null,
    "note": "All unused school topics overlap themes within 3 days; used 58 (class-wise result analysis; analysis theme last 12-11 15:30, none today). Rewrote its joke (old calculator/maths joke too close to today's 10:30 maths joke): male head teacher / class teacher 'matching all class registers, I fell behind myself'. Facebook only. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 16,
+   "file": "posts/school/2026-12-12-1330-video.mp4",
+   "buffer_post_id": "6b1cea90f30f22d706ad9eda",
+   "instagram_post_id": null,
+   "note": "All unused school topics overlap themes within 3 days; used 16 (college: all work on one platform; college theme last 12-10 10:30, oldest overlap, none today). Rewrote joke (old calculator joke too close to recent maths jokes): female guardian / college office assistant 'humanities scripts are visiting sir's house'. Facebook only. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
