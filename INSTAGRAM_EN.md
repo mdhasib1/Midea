@@ -9,6 +9,32 @@ the words USA/Canada buyers search for. The focus is getting clients. One video 
 
 The Bangla hourly job (AUTOPOST.md) must NOT post to Instagram. This job posts ONLY to Instagram.
 
+
+## STYLE = PROMO (owner, 2026-12-12: "follow this style for my video" — reference: fast-cut gadget promo reel)
+Every reel uses the promo engine `tools/en/promo.html` (render.js picks it when the topic has `beats`). Look: fast cuts
+every 2-4 s with a white flash + punch-in zoom and a whoosh; bright lighting backgrounds (blue / red / teal / navy / white
+grid paper); huge ANTON uppercase headlines (white / yellow / green / red with thick dark outline and drop shadow) that
+pop in word by word; a giant faint outline "echo" word sliding behind; red kicker label; tilted 3D phone mockups with
+animated app screens; rounded blue-border pop-up cards on white grid paper; 3D extruded label text; fixed bottom bar
+(More info / DM “<CTA>” pill / USA · Canada), rotating corner badge (Follow / DM / Save / Send to a business owner),
+watermark top-right and a logo outro. NO presenter, NO product footage, NO AI video. Do not go back to the calm
+`scene.html` style. A topic without `beats` must get `beats` written BEFORE rendering.
+
+### beats schema (topic field `beats`, in order; first beat starts at 0, others start at word/phrase `at`; last = {type:"outro"})
+Aim for a new beat every 2-4 seconds (about 14-18 beats for a 60 s voice). Lines: [{t:"TEXT", c:"w|y|g|r|c", at?}],
+max ~14 characters per line, 1-3 lines; a line's `at` makes its first word pop on that spoken word.
+- `headline` {bg: blue|red|teal|navy, echo:"WORD", kicker?:"SHORT LABEL", lines, top?:px (default 640), size?:px (150),
+  icon?:name, icon_at?, sub?:"pill text", sub_at?, pills?:[{t, icon, at, x?, y?}] (platform/feature pills)}
+- `phone` {bg, echo, screen: reels|editor|calendar|dashboard|dm, lines (headline above the phone, size 120),
+  label?:"3D TEXT" (≤ 12 chars), label_c, label_at, flat?:true (dashboard shows no growth — for "problem" beats)}
+- `cards` {echo, lines?, items:[2-4 {label, icon, at}]} (white grid paper, rounded blue cards)
+- `outro` {} (logo sting; always last, no `at`)
+Use `dm` screen only for the final CTA beat (it types the CTA word). Use red bg for problems, blue/teal for solutions.
+Render prints `CUTS: ...` — needed for the mix.
+### mix for promo
+Use `tools/en/mix_promo.sh` instead of mix_en.sh: command = `export CUTS="<the CUTS list>";` followed by the full contents
+of tools/en/mix_promo.sh (inputs video.mp4, voice.mp3, music.mp3 as before). Music index as before.
+
 ## Fixed IDs
 - Buffer organization `6b16364008247dae68857437`; Instagram **mdhasibdeveloper** channel `6b168bdc5ead0a865d42d733`. No other channel.
 - ElevenLabs narrator: `MnXpgT0t34GbXS2z7PH2` ("Alan - Deep & Smooth Commercial Narrator", American), model `eleven_v4`,
@@ -38,13 +64,13 @@ The Bangla hourly job (AUTOPOST.md) must NOT post to Instagram. This job posts O
 5. Word timings: if the status has `words`, use them. Otherwise `creative_transcribe_audio` (model `eleven_scribe_v1`,
    connect_from = the tts node id, same flow; costs 0 credits) and use `transcripts[0].words`. Save as a JSON list of
    {text,start,end} (keep the [tag] items, render.js skips them) to the words file.
-6. Render: `node tools/en/render.js topics_en.json <id> <words file> <out.mp4> --frames 2,8,20,35,50,<END-2>` first (writes
+6. If the topic has no `beats`, write them now (STYLE section) and commit. Render: `node tools/en/render.js topics_en.json <id> <words file> <out.mp4> --frames 2,8,20,35,50,<END-2>` first (writes
    PNGs next to out) and LOOK at them: no overlapping text, no empty scene, captions visible. Fix the topic `scenes`
    (keys/titles) if needed. Then render the full video without --frames (≈5 min). Prints `END`.
 7. Commit + push (pull --rebase first). Wait until the raw URL returns 200.
 8. `creative_attach_reference_file` url=<raw url>, flow_id → video node. `creative_execute_sandbox` flow_id, wait 60,
-   inputs: video node → `video.mp4`, tts generation_id → `voice.mp3`, music generation_id → `music.mp3`; command = the
-   full contents of `tools/en/mix_en.sh`. Then `creative_generate_in_flow` node_type `composition`, model
+   inputs: video node → `video.mp4`, tts generation_id → `voice.mp3`, music generation_id → `music.mp3`; command = `export CUTS="...";` + the
+   full contents of `tools/en/mix_promo.sh` (promo style). Then `creative_generate_in_flow` node_type `composition`, model
    `eleven_composition`, connect_from [mixed node], prompt "Output this video exactly as it is, with its own audio
    unchanged.", generations_count 1. Wait, `creative_get_generations` → `full_res_url`.
 9. Buffer `create_post`: channelId Instagram, schedulingType `automatic`, mode `customScheduled`, dueAt = SLOT,
