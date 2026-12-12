@@ -1,16 +1,23 @@
-// usage: node render.js words.json out.mp4 [end_seconds] [fps] [--frames t1,t2,...]
+// English Instagram motion-graphics renderer.
+// usage: node tools/en/render.js <topics_en.json> <id> <words.json> <out.mp4> [--frames t1,t2,...]
+// words.json = the "words" array from creative_get_flow_run_status of the narrator TTS (text,start,end).
+// Prints "END <seconds>". Voice starts at 1.0 s in the video; video ends 3.5 s after the last word.
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');const {spawn}=require('child_process');
 (async()=>{
- const A=process.argv.slice(2).filter(a=>!a.startsWith('--')&&!/^[0-9.,]+,/.test(a));const [words,out,endArg,fpsArg]=A;const fi=process.argv.indexOf('--frames');
- const W=JSON.parse(fs.readFileSync(words));const last=W[W.length-1].end;
- const END=parseFloat(endArg||(last+1.0+3.0).toFixed(2));const FPS=parseInt(fpsArg||'30');
- let html=fs.readFileSync(path.join(__dirname,'scene.html'),'utf8').replace('__WORDS__',JSON.stringify(W)).replace('__END__',END);
- const tmp=path.join(__dirname,'_page.html');fs.writeFileSync(tmp,html);
+ const a=process.argv.slice(2);const fi=a.indexOf('--frames');const frames=fi>=0?a[fi+1].split(',').map(Number):null;
+ const [topicsF,id,wordsF,out]=a;
+ const topic=JSON.parse(fs.readFileSync(topicsF)).find(t=>String(t.id)===String(id));if(!topic)throw new Error('topic not found '+id);
+ const words=JSON.parse(fs.readFileSync(wordsF));const END=+(words[words.length-1].end+1.0+3.5).toFixed(2);const FPS=30;
  const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
- await p.goto('file://'+tmp);await p.evaluate(()=>document.fonts.ready);
- if(fi>0){for(const t of process.argv[fi+1].split(',')){await p.evaluate(t=>render(t),parseFloat(t));await p.screenshot({path:`${out}_${t}.png`});}await b.close();return}
- const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate',String(FPS),'-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',out],{stdio:['pipe','inherit','inherit']});
+ const errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto('file://'+path.resolve(__dirname,'scene.html'));await p.evaluate(()=>document.fonts.ready);
+ await p.evaluate(([t,w,e])=>SETUP(t,w,e),[topic,words,END]);
+ if(errs.length){console.error('PAGE ERRORS',errs);process.exit(1)}
+ if(frames){for(const t of frames){await p.evaluate(t=>render(t),t);await p.screenshot({path:`${out}_${t}.png`})}await b.close();console.log('END',END);return}
+ const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate',String(FPS),'-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p','-movflags','+faststart',out],{stdio:['pipe','inherit','inherit']});
  const N=Math.round(END*FPS);
- for(let i=0;i<N;i++){await p.evaluate(t=>render(t),i/FPS);const buf=await p.screenshot({type:'jpeg',quality:88});if(!ff.stdin.write(buf))await new Promise(r=>ff.stdin.once('drain',r));if(i%300==0)console.error('frame',i,'/',N)}
- ff.stdin.end();await new Promise(r=>ff.on('close',r));await b.close();console.log('END',END,'frames',N);
+ for(let i=0;i<N;i++){await p.evaluate(t=>render(t),i/FPS);const buf=await p.screenshot({type:'jpeg',quality:90});if(!ff.stdin.write(buf))await new Promise(r=>ff.stdin.once('drain',r));if(i%450==0)console.error('frame',i,'/',N)}
+ ff.stdin.end();await new Promise(r=>ff.on('close',r));await b.close();
+ if(errs.length){console.error('PAGE ERRORS',errs);process.exit(1)}
+ console.log('END',END,'frames',N);
 })();

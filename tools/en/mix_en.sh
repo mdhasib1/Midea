@@ -1,0 +1,5 @@
+# Run inside the ElevenLabs sandbox (creative_execute_sandbox) as the command, after nothing else.
+# Inputs in /workspace/in: video.mp4 (silent render from tools/en/render.js), voice.mp3 (narrator), music.mp3.
+# Voice starts at 1.0 s (render.js uses the same offset). Music stays quiet and ducks under the voice.
+cd /workspace/in && T=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video.mp4) && FO=$(python3 -c "print(round($T-2.5,2))") && \
+ffmpeg -v error -y -i video.mp4 -i voice.mp3 -stream_loop -1 -i music.mp3 -filter_complex "[1:a]adelay=1000|1000,apad,atrim=0:$T,asplit=2[vo][sc];[2:a]atrim=0:$T,volume=0.14,afade=t=in:d=1.5,afade=t=out:st=$FO:d=2.5[mu];[mu][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[duck];[vo][duck]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]" -map 0:v -map "[a]" -t $T -c:v copy -c:a aac -b:a 192k -movflags +faststart "$OUT/mixed.mp4" && ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/mixed.mp4"

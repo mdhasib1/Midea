@@ -7,12 +7,10 @@ The scheduled task runs every hour at :25 from 08:25 to 22:25 (Asia/Dhaka). Each
 - **Job B, School Management BD**: one short VIDEO (Bangla voiceover) at HH:30 of that same hour (09:30 ... 23:30).
   Post to the Facebook page **Schoolmanagementbd** AND to Instagram **mdhasibdeveloper**, same content, same time.
 
-> **INSTAGRAM CHANGE (owner, 2026-12-12 10:35):** Instagram "mdhasibdeveloper" is now ENGLISH ONLY, with its own topics
-> (business growth, web development, MLM/any software development, AI social media management + automatic posting and
-> automatic video content, 24-hour automation), 1-minute motion-graphics/infographic videos, native American English
-> voice, target USA/Canada. Until the owner approves the English sample video and the English pipeline is added here,
-> Job A and Job B post to the FACEBOOK pages ONLY. Do NOT post Bangla content to Instagram any more (skip every
-> "AND Instagram" / "create_post TWICE" Instagram step below).
+> **INSTAGRAM CHANGE (owner, 2026-12-12):** Instagram "mdhasibdeveloper" is ENGLISH ONLY and is handled by a SEPARATE
+> scheduled task that follows INSTAGRAM_EN.md (one English motion-graphics video every 2 hours). This hourly job posts to
+> the two FACEBOOK pages ONLY. Do NOT post anything to Instagram here (skip every "AND Instagram" / "create_post TWICE"
+> Instagram step below and leave `instagram_post_id` empty).
 
 The owner asked for all of this (2026-12-07) and wants it to run with no action from them.
 If one job fails, still do the other one. Never stop the whole run because one job failed.

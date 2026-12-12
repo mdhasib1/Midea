@@ -1,0 +1,1065 @@
+[
+ {
+  "id": 1,
+  "category": "automation",
+  "title": "AI Social Media Management & Automation for Small Business",
+  "cta": "GROW",
+  "script": "[confident] Small business owner? Still editing videos by hand, and your page is not growing? Here's the all-in-one fix. Step one: we connect your Instagram, Facebook, TikTok and YouTube to one AI platform. Step two: AI learns your business and what your customers need, then creates brand new reels for you. It writes the script, records a voiceover, and edits every video automatically, with graphics, captions and music. Every reel is made for your audience, not a generic template. Step three: everything is scheduled and published for you, twenty-four seven. Step four: you track your followers, engagement and new leads on one simple dashboard, so you always know what's working. [warm] Need more than social media? We also build modern websites, custom web apps, MLM software, and any software your business needs. One team, one platform, from idea to launch. Everything works together, so you don't need five different agencies. [excited] Ready to grow your business on autopilot? Send us a message with the word GROW, and let's get started.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Still editing videos|*by hand?*",
+    "items": [
+     "Hours of video editing",
+     "No time to post daily",
+     "Page not growing"
+    ],
+    "resolve": "One *AI* platform",
+    "resolve_icon": "bot",
+    "resolve_at": "all-in-one"
+   },
+   {
+    "type": "hub",
+    "at": "step one",
+    "tag": "Step 1 · Connect",
+    "title": "All your accounts.|*One platform.*",
+    "center": "AI Growth|Platform",
+    "center_icon": "bot",
+    "nodes": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "step two",
+    "tag": "Step 2 · Create",
+    "title": "AI makes *reels* for you",
+    "root": {
+     "label": "Your business",
+     "icon": "briefcase"
+    },
+    "children": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "script"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "play",
+      "at": "edits"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Graphics",
+      "at": "graphics"
+     },
+     {
+      "label": "Captions",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "schedule",
+    "at": "step three",
+    "tag": "Step 3 · Auto-post",
+    "title": "Published *24/7*",
+    "fill_at": "scheduled",
+    "ring_at": "twenty-four",
+    "ring_label": "24/7"
+   },
+   {
+    "type": "dashboard",
+    "at": "step four",
+    "tag": "Step 4 · Grow",
+    "title": "Track your *growth*",
+    "panel": "Growth overview",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "New leads"
+    ],
+    "at_kpi": "followers",
+    "at_chart": "dashboard"
+   },
+   {
+    "type": "tiles",
+    "at": "need more",
+    "tag": "We also build",
+    "title": "Beyond *social media*",
+    "items": [
+     {
+      "label": "Modern Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Custom Web Apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "MLM Software",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Any Software You Need",
+      "icon": "code",
+      "at": "any software"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "one team",
+    "title": "One team.|*One platform.*",
+    "steps": [
+     {
+      "label": "Idea",
+      "icon": "bulb"
+     },
+     {
+      "label": "Design",
+      "icon": "layout"
+     },
+     {
+      "label": "Build",
+      "icon": "code"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "at": "ready",
+    "title": "Grow your business|on *autopilot*",
+    "button": "DM “GROW”",
+    "button_at": "send",
+    "icon": "rocket"
+   }
+  ],
+  "caption": "Still editing reels by hand? 🎬\nOne AI platform that learns your business, makes new reels around what your customers need, edits them automatically and posts them 24/7.\n\n✅ Automatic video editing: voiceover, graphics, captions, music\n✅ Auto-posting to Instagram, Facebook, TikTok & YouTube\n✅ Follower, engagement & lead dashboard\n✅ Websites, web apps, MLM & custom software\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GROW\" to get started.\n\nAI social media management | social media automation | AI video editing | Instagram growth for small business\n\n#SocialMediaMarketing #SmallBusinessMarketing #AIMarketing #InstagramGrowth #MarketingAutomation",
+  "words": 167
+ },
+ {
+  "id": 2,
+  "category": "video",
+  "title": "AI Video Editing for Small Business Reels",
+  "cta": "REELS",
+  "script": "[curious] What if your reels edited themselves? Most business owners know they need video, but editing takes hours. Here's how our AI video system works. First, tell us about your business, your offer and your customers. Next, AI turns that into a reel idea and writes a short, scroll-stopping script. Then it records a natural voiceover and builds the video with motion graphics, diagrams, captions and music. Every video is made for your audience, not copied from a template. Finally, every reel is exported in the right size and posted to your accounts automatically. No editing software. No late nights. Just fresh content made around what your customers are looking for. That means more people stop scrolling, watch your message, and remember your brand. [warm] And if you need a website, a web app, or custom software to go with it, our team builds that too. [excited] Want reels that edit themselves? Send us a message with the word REELS, and we'll show you how it works.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "What if your reels|*edited themselves?*",
+    "items": [
+     "Hours in editing apps",
+     "No time to film",
+     "Inconsistent posting"
+    ],
+    "resolve": "AI *video* editing",
+    "resolve_icon": "play",
+    "resolve_at": "here's"
+   },
+   {
+    "type": "flow",
+    "at": "first",
+    "tag": "How it works",
+    "title": "From idea to *reel*",
+    "steps": [
+     {
+      "label": "Your business",
+      "desc": "Offer & customers",
+      "icon": "briefcase",
+      "at": "first"
+     },
+     {
+      "label": "AI script",
+      "desc": "Scroll-stopping hook",
+      "icon": "pen",
+      "at": "next"
+     },
+     {
+      "label": "Voice + auto edit",
+      "desc": "Graphics, captions, music",
+      "icon": "play",
+      "at": "then"
+     },
+     {
+      "label": "Auto-post",
+      "desc": "Right size, every account",
+      "icon": "zap",
+      "at": "finally"
+     }
+    ]
+   },
+   {
+    "type": "compare",
+    "at": "no editing",
+    "tag": "The difference",
+    "title": "Less work. *More reels.*",
+    "left": {
+     "head": "Before",
+     "items": [
+      "Editing apps",
+      "Late nights",
+      "Random posting"
+     ]
+    },
+    "right": {
+     "head": "With AI",
+     "items": [
+      "Auto-edited reels",
+      "Done for you",
+      "Posted on schedule"
+     ]
+    },
+    "right_at": "just"
+   },
+   {
+    "type": "tiles",
+    "at": "and if",
+    "tag": "We also build",
+    "title": "Beyond *reels*",
+    "items": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Web Apps",
+      "icon": "app",
+      "at": "web app"
+     },
+     {
+      "label": "Custom Software",
+      "icon": "code",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "at": "want reels",
+    "title": "Reels that|*edit themselves*",
+    "button": "DM “REELS”",
+    "button_at": "send",
+    "icon": "play"
+   }
+  ],
+  "caption": "What if your reels edited themselves? 🎬\nOur AI video system writes the script, records a natural voiceover and edits your reel with motion graphics, captions and music, then posts it for you.\n\n✅ No editing software needed\n✅ Reels made around what your customers search for\n✅ Auto-posted in the right size\n✅ Websites, web apps & custom software too\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"REELS\" to get started.\n\nAI video editing | automatic reels | video marketing for small business | content creation service\n\n#VideoMarketing #ContentCreation #AIVideoEditing #SmallBusinessMarketing #ReelsTips",
+  "words": 164
+ },
+ {
+  "id": 3,
+  "category": "web",
+  "title": "Website Design & Web Development for Small Business",
+  "cta": "WEBSITE",
+  "script": "[confident] Is your website losing you customers? If it's slow, outdated, or hard to use on a phone, people leave before they ever contact you. And every visitor you lose is a customer who goes to a competitor. Here's how we build websites that work for your business. We start with a clean navigation, so visitors find what they need fast. Then a strong headline and a clear call to action, so they know exactly what to do next. We add your services, your story and your contact options, all built to load fast and look great on every phone. And it can connect to your social media automation, so every new reel sends people back to your site. Your website becomes the place where followers turn into real clients. [warm] We also build custom web apps, MLM software and any software your business needs. [excited] Want a website that brings in clients? Send us a message with the word WEBSITE, and let's plan yours.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Is your website|*losing customers?*",
+    "items": [
+     "Slow to load",
+     "Outdated design",
+     "Hard to use on phones"
+    ],
+    "resolve": "Built to *convert*",
+    "resolve_icon": "globe",
+    "resolve_at": "here's"
+   },
+   {
+    "type": "browser",
+    "at": "we start",
+    "tag": "Web development",
+    "title": "Websites that *work*",
+    "url": "yourbusiness.com",
+    "parts": [
+     {
+      "part": "nav",
+      "at": "navigation"
+     },
+     {
+      "part": "hero",
+      "at": "headline"
+     },
+     {
+      "part": "visual",
+      "at": "call"
+     },
+     {
+      "part": "cards",
+      "at": "services"
+     },
+     {
+      "part": "mobile",
+      "at": "phone"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "and it can",
+    "tag": "Connected",
+    "title": "Website + *social media*",
+    "center": "Your|website",
+    "center_icon": "globe",
+    "nodes": [
+     {
+      "label": "Social",
+      "icon": "camera",
+      "at": "social"
+     },
+     {
+      "label": "Reels",
+      "icon": "play",
+      "at": "reel"
+     },
+     {
+      "label": "Visitors",
+      "icon": "users",
+      "at": "people"
+     },
+     {
+      "label": "Leads",
+      "icon": "mail",
+      "at": "site"
+     }
+    ]
+   },
+   {
+    "type": "tiles",
+    "at": "we also",
+    "tag": "We also build",
+    "title": "More we *build*",
+    "items": [
+     {
+      "label": "Custom Web Apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "MLM Software",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Any Software",
+      "icon": "code",
+      "at": "any software"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "at": "want a",
+    "title": "A website that|brings *clients*",
+    "button": "DM “WEBSITE”",
+    "button_at": "send",
+    "icon": "globe"
+   }
+  ],
+  "caption": "Is your website losing you customers? 🌐\nWe design and build fast, mobile-friendly websites with a clear call to action, connected to your social media so every reel sends visitors back to you.\n\n✅ Modern website design\n✅ Fast & mobile-friendly\n✅ Built to turn visitors into leads\n✅ Web apps, MLM & custom software too\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"WEBSITE\" to get started.\n\nwebsite design for small business | web development | business website | web designer USA & Canada\n\n#WebDesign #WebDevelopment #SmallBusinessWebsite #WebsiteDesign #DigitalMarketing",
+  "words": 162
+ },
+ {
+  "id": 4,
+  "category": "mlm",
+  "title": "Custom MLM Software Development | Network Marketing Software",
+  "cta": "MLM",
+  "script": "[confident] Still running your network marketing business on spreadsheets? When your team grows, manual tracking turns into mistakes, delays and unhappy members. Here's what custom MLM software can do for you. It shows your entire genealogy tree, from you to every level of your downline. It calculates commissions automatically, based on your own compensation plan: binary, unilevel, matrix, or something custom. We build it around your plan, your brand and your rules. No more late nights checking numbers by hand. Every member gets their own dashboard, and you get clear reports in one place. Members can see their team, their earnings and their progress anytime, from any device. And as your network grows, the system grows with you. [warm] Before, you had spreadsheets, manual payouts and endless questions. After, you have one system that keeps everything organized. [excited] Ready to scale your MLM business? Send us a message with the word MLM, and let's build your platform.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Running your MLM on|*spreadsheets?*",
+    "items": [
+     "Manual tracking",
+     "Commission mistakes",
+     "Delayed payouts"
+    ],
+    "resolve": "Custom *MLM* software",
+    "resolve_icon": "network",
+    "resolve_at": "here's"
+   },
+   {
+    "type": "tree",
+    "at": "it shows",
+    "tag": "MLM software",
+    "title": "Your whole *network*",
+    "root": "You",
+    "at_l2": "every",
+    "at_l3": "downline",
+    "features": [
+     {
+      "label": "Auto commissions",
+      "icon": "wallet",
+      "at": "commissions"
+     },
+     {
+      "label": "Any comp plan",
+      "icon": "layers",
+      "at": "binary"
+     },
+     {
+      "label": "Member dashboards",
+      "icon": "layout",
+      "at": "dashboard"
+     },
+     {
+      "label": "Clear reports",
+      "icon": "chart",
+      "at": "reports"
+     }
+    ]
+   },
+   {
+    "type": "compare",
+    "at": "before",
+    "tag": "The difference",
+    "title": "From chaos to *control*",
+    "left": {
+     "head": "Before",
+     "items": [
+      "Spreadsheets",
+      "Manual payouts",
+      "Endless questions"
+     ]
+    },
+    "right": {
+     "head": "After",
+     "items": [
+      "One system",
+      "Auto commissions",
+      "Clear reports"
+     ]
+    },
+    "right_at": "after"
+   },
+   {
+    "type": "cta",
+    "at": "ready",
+    "title": "Scale your|*MLM business*",
+    "button": "DM “MLM”",
+    "button_at": "send",
+    "icon": "network"
+   }
+  ],
+  "caption": "Still running your MLM on spreadsheets? 📊\nWe build custom MLM software: genealogy tree, automatic commissions for your own compensation plan, member dashboards and clear reports.\n\n✅ Binary, unilevel, matrix or custom plans\n✅ Automatic commission calculation\n✅ Member dashboards & genealogy view\n✅ Built for your business, not a template\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MLM\" to get started.\n\nMLM software | network marketing software | MLM software development | direct sales software\n\n#MLMSoftware #NetworkMarketing #MLMBusiness #DirectSales #SoftwareDevelopment",
+  "words": 154
+ },
+ {
+  "id": 5,
+  "category": "growth",
+  "title": "Small Business Growth System | Marketing Automation",
+  "cta": "GROW",
+  "script": "[confident] Want to grow your business without working more hours? Most owners try to do everything themselves: posting, editing, answering, following up. That's how growth stalls. You become the bottleneck in your own business. Here's the growth system we build. Content: AI creates and posts reels about what your customers care about. Attention: more people find your page and visit your website. Leads: interested visitors message you or fill out a form. Follow-up: automation makes sure no lead is forgotten. Clients: you spend your time closing deals, not doing busywork. Every step is connected, so nothing falls through the cracks, and you can see the whole journey, from first view to new client. [warm] We build every piece: the automation, the website, and any custom software in between. [excited] Ready for a business that grows while you work? Send us a message with the word GROW, and let's map out your system.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Grow without|*more hours?*",
+    "items": [
+     "Posting & editing",
+     "Answering messages",
+     "Following up"
+    ],
+    "resolve": "A *growth* system",
+    "resolve_icon": "trend",
+    "resolve_at": "here's"
+   },
+   {
+    "type": "flow",
+    "at": "content",
+    "tag": "Growth system",
+    "title": "From content to *clients*",
+    "steps": [
+     {
+      "label": "Content",
+      "desc": "AI reels, auto-posted",
+      "icon": "play",
+      "at": "content"
+     },
+     {
+      "label": "Leads",
+      "desc": "Messages & forms",
+      "icon": "mail",
+      "at": "leads"
+     },
+     {
+      "label": "Follow-up",
+      "desc": "No lead forgotten",
+      "icon": "message",
+      "at": "follow-up"
+     },
+     {
+      "label": "Clients",
+      "desc": "You close the deals",
+      "icon": "briefcase",
+      "at": "clients"
+     }
+    ]
+   },
+   {
+    "type": "tiles",
+    "at": "we build",
+    "tag": "Done for you",
+    "title": "We build *every piece*",
+    "items": [
+     {
+      "label": "Automation",
+      "icon": "zap",
+      "at": "automation"
+     },
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Custom Software",
+      "icon": "code",
+      "at": "custom"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "at": "ready",
+    "title": "A business that|*grows while you work*",
+    "button": "DM “GROW”",
+    "button_at": "send",
+    "icon": "trend"
+   }
+  ],
+  "caption": "Want to grow without working more hours? 📈\nWe build your growth system: AI content that attracts the right people, a website that captures leads, and automation that follows up for you.\n\n✅ AI reels auto-posted daily\n✅ Lead capture & follow-up automation\n✅ Website + custom software\n✅ One team for the whole system\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GROW\" to get started.\n\nsmall business growth | marketing automation | lead generation system | business automation USA & Canada\n\n#BusinessGrowth #SmallBusinessTips #MarketingAutomation #LeadGeneration #Entrepreneur",
+  "words": 149
+ },
+ {
+  "id": 6,
+  "category": "software",
+  "title": "Custom Web App Development for Business",
+  "cta": "APP",
+  "script": "[curious] How many apps does your business use every day? One for bookings, one for customers, one for payments, one for reports, and none of them talk to each other. So your team copies data by hand, mistakes happen, and nobody sees the full picture. There's a better way. We build one custom web app around how your business actually works. Your customers, your bookings, your payments and your reports, all connected in one place. Your team logs in once, and everything they need is right there. Here's how we build it. Plan: we map your process. Design: we create simple screens your team will love. Build: we develop and test every feature. Launch: we go live and keep improving. You own a system built for your business, not a template you have to work around. [excited] Ready to replace the chaos with one system? Send us a message with the word APP, and let's talk about your idea.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Too many apps that|*don't talk?*",
+    "items": [
+     "Bookings in one app",
+     "Customers in another",
+     "Reports everywhere"
+    ],
+    "resolve": "One *custom* web app",
+    "resolve_icon": "app",
+    "resolve_at": "better"
+   },
+   {
+    "type": "hub",
+    "at": "we build one",
+    "tag": "Custom web app",
+    "title": "Everything *connected*",
+    "center": "Your|web app",
+    "center_icon": "app",
+    "nodes": [
+     {
+      "label": "Customers",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "Bookings",
+      "icon": "calendar",
+      "at": "bookings"
+     },
+     {
+      "label": "Payments",
+      "icon": "wallet",
+      "at": "payments"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "reports"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "here's how",
+    "tag": "Our process",
+    "title": "Idea to *launch*",
+    "steps": [
+     {
+      "label": "Plan",
+      "icon": "bulb",
+      "at": "plan"
+     },
+     {
+      "label": "Design",
+      "icon": "layout",
+      "at": "design"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "build"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ],
+    "note": "We go live and *keep improving*",
+    "note_at": "keep"
+   },
+   {
+    "type": "cta",
+    "at": "ready",
+    "title": "Replace the chaos with|*one system*",
+    "button": "DM “APP”",
+    "button_at": "send",
+    "icon": "app"
+   }
+  ],
+  "caption": "How many apps does your business juggle? 🧩\nWe build one custom web app around how your business works: customers, bookings, payments and reports, all connected.\n\n✅ Custom web app development\n✅ Simple screens your team will love\n✅ Plan → Design → Build → Launch\n✅ MLM & any custom software\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"APP\" to get started.\n\ncustom web app development | custom software for small business | business app developer | SaaS development\n\n#WebAppDevelopment #CustomSoftware #SoftwareDevelopment #SmallBusinessTools #Startup",
+  "words": 157
+ },
+ {
+  "id": 7,
+  "category": "automation",
+  "title": "Instagram Content for Coaches & Consultants | AI Social Media",
+  "cta": "COACH",
+  "script": "[confident] Coaches and consultants, your next clients are on Instagram right now. But are you showing up every day? Posting once in a while is not enough to stay top of mind. Here's how we keep you visible without the burnout. Step one: we learn your expertise, your offer and the questions your ideal clients ask. Step two: AI turns those questions into helpful reels, with a clear script, a natural voiceover, and professional motion graphics. Each reel answers a real question, so it builds trust before the first call. Step three: your reels are edited and posted automatically on a steady schedule. Step four: you track followers, engagement and new inquiries on one dashboard. You focus on coaching. We handle the content. And if you need a booking page or a website, we build that too. [excited] Ready to show up every day without filming every day? Send us a message with the word COACH, and let's build your content engine.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Coaches: are you|*showing up daily?*",
+    "items": [
+     "No time to film",
+     "Editing takes hours",
+     "Inconsistent posting"
+    ],
+    "resolve": "Visible, *no burnout*",
+    "resolve_icon": "star",
+    "resolve_at": "here's"
+   },
+   {
+    "type": "flow",
+    "at": "step one",
+    "tag": "Content engine",
+    "title": "Built around *your clients*",
+    "steps": [
+     {
+      "label": "Your expertise",
+      "desc": "Offer & client questions",
+      "icon": "briefcase",
+      "at": "expertise"
+     },
+     {
+      "label": "Helpful reels",
+      "desc": "Script, voice, motion graphics",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto-posted",
+      "desc": "Edited & scheduled for you",
+      "icon": "zap",
+      "at": "posted"
+     }
+    ]
+   },
+   {
+    "type": "dashboard",
+    "at": "step four",
+    "tag": "Step 4 · Grow",
+    "title": "Track new *inquiries*",
+    "panel": "Coaching growth",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Inquiries"
+    ],
+    "at_kpi": "followers",
+    "at_chart": "dashboard"
+   },
+   {
+    "type": "cta",
+    "at": "ready",
+    "title": "Show up daily,|*without filming daily*",
+    "button": "DM “COACH”",
+    "button_at": "send",
+    "icon": "camera"
+   }
+  ],
+  "caption": "Coaches: are you showing up every day? 🎯\nWe turn your expertise and your clients' questions into helpful reels with voiceover and motion graphics, edited and posted for you.\n\n✅ Reels built from your clients' real questions\n✅ Automatic editing & posting\n✅ Follower & inquiry dashboard\n✅ Websites & booking apps too\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"COACH\" to get started.\n\nInstagram marketing for coaches | social media for consultants | content creation for coaches | AI content\n\n#CoachingBusiness #InstagramMarketing #ContentStrategy #OnlineCoach #SocialMediaTips",
+  "words": 160
+ },
+ {
+  "id": 8,
+  "category": "automation",
+  "title": "Real Estate Social Media Marketing | Listing Reels",
+  "cta": "AGENT",
+  "script": "[confident] Real estate agents, every listing deserves a reel. But who has time to edit them all? And posting once a month is not enough to stay top of mind. Here's how our AI content system helps. Step one: share your listings, your area and the buyers you want to reach. Step two: AI creates listing reels, neighborhood tips and market explainers, with voiceover, motion graphics and captions. Every video is branded for you, ready to post. Step three: every reel is posted automatically to Instagram, Facebook, TikTok and YouTube. So your name shows up again and again in front of local buyers. Step four: interested buyers and sellers message you, and you track every lead on one dashboard. Need a website for your listings too? We build that, along with custom tools for your business. [excited] Ready to be the agent everyone sees online? Send us a message with the word AGENT, and let's get started.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Every listing deserves|*a reel*",
+    "items": [
+     "Editing every listing",
+     "No time for content",
+     "Leads going cold"
+    ],
+    "resolve": "Listing reels, *automated*",
+    "resolve_icon": "play",
+    "resolve_at": "here's"
+   },
+   {
+    "type": "hub",
+    "at": "step one",
+    "tag": "Step 1 · Share",
+    "title": "Your market, *your content*",
+    "center": "Your|business",
+    "center_icon": "briefcase",
+    "nodes": [
+     {
+      "label": "Listings",
+      "icon": "layout",
+      "at": "listings"
+     },
+     {
+      "label": "Your area",
+      "icon": "target",
+      "at": "area"
+     },
+     {
+      "label": "Buyers",
+      "icon": "users",
+      "at": "buyers"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "step two",
+    "tag": "Step 2 · Create",
+    "title": "Reels for *every listing*",
+    "root": {
+     "label": "AI content",
+     "icon": "bot"
+    },
+    "children": [
+     {
+      "label": "Listing reels",
+      "icon": "play",
+      "at": "listing"
+     },
+     {
+      "label": "Area tips",
+      "icon": "target",
+      "at": "neighborhood"
+     },
+     {
+      "label": "Explainers",
+      "icon": "chart",
+      "at": "market"
+     }
+    ],
+    "leaf_of": 0,
+    "leaves": [
+     {
+      "label": "Voiceover",
+      "at": "voiceover"
+     },
+     {
+      "label": "Graphics",
+      "at": "graphics"
+     },
+     {
+      "label": "Captions",
+      "at": "captions"
+     }
+    ]
+   },
+   {
+    "type": "schedule",
+    "at": "step three",
+    "tag": "Step 3 · Auto-post",
+    "title": "Posted *automatically*",
+    "fill_at": "posted",
+    "ring_at": "instagram",
+    "ring_label": "Auto"
+   },
+   {
+    "type": "dashboard",
+    "at": "step four",
+    "tag": "Step 4 · Leads",
+    "title": "Track every *lead*",
+    "panel": "Lead overview",
+    "kpis": [
+     "Buyer leads",
+     "Seller leads",
+     "Engagement"
+    ],
+    "at_kpi": "buyers",
+    "at_chart": "dashboard"
+   },
+   {
+    "type": "cta",
+    "at": "ready",
+    "title": "Be the agent|*everyone sees*",
+    "button": "DM “AGENT”",
+    "button_at": "send",
+    "icon": "star"
+   }
+  ],
+  "caption": "Realtors: every listing deserves a reel 🏡\nAI creates listing reels, neighborhood tips and market explainers with voiceover and motion graphics, and posts them for you.\n\n✅ Listing reels without editing\n✅ Auto-posting to IG, Facebook, TikTok & YouTube\n✅ Lead tracking dashboard\n✅ Listing websites & custom tools\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"AGENT\" to get started.\n\nreal estate social media marketing | listing videos | realtor marketing | real estate reels\n\n#RealEstateMarketing #RealtorLife #RealEstateAgent #ListingVideo #RealtorTips",
+  "words": 155
+ },
+ {
+  "id": 9,
+  "category": "growth",
+  "title": "Social Media Marketing for Local Business | Restaurant & Salon Reels",
+  "cta": "LOCAL",
+  "script": "[warm] Local business owners, your next customer is scrolling Instagram right now. Restaurants, salons, gyms, shops. Are they finding you? Here's how we help local businesses get seen. First, we learn what makes your business special and what local customers are searching for, like the dishes they crave, the services they need, and the deals they look for. Then AI creates short reels about your menu, your services, your offers and your story, edited automatically with music, captions and graphics. Every reel is posted on a schedule, so your page stays active even on your busiest days. Your customers see you again and again, and you stay top of mind when they're looking for a place to go. And when people want to visit or book, your website and booking tools are ready for them. We build those too. [excited] Ready to become the local favorite online? Send us a message with the word LOCAL, and let's grow your business.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Is your next customer|*finding you?*",
+    "items": [
+     "Empty feed",
+     "No time to post",
+     "Hard to find online"
+    ],
+    "resolve": "Get *seen* locally",
+    "resolve_icon": "target",
+    "resolve_at": "here's"
+   },
+   {
+    "type": "flow",
+    "at": "first",
+    "tag": "How we help",
+    "title": "How we get you *seen*",
+    "steps": [
+     {
+      "label": "Learn your business",
+      "desc": "What local customers search",
+      "icon": "search",
+      "at": "first"
+     },
+     {
+      "label": "Create reels",
+      "desc": "Auto-edited with music & captions",
+      "icon": "play",
+      "at": "then"
+     },
+     {
+      "label": "Post on schedule",
+      "desc": "Active on your busiest days",
+      "icon": "calendar",
+      "at": "posted"
+     },
+     {
+      "label": "Website & booking",
+      "desc": "Ready when they visit",
+      "icon": "globe",
+      "at": "website"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "at": "ready",
+    "title": "Be the *local favorite*|online",
+    "button": "DM “LOCAL”",
+    "button_at": "send",
+    "icon": "target"
+   }
+  ],
+  "caption": "Is your next customer finding you? 📍\nWe create and post reels about your menu, services and story, edited automatically, plus the website and booking tools that turn views into visits.\n\n✅ Reels for restaurants, salons, gyms & shops\n✅ Automatic editing & scheduling\n✅ Website & online booking\n✅ One team for everything\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"LOCAL\" to get started.\n\nsocial media marketing for local business | restaurant marketing | salon marketing | small business social media\n\n#LocalBusiness #RestaurantMarketing #SmallBusinessMarketing #SocialMediaMarketing #ShopLocal",
+  "words": 155
+ },
+ {
+  "id": 10,
+  "category": "automation",
+  "title": "E-commerce Marketing Automation | AI Product Reels",
+  "cta": "STORE",
+  "script": "[confident] Selling online? Your products need video, every single day. But editing a new video for every product takes forever. Here's how we automate it. Step one: connect your store and your social accounts. Step two: AI picks products, writes a short script for each one, and creates a reel with voiceover, motion graphics, captions and music. Every product gets its own story, not a boring slideshow. Step three: reels are posted automatically across Instagram, Facebook, TikTok and YouTube, so new shoppers keep discovering your brand. Even while you sleep, your products keep getting seen. Step four: you see which videos bring followers and store visits on one simple dashboard. Want a faster store or custom features? We also build e-commerce websites, web apps and any software your business needs. [excited] Ready to turn your products into daily reels? Send us a message with the word STORE, and let's set it up.",
+  "scenes": [
+   {
+    "type": "hook",
+    "title": "Selling online?|Your products *need video*",
+    "items": [
+     "Product photos only",
+     "No time to edit",
+     "Low reach"
+    ],
+    "resolve": "Product reels, *automated*",
+    "resolve_icon": "cart",
+    "resolve_at": "here's"
+   },
+   {
+    "type": "hub",
+    "at": "step one",
+    "tag": "Step 1 · Connect",
+    "title": "Store + *social*",
+    "center": "Your|store",
+    "center_icon": "cart",
+    "nodes": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "social"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "step two",
+    "tag": "Step 2 · Create",
+    "title": "A reel for *every product*",
+    "root": {
+     "label": "Products",
+     "icon": "cart"
+    },
+    "children": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "script"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "play",
+      "at": "motion"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Graphics",
+      "at": "graphics"
+     },
+     {
+      "label": "Captions",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "schedule",
+    "at": "step three",
+    "tag": "Step 3 · Auto-post",
+    "title": "Posted *everywhere*",
+    "fill_at": "posted",
+    "ring_at": "instagram",
+    "ring_label": "Auto"
+   },
+   {
+    "type": "dashboard",
+    "at": "step four",
+    "tag": "Step 4 · Grow",
+    "title": "See what *sells*",
+    "panel": "Store growth",
+    "kpis": [
+     "Followers",
+     "Store visits",
+     "Engagement"
+    ],
+    "at_kpi": "followers",
+    "at_chart": "dashboard"
+   },
+   {
+    "type": "tiles",
+    "at": "want a",
+    "tag": "We also build",
+    "title": "Faster store, *custom features*",
+    "items": [
+     {
+      "label": "E-commerce Websites",
+      "icon": "cart",
+      "at": "e-commerce"
+     },
+     {
+      "label": "Web Apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "Any Software",
+      "icon": "code",
+      "at": "any software"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "at": "ready",
+    "title": "Turn products into|*daily reels*",
+    "button": "DM “STORE”",
+    "button_at": "send",
+    "icon": "cart"
+   }
+  ],
+  "caption": "Selling online? Your products need video every day 🛒\nAI writes a script for each product, creates the reel with voiceover, motion graphics and music, and posts it everywhere for you.\n\n✅ Automatic product reels\n✅ Auto-posting to IG, Facebook, TikTok & YouTube\n✅ Follower & store-visit dashboard\n✅ E-commerce websites & custom features\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"STORE\" to get started.\n\ne-commerce marketing automation | product video ads | AI product videos | online store marketing\n\n#EcommerceMarketing #EcommerceBusiness #ProductVideo #OnlineBusiness #MarketingAutomation",
+  "words": 150
+ }
+]
