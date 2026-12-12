@@ -72,7 +72,8 @@
   32,
   74,
   71,
-  3
+  3,
+  80
  ],
  "history": [
   {
@@ -809,6 +810,18 @@
    "buffer_post_id": "6b1cea8e669944ad5fba957c",
    "instagram_post_id": null,
    "note": "All unused BA topics overlap themes within 3 days; used 3 (telecaller vs AI, pay for talk time; pricing theme last 12-09 21:00, oldest overlap, none today). Removed old 'কল নেই তো খরচ নেই' line (not allowed). New funny: male boss / telecaller 'three calls, all three to my mom' joke. Facebook only. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 80,
+   "file": "posts/auto/2026-12-12-19-video.mp4",
+   "buffer_post_id": "6b1d4061eb81417f370ac05b",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "First promo-style BA video (HOOKS.md). New topic 80: abandoned cart recovery for online shops (cart theme last 12-10 15:00, oldest single-theme overlap, none today). Type-3 mistake hook 'কার্টে পড়ে থাকা অর্ডারে কল না দেওয়া...'. 16 beats, 4 diagrams, 65.6 s. Facebook only. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -882,7 +895,8 @@
   67,
   73,
   58,
-  16
+  16,
+  84
  ],
  "school_history": [
   {
@@ -1587,6 +1601,18 @@
    "buffer_post_id": "6b1cea90f30f22d706ad9eda",
    "instagram_post_id": null,
    "note": "All unused school topics overlap themes within 3 days; used 16 (college: all work on one platform; college theme last 12-10 10:30, oldest overlap, none today). Rewrote joke (old calculator joke too close to recent maths jokes): female guardian / college office assistant 'humanities scripts are visiting sir's house'. Facebook only. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 84,
+   "file": "posts/school/2026-12-12-1930-video.mp4",
+   "buffer_post_id": "6b1d4063e4127730e15e6e1a",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "First promo-style school video (HOOKS.md). New topic 84: attendance + fingerprint machine + ID card, then 'সাথে আরও আছে' (student mgmt, fees, results). Attendance theme last 12-11 10:30 (oldest feature overlap, none today; today was results-heavy). Type-2 call-out hook 'স্কুলের প্রধান শিক্ষক হলে...'. 15 beats, 4 diagrams, 63.2 s. Facebook only. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
