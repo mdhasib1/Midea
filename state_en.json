@@ -1,4 +1,15 @@
 {
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "slot": "11:52",
+   "topic_id": 1,
+   "category": "automation",
+   "file": "posts/instagram/en-1-sample-v2-silent.mp4",
+   "buffer_post_id": "6b1ce103bc9ba00e324bd41f",
+   "flow_id": "iXXtmVON4wM9eoWZhWl8",
+   "note": "Approved sample v2, posted now on owner's request"
+  }
+ ],
  "notices": {}
 }
