@@ -24,8 +24,8 @@ The Bangla hourly job (AUTOPOST.md) must NOT post to Instagram. This job posts O
 
 ## Steps
 1. `git pull`. Buffer `get_account` → currentTime. SLOT = the next EVEN full hour (00, 02, ... 22 Dhaka) that is at least
-   25 minutes away. `list_posts` Instagram channel, dueAt within 50 min of SLOT, status scheduled/sending/sent: if one
-   exists, stop (slot filled).
+   25 minutes away. `list_posts` Instagram channel, dueAt from SLOT-100 min to SLOT+50 min, status scheduled/sending/sent:
+   if one exists, stop (slot filled; keeps reels at least ~2 hours apart).
 2. ElevenLabs `account_get_usage`: credits left = character_limit - character_count. If < 6000: do not post; push-notify
    the owner (English) at most once per day (`state_en.json` notices.low_credits = date) and stop.
 3. Pick the topic: list Instagram posts of the last 3 days (sent + scheduled). Not allowed: a topic id in `history` in the
