@@ -8,7 +8,7 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
  const a=process.argv.slice(2);const fi=a.indexOf('--frames');const frames=fi>=0?a[fi+1].split(',').map(Number):null;
  const [topicsF,id,wordsF,out]=a;
  const topic=JSON.parse(fs.readFileSync(topicsF)).find(t=>String(t.id)===String(id));if(!topic)throw new Error('topic not found '+id);
- const words=JSON.parse(fs.readFileSync(wordsF));const END=+(words[words.length-1].end+1.0+(topic.beats?3.0:3.5)).toFixed(2);const FPS=30;
+ const words=JSON.parse(fs.readFileSync(wordsF));const END=+(topic.beats?Math.max(words[words.length-1].end+1.0+3.2,61):words[words.length-1].end+1.0+3.5).toFixed(2);const FPS=30; // promo: minimum 61 s (owner: at least 1 minute)
  const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
  const errs=[];p.on('pageerror',e=>errs.push(e.message));
  const PROMO=!!topic.beats;await p.goto('file://'+path.resolve(__dirname,PROMO?'promo.html':'scene.html'));await p.evaluate(()=>document.fonts.ready);
