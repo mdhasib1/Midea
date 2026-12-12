@@ -69,7 +69,8 @@
   54,
   41,
   62,
-  32
+  32,
+  74
  ],
  "history": [
   {
@@ -776,6 +777,16 @@
    "buffer_post_id": "6b1cc06c669944ad5fb080c0",
    "instagram_post_id": "6b1cc06ef30f22d706a3e2ae",
    "note": "All unused BA topics overlap themes within 3 days; used 32 (WordPress/Shopify website connect + order confirm; website-connect theme last 12-10 11:00, oldest overlap, none today). Female customer / shop assistant 'the one who knows the site password is on leave' joke. Caption line 1 rewritten as question hook. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "11:00",
+   "type": "video",
+   "topic_id": 74,
+   "file": "posts/auto/2026-12-12-11-video.mp4",
+   "buffer_post_id": "6b1cce4eeb81417f37ec5020",
+   "instagram_post_id": "6b1cce4feb81417f37ec5022",
+   "note": "All unused BA topics overlap themes within 3 days; used 74 (clinic serial booking + SMS confirmation; clinic theme last 12-11 11:00, oldest overlap, none today). Male patient / receptionist 'my register went with your paper' joke. Timings from TTS word timestamps. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -846,7 +857,8 @@
   34,
   69,
   75,
-  67
+  67,
+  73
  ],
  "school_history": [
   {
@@ -1521,6 +1533,16 @@
    "buffer_post_id": "6b1cc06fbc9ba00e3244bf94",
    "instagram_post_id": "6b1cc070f30f22d706a3e5b8",
    "note": "All unused school topics overlap themes within 3 days; used 67 (teachers' time / auto GPA, marksheet; teacher-time theme last 12-10 17:30, oldest overlap, none today). Wrote its funny. Male guardian / maths teacher 'maths happened on the result sheet all day' joke. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 73,
+   "file": "posts/school/2026-12-12-1130-video.mp4",
+   "buffer_post_id": "6b1cce51eb81417f37ec5023",
+   "instagram_post_id": "6b1cce52bc9ba00e3247d78e",
+   "note": "All unused school topics overlap themes within 3 days; used 73 (year-end fee/attendance/result reports; report theme last 12-10 22:30, oldest overlap, none today). Male head teacher / office assistant 'rats ate the January register' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "handled_comment_ids": [
