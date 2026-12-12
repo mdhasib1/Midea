@@ -175,7 +175,392 @@
    }
   ],
   "caption": "Still editing reels by hand? 🎬\nOne AI platform that learns your business, makes new reels around what your customers need, edits them automatically and posts them 24/7.\n\n✅ Automatic video editing: voiceover, graphics, captions, music\n✅ Auto-posting to Instagram, Facebook, TikTok & YouTube\n✅ Follower, engagement & lead dashboard\n✅ Websites, web apps, MLM & custom software\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GROW\" to get started.\n\nAI social media management | social media automation | AI video editing | Instagram growth for small business\n\n#SocialMediaMarketing #SmallBusinessMarketing #AIMarketing #InstagramGrowth #MarketingAutomation",
-  "words": 167
+  "words": 167,
+  "beats": [
+   {
+    "type": "headline",
+    "bg": "blue",
+    "echo": "REELS",
+    "kicker": "SMALL BUSINESS OWNER?",
+    "lines": [
+     {
+      "t": "STILL EDITING",
+      "c": "w",
+      "at": "still"
+     },
+     {
+      "t": "VIDEOS BY HAND?",
+      "c": "y"
+     }
+    ],
+    "top": 700
+   },
+   {
+    "type": "phone",
+    "at": "and your page",
+    "bg": "red",
+    "echo": "GROWTH",
+    "screen": "dashboard",
+    "lines": [
+     {
+      "t": "PAGE NOT",
+      "c": "w"
+     },
+     {
+      "t": "GROWING?",
+      "c": "y"
+     }
+    ],
+    "label": "STUCK?",
+    "label_c": "r",
+    "label_at": "growing",
+    "flat": true
+   },
+   {
+    "type": "headline",
+    "at": "here's",
+    "bg": "blue",
+    "echo": "ALL-IN-ONE",
+    "lines": [
+     {
+      "t": "HERE'S THE",
+      "c": "w"
+     },
+     {
+      "t": "ALL-IN-ONE",
+      "c": "y",
+      "at": "all-in-one"
+     },
+     {
+      "t": "FIX",
+      "c": "g",
+      "at": "fix"
+     }
+    ],
+    "top": 560,
+    "icon": "bot",
+    "icon_at": "fix",
+    "size": 160
+   },
+   {
+    "type": "headline",
+    "at": "step one",
+    "bg": "navy",
+    "echo": "CONNECT",
+    "kicker": "STEP 1",
+    "lines": [
+     {
+      "t": "CONNECT",
+      "c": "y"
+     },
+     {
+      "t": "EVERYTHING",
+      "c": "w"
+     }
+    ],
+    "top": 420,
+    "pills": [
+     {
+      "t": "INSTAGRAM",
+      "icon": "camera",
+      "at": "instagram",
+      "x": 90,
+      "y": 900
+     },
+     {
+      "t": "FACEBOOK",
+      "icon": "share",
+      "at": "facebook",
+      "x": 560,
+      "y": 1010
+     },
+     {
+      "t": "TIKTOK",
+      "icon": "music",
+      "at": "tiktok",
+      "x": 120,
+      "y": 1120
+     },
+     {
+      "t": "YOUTUBE",
+      "icon": "play",
+      "at": "youtube",
+      "x": 540,
+      "y": 1230
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "to one",
+    "bg": "blue",
+    "echo": "ONE",
+    "lines": [
+     {
+      "t": "ONE AI",
+      "c": "y",
+      "at": "one"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "w",
+      "at": "platform"
+     }
+    ],
+    "top": 760,
+    "size": 190
+   },
+   {
+    "type": "phone",
+    "at": "step two",
+    "bg": "teal",
+    "echo": "AI",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "AI LEARNS",
+      "c": "y"
+     },
+     {
+      "t": "YOUR BUSINESS",
+      "c": "w"
+     }
+    ],
+    "label": "NEW REELS",
+    "label_c": "y",
+    "label_at": "creates"
+   },
+   {
+    "type": "cards",
+    "at": "it writes",
+    "echo": "DONE",
+    "lines": [
+     {
+      "t": "DONE FOR YOU",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "script"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Auto Edit",
+      "icon": "play",
+      "at": "edits"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every reel",
+    "bg": "navy",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "MADE FOR",
+      "c": "w"
+     },
+     {
+      "t": "YOUR AUDIENCE",
+      "c": "y"
+     }
+    ],
+    "label": "AUTO EDITED",
+    "label_c": "g",
+    "label_at": "audience"
+   },
+   {
+    "type": "headline",
+    "at": "not a",
+    "bg": "red",
+    "echo": "TEMPLATE",
+    "lines": [
+     {
+      "t": "NOT A",
+      "c": "w"
+     },
+     {
+      "t": "GENERIC",
+      "c": "y",
+      "at": "generic"
+     },
+     {
+      "t": "TEMPLATE",
+      "c": "w"
+     }
+    ],
+    "top": 700,
+    "size": 170
+   },
+   {
+    "type": "phone",
+    "at": "step three",
+    "bg": "blue",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "AUTO-POSTED",
+      "c": "y"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "w"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "twenty-four"
+   },
+   {
+    "type": "phone",
+    "at": "step four",
+    "bg": "teal",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "lines": [
+     {
+      "t": "TRACK YOUR",
+      "c": "w"
+     },
+     {
+      "t": "GROWTH",
+      "c": "y",
+      "at": "followers"
+     }
+    ],
+    "label": "NEW LEADS",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "headline",
+    "at": "need more",
+    "bg": "red",
+    "echo": "MORE",
+    "lines": [
+     {
+      "t": "NEED MORE THAN",
+      "c": "w"
+     },
+     {
+      "t": "SOCIAL MEDIA?",
+      "c": "y",
+      "at": "social"
+     }
+    ],
+    "top": 760,
+    "size": 140
+   },
+   {
+    "type": "cards",
+    "at": "we also",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO BUILD",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web Apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "MLM Software",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Any Software",
+      "icon": "code",
+      "at": "any software"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM.",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM.",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "top": 640,
+    "size": 165,
+    "sub": "IDEA → LAUNCH",
+    "sub_at": "idea"
+   },
+   {
+    "type": "headline",
+    "at": "everything works",
+    "bg": "navy",
+    "echo": "AGENCIES",
+    "lines": [
+     {
+      "t": "NO NEED FOR",
+      "c": "w"
+     },
+     {
+      "t": "5 AGENCIES",
+      "c": "y",
+      "at": "five"
+     }
+    ],
+    "top": 720,
+    "size": 170
+   },
+   {
+    "type": "phone",
+    "at": "ready",
+    "bg": "blue",
+    "echo": "GROW",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "READY TO",
+      "c": "w"
+     },
+     {
+      "t": "GROW?",
+      "c": "y",
+      "at": "grow"
+     }
+    ]
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 2,
