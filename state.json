@@ -68,7 +68,8 @@
   53,
   54,
   41,
-  62
+  62,
+  32
  ],
  "history": [
   {
@@ -765,6 +766,16 @@
    "buffer_post_id": "6b1cb215e4127730e1384876",
    "instagram_post_id": "6b1cb217eb81417f37e60f3c",
    "note": "All unused BA topics overlap themes within 3 days; used 62 (restaurant table booking in Bangla/English; table-booking theme last 12-09 23:00, oldest overlap, none today). Female foreign guest / waiter 'four tables or four people?' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "10:00",
+   "type": "video",
+   "topic_id": 32,
+   "file": "posts/auto/2026-12-12-10-video.mp4",
+   "buffer_post_id": "6b1cc06c669944ad5fb080c0",
+   "instagram_post_id": "6b1cc06ef30f22d706a3e2ae",
+   "note": "All unused BA topics overlap themes within 3 days; used 32 (WordPress/Shopify website connect + order confirm; website-connect theme last 12-10 11:00, oldest overlap, none today). Female customer / shop assistant 'the one who knows the site password is on leave' joke. Caption line 1 rewritten as question hook. Music index 0 (corporate tech)."
   }
  ],
  "used_school_topic_ids": [
@@ -834,7 +845,8 @@
   51,
   34,
   69,
-  75
+  75,
+  67
  ],
  "school_history": [
   {
@@ -1499,6 +1511,16 @@
    "buffer_post_id": "6b1cb218669944ad5fad47db",
    "instagram_post_id": "6b1cb21aeb81417f37e60f40",
    "note": "All unused school topics overlap themes within 3 days; used 75 (smart ID card; last dedicated ID-card post 12-10 15:30, oldest overlap, none today). Male gateman / assistant teacher 'that photo is mine!' joke. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "10:30",
+   "type": "video",
+   "topic_id": 67,
+   "file": "posts/school/2026-12-12-1030-video.mp4",
+   "buffer_post_id": "6b1cc06fbc9ba00e3244bf94",
+   "instagram_post_id": "6b1cc070f30f22d706a3e5b8",
+   "note": "All unused school topics overlap themes within 3 days; used 67 (teachers' time / auto GPA, marksheet; teacher-time theme last 12-10 17:30, oldest overlap, none today). Wrote its funny. Male guardian / maths teacher 'maths happened on the result sheet all day' joke. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
