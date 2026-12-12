@@ -3115,7 +3115,7 @@
   "category": "automation",
   "title": "Instagram Content for Coaches & Consultants | AI Social Media",
   "cta": "COACH",
-  "script": "[confident] Coaches and consultants, your next clients are on Instagram right now. But are you showing up every day? Posting once in a while is not enough to stay top of mind. Here's how we keep you visible without the burnout. Step one: we learn your expertise, your offer and the questions your ideal clients ask. Step two: AI turns those questions into helpful reels, with a clear script, a natural voiceover, and professional motion graphics. Each reel answers a real question, so it builds trust before the first call. Step three: your reels are edited and posted automatically on a steady schedule. Step four: you track followers, engagement and new inquiries on one dashboard. You focus on coaching. We handle the content. And if you need a booking page or a website, we build that too. [excited] Ready to show up every day without filming every day? Send us a message with the word COACH, and let's build your content engine.",
+  "script": "[confident] Coaches and consultants, this one's for you. [curious] Stay till the end, because this could fill your calendar. Your next clients are on Instagram right now. But are you showing up every day? Posting once in a while is not enough. And filming, editing, and posting every single day leads straight to burnout. [confident] Here's how we keep you visible, without the burnout. Step one: we learn your expertise, your offer, and the questions your ideal clients ask. Step two: AI turns those questions into helpful new reels. Each one comes with a clear script, a natural voiceover, and professional motion graphics. Step three: your reels are edited and posted automatically, around the clock. Step four: you track followers, engagement, and new inquiries on one dashboard. Each reel answers a real question, so it builds trust before the first call. You focus on coaching. We handle the content. [warm] And if you need a booking page, a website, or a custom app, we build that too. One team, all in one platform. [excited] Ready to show up every day, without filming every day? Send us a message with the word COACH, and let's build your content engine.",
   "scenes": [
    {
     "type": "hook",
@@ -3178,8 +3178,428 @@
     "icon": "camera"
    }
   ],
-  "caption": "Coaches: are you showing up every day? 🎯\nWe turn your expertise and your clients' questions into helpful reels with voiceover and motion graphics, edited and posted for you.\n\n✅ Reels built from your clients' real questions\n✅ Automatic editing & posting\n✅ Follower & inquiry dashboard\n✅ Websites & booking apps too\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"COACH\" to get started.\n\nInstagram marketing for coaches | social media for consultants | content creation for coaches | AI content\n\n#CoachingBusiness #InstagramMarketing #ContentStrategy #OnlineCoach #SocialMediaTips",
-  "words": 160
+  "caption": "Coaches & consultants, this one's for you 🎯\nYour next clients are on Instagram right now. We turn your expertise and your clients' real questions into helpful reels, edited and posted for you, so you stay visible without the burnout.\n\n✅ New reels built around your clients' questions\n✅ Script, natural voiceover & motion graphics\n✅ Automatic editing & posting around the clock\n✅ Followers, engagement & inquiries on one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"COACH\" to get started.\n\nInstagram marketing for coaches | social media for consultants | content creation for coaches | AI social media management\n\n#CoachingBusiness #InstagramMarketing #ContentStrategy #OnlineCoach #SocialMediaTips",
+  "words": 193,
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "COACHES",
+    "bg": "blue",
+    "echo": "COACH",
+    "icon": "target",
+    "lines": [
+     {
+      "t": "COACHES &",
+      "c": "w"
+     },
+     {
+      "t": "CONSULTANTS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "w"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "CALENDAR",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "calendar",
+    "icon_at": "calendar"
+   },
+   {
+    "type": "phone",
+    "at": "your next clients",
+    "bg": "teal",
+    "echo": "CLIENTS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "YOUR CLIENTS",
+      "c": "w"
+     },
+     {
+      "t": "ARE HERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "label": "RIGHT NOW",
+    "label_c": "y",
+    "label_at": "right"
+   },
+   {
+    "type": "headline",
+    "at": "but are you",
+    "bg": "red",
+    "echo": "DAILY",
+    "kicker": "BE HONEST",
+    "lines": [
+     {
+      "t": "SHOWING UP",
+      "c": "w"
+     },
+     {
+      "t": "EVERY DAY?",
+      "c": "y",
+      "at": "every"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "calendar",
+    "icon_at": "day"
+   },
+   {
+    "type": "branch",
+    "at": "posting once",
+    "bg": "red",
+    "echo": "BURNOUT",
+    "lines": [
+     {
+      "t": "DOING IT ALL",
+      "c": "y"
+     }
+    ],
+    "root": {
+     "label": "Doing it yourself",
+     "icon": "users"
+    },
+    "children": [
+     {
+      "label": "Filming",
+      "icon": "camera",
+      "at": "filming"
+     },
+     {
+      "label": "Editing",
+      "icon": "pen",
+      "at": "editing"
+     },
+     {
+      "label": "Posting daily",
+      "icon": "calendar",
+      "at": "posting every"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "leads straight",
+    "bg": "red",
+    "echo": "BURNOUT",
+    "kicker": "THE TRAP",
+    "lines": [
+     {
+      "t": "STRAIGHT TO",
+      "c": "w"
+     },
+     {
+      "t": "BURNOUT",
+      "c": "r",
+      "at": "burnout"
+     }
+    ],
+    "top": 700,
+    "size": 180,
+    "icon": "x",
+    "icon_at": "burnout"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "VISIBLE",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "STAY VISIBLE",
+      "c": "w"
+     },
+     {
+      "t": "NO BURNOUT",
+      "c": "g",
+      "at": "without"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "rocket",
+    "icon_at": "visible"
+   },
+   {
+    "type": "flow",
+    "at": "step one",
+    "bg": "blue",
+    "echo": "STEP 1",
+    "kicker": "STEP 1",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR WORLD",
+      "c": "y",
+      "at": "expertise"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your expertise",
+      "icon": "briefcase",
+      "at": "expertise"
+     },
+     {
+      "label": "Your offer",
+      "icon": "target",
+      "at": "offer"
+     },
+     {
+      "label": "Client questions",
+      "icon": "message",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "step two",
+    "bg": "navy",
+    "echo": "AI REELS",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AI MAKES",
+      "c": "w"
+     },
+     {
+      "t": "NEW REELS",
+      "c": "y",
+      "at": "reels"
+     }
+    ],
+    "label": "AUTO EDIT",
+    "label_c": "g",
+    "label_at": "helpful"
+   },
+   {
+    "type": "cards",
+    "at": "each one comes",
+    "echo": "REEL",
+    "lines": [
+     {
+      "t": "EVERY REEL GETS",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Clear script",
+      "icon": "pen",
+      "at": "script"
+     },
+     {
+      "label": "Natural voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "play",
+      "at": "motion"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "step three",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "POSTED",
+      "c": "y",
+      "at": "posted"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "clock"
+   },
+   {
+    "type": "phone",
+    "at": "step four",
+    "bg": "blue",
+    "echo": "GROWTH",
+    "screen": "dashboard",
+    "title": "Coaching growth",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Inquiries"
+    ],
+    "lines": [
+     {
+      "t": "TRACK NEW",
+      "c": "w"
+     },
+     {
+      "t": "INQUIRIES",
+      "c": "y",
+      "at": "inquiries"
+     }
+    ],
+    "label": "DASHBOARD",
+    "label_c": "g",
+    "label_at": "dashboard"
+   },
+   {
+    "type": "timeline",
+    "at": "each reel",
+    "bg": "navy",
+    "echo": "TRUST",
+    "lines": [
+     {
+      "t": "BUILD TRUST",
+      "c": "w"
+     },
+     {
+      "t": "FIRST",
+      "c": "y",
+      "at": "trust"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Real question",
+      "icon": "message",
+      "at": "question"
+     },
+     {
+      "label": "Helpful reel",
+      "icon": "play",
+      "at": "so it"
+     },
+     {
+      "label": "Trust",
+      "icon": "shield",
+      "at": "trust"
+     },
+     {
+      "label": "First call",
+      "icon": "phone",
+      "at": "call"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "you focus",
+    "bg": "green",
+    "echo": "FOCUS",
+    "lines": [
+     {
+      "t": "YOU COACH",
+      "c": "w"
+     },
+     {
+      "t": "WE CREATE",
+      "c": "y",
+      "at": "handle"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "star",
+    "icon_at": "content"
+   },
+   {
+    "type": "hub",
+    "at": "and if you need",
+    "bg": "purple",
+    "echo": "ONE TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "ALL IN ONE",
+      "c": "w",
+      "at": "platform"
+     }
+    ],
+    "center": "One Platform",
+    "center_icon": "layers",
+    "nodes": [
+     {
+      "label": "Booking page",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Custom app",
+      "icon": "app",
+      "at": "custom"
+     },
+     {
+      "label": "Content engine",
+      "icon": "zap",
+      "at": "one team"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "COACH",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "SHOW UP",
+      "c": "w"
+     },
+     {
+      "t": "EVERY DAY",
+      "c": "y",
+      "at": "every"
+     }
+    ],
+    "word": "COACH"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 8,
