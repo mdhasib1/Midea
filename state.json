@@ -73,7 +73,8 @@
   74,
   71,
   3,
-  80
+  80,
+  5
  ],
  "history": [
   {
@@ -822,6 +823,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "First promo-style BA video (HOOKS.md). New topic 80: abandoned cart recovery for online shops (cart theme last 12-10 15:00, oldest single-theme overlap, none today). Type-3 mistake hook 'কার্টে পড়ে থাকা অর্ডারে কল না দেওয়া...'. 16 beats, 4 diagrams, 65.6 s. Facebook only. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 5,
+   "file": "posts/auto/2026-12-12-21-video.mp4",
+   "buffer_post_id": "6b1d5c7eeb81417f3714914e",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "All unused BA topics overlap themes within 3 days; used 5 (payment reminders; payment theme last 12-10 12:00, oldest overlap, none today), rewritten in promo style. Type-2 call-out hook 'বাকিতে বিক্রি করেন? বকেয়া আদায় নিয়ে এটা দেখুন।'. 17 beats, 4 diagrams, 67.3 s. Facebook only. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -896,7 +909,8 @@
   73,
   58,
   16,
-  84
+  84,
+  63
  ],
  "school_history": [
   {
@@ -1613,6 +1627,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "First promo-style school video (HOOKS.md). New topic 84: attendance + fingerprint machine + ID card, then 'সাথে আরও আছে' (student mgmt, fees, results). Attendance theme last 12-11 10:30 (oldest feature overlap, none today; today was results-heavy). Type-2 call-out hook 'স্কুলের প্রধান শিক্ষক হলে...'. 15 beats, 4 diagrams, 63.2 s. Facebook only. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 63,
+   "file": "posts/school/2026-12-12-2130-video.mp4",
+   "buffer_post_id": "6b1d5c806424bceeb221106b",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "All unused school topics overlap within 3 days; used 63 (student management; student-info theme last 12-10 11:30, oldest overlap; last video was attendance), rewritten in promo style, then 'সাথে আরও আছে' (fingerprint, ID card, GPA, marksheet). Type-3 mistake hook 'শিক্ষার্থীর তথ্য তিন খাতায় রাখা, এই ভুলেই সময় নষ্ট হচ্ছে।'. 16 beats, 4 diagrams, 63.2 s. Facebook only. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
