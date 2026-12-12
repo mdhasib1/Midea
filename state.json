@@ -74,7 +74,8 @@
   71,
   3,
   80,
-  5
+  5,
+  68
  ],
  "history": [
   {
@@ -835,6 +836,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "All unused BA topics overlap themes within 3 days; used 5 (payment reminders; payment theme last 12-10 12:00, oldest overlap, none today), rewritten in promo style. Type-2 call-out hook 'বাকিতে বিক্রি করেন? বকেয়া আদায় নিয়ে এটা দেখুন।'. 17 beats, 4 diagrams, 67.3 s. Facebook only. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "23:00",
+   "type": "video",
+   "topic_id": 68,
+   "file": "posts/auto/2026-12-12-23-video.mp4",
+   "buffer_post_id": "6b1d7944669944ad5fe514da",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "All unused BA topics overlap within 3 days; used 68 (real-estate lead follow-up; follow-up theme last 12-11 16:00, real estate 12-11 15:00, none today; last BA video was payment reminders), rewritten in promo style. Type-3 mistake hook 'খোঁজ নেওয়া ক্রেতাকে আবার ফোন না দেওয়া, এই ভুলেই বিক্রি হারাচ্ছেন।'. 17 beats, 4 diagrams, 71.6 s. Facebook only. Music index 0 (corporate tech). Buffer upload_asset refused (connector needs re-permission); video attached by URL as before."
   }
  ],
  "used_school_topic_ids": [
@@ -910,7 +923,8 @@
   58,
   16,
   84,
-  63
+  63,
+  57
  ],
  "school_history": [
   {
@@ -1639,6 +1653,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "All unused school topics overlap within 3 days; used 63 (student management; student-info theme last 12-10 11:30, oldest overlap; last video was attendance), rewritten in promo style, then 'সাথে আরও আছে' (fingerprint, ID card, GPA, marksheet). Type-3 mistake hook 'শিক্ষার্থীর তথ্য তিন খাতায় রাখা, এই ভুলেই সময় নষ্ট হচ্ছে।'. 16 beats, 4 diagrams, 63.2 s. Facebook only. Music index 0 (corporate tech)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "23:30",
+   "type": "video",
+   "topic_id": 57,
+   "file": "posts/school/2026-12-12-2330-video.mp4",
+   "buffer_post_id": "6b1d794e669944ad5fe519af",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "Used 57 (fee collection; fee theme last 12-11 13:30, none today; last school video was student management), rewritten in promo style, then 'সাথে আরও আছে' (attendance, fingerprint machine, ID card, GPA/marksheet). Type-2 call-out hook 'স্কুল বা কোচিং চালান? ফি-এর হিসাব নিয়ে এটা দেখুন।'. 17 beats, 5 diagrams, 69.9 s. Facebook only. Music index 1 (upbeat piano)."
   }
  ],
  "handled_comment_ids": [
