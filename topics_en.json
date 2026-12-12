@@ -3727,7 +3727,7 @@
   "category": "growth",
   "title": "Social Media Marketing for Local Business | Restaurant & Salon Reels",
   "cta": "LOCAL",
-  "script": "[warm] Local business owners, your next customer is scrolling Instagram right now. Restaurants, salons, gyms, shops. Are they finding you? Here's how we help local businesses get seen. First, we learn what makes your business special and what local customers are searching for, like the dishes they crave, the services they need, and the deals they look for. Then AI creates short reels about your menu, your services, your offers and your story, edited automatically with music, captions and graphics. Every reel is posted on a schedule, so your page stays active even on your busiest days. Your customers see you again and again, and you stay top of mind when they're looking for a place to go. And when people want to visit or book, your website and booking tools are ready for them. We build those too. [excited] Ready to become the local favorite online? Send us a message with the word LOCAL, and let's grow your business.",
+  "script": "[confident] Most local businesses make this one mistake on Instagram. [curious] Stay till the end for the fix. They post only when they remember. A photo here, a promo there, then nothing for weeks. Meanwhile, your next customer is scrolling right now, looking for a place to eat, a salon to book, or a gym to join. If your page looks quiet, they pick someone else. [confident] Here's how we help local businesses get seen. Step one: we learn what makes your business special, and what locals search for. Step two: AI creates new reels about your menu, services, offers, and story. Each reel is edited automatically with music, captions, and motion graphics. Step three: every reel is posted on a schedule, around the clock, so your page stays active even on your busiest days. Step four: you see followers, engagement, and new messages on one dashboard. Your customers see you again and again, so you stay top of mind. [warm] When people want to book, your website and booking tools are ready. One team, all in one platform. [excited] Ready to become the local favorite? Send us a message with the word LOCAL, and let's grow your business.",
   "scenes": [
    {
     "type": "hook",
@@ -3782,8 +3782,417 @@
     "icon": "target"
    }
   ],
-  "caption": "Is your next customer finding you? 📍\nWe create and post reels about your menu, services and story, edited automatically, plus the website and booking tools that turn views into visits.\n\n✅ Reels for restaurants, salons, gyms & shops\n✅ Automatic editing & scheduling\n✅ Website & online booking\n✅ One team for everything\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"LOCAL\" to get started.\n\nsocial media marketing for local business | restaurant marketing | salon marketing | small business social media\n\n#LocalBusiness #RestaurantMarketing #SmallBusinessMarketing #SocialMediaMarketing #ShopLocal",
-  "words": 155
+  "caption": "Most local businesses make this one mistake on Instagram 📍\nThey post only when they remember. We create and post reels about your menu, services, offers and story, edited automatically, so your page stays active and you stay top of mind.\n\n✅ Reels for restaurants, salons, gyms & shops\n✅ Automatic editing with music, captions & motion graphics\n✅ Scheduled posting around the clock\n✅ Website, booking & growth dashboard, one team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"LOCAL\" to get started.\n\nsocial media marketing for local business | restaurant marketing | salon marketing | small business social media\n\n#LocalBusiness #RestaurantMarketing #SmallBusinessMarketing #SocialMediaMarketing #ShopLocal",
+  "words": 194,
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "LOCAL SHOPS",
+      "c": "w"
+     },
+     {
+      "t": "ONE BIG",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "timeline",
+    "at": "they post",
+    "bg": "red",
+    "echo": "QUIET",
+    "lines": [
+     {
+      "t": "RANDOM",
+      "c": "w"
+     },
+     {
+      "t": "POSTING",
+      "c": "r",
+      "at": "remember"
+     }
+    ],
+    "steps": [
+     {
+      "label": "A photo",
+      "icon": "camera",
+      "at": "photo"
+     },
+     {
+      "label": "A promo",
+      "icon": "star",
+      "at": "promo"
+     },
+     {
+      "label": "Nothing",
+      "icon": "x",
+      "at": "nothing"
+     },
+     {
+      "label": "Weeks pass",
+      "icon": "clock",
+      "at": "weeks"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "meanwhile",
+    "bg": "teal",
+    "echo": "SCROLL",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "CUSTOMERS",
+      "c": "w"
+     },
+     {
+      "t": "SCROLLING",
+      "c": "y",
+      "at": "scrolling"
+     }
+    ],
+    "label": "RIGHT NOW",
+    "label_c": "y",
+    "label_at": "right"
+   },
+   {
+    "type": "cards",
+    "at": "looking for",
+    "echo": "LOCAL",
+    "lines": [
+     {
+      "t": "THEY WANT",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "A place to eat",
+      "icon": "cart",
+      "at": "eat"
+     },
+     {
+      "label": "A salon to book",
+      "icon": "calendar",
+      "at": "salon"
+     },
+     {
+      "label": "A gym to join",
+      "icon": "users",
+      "at": "gym"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "if your page",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "title": "Your page",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Messages"
+    ],
+    "lines": [
+     {
+      "t": "QUIET PAGE?",
+      "c": "w"
+     },
+     {
+      "t": "THEY LEAVE",
+      "c": "r",
+      "at": "else"
+     }
+    ],
+    "label": "NO GROWTH",
+    "label_c": "r",
+    "label_at": "quiet"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "SEEN",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "GET SEEN",
+      "c": "w"
+     },
+     {
+      "t": "LOCALLY",
+      "c": "g",
+      "at": "local"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "target",
+    "icon_at": "seen"
+   },
+   {
+    "type": "flow",
+    "at": "step one",
+    "bg": "blue",
+    "echo": "STEP 1",
+    "kicker": "STEP 1",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR LOCAL",
+      "c": "y",
+      "at": "special"
+     }
+    ],
+    "steps": [
+     {
+      "label": "What's special",
+      "icon": "star",
+      "at": "special"
+     },
+     {
+      "label": "Local searches",
+      "icon": "search",
+      "at": "locals"
+     },
+     {
+      "label": "Local buyers",
+      "icon": "users",
+      "at": "search for"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "step two",
+    "bg": "navy",
+    "echo": "AI REELS",
+    "lines": [
+     {
+      "t": "AI CREATES",
+      "c": "w"
+     },
+     {
+      "t": "NEW REELS",
+      "c": "y",
+      "at": "reels"
+     }
+    ],
+    "center": "AI Reels",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Menu",
+      "icon": "cart",
+      "at": "menu"
+     },
+     {
+      "label": "Services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "Offers",
+      "icon": "star",
+      "at": "offers"
+     },
+     {
+      "label": "Story",
+      "icon": "bulb",
+      "at": "story"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "each reel",
+    "bg": "teal",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITED",
+      "c": "y",
+      "at": "edited"
+     }
+    ],
+    "label": "MUSIC + TEXT",
+    "label_c": "g",
+    "label_at": "music"
+   },
+   {
+    "type": "phone",
+    "at": "step three",
+    "bg": "blue",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "POSTED ON",
+      "c": "w"
+     },
+     {
+      "t": "SCHEDULE",
+      "c": "y",
+      "at": "schedule"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "clock"
+   },
+   {
+    "type": "headline",
+    "at": "so your page",
+    "bg": "green",
+    "echo": "ACTIVE",
+    "lines": [
+     {
+      "t": "ALWAYS",
+      "c": "w"
+     },
+     {
+      "t": "ACTIVE",
+      "c": "y",
+      "at": "active"
+     }
+    ],
+    "top": 700,
+    "size": 180,
+    "icon": "zap",
+    "icon_at": "busiest"
+   },
+   {
+    "type": "phone",
+    "at": "step four",
+    "bg": "navy",
+    "echo": "GROWTH",
+    "screen": "dashboard",
+    "title": "Local growth",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Messages"
+    ],
+    "lines": [
+     {
+      "t": "TRACK YOUR",
+      "c": "w"
+     },
+     {
+      "t": "GROWTH",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "DASHBOARD",
+    "label_c": "g",
+    "label_at": "dashboard"
+   },
+   {
+    "type": "branch",
+    "at": "when people",
+    "bg": "purple",
+    "echo": "ONE TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "ALL IN ONE",
+      "c": "w",
+      "at": "platform"
+     }
+    ],
+    "root": {
+     "label": "One Platform",
+     "icon": "layers"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Booking",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "Reels",
+      "icon": "play",
+      "at": "one team"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "LOCAL",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "BE THE LOCAL",
+      "c": "w"
+     },
+     {
+      "t": "FAVORITE",
+      "c": "y",
+      "at": "favorite"
+     }
+    ],
+    "word": "LOCAL"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 10,
