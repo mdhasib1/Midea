@@ -967,7 +967,7 @@
   "category": "web",
   "title": "Website Design & Web Development for Small Business",
   "cta": "WEBSITE",
-  "script": "[confident] Is your website losing you customers? If it's slow, outdated, or hard to use on a phone, people leave before they ever contact you. And every visitor you lose is a customer who goes to a competitor. Here's how we build websites that work for your business. We start with a clean navigation, so visitors find what they need fast. Then a strong headline and a clear call to action, so they know exactly what to do next. We add your services, your story and your contact options, all built to load fast and look great on every phone. And it can connect to your social media automation, so every new reel sends people back to your site. Your website becomes the place where followers turn into real clients. [warm] We also build custom web apps, MLM software and any software your business needs. [excited] Want a website that brings in clients? Send us a message with the word WEBSITE, and let's plan yours.",
+  "script": "[confident] Most businesses make this mistake with their website. [curious] Stay till the end, because here's the fix. Your website looks fine to you, but on a phone it's slow, outdated and hard to use. So visitors leave before they ever contact you. And every visitor who leaves is a customer who goes to a competitor. [confident] Here's how we build websites that work for your business. First, a clean navigation, so visitors find what they need fast. Next, a strong headline and a clear call to action, so they know exactly what to do. Then your services, your story and easy contact options. Finally, everything is built to load fast and look great on every phone. And your website can connect to your social media automation. New reels are made around your customers' needs and posted all day and night, and every reel sends people back to your site. That's where followers turn into real clients. [warm] One team takes you from idea to launch. We also build custom web apps, MLM software and any software your business needs. [excited] Want a website that brings in clients? Send us a message with the word WEBSITE, and let's plan yours.",
   "scenes": [
    {
     "type": "hook",
@@ -1072,8 +1072,379 @@
     "icon": "globe"
    }
   ],
-  "caption": "Is your website losing you customers? 🌐\nWe design and build fast, mobile-friendly websites with a clear call to action, connected to your social media so every reel sends visitors back to you.\n\n✅ Modern website design\n✅ Fast & mobile-friendly\n✅ Built to turn visitors into leads\n✅ Web apps, MLM & custom software too\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"WEBSITE\" to get started.\n\nwebsite design for small business | web development | business website | web designer USA & Canada\n\n#WebDesign #WebDevelopment #SmallBusinessWebsite #WebsiteDesign #DigitalMarketing",
-  "words": 162
+  "caption": "Most businesses make this mistake with their website 🌐\nWe design and build fast, mobile-friendly websites with a clear call to action, connected to your social media so every reel sends visitors back to you.\n\n✅ Modern website design\n✅ Fast & mobile-friendly\n✅ Built to turn visitors into leads\n✅ Web apps, MLM & custom software too\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"WEBSITE\" to get started.\n\nwebsite design for small business | web development | business website | web designer USA & Canada\n\n#WebDesign #WebDevelopment #SmallBusinessWebsite #WebsiteDesign #DigitalMarketing",
+  "words": 195,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "YOUR WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "IS COSTING",
+      "c": "y"
+     },
+     {
+      "t": "YOU CLIENTS",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "blue",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "your website looks",
+    "bg": "red",
+    "echo": "SLOW",
+    "screen": "dashboard",
+    "flat": true,
+    "title": "Your Website",
+    "kpis": [
+     "Visitors",
+     "Calls",
+     "Leads"
+    ],
+    "lines": [
+     {
+      "t": "SLOW ON PHONE?",
+      "c": "w",
+      "at": "slow"
+     },
+     {
+      "t": "OUTDATED?",
+      "c": "y",
+      "at": "outdated"
+     }
+    ],
+    "label": "HARD TO USE",
+    "label_c": "r",
+    "label_at": "hard"
+   },
+   {
+    "type": "headline",
+    "at": "so visitors",
+    "bg": "red",
+    "echo": "LEAVE",
+    "lines": [
+     {
+      "t": "VISITORS",
+      "c": "w"
+     },
+     {
+      "t": "LEAVE",
+      "c": "y",
+      "at": "leave"
+     },
+     {
+      "t": "NO CONTACT",
+      "c": "r"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "x"
+   },
+   {
+    "type": "headline",
+    "at": "and every visitor",
+    "bg": "navy",
+    "echo": "LOST",
+    "kicker": "EVERY VISITOR",
+    "lines": [
+     {
+      "t": "ONE LOST",
+      "c": "w"
+     },
+     {
+      "t": "CUSTOMER",
+      "c": "y",
+      "at": "customer"
+     },
+     {
+      "t": "→ COMPETITOR",
+      "c": "r"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "users"
+   },
+   {
+    "type": "flow",
+    "at": "here's how",
+    "bg": "navy",
+    "echo": "BUILD",
+    "kicker": "HOW WE BUILD",
+    "lines": [
+     {
+      "t": "WEBSITES",
+      "c": "w"
+     },
+     {
+      "t": "THAT WORK",
+      "c": "y",
+      "at": "work"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Clean navigation",
+      "icon": "layout",
+      "at": "navigation"
+     },
+     {
+      "label": "Strong headline",
+      "icon": "target",
+      "at": "headline"
+     },
+     {
+      "label": "Call to action",
+      "icon": "zap",
+      "at": "call"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "then your services",
+    "echo": "PAGES",
+    "lines": [
+     {
+      "t": "THEN WE ADD",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Your services",
+      "icon": "briefcase",
+      "at": "services"
+     },
+     {
+      "label": "Your story",
+      "icon": "pen",
+      "at": "story"
+     },
+     {
+      "label": "Easy contact",
+      "icon": "mail",
+      "at": "contact"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "finally",
+    "bg": "teal",
+    "echo": "FAST",
+    "screen": "reels",
+    "title": "yourbusiness.com",
+    "lines": [
+     {
+      "t": "LOADS FAST",
+      "c": "y",
+      "at": "fast"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "w",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE READY",
+    "label_c": "g",
+    "label_at": "great"
+   },
+   {
+    "type": "hub",
+    "at": "and your website",
+    "bg": "blue",
+    "echo": "CONNECT",
+    "lines": [
+     {
+      "t": "WEBSITE +",
+      "c": "w"
+     },
+     {
+      "t": "SOCIAL MEDIA",
+      "c": "y",
+      "at": "social"
+     }
+    ],
+    "center": "Your website",
+    "center_icon": "globe",
+    "nodes": [
+     {
+      "label": "Automation",
+      "icon": "bot",
+      "at": "automation"
+     },
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Customer needs",
+      "icon": "target",
+      "at": "needs"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "posted"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "and every reel",
+    "bg": "teal",
+    "echo": "CLIENTS",
+    "lines": [
+     {
+      "t": "FOLLOWERS",
+      "c": "w"
+     },
+     {
+      "t": "→ CLIENTS",
+      "c": "y",
+      "at": "clients"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reel",
+      "icon": "play",
+      "at": "reel"
+     },
+     {
+      "label": "Visitors",
+      "icon": "users",
+      "at": "people"
+     },
+     {
+      "label": "Your site",
+      "icon": "globe",
+      "at": "site"
+     },
+     {
+      "label": "Real clients",
+      "icon": "star",
+      "at": "clients"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "purple",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "IDEA → LAUNCH",
+      "c": "w",
+      "at": "launch"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "branch",
+    "at": "we also build",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO",
+      "c": "w"
+     },
+     {
+      "t": "BUILD",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": {
+     "label": "Custom builds",
+     "icon": "code"
+    },
+    "children": [
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "web"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Any software",
+      "icon": "cog",
+      "at": "any"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "want a website",
+    "bg": "blue",
+    "echo": "WEBSITE",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "A WEBSITE THAT",
+      "c": "w"
+     },
+     {
+      "t": "BRINGS CLIENTS",
+      "c": "y",
+      "at": "clients"
+     }
+    ],
+    "word": "WEBSITE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 4,
