@@ -567,7 +567,7 @@
   "category": "video",
   "title": "AI Video Editing for Small Business Reels",
   "cta": "REELS",
-  "script": "[serious] Stop scrolling if you run a business and still edit your own videos. [curious] You're spending hours on reels that barely get seen, so watch this till the end. Here's how our AI video system works. First, tell us about your business, your offer and your customers. Next, AI turns that into a reel idea and writes a short, scroll-stopping script. Then it records a natural voiceover and builds the video with motion graphics, diagrams, captions and music. Finally, every reel is exported in the right size and posted to your Instagram, Facebook, TikTok and YouTube automatically. No editing software. No late nights. Just fresh content made around what your customers are looking for, every single day. And if you need a website, a web app, or custom software to go with it, our team builds that too. [excited] Want reels that edit themselves? Send us a message with the word REELS, and we'll show you how it works.",
+  "script": "[confident] Small business owner who edits your own videos? This one's for you. [curious] Stay till the end, because here's the fix. You spend hours on reels that barely get seen. And while you edit, nobody is talking to your customers. [confident] Here's how our AI video system works. First, tell us about your business, your offer and your customers. Next, AI turns that into a reel idea and writes a short script with a strong hook. Then it records a natural voiceover and edits the video with motion graphics, diagrams, captions and music. Every reel is brand new, and made around what your customers need. Finally, each reel is exported in the right size and posted to Instagram, Facebook, TikTok and YouTube automatically, all day and night. No editing apps. No late nights. Just fresh reels, every single day. And one simple dashboard shows your followers, engagement and leads in one place. [warm] One team takes you from idea to launch. We also build websites, web apps, MLM software and any custom software. [excited] Want reels that edit themselves? Send us a message with the word REELS, and let's make your first one.",
   "scenes": [
    {
     "type": "hook",
@@ -668,13 +668,16 @@
     "icon": "play"
    }
   ],
-  "caption": "What if your reels edited themselves? 🎬\nOur AI video system writes the script, records a natural voiceover and edits your reel with motion graphics, captions and music, then posts it for you.\n\n✅ No editing software needed\n✅ Reels made around what your customers search for\n✅ Auto-posted in the right size\n✅ Websites, web apps & custom software too\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"REELS\" to get started.\n\nAI video editing | automatic reels | video marketing for small business | content creation service\n\n#VideoMarketing #ContentCreation #AIVideoEditing #SmallBusinessMarketing #ReelsTips",
-  "words": 164,
+  "caption": "Small business owner who edits your own videos? This one's for you 🎬\nOur AI video system writes the script, records a natural voiceover and edits every reel with motion graphics, diagrams, captions and music, made around what your customers need. Then it posts for you, day and night.\n\n✅ No editing apps, no late nights\n✅ Brand new reels made for your business\n✅ Auto-posted to Instagram, Facebook, TikTok & YouTube\n✅ One dashboard for followers, engagement & leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"REELS\" to get started.\n\nAI video editing | automatic reels for business | video marketing for small business | social media content creation service\n\n#VideoMarketing #ContentCreation #AIVideoEditing #SmallBusinessMarketing #SocialMediaMarketing",
+  "words": 189,
   "brand": "en",
   "beats": [
    {
     "type": "hook",
-    "kicker": "STOP SCROLLING",
+    "kicker": "BUSINESS OWNERS",
+    "bg": "blue",
+    "echo": "YOU",
+    "icon": "play",
     "lines": [
      {
       "t": "STILL EDITING",
@@ -688,13 +691,32 @@
       "t": "VIDEOS?",
       "c": "y"
      }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
     ],
-    "icon": "x",
-    "echo": "STOP"
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
    },
    {
     "type": "phone",
-    "at": "you're spending",
+    "at": "you spend hours",
     "bg": "red",
     "echo": "HOURS",
     "screen": "editor",
@@ -716,24 +738,29 @@
    },
    {
     "type": "headline",
-    "at": "so watch",
-    "bg": "blue",
-    "echo": "WATCH",
+    "at": "and while you",
+    "bg": "red",
+    "echo": "LOST",
     "lines": [
      {
-      "t": "WATCH",
+      "t": "WHILE YOU EDIT",
       "c": "w"
      },
      {
-      "t": "TILL THE END",
+      "t": "NO ONE TALKS",
       "c": "y",
-      "at": "end"
+      "at": "nobody"
+     },
+     {
+      "t": "TO CUSTOMERS",
+      "c": "r",
+      "at": "customers"
      }
     ],
-    "top": 700,
-    "size": 170,
-    "icon": "play",
-    "icon_at": "end"
+    "top": 640,
+    "size": 140,
+    "icon": "users",
+    "icon_at": "customers"
    },
    {
     "type": "flow",
@@ -743,13 +770,13 @@
     "kicker": "HOW IT WORKS",
     "lines": [
      {
-      "t": "YOUR BUSINESS",
-      "c": "y"
+      "t": "FROM IDEA",
+      "c": "w"
      },
      {
-      "t": "→ AI SCRIPT",
-      "c": "w",
-      "at": "next"
+      "t": "TO REEL",
+      "c": "y",
+      "at": "reel"
      }
     ],
     "steps": [
@@ -824,6 +851,27 @@
     ]
    },
    {
+    "type": "phone",
+    "at": "every reel is",
+    "bg": "purple",
+    "echo": "NEW",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "BRAND NEW",
+      "c": "y",
+      "at": "brand"
+     },
+     {
+      "t": "EVERY REEL",
+      "c": "w"
+     }
+    ],
+    "label": "FOR YOU",
+    "label_c": "y",
+    "label_at": "need"
+   },
+   {
     "type": "hub",
     "at": "finally",
     "bg": "blue",
@@ -834,9 +882,9 @@
       "c": "y"
      },
      {
-      "t": "EVERYWHERE",
+      "t": "DAY & NIGHT",
       "c": "w",
-      "at": "instagram"
+      "at": "day"
      }
     ],
     "center": "Auto post",
@@ -871,7 +919,7 @@
     "echo": "NO",
     "lines": [
      {
-      "t": "NO EDITING APPS.",
+      "t": "NO EDITING",
       "c": "w"
      },
      {
@@ -880,21 +928,21 @@
       "at": "late"
      },
      {
-      "t": "NIGHTS.",
-      "c": "y"
+      "t": "NIGHTS",
+      "c": "y",
+      "at": "nights"
      }
     ],
     "top": 640,
-    "size": 140,
+    "size": 150,
     "icon": "clock",
     "icon_at": "nights"
    },
    {
-    "type": "phone",
+    "type": "timeline",
     "at": "just fresh",
-    "bg": "purple",
-    "echo": "FRESH",
-    "screen": "reels",
+    "bg": "teal",
+    "echo": "DAILY",
     "lines": [
      {
       "t": "FRESH REELS",
@@ -906,13 +954,80 @@
       "at": "every"
      }
     ],
-    "label": "EVERY DAY",
-    "label_c": "y",
-    "label_at": "single"
+    "steps": [
+     {
+      "label": "Idea",
+      "icon": "bulb",
+      "at": "fresh"
+     },
+     {
+      "label": "Edit",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Post",
+      "icon": "zap",
+      "at": "every"
+     },
+     {
+      "label": "Repeat",
+      "icon": "clock",
+      "at": "day"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and one simple",
+    "bg": "navy",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "title": "Your Growth",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "lines": [
+     {
+      "t": "ONE DASHBOARD",
+      "c": "y"
+     },
+     {
+      "t": "ALL IN ONE",
+      "c": "w",
+      "at": "place"
+     }
+    ],
+    "label": "TRACK IT",
+    "label_c": "g",
+    "label_at": "followers"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "purple",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "IDEA → LAUNCH",
+      "c": "w",
+      "at": "launch"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "rocket",
+    "icon_at": "launch"
    },
    {
     "type": "cards",
-    "at": "and if",
+    "at": "we also build",
     "echo": "BUILD",
     "lines": [
      {
@@ -924,12 +1039,17 @@
      {
       "label": "Websites",
       "icon": "globe",
-      "at": "website"
+      "at": "websites"
      },
      {
       "label": "Web Apps",
       "icon": "app",
-      "at": "web app"
+      "at": "web apps"
+     },
+     {
+      "label": "MLM Software",
+      "icon": "network",
+      "at": "mlm"
      },
      {
       "label": "Custom Software",
@@ -950,7 +1070,7 @@
       "c": "w"
      },
      {
-      "t": "EDIT THEMSELVES?",
+      "t": "EDIT THEMSELVES",
       "c": "y",
       "at": "themselves"
      }
@@ -960,7 +1080,8 @@
    {
     "type": "outro"
    }
-  ]
+  ],
+  "hook_type": 2
  },
  {
   "id": 3,
