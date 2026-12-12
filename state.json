@@ -67,7 +67,8 @@
   57,
   53,
   54,
-  41
+  41,
+  62
  ],
  "history": [
   {
@@ -754,6 +755,16 @@
    "buffer_post_id": "6b1c25ad493a6639d482ff7c",
    "instagram_post_id": "6b1c25afa005c256b6ff738b",
    "note": "All unused BA topics overlap themes within 3 days; used 41 (shop closed / night incoming calls, 24h; last night-calls post 12-10 18:00 Dhaka, none today). Wrote its funny. Female customer / shopkeeper 'shutter down, taking orders in my sleep' joke. Timings via sandbox silencedetect. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 62,
+   "file": "posts/auto/2026-12-12-09-video.mp4",
+   "buffer_post_id": "6b1cb215e4127730e1384876",
+   "instagram_post_id": "6b1cb217eb81417f37e60f3c",
+   "note": "All unused BA topics overlap themes within 3 days; used 62 (restaurant table booking in Bangla/English; table-booking theme last 12-09 23:00, oldest overlap, none today). Female foreign guest / waiter 'four tables or four people?' joke. Music index 2 (calm lo-fi)."
   }
  ],
  "used_school_topic_ids": [
@@ -822,7 +833,8 @@
   76,
   51,
   34,
-  69
+  69,
+  75
  ],
  "school_history": [
   {
@@ -1477,6 +1489,16 @@
    "buffer_post_id": "6b1c25b08f298016c64f2b5e",
    "instagram_post_id": "6b1c25b2f0acc85badd00a04",
    "note": "Unused marksheet-share topic 69 (last marksheet post 12-10 14:30 Dhaka, none today). Male expat guardian from Dubai / office assistant 'holding the register to the phone camera, tilt your phone' joke. Music index 2 (calm lo-fi)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 75,
+   "file": "posts/school/2026-12-12-0930-video.mp4",
+   "buffer_post_id": "6b1cb218669944ad5fad47db",
+   "instagram_post_id": "6b1cb21aeb81417f37e60f40",
+   "note": "All unused school topics overlap themes within 3 days; used 75 (smart ID card; last dedicated ID-card post 12-10 15:30, oldest overlap, none today). Male gateman / assistant teacher 'that photo is mine!' joke. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
