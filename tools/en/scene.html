@@ -1,0 +1,203 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;src:url(../../assets/Poppins-Bold.ttf);font-weight:700}
+@font-face{font-family:P;src:url(../../assets/Poppins-Medium.ttf);font-weight:500}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#070b1a;font-family:P,Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+#grid{position:absolute;inset:-200px;background-image:linear-gradient(rgba(99,140,255,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(99,140,255,.09) 2px,transparent 2px);background-size:90px 90px}
+.scene{position:absolute;inset:0;opacity:0}
+.abs{position:absolute}
+.tag{position:absolute;left:50%;top:250px;transform:translateX(-50%);padding:14px 34px;border-radius:999px;font-size:34px;font-weight:700;letter-spacing:4px;background:rgba(59,130,246,.18);border:2px solid rgba(96,165,250,.6);color:#93c5fd;white-space:nowrap}
+.h1{position:absolute;left:60px;right:60px;text-align:center;font-weight:700;line-height:1.08}
+.grad{background:linear-gradient(90deg,#22d3ee,#818cf8,#c084fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{position:absolute;border-radius:36px;background:linear-gradient(160deg,rgba(30,41,82,.95),rgba(15,23,52,.95));border:2px solid rgba(129,140,248,.35);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.node{position:absolute;width:230px;height:230px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:32px;font-weight:700;text-align:center}
+.chip{position:absolute;padding:18px 30px;border-radius:24px;font-size:36px;font-weight:700;white-space:nowrap}
+#cap{position:absolute;left:70px;right:70px;bottom:250px;text-align:center;font-size:50px;font-weight:700;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.9)}
+#cap span{display:inline-block;margin:0 8px;transition:none}
+#prog{position:absolute;left:0;top:0;height:10px;background:linear-gradient(90deg,#22d3ee,#a78bfa)}
+#brand{position:absolute;top:110px;left:0;right:0;text-align:center;font-size:32px;font-weight:500;color:#a5b4fc;letter-spacing:1px}
+svg{position:absolute;left:0;top:0;overflow:visible}
+</style></head><body>
+<div id="bg"><div id="grid"></div>
+<div class="orb" id="o1" style="width:700px;height:700px;background:#2563eb"></div>
+<div class="orb" id="o2" style="width:600px;height:600px;background:#7c3aed"></div>
+<div class="orb" id="o3" style="width:500px;height:500px;background:#0891b2"></div>
+</div>
+<div id="brand">@mdhasibdeveloper</div>
+<div id="stage"></div>
+<div id="cap"></div>
+<div id="prog"></div>
+<script>
+const W=1080,H=1920,VO=1.0;
+const WORDS=__WORDS__;
+const END=__END__;
+const C=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const P=(t,a,b)=>C((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const st=document.getElementById('stage');
+function el(html){const d=document.createElement('div');d.innerHTML=html.trim();const e=d.firstChild;return e}
+function add(sc,html){const e=el(html);sc.appendChild(e);return e}
+function scene(){const s=el('<div class="scene"></div>');st.appendChild(s);return s}
+function pop(e,t,a,dur=.45,base=''){const k=P(t,a,a+dur);e.style.opacity=k>0?C(k*2):0;e.style.transform=base+` scale(${k>0?eb(k):0.001})`}
+function slide(e,t,a,dy=80,dur=.5,base=''){const k=eo(P(t,a,a+dur));e.style.opacity=k;e.style.transform=base+` translateY(${(1-k)*dy}px)`}
+function vis(s,t,a,b,f=.35){s.style.opacity=Math.min(P(t,a,a+f),1-P(t,b-f,b))}
+const svgNS='http://www.w3.org/2000/svg';
+function svg(sc){const s=document.createElementNS(svgNS,'svg');s.setAttribute('width',W);s.setAttribute('height',H);sc.appendChild(s);return s}
+function line(s,x1,y1,x2,y2,col,w=6){const l=document.createElementNS(svgNS,'line');[['x1',x1],['y1',y1],['x2',x2],['y2',y2],['stroke',col],['stroke-width',w],['stroke-linecap','round']].forEach(([k,v])=>l.setAttribute(k,v));s.appendChild(l);const L=Math.hypot(x2-x1,y2-y1);l.style.strokeDasharray=L;l.style.strokeDashoffset=L;l._L=L;return l}
+function circ(s,cx,cy,r,fill,stroke,sw=0){const c=document.createElementNS(svgNS,'circle');[['cx',cx],['cy',cy],['r',r],['fill',fill],['stroke',stroke||'none'],['stroke-width',sw]].forEach(([k,v])=>c.setAttribute(k,v));s.appendChild(c);return c}
+function path(s,d,col,w=8,fill='none'){const p=document.createElementNS(svgNS,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',w);p.setAttribute('fill',fill);p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round');s.appendChild(p);return p}
+function draw(l,k){l.style.strokeDashoffset=l._L*(1-C(k))}
+const T=x=>x+VO; // voice time -> video time
+
+/* ---------- S1 HOOK ---------- */
+const s1=scene();
+const s1a=add(s1,'<div class="h1" style="top:420px;font-size:112px">Still posting<br><span class="grad">by hand?</span></div>');
+const ph=add(s1,'<div class="card" style="left:290px;top:820px;width:500px;height:640px;border-radius:60px"></div>');
+const drafts=[];for(let i=0;i<5;i++){drafts.push(add(s1,`<div class="abs" style="left:340px;top:${900+i*105}px;width:400px;height:80px;border-radius:20px;background:rgba(148,163,184,.18);border:2px dashed rgba(148,163,184,.5);display:flex;align-items:center;padding-left:28px;font-size:28px;color:#cbd5e1">Draft post #${i+1}</div>`))}
+const clock=add(s1,'<div class="abs" style="left:700px;top:760px;width:170px;height:170px;border-radius:50%;background:#1e293b;border:8px solid #f59e0b"><div id="hand" style="position:absolute;left:73px;top:20px;width:8px;height:62px;background:#fbbf24;border-radius:4px;transform-origin:4px 62px"></div></div>');
+const s1b=add(s1,'<div class="h1" style="top:1500px;font-size:84px">Let <span class="grad">AI</span> do it.</div>');
+const aichip=add(s1,'<div class="abs" style="left:390px;top:900px;width:300px;height:300px;border-radius:60px;background:linear-gradient(135deg,#22d3ee,#6366f1,#a855f7);display:flex;align-items:center;justify-content:center;font-size:130px;font-weight:700;box-shadow:0 0 120px rgba(99,102,241,.9)">AI</div>');
+
+/* ---------- S2 CONNECT (hub) ---------- */
+const s2=scene();
+add(s2,'<div class="tag">STEP 1 · CONNECT</div>');
+const s2h=add(s2,'<div class="h1" style="top:380px;font-size:74px">All your pages.<br><span class="grad">One system.</span></div>');
+const g2=svg(s2);const cx=540,cy=1080;
+const sat=[["Instagram",540,690,'#e1306c'],["Facebook",210,1290,'#1877f2'],["TikTok",870,1290,'#111827'],["+ more",540,1470,'#475569']];
+const l2=sat.map(s=>line(g2,cx,cy,s[1],s[2],'#60a5fa',7));
+const dots2=sat.map(()=>circ(g2,0,0,13,'#22d3ee'));
+const hub=add(s2,`<div class="node" style="left:${cx-150}px;top:${cy-150}px;width:300px;height:300px;background:radial-gradient(circle at 35% 30%,#6366f1,#312e81);border:6px solid #a5b4fc;box-shadow:0 0 90px rgba(99,102,241,.8);font-size:38px">⚙<br>Automation<br>System</div>`);
+const sats=sat.map(s=>add(s2,`<div class="node" style="left:${s[1]-115}px;top:${s[2]-115}px;background:${s[3]};border:6px solid rgba(255,255,255,.85)">${s[0]}</div>`));
+
+/* ---------- S3 CREATE ---------- */
+const s3=scene();
+add(s3,'<div class="tag">STEP 2 · CREATE</div>');
+add(s3,'<div class="h1" style="top:380px;font-size:74px">AI makes the <span class="grad">content</span></div>');
+const brain=add(s3,'<div class="abs" style="left:415px;top:560px;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#a855f7,#4c1d95);display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:700;box-shadow:0 0 90px rgba(168,85,247,.8)">AI</div>');
+const g3=svg(s3);
+const cols=[[200,'Plan','📅','#22d3ee'],[540,'Captions','✍','#818cf8'],[880,'Videos','▶','#f472b6']];
+const l3=cols.map(c=>{return [line(g3,540,810,c[0],960,'#a78bfa',7)]});
+const boxes=cols.map(c=>add(s3,`<div class="card" style="left:${c[0]-150}px;top:960px;width:300px;height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-color:${c[3]}"><div style="font-size:100px;line-height:1.1;color:${c[3]}">${c[2]}</div><div style="font-size:40px;font-weight:700;margin-top:16px">${c[1]}</div></div>`));
+const vl=line(g3,880,1260,880,1330,'#f472b6',7);
+const sub3=[['🎙 Voiceover',1340],['🎨 Graphics',1440],['🎵 Music',1540]].map(([s,y])=>add(s3,`<div class="chip" style="left:640px;top:${y}px;width:400px;text-align:center;background:rgba(244,114,182,.18);border:2px solid #f472b6">${s}</div>`));
+const capLines=[0,1,2].map(i=>add(s3,`<div class="abs" style="left:420px;top:${1330+i*46}px;height:22px;border-radius:11px;background:#818cf8;opacity:.8"></div>`));
+const calDots=[0,1,2,3].map(i=>add(s3,`<div class="abs" style="left:${80+(i%2)*120}px;top:${1330+Math.floor(i/2)*90}px;width:100px;height:70px;border-radius:16px;background:rgba(34,211,238,.25);border:2px solid #22d3ee"></div>`));
+
+/* ---------- S4 AUTO-POST ---------- */
+const s4=scene();
+add(s4,'<div class="tag">STEP 3 · AUTO-POST</div>');
+add(s4,'<div class="h1" style="top:380px;font-size:74px">Scheduled &amp; posted<br><span class="grad">automatically</span></div>');
+const days=['MON','TUE','WED','THU','FRI','SAT','SUN'];
+const calCard=add(s4,'<div class="card" style="left:60px;top:640px;width:960px;height:640px"></div>');
+days.forEach((d,i)=>add(s4,`<div class="abs" style="left:${95+i*130}px;top:670px;width:120px;text-align:center;font-size:28px;color:#a5b4fc;font-weight:700">${d}</div>`));
+const cells=[];for(let r=0;r<4;r++)for(let c=0;c<7;c++){cells.push(add(s4,`<div class="abs" style="left:${100+c*130}px;top:${730+r*132}px;width:112px;height:112px;border-radius:20px;background:rgba(148,163,184,.12);display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:700"></div>`))}
+const g4=svg(s4);
+circ(g4,540,1560,170,'none','rgba(148,163,184,.25)',26);
+const ring=path(g4,'M540 1390 A170 170 0 1 1 539.9 1390','#22d3ee',26);ring.style.strokeDasharray=1069;ring.style.strokeDashoffset=1069;
+const r247=add(s4,'<div class="abs" style="left:390px;top:1490px;width:300px;text-align:center;font-size:110px;font-weight:700">24/7</div>');
+
+/* ---------- S5 DASHBOARD ---------- */
+const s5=scene();
+add(s5,'<div class="tag">STEP 4 · RELAX</div>');
+add(s5,'<div class="h1" style="top:380px;font-size:74px">One simple<br><span class="grad">dashboard</span></div>');
+add(s5,'<div class="card" style="left:70px;top:640px;width:940px;height:900px"></div>');
+add(s5,'<div class="abs" style="left:120px;top:690px;font-size:36px;font-weight:700">Growth overview</div>');
+const pills=[['Scheduled','#22d3ee'],['Published','#22c55e'],['Next post: auto','#a78bfa']].map(([s,c],i)=>add(s5,`<div class="chip" style="left:${120+[0,280,560][i]}px;top:770px;font-size:28px;padding:12px 22px;background:${c}22;border:2px solid ${c};color:${c}">✓ ${s}</div>`));
+const g5=svg(s5);
+path(g5,'M120 1180 L960 1180','rgba(148,163,184,.3)',3);
+const lc=path(g5,'M130 1160 C 250 1140, 300 1100, 400 1080 S 560 1000, 650 990 S 820 900, 950 870','#22d3ee',10);
+lc.style.strokeDasharray=1000;lc.style.strokeDashoffset=1000;
+const bars=[0,1,2,3,4,5,6].map(i=>add(s5,`<div class="abs" style="left:${140+i*122}px;width:80px;bottom:${1920-1490}px;height:0;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,#a78bfa,#6366f1)"></div>`));
+const barH=[90,130,120,170,200,230,270];
+const relax=add(s5,'<div class="h1" style="top:1590px;font-size:56px;color:#cbd5e1">You focus on your <span class="grad">business</span></div>');
+
+/* ---------- S6 SERVICES ---------- */
+const s6=scene();
+add(s6,'<div class="tag">WE ALSO BUILD</div>');
+const tiles=[['🌐','Modern<br>Websites','#22d3ee',36.56],['📱','Custom<br>Web Apps','#818cf8',37.36],['🕸','MLM<br>Software','#f472b6',38.3],['⚙','Any Software<br>You Need','#22c55e',39.2]];
+const tileEls=tiles.map((tl,i)=>add(s6,`<div class="card" style="left:${80+(i%2)*480}px;top:${400+Math.floor(i/2)*470}px;width:440px;height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-color:${tl[2]}"><div style="font-size:120px;line-height:1.1">${tl[0]}</div><div style="font-size:46px;font-weight:700;text-align:center;line-height:1.15;margin-top:18px;color:${tl[2]}">${tl[1]}</div></div>`));
+const g6=svg(s6);
+const tl6=line(g6,140,1560,940,1560,'#a78bfa',8);
+const steps6=['Idea','Design','Build','Launch'].map((s,i)=>add(s6,`<div class="abs" style="left:${140+i*266-90}px;top:1505px;width:180px;text-align:center"><div style="margin:0 auto;width:110px;height:110px;border-radius:50%;background:${i==3?'linear-gradient(135deg,#22c55e,#16a34a)':'#312e81'};border:5px solid #a5b4fc;display:flex;align-items:center;justify-content:center;font-size:48px">${['💡','✏','🛠','🚀'][i]}</div><div style="font-size:36px;font-weight:700;margin-top:12px">${s}</div></div>`));
+const oneTeam=add(s6,'<div class="h1" style="top:1350px;font-size:64px">One team, <span class="grad">idea to launch</span></div>');
+
+/* ---------- S7 CTA ---------- */
+const s7=scene();
+const c1=add(s7,'<div class="h1" style="top:430px;font-size:96px">Put your business<br>on <span class="grad">autopilot</span></div>');
+const rocket=add(s7,'<div class="abs" style="left:440px;top:760px;font-size:200px">🚀</div>');
+const btn=add(s7,'<div class="abs" style="left:110px;top:1110px;width:860px;height:190px;border-radius:95px;background:linear-gradient(90deg,#06b6d4,#6366f1,#a855f7);display:flex;align-items:center;justify-content:center;font-size:66px;font-weight:700;box-shadow:0 0 100px rgba(99,102,241,.8)">DM “AUTOMATE”</div>');
+const handle=add(s7,'<div class="h1" style="top:1370px;font-size:58px;color:#c7d2fe">@mdhasibdeveloper</div>');
+const svcs=add(s7,'<div class="h1" style="top:1470px;font-size:36px;color:#94a3b8;font-weight:500">Automation · Websites · Apps · MLM · Software</div>');
+
+/* ---------- captions ---------- */
+const real=WORDS.filter(w=>!/^\[/.test(w.text)&&!/\]$/.test(w.text));
+const groups=[];let cur=[];
+real.forEach((w,i)=>{cur.push(w);const end=/[.,?!:]$/.test(w.text);if(cur.length>=5||(end&&cur.length>=2)||i==real.length-1){groups.push(cur);cur=[]}});
+const capEl=document.getElementById('cap');
+
+const SC=[[s1,0,T(6.9)],[s2,T(6.9),T(12.7)],[s3,T(12.7),T(19.9)],[s4,T(19.9),T(26.35)],[s5,T(26.35),T(31.25)],[s6,T(31.25),T(42.68)],[s7,T(42.68),END+1]];
+
+function render(t){
+  // background motion
+  document.getElementById('grid').style.transform=`translate(${(t*12)%90}px,${(t*20)%90}px)`;
+  const o=[['o1',200,300,.13],['o2',700,1200,.11],['o3',300,1500,.17]];
+  o.forEach(([id,x,y,f],i)=>{document.getElementById(id).style.left=(x+Math.sin(t*f*3+i)*160-300)+'px';document.getElementById(id).style.top=(y+Math.cos(t*f*2.4+i)*200-300)+'px'});
+  document.getElementById('prog').style.width=(t/END*100)+'%';
+  SC.forEach(([s,a,b])=>vis(s,t,a,b));
+  // S1
+  slide(s1a,t,0.1,90,.6);
+  drafts.forEach((d,i)=>{const k=eo(P(t,0.5+i*.18,0.9+i*.18));d.style.opacity=k*(1-P(t,T(4.6),T(5.0)));d.style.transform=`translateX(${(1-k)*-200+Math.sin(t*7+i)*4}px)`});
+  ph.style.opacity=1-P(t,T(4.6),T(5.0));
+  clock.style.opacity=P(t,1.2,1.6)*(1-P(t,T(4.6),T(5.0)));
+  document.getElementById('hand').style.transform=`rotate(${t*540}deg)`;
+  pop(aichip,t,T(5.1),.55);
+  aichip.style.transform+=` rotate(${Math.sin(t*2)*4}deg)`;
+  slide(s1b,t,T(5.2),60,.5);
+  // S2
+  const a2=T(6.9);
+  pop(hub,t,a2+.2,.5);hub.style.transform+=` rotate(${Math.sin(t*1.5)*2}deg)`;
+  const at=[T(8.84),T(9.36),T(10.12),T(10.44)];
+  sat.forEach((s,i)=>{pop(sats[i],t,at[i],.45);draw(l2[i],P(t,at[i]-.1,at[i]+.4));
+    const k=((t*0.8+i*.25)%1);const on=t>at[i]+.4;dots2[i].setAttribute('cx',s[1]+(cx-s[1])*k);dots2[i].setAttribute('cy',s[2]+(cy-s[2])*k);dots2[i].style.opacity=on?1:0});
+  slide(s2h,t,a2+.1,60,.5);
+  // S3
+  pop(brain,t,T(13.72),.5);brain.style.transform+=` scale(${1+Math.sin(t*4)*.03})`;
+  const a3=[T(14.24),T(15.32),T(16.48)];
+  cols.forEach((c,i)=>{draw(l3[i][0],P(t,a3[i]-.2,a3[i]+.2));pop(boxes[i],t,a3[i],.45)});
+  calDots.forEach((d,i)=>pop(d,t,a3[0]+.4+i*.12,.3));
+  capLines.forEach((d,i)=>{d.style.width=(200*eo(P(t,a3[1]+.3+i*.2,a3[1]+.7+i*.2)))+'px'});
+  draw(vl,P(t,T(17.4),T(17.7)));
+  [T(17.6),T(18.48),T(19.16)].forEach((a,i)=>slide(sub3[i],t,a,40,.35));
+  // S4
+  const a4=T(21.84);
+  cells.forEach((c,i)=>{const a=a4+i*.12;const k=P(t,a,a+.25);c.style.background=k>0?`rgba(34,197,94,${.18+.25*k})`:'rgba(148,163,184,.12)';c.style.border=k>0?'2px solid #22c55e':'none';c.textContent=k>.5?'✓':'';c.style.transform=`scale(${k>0?eb(k):1})`});
+  ring.style.strokeDashoffset=1069*(1-eo(P(t,T(23.7),T(26.0))));
+  pop(r247,t,T(23.76),.5);
+  // S5
+  pills.forEach((p,i)=>pop(p,t,T(27.68)+i*.25,.4));
+  lc.style.strokeDashoffset=1000*(1-eo(P(t,T(28.2),T(30.0))));
+  bars.forEach((b,i)=>{b.style.height=(barH[i]*eo(P(t,T(28.4)+i*.12,T(29.0)+i*.12)))+'px'});
+  slide(relax,t,T(29.28),50,.5);
+  // S6
+  tileEls.forEach((e,i)=>{pop(e,t,T(tiles[i][3]-2.2+ (i==0?0:0)),.5)});
+  draw(tl6,P(t,T(40.3),T(42.2)));
+  steps6.forEach((e,i)=>pop(e,t,T(40.3)+i*.5,.4));
+  slide(oneTeam,t,T(40.28),50,.5);
+  // S7
+  slide(c1,t,T(42.8),80,.55);
+  const rk=P(t,T(43.4),T(44.4));rocket.style.opacity=rk>0?1:0;rocket.style.transform=`translate(${Math.sin(t*6)*6}px,${(1-eo(rk))*300-Math.max(0,t-T(48.8))*200}px)`;
+  pop(btn,t,T(45.0),.55);btn.style.transform+=` scale(${t>T(45.6)?1+Math.sin((t-T(45.6))*5)*.035:1})`;
+  slide(handle,t,T(46.1),40,.5);slide(svcs,t,T(47.0),30,.5);
+  // captions
+  const vt=t-VO;let g=null;
+  for(const gr of groups){if(vt>=gr[0].start-.05&&vt<=gr[gr.length-1].end+.25){g=gr;break}}
+  capEl.innerHTML=g?g.map(w=>`<span style="color:${vt>=w.start?'#fde047':'#fff'}">${w.text}</span>`).join(' '):'';
+  capEl.style.opacity=t<END-1?1:0;
+}
+window.render=render;
+</script></body></html>
