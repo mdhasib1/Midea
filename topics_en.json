@@ -2103,7 +2103,7 @@
   "category": "growth",
   "title": "Small Business Growth System | Marketing Automation",
   "cta": "GROW",
-  "script": "[confident] Want to grow your business without working more hours? Most owners try to do everything themselves: posting, editing, answering, following up. That's how growth stalls. You become the bottleneck in your own business. Here's the growth system we build. Content: AI creates and posts reels about what your customers care about. Attention: more people find your page and visit your website. Leads: interested visitors message you or fill out a form. Follow-up: automation makes sure no lead is forgotten. Clients: you spend your time closing deals, not doing busywork. Every step is connected, so nothing falls through the cracks, and you can see the whole journey, from first view to new client. [warm] We build every piece: the automation, the website, and any custom software in between. [excited] Ready for a business that grows while you work? Send us a message with the word GROW, and let's map out your system.",
+  "script": "[confident] Local business owner doing everything yourself? This one's for you. [curious] Stay till the end, because here's the fix. You post, you edit, you answer messages, and you follow up, all by hand. That's how growth stalls. You become the bottleneck in your own business. [confident] Here's the growth system we build for you. It starts with content. AI makes new reels around what your customers need, edits them automatically, and posts them day and night on Instagram, Facebook, TikTok and YouTube. Next comes attention. More of the right people find your page and visit your website. Then leads. Interested people message you or fill out a form. Then follow-up. Automation makes sure no lead is forgotten. And finally, clients. You spend your time closing deals, not doing busywork. Every step is connected, so nothing falls through the cracks. And one dashboard shows your followers, engagement and leads in one place. [warm] One team builds every piece: the automation, the website, and any custom software in between, from idea to launch. [excited] Ready for a business that grows while you work? Send us a message with the word GROW, and let's map out your growth system.",
   "scenes": [
    {
     "type": "hook",
@@ -2181,8 +2181,456 @@
     "icon": "trend"
    }
   ],
-  "caption": "Want to grow without working more hours? 📈\nWe build your growth system: AI content that attracts the right people, a website that captures leads, and automation that follows up for you.\n\n✅ AI reels auto-posted daily\n✅ Lead capture & follow-up automation\n✅ Website + custom software\n✅ One team for the whole system\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GROW\" to get started.\n\nsmall business growth | marketing automation | lead generation system | business automation USA & Canada\n\n#BusinessGrowth #SmallBusinessTips #MarketingAutomation #LeadGeneration #Entrepreneur",
-  "words": 149
+  "caption": "Local business owner doing everything yourself? This one's for you 📈\nPosting, editing, answering messages and following up, all by hand, is how growth stalls. We build one connected growth system that does the busywork for you.\n\n✅ AI makes new reels around what your customers need\n✅ Auto-posted day and night to Instagram, Facebook, TikTok & YouTube\n✅ Lead capture & follow-up automation, so no lead is forgotten\n✅ One dashboard for followers, engagement & leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GROW\" to get started.\n\nsmall business growth | marketing automation | lead generation system | social media automation for local business\n\n#SmallBusinessGrowth #MarketingAutomation #LeadGeneration #LocalBusiness #SmallBusinessMarketing",
+  "words": 192,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "BUSINESS OWNERS",
+    "bg": "red",
+    "echo": "YOU",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "LOCAL BUSINESS",
+      "c": "w"
+     },
+     {
+      "t": "OWNER?",
+      "c": "y"
+     },
+     {
+      "t": "IT'S FOR YOU",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "you post",
+    "echo": "BY HAND",
+    "lines": [
+     {
+      "t": "ALL BY HAND?",
+      "c": "y",
+      "at": "hand"
+     }
+    ],
+    "items": [
+     {
+      "label": "Posting",
+      "icon": "camera",
+      "at": "post"
+     },
+     {
+      "label": "Editing",
+      "icon": "pen",
+      "at": "edit"
+     },
+     {
+      "label": "Messages",
+      "icon": "message",
+      "at": "answer"
+     },
+     {
+      "label": "Follow-ups",
+      "icon": "clock",
+      "at": "follow"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "that's how",
+    "bg": "red",
+    "echo": "STUCK",
+    "lines": [
+     {
+      "t": "GROWTH",
+      "c": "w"
+     },
+     {
+      "t": "STALLS",
+      "c": "r",
+      "at": "stalls"
+     }
+    ],
+    "top": 700,
+    "size": 180,
+    "icon": "x",
+    "icon_at": "stalls"
+   },
+   {
+    "type": "headline",
+    "at": "you become",
+    "bg": "red",
+    "echo": "YOU",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "YOU'RE THE",
+      "c": "w"
+     },
+     {
+      "t": "BOTTLENECK",
+      "c": "y",
+      "at": "bottleneck"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "target",
+    "icon_at": "business"
+   },
+   {
+    "type": "headline",
+    "at": "here's the growth",
+    "bg": "blue",
+    "echo": "SYSTEM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "YOUR GROWTH",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "system"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "trend",
+    "icon_at": "build"
+   },
+   {
+    "type": "phone",
+    "at": "it starts",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "AI REELS",
+      "c": "y",
+      "at": "reels"
+     },
+     {
+      "t": "FOR YOUR",
+      "c": "w",
+      "at": "customers"
+     },
+     {
+      "t": "CUSTOMERS",
+      "c": "w"
+     }
+    ],
+    "label": "AUTO EDIT",
+    "label_c": "g",
+    "label_at": "edits"
+   },
+   {
+    "type": "headline",
+    "at": "and posts them",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "DAY & NIGHT",
+      "c": "y",
+      "at": "night"
+     }
+    ],
+    "top": 560,
+    "size": 150,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "next comes",
+    "bg": "blue",
+    "echo": "FLOW",
+    "kicker": "STEP BY STEP",
+    "lines": [
+     {
+      "t": "MORE EYES",
+      "c": "y",
+      "at": "attention"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Attention",
+      "desc": "The right people",
+      "icon": "search",
+      "at": "attention"
+     },
+     {
+      "label": "Your page",
+      "desc": "They find you",
+      "icon": "users",
+      "at": "page"
+     },
+     {
+      "label": "Website",
+      "desc": "They visit",
+      "icon": "globe",
+      "at": "website"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then leads",
+    "bg": "purple",
+    "echo": "LEADS",
+    "screen": "list",
+    "title": "New leads",
+    "rows": [
+     "New message",
+     "Form filled",
+     "New message",
+     "Form filled"
+    ],
+    "lines": [
+     {
+      "t": "NEW",
+      "c": "w"
+     },
+     {
+      "t": "LEADS",
+      "c": "y",
+      "at": "leads"
+     }
+    ],
+    "label": "LEADS IN",
+    "label_c": "g",
+    "label_at": "form"
+   },
+   {
+    "type": "headline",
+    "at": "then follow-up",
+    "bg": "teal",
+    "echo": "FOLLOW",
+    "lines": [
+     {
+      "t": "NO LEAD",
+      "c": "w"
+     },
+     {
+      "t": "FORGOTTEN",
+      "c": "g",
+      "at": "forgotten"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "check",
+    "icon_at": "forgotten"
+   },
+   {
+    "type": "headline",
+    "at": "and finally",
+    "bg": "green",
+    "echo": "CLIENTS",
+    "lines": [
+     {
+      "t": "MORE TIME",
+      "c": "w",
+      "at": "time"
+     },
+     {
+      "t": "CLOSING DEALS",
+      "c": "y",
+      "at": "closing"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "briefcase",
+    "icon_at": "clients",
+    "sub": "Not busywork",
+    "sub_at": "busywork"
+   },
+   {
+    "type": "timeline",
+    "at": "every step",
+    "bg": "navy",
+    "echo": "LINKED",
+    "lines": [
+     {
+      "t": "ALL",
+      "c": "y"
+     },
+     {
+      "t": "CONNECTED",
+      "c": "w",
+      "at": "connected"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Content",
+      "icon": "play",
+      "at": "every"
+     },
+     {
+      "label": "Leads",
+      "icon": "mail",
+      "at": "connected"
+     },
+     {
+      "label": "Follow-up",
+      "icon": "message",
+      "at": "nothing"
+     },
+     {
+      "label": "Clients",
+      "icon": "briefcase",
+      "at": "cracks"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and one dashboard",
+    "bg": "blue",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "title": "Growth",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "ONE PLACE",
+    "label_c": "y",
+    "label_at": "place"
+   },
+   {
+    "type": "hub",
+    "at": "one team",
+    "bg": "purple",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "EVERY PIECE",
+      "c": "y",
+      "at": "piece"
+     }
+    ],
+    "center": "One Team",
+    "center_icon": "users",
+    "nodes": [
+     {
+      "label": "Automation",
+      "icon": "zap",
+      "at": "automation"
+     },
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Custom Software",
+      "icon": "code",
+      "at": "custom"
+     },
+     {
+      "label": "Idea → Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "GROW",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "GROW WHILE",
+      "c": "w"
+     },
+     {
+      "t": "YOU WORK",
+      "c": "y",
+      "at": "work"
+     }
+    ],
+    "word": "GROW"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 6,
