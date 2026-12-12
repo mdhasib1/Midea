@@ -10,6 +10,9 @@ the words USA/Canada buyers search for. The focus is getting clients. One video 
 The Bangla hourly job (AUTOPOST.md) must NOT post to Instagram. This job posts ONLY to Instagram.
 
 
+> **Read HOOKS.md first (2026-12-12 update): scroll-stopping `hook` beat first, ≥ 61 s (175-195 words), ≥ 3 diagram beats
+> (hub/flow/branch/timeline/tree), motion always on screen. Example topic: topics_en.json id 2.**
+
 ## STYLE = PROMO (owner, 2026-12-12: "follow this style for my video" — reference: fast-cut gadget promo reel)
 Every reel uses the promo engine `tools/en/promo.html` (render.js picks it when the topic has `beats`). Look: fast cuts
 every 2-4 s with a white flash + punch-in zoom and a whoosh; bright lighting backgrounds (blue / red / teal / navy / white
@@ -74,7 +77,7 @@ of tools/en/mix_promo.sh (inputs video.mp4, voice.mp3, music.mp3 as before). Mus
    `eleven_composition`, connect_from [mixed node], prompt "Output this video exactly as it is, with its own audio
    unchanged.", generations_count 1. Wait, `creative_get_generations` → `full_res_url`.
 9. Buffer `create_post`: channelId Instagram, schedulingType `automatic`, mode `customScheduled`, dueAt = SLOT,
-   text = topic `caption`, assets `[{video:{url:<full_res_url>, metadata:{title:<topic title>, thumbnailOffset:2500}}}]`,
+   text = topic `caption`, assets `[{video:{url:<full_res_url>, metadata:{title:<topic title>, thumbnailOffset:600}}}]`,
    metadata `{instagram:{type:"reel", shouldShareToFeed:true}}`.
 10. Append to `state_en.json` history `{date, slot, topic_id, category, file, buffer_post_id, flow_id}`; pull --rebase,
     commit, push.
@@ -83,7 +86,7 @@ of tools/en/mix_promo.sh (inputs video.mp4, voice.mp3, music.mp3 as before). Mus
 ## Topic schema (topics_en.json)
 `{id, category: automation|video|web|mlm|growth|software, title (SEO title, < 100 chars, words USA/Canada buyers search),
 cta (one DM keyword), script, scenes:[...], caption, words}`
-- `script`: 150-175 words, at most ~1050 characters, American English, conversational, one idea per sentence.
+- `script`: 175-195 words (voice 58-66 s; see HOOKS.md), American English, conversational, one idea per sentence.
   Opens with a scroll-stopping question naming the viewer's pain (first 3 seconds). Uses only the ElevenLabs tags
   [confident], [curious], [warm], [excited]. Ends: "Send us a message with the word <CTA>, and let's ...".
 - `scenes` (in order; the first is `hook`, the last is `cta`). Each later scene has `at` = a word or phrase from the

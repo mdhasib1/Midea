@@ -12,6 +12,18 @@ The scheduled task runs every hour at :25 from 08:25 to 22:25 (Asia/Dhaka). Each
 > the two FACEBOOK pages ONLY. Do NOT post anything to Instagram here (skip every "AND Instagram" / "create_post TWICE"
 > Instagram step below and leave `instagram_post_id` empty).
 
+> **NEW VIDEO FORMAT (owner, 2026-12-12) — overrides the phone-call skit, make_video.py and tools/mix.sh below:**
+> Both jobs (BiznessAtlas A3 and School Job B) now make PROMO-STYLE videos exactly as in **HOOKS.md**: fast cuts, huge
+> outlined Bangla headlines, diagrams (≥ 3 diagram beats), phones, cards, a scroll-stopping `hook` beat first, ≥ 61 s, motion
+> on screen all the time. Brand in the topic: `"brand":"ba"` (BiznessAtlas) or `"brand":"school"`; `"cta":"ডেমো"`.
+> Steps per video: pick the topic (duplicate check as before) → write `script` (900-1050 Bangla characters: hook line,
+> open loop, the topic's message with ONLY that brand's Allowed facts, ending with the brand's usual closing line) and
+> `beats` into that topic (topics.json / topics_school.json) → narrator voice `eM84FpDatw6DWP4RF1iB`, eleven_v4,
+> generations_count 1 → transcribe for word timings → `node tools/en/render.js topics.json <id> <words> posts/auto/<date>-<HH>-video.mp4`
+> (school: `topics_school.json`, `posts/school/<date>-<HH>30-video.mp4`) → check frames → push → mix with
+> `tools/en/mix_promo.sh` (export CUTS first) → composition → Buffer FACEBOOK reel only, `thumbnailOffset: 600`.
+> Samples approved for the look: topics.json id 79, topics_school.json id 83. Captions: same rules as before.
+
 The owner asked for all of this (2026-12-07) and wants it to run with no action from them.
 If one job fails, still do the other one. Never stop the whole run because one job failed.
 
