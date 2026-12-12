@@ -2235,8 +2235,7 @@
     "lines": [
      {
       "t": "ALL BY HAND?",
-      "c": "y",
-      "at": "hand"
+      "c": "y"
      }
     ],
     "items": [
@@ -2340,13 +2339,9 @@
       "at": "reels"
      },
      {
-      "t": "FOR YOUR",
+      "t": "FOR YOU",
       "c": "w",
       "at": "customers"
-     },
-     {
-      "t": "CUSTOMERS",
-      "c": "w"
      }
     ],
     "label": "AUTO EDIT",
