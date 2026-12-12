@@ -90,3 +90,12 @@ Source: Buffer list_posts (12-08 → 12-11, includeMetrics) + Windsor facebook_o
 - Followers (Windsor page_follows): Biznessatlas 47 → 52 (12-10) → 54 (12-11 so far); Schoolmanagementbd 16 → 21 → 21.
 - Comments (last 3 days): none new (Windsor cache ~6 h). No error posts.
 - Works: 14:00-19:00 reels with a sharp everyday pain; result/exam themes strongest for school. Doesn't: morning and late-night reels (4th day same pattern).
+
+## 2026-12-12 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (sent 12-11, includeMetrics) + Windsor facebook_organic. Job A/B (09:00/09:30) done first, this check after.
+- **Facebook Biznessatlas** (12-11, 15 reels): best 17:00 shop rush / many calls (topic 76, reach 256); 14:00 expat real-estate buyer (70, reach 247, 2 reactions); 18:00 live dashboard (69, reach 239); 16:00 admission-season school calls (73, reach 211, 1 reaction); 19:00 AI transparency (43, reach 184, 2 reactions); 15:00 new business (51, reach 172). Worst: 09:00-13:00 (1-5) and 20:00-23:00 (reach 1 each).
+- **Facebook Schoolmanagementbd** (12-11): best 19:30 fee paid but asked again (5, reach 36); 15:30 subject analysis (78, 22); 18:30 new admission (24, 21); 16:30 exam roll list (81, 19); 14:30 holiday notice (80, 18). Worst: 09:30-13:30 (0-4) and 20:30-23:30 (1-3).
+- **Instagram**: 12-11 12:30 old-result reel reach 43 (52 views), 11:30 reach 5; others no metrics yet.
+- Followers (Windsor page_follows): Biznessatlas 47 → 52 → 55 (12-11, +4 new follows); Schoolmanagementbd 16 → 21 → 21.
+- Comments (last 3 days): none. Messenger still blocked (#200 pages_messaging). No error posts.
+- Works: 14:00-19:00 BA reels steadily 170-256 reach (5th day same window). School page reach dropped on 12-11 (max 36 vs 189 on 12-10). Doesn't: morning and 20:00+ reels on both pages.
