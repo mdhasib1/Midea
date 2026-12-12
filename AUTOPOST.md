@@ -1,6 +1,6 @@
 # Hourly autopost runbook: BiznessAtlas + School Management BD (+ Instagram)
 
-The scheduled task runs every hour at :25 from 08:25 to 22:25 (Asia/Dhaka). Each run does TWO jobs, A then B:
+The scheduled task runs every 2 hours at :25 from 08:25 to 22:25 (Asia/Dhaka) — see the 2026-12-12 notes below. Each run does TWO jobs, A then B:
 
 - **Job A, BiznessAtlas**: fill the slot at the next full hour (09:00 ... 23:00). Every post is a VIDEO (owner 2026-12-08: "biznessatlas also use video"; images reached only 1-8 people vs 130-255 for videos). Image (A2) is only the fallback when the video cannot be made.
   Post to the Facebook page **Biznessatlas** AND to Instagram **mdhasibdeveloper**, same content, same time.
@@ -12,6 +12,11 @@ The scheduled task runs every hour at :25 from 08:25 to 22:25 (Asia/Dhaka). Each
 > the two FACEBOOK pages ONLY. Do NOT post anything to Instagram here (skip every "AND Instagram" / "create_post TWICE"
 > Instagram step below and leave `instagram_post_id` empty).
 
+> **EVERY 2 HOURS (owner, 2026-12-12: "from now every video 2 hours schedule"):** the task runs at 08:25, 10:25 ... 22:25
+> Dhaka; A-slot = next full hour (09, 11, 13, 15, 17, 19, 21, 23:00), B-slot = A-slot + 30 min. One video per page per run.
+> Hooks: ONLY type 2 (call out a specific person) or type 3 (point out a mistake) from HOOKS.md, alternating per page;
+> never "স্ক্রল থামান". Topic variety rules in HOOKS.md (school: fees, attendance, ID cards ... results at most 1 in 4).
+>
 > **NEW VIDEO FORMAT (owner, 2026-12-12) — overrides the phone-call skit, make_video.py and tools/mix.sh below:**
 > Both jobs (BiznessAtlas A3 and School Job B) now make PROMO-STYLE videos exactly as in **HOOKS.md**: fast cuts, huge
 > outlined Bangla headlines, diagrams (≥ 3 diagram beats), phones, cards, a scroll-stopping `hook` beat first, ≥ 61 s, motion

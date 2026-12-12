@@ -10,7 +10,8 @@ the words USA/Canada buyers search for. The focus is getting clients. One video 
 The Bangla hourly job (AUTOPOST.md) must NOT post to Instagram. This job posts ONLY to Instagram.
 
 
-> **Read HOOKS.md first (2026-12-12 update): scroll-stopping `hook` beat first, ≥ 61 s (175-195 words), ≥ 3 diagram beats
+> **Read HOOKS.md first (2026-12-12 update): hook beat first using ONLY hook type 2 (call out a specific person) or
+> type 3 (point out a mistake), alternating, never "Stop scrolling"; ≥ 61 s (175-195 words), ≥ 3 diagram beats
 > (hub/flow/branch/timeline/tree), motion always on screen. Example topic: topics_en.json id 2.**
 
 ## STYLE = PROMO (owner, 2026-12-12: "follow this style for my video" — reference: fast-cut gadget promo reel)

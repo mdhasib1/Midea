@@ -3,17 +3,36 @@
 Owner: "I need hook that stop scrolling — right now you using hook that not stop scrolling", "video length minimum 1 minute",
 "keep visual something in video always", "you removed visual diagram animation — bring it back", "follow this style" (fast-cut promo).
 
-## The first 2 seconds (most important)
-- Beat 1 is ALWAYS `{type:"hook"}`: visible from frame 0, kicker + 2-3 huge lines that SLAM in with screen shake, hazard
-  stripes and an impact boom (mix_promo.sh adds the boom). No logo, no greeting, no brand name first.
-- The first spoken line (≤ 9 words, said in under 2 s) must be a PATTERN INTERRUPT + the viewer's PAIN. Use one formula:
-  1. Call-out: "Stop scrolling if you run a ___ and still ___." / "স্ক্রল থামান! আপনার ___ কি এখনো ___?"
-  2. Painful truth: "You're losing customers every night — and you don't even know it." / "প্রতিদিন রাতে কাস্টমার হারাচ্ছেন, জানেনই না!"
-  3. Mistake: "This one mistake is killing your ___." / "এই একটা ভুলেই আপনার ___ পিছিয়ে যাচ্ছে।"
-  4. Contrast: "Your competitor posts every day. You post once a month." / "আপনার প্রতিযোগী প্রতিদিন ___, আর আপনি?"
-  5. Relatable scene: "Order comes in… and nobody calls the customer back." / "রেজাল্টের আগের রাত, শিক্ষকরা এখনো ক্যালকুলেটর হাতে?"
-  Then within 2-6 s an open loop: "so watch till the end" / "শেষ পর্যন্ত দেখুন" (or "here's the fix in 60 seconds" without numbers we can't back).
-- Never reuse the same hook formula twice in a row on the same page. No clickbait lies, no invented numbers/results/guarantees.
+## The first 2 seconds (owner 2026-12-12: "I like 2 and 3 — use this hook base video")
+- Do NOT use "স্ক্রল থামান" / "Stop scrolling" anywhere (owner: weak, everybody ignores it).
+- Beat 1 is ALWAYS `{type:"hook"}`: visible from frame 0, lines SLAM in with shake + hazard stripes + boom. The yellow
+  `kicker` is a short audience tag or mistake tag (e.g. "অনলাইন শপ মালিক", "প্রধান শিক্ষক", "এই ভুলটা করছেন?",
+  "SHOP OWNERS", "THIS MISTAKE"), never "স্ক্রল থামান".
+- The first spoken line (≤ 10 words, under ~2.5 s) uses ONLY one of these two formulas, alternating on each page
+  (record `hook_type` 2 or 3 in history; never the same type twice in a row on a page):
+  **Type 2 — call out a specific person ("this is about me"):**
+   BA: "অনলাইন শপের মালিক ভাই, এই ভিডিওটা শুধু আপনার জন্য।" / "ক্লিনিক চালান? রোগীর সিরিয়ালের ঝামেলা নিয়ে এই ৬০ সেকেন্ড দেখুন।" /
+       "রেস্টুরেন্টের মালিক হলে এটা মিস করবেন না।"
+   School: "স্কুলের প্রধান শিক্ষক হলে এই ভিডিওটা মিস করবেন না।" / "মাদ্রাসা পরিচালক ভাই, এটা আপনার জন্য।" /
+       "কোচিং সেন্টার চালান? ফি-এর হিসাব নিয়ে এটা দেখুন।"
+   EN: "Small business owner? This one's for you." / "Real estate agents — don't skip this." / "Coaches, watch this before your next post."
+  **Type 3 — point out a mistake ("am I doing this wrong?"):**
+   BA: "এই একটা ভুলের জন্য আপনার অনেক অর্ডার ক্যানসেল হচ্ছে।" / "কাস্টমারকে দেরিতে কল দেওয়া, এই ভুলেই বিক্রি হারাচ্ছেন।"
+   School: "বেশিরভাগ স্কুল ফি আদায়ে এই ভুলটা করে।" / "খাতায় হাজিরা রাখা, এই ভুলেই অভিভাবকের আস্থা কমছে।"
+   EN: "This one mistake is killing your Instagram reach." / "Most businesses make this mistake with their website."
+  Then within 2-6 s an open loop ("শেষ পর্যন্ত দেখুন, সমাধান আছে" / "stay till the end — here's the fix").
+- Example numbers in hooks only if they are true Allowed facts; otherwise say "অনেক", "বেশিরভাগ", "many", "most".
+  No clickbait lies, no invented results or guarantees.
+
+## Topic variety (owner 2026-12-12: "not only results — talk fees and lot of other reasons")
+- School Management BD: rotate through ALL features: ফি কালেকশন, হাজিরা, ফিঙ্গারপ্রিন্ট হাজিরা মেশিন, স্মার্ট আইডি কার্ড,
+  শিক্ষার্থী ম্যানেজমেন্ট/ভর্তির তথ্য, অভিভাবক যোগাযোগ, রিপোর্ট তৈরি, প্রশাসনিক চাপ ও শিক্ষকের সময়, মাদ্রাসা/কলেজ/কোচিং,
+  রেজাল্ট/মার্কশিট/GPA/মেধাতালিকা/বিশ্লেষণ. Results-type themes at most 1 of every 4 school videos; never the same feature
+  twice in a row. Each video focuses on ONE main feature (the diagrams explain that feature), then 1 beat "সাথে আরও আছে".
+- BiznessAtlas: rotate order confirmation, payment reminders, clinic serial/appointments, lead follow-up, incoming calls 24 h,
+  abandoned cart, setup (Excel/CSV, WordPress/Shopify), live dashboard, talk-time pricing, and each business type
+  (online shop, clinic, school, coaching, restaurant, real estate). Never the same theme twice in a row.
+- English: rotate automation, video editing, web, MLM, growth, software and audiences (see INSTAGRAM_EN.md).
 
 ## Length and pacing
 - Video ≥ 61 s (render.js enforces 61 s minimum; the voice itself should be 58-66 s):
