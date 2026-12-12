@@ -1733,8 +1733,7 @@
     "lines": [
      {
       "t": "MISTAKES",
-      "c": "w",
-      "at": "mistakes"
+      "c": "w"
      },
      {
       "t": "LATE PAYOUTS",
@@ -1907,8 +1906,7 @@
     "lines": [
      {
       "t": "CLEAR REPORTS",
-      "c": "y",
-      "at": "reports"
+      "c": "y"
      },
      {
       "t": "ONE PLACE",
