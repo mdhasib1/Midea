@@ -2632,7 +2632,7 @@
   "category": "software",
   "title": "Custom Web App Development for Business",
   "cta": "APP",
-  "script": "[curious] How many apps does your business use every day? One for bookings, one for customers, one for payments, one for reports, and none of them talk to each other. So your team copies data by hand, mistakes happen, and nobody sees the full picture. There's a better way. We build one custom web app around how your business actually works. Your customers, your bookings, your payments and your reports, all connected in one place. Your team logs in once, and everything they need is right there. Here's how we build it. Plan: we map your process. Design: we create simple screens your team will love. Build: we develop and test every feature. Launch: we go live and keep improving. You own a system built for your business, not a template you have to work around. [excited] Ready to replace the chaos with one system? Send us a message with the word APP, and let's talk about your idea.",
+  "script": "[confident] Most businesses make this one mistake with their software. [curious] Stay till the end, because here's the fix. They use one app for bookings, one for customers, one for payments, and one for reports. And none of them talk to each other. So your team copies data by hand. Mistakes happen. And nobody sees the full picture. [confident] There's a better way. We build one custom web app around how your business actually works. Your customers, your bookings, your payments and your reports, all connected in one place. Your team logs in once, and everything they need is right there. Here's how we build it. Plan: we map your process. Design: we create simple screens your team will love. Build: we develop and test every feature. Launch: we go live and keep improving. You own a system built for your business, not a template you have to work around. [warm] And if you need more, we also build websites, MLM software, and automation for your social media. One team, from idea to launch. [excited] Ready to replace the chaos with one system? Send us a message with the word APP, and let's talk about your idea.",
   "scenes": [
    {
     "type": "hook",
@@ -2715,8 +2715,400 @@
     "icon": "app"
    }
   ],
-  "caption": "How many apps does your business juggle? 🧩\nWe build one custom web app around how your business works: customers, bookings, payments and reports, all connected.\n\n✅ Custom web app development\n✅ Simple screens your team will love\n✅ Plan → Design → Build → Launch\n✅ MLM & any custom software\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"APP\" to get started.\n\ncustom web app development | custom software for small business | business app developer | SaaS development\n\n#WebAppDevelopment #CustomSoftware #SoftwareDevelopment #SmallBusinessTools #Startup",
-  "words": 157
+  "caption": "Most businesses make this one mistake with their software 🧩\nOne app for bookings, one for customers, one for payments, one for reports, and none of them talk to each other. We build one custom web app around how your business actually works.\n\n✅ Custom web app development, built around your process\n✅ Customers, bookings, payments & reports in one place\n✅ Plan → Design → Build → Launch, and we keep improving\n✅ Websites, MLM software & social media automation too\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"APP\" to get started.\n\ncustom web app development | custom software for small business | business app developer | software development company\n\n#WebAppDevelopment #CustomSoftware #SoftwareDevelopment #SmallBusinessTools #BusinessAutomation",
+  "words": 192,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "APPS",
+    "icon": "app",
+    "lines": [
+     {
+      "t": "MOST",
+      "c": "w"
+     },
+     {
+      "t": "BUSINESSES",
+      "c": "y"
+     },
+     {
+      "t": "GET THIS WRONG",
+      "c": "w"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "they use",
+    "echo": "APPS",
+    "lines": [
+     {
+      "t": "TOO MANY APPS",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Bookings",
+      "icon": "calendar",
+      "at": "bookings"
+     },
+     {
+      "label": "Customers",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "Payments",
+      "icon": "wallet",
+      "at": "payments"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "reports"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "and none",
+    "bg": "red",
+    "echo": "SILOS",
+    "kicker": "THE MISTAKE",
+    "lines": [
+     {
+      "t": "NONE OF THEM",
+      "c": "w"
+     },
+     {
+      "t": "TALK",
+      "c": "r",
+      "at": "talk"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "x",
+    "icon_at": "talk"
+   },
+   {
+    "type": "branch",
+    "at": "so your team",
+    "bg": "red",
+    "echo": "CHAOS",
+    "lines": [
+     {
+      "t": "THE RESULT",
+      "c": "y"
+     }
+    ],
+    "root": {
+     "label": "Disconnected apps",
+     "icon": "layers"
+    },
+    "children": [
+     {
+      "label": "Copy by hand",
+      "icon": "pen",
+      "at": "copies"
+     },
+     {
+      "label": "Mistakes",
+      "icon": "x",
+      "at": "mistakes"
+     },
+     {
+      "label": "No full picture",
+      "icon": "search",
+      "at": "picture"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "there's a better",
+    "bg": "blue",
+    "echo": "BETTER",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "A BETTER",
+      "c": "w"
+     },
+     {
+      "t": "WAY",
+      "c": "y",
+      "at": "way"
+     }
+    ],
+    "top": 700,
+    "size": 180,
+    "icon": "rocket",
+    "icon_at": "way"
+   },
+   {
+    "type": "hub",
+    "at": "we build one",
+    "bg": "blue",
+    "echo": "ONE APP",
+    "lines": [
+     {
+      "t": "ONE CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "WEB APP",
+      "c": "y",
+      "at": "web"
+     }
+    ],
+    "center": "Your web app",
+    "center_icon": "app",
+    "nodes": [
+     {
+      "label": "Customers",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "Bookings",
+      "icon": "calendar",
+      "at": "bookings"
+     },
+     {
+      "label": "Payments",
+      "icon": "wallet",
+      "at": "payments"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "reports"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "all connected",
+    "bg": "teal",
+    "echo": "LINKED",
+    "lines": [
+     {
+      "t": "ALL IN",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "place"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "link",
+    "icon_at": "connected"
+   },
+   {
+    "type": "phone",
+    "at": "your team logs",
+    "bg": "navy",
+    "echo": "LOGIN",
+    "screen": "dashboard",
+    "title": "Your app",
+    "kpis": [
+     "Customers",
+     "Bookings",
+     "Payments"
+    ],
+    "lines": [
+     {
+      "t": "LOG IN",
+      "c": "w"
+     },
+     {
+      "t": "ONCE",
+      "c": "y",
+      "at": "once"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "everything"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "navy",
+    "echo": "HOW",
+    "kicker": "OUR PROCESS",
+    "lines": [
+     {
+      "t": "HOW WE",
+      "c": "w"
+     },
+     {
+      "t": "BUILD IT",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "top": 700,
+    "size": 180,
+    "icon": "tool",
+    "icon_at": "build"
+   },
+   {
+    "type": "timeline",
+    "at": "plan",
+    "bg": "blue",
+    "echo": "PROCESS",
+    "lines": [
+     {
+      "t": "IDEA TO",
+      "c": "w"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "y",
+      "at": "design"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Plan",
+      "icon": "bulb",
+      "at": "plan"
+     },
+     {
+      "label": "Design",
+      "icon": "layout",
+      "at": "design"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "develop"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "you own",
+    "bg": "green",
+    "echo": "OWN IT",
+    "lines": [
+     {
+      "t": "YOU OWN",
+      "c": "w"
+     },
+     {
+      "t": "THE SYSTEM",
+      "c": "y",
+      "at": "system"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "shield",
+    "icon_at": "own",
+    "sub": "Not a template",
+    "sub_at": "template"
+   },
+   {
+    "type": "hub",
+    "at": "and if you need",
+    "bg": "purple",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "DOES IT ALL",
+      "c": "w",
+      "at": "websites"
+     }
+    ],
+    "center": "One Team",
+    "center_icon": "users",
+    "nodes": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "MLM Software",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Social Automation",
+      "icon": "zap",
+      "at": "automation"
+     },
+     {
+      "label": "Idea → Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "APP",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "REPLACE THE",
+      "c": "w"
+     },
+     {
+      "t": "CHAOS",
+      "c": "y",
+      "at": "chaos"
+     }
+    ],
+    "word": "APP"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 7,
