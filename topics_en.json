@@ -3115,7 +3115,7 @@
   "category": "automation",
   "title": "Instagram Content for Coaches & Consultants | AI Social Media",
   "cta": "COACH",
-  "script": "[confident] Coaches and consultants, this one's for you. [curious] Stay till the end, because this could fill your calendar. Your next clients are on Instagram right now. But are you showing up every day? Posting once in a while is not enough. And filming, editing, and posting every single day leads straight to burnout. [confident] Here's how we keep you visible, without the burnout. Step one: we learn your expertise, your offer, and the questions your ideal clients ask. Step two: AI turns those questions into helpful new reels. Each one comes with a clear script, a natural voiceover, and professional motion graphics. Step three: your reels are edited and posted automatically, around the clock. Step four: you track followers, engagement, and new inquiries on one dashboard. Each reel answers a real question, so it builds trust before the first call. You focus on coaching. We handle the content. [warm] And if you need a booking page, a website, or a custom app, we build that too. One team, all in one platform. [excited] Ready to show up every day, without filming every day? Send us a message with the word COACH, and let's build your content engine.",
+  "script": "[confident] Coaches and consultants, this one's for you. [curious] Stay till the end, because here's the fix. Your next clients are on Instagram right now. But are you showing up every day? Posting once in a while is not enough. And filming, editing, and posting every single day leads straight to burnout. [confident] Here's how we keep you visible, without the burnout. Step one: we learn your expertise, your offer, and the questions your ideal clients ask. Step two: AI turns those questions into helpful new reels. Each one comes with a clear script, a natural voiceover, and professional motion graphics. Step three: your reels are edited and posted automatically, around the clock. Step four: you track followers, engagement, and new inquiries on one dashboard. Each reel answers a real question, so it builds trust before the first call. You focus on coaching. We handle the content. [warm] And if you need a booking page, a website, or a custom app, we build that too. One team, all in one platform. [excited] Ready to show up every day, without filming every day? Send us a message with the word COACH, and let's build your content engine.",
   "scenes": [
    {
     "type": "hook",
@@ -3179,7 +3179,7 @@
    }
   ],
   "caption": "Coaches & consultants, this one's for you 🎯\nYour next clients are on Instagram right now. We turn your expertise and your clients' real questions into helpful reels, edited and posted for you, so you stay visible without the burnout.\n\n✅ New reels built around your clients' questions\n✅ Script, natural voiceover & motion graphics\n✅ Automatic editing & posting around the clock\n✅ Followers, engagement & inquiries on one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"COACH\" to get started.\n\nInstagram marketing for coaches | social media for consultants | content creation for coaches | AI social media management\n\n#CoachingBusiness #InstagramMarketing #ContentStrategy #OnlineCoach #SocialMediaTips",
-  "words": 193,
+  "words": 191,
   "hook_type": 2,
   "beats": [
    {
@@ -3207,7 +3207,7 @@
     "type": "headline",
     "at": "stay till",
     "bg": "navy",
-    "echo": "CALENDAR",
+    "echo": "FIX",
     "lines": [
      {
       "t": "STAY TILL",
@@ -3221,8 +3221,8 @@
     ],
     "top": 700,
     "size": 170,
-    "icon": "calendar",
-    "icon_at": "calendar"
+    "icon": "bulb",
+    "icon_at": "fix"
    },
    {
     "type": "phone",
