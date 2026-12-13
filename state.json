@@ -77,7 +77,8 @@
   5,
   68,
   81,
-  82
+  82,
+  83
  ],
  "history": [
   {
@@ -874,6 +875,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 82: live monitoring dashboard (dashboard theme last 12-11 18:00, oldest single-theme overlap, none today; last BA was setup). Type-3 mistake hook 'কয়টা কল হলো, কে আগ্রহী, না জেনেই ব্যবসা চালানো, এটাই বড় ভুল।'. 18 beats, 5 diagrams, 78.0 s. Facebook only. Music index 2 (calm lo-fi). Flow JMbN7LLqyNBzSoM2W8SA."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 83,
+   "file": "posts/auto/2026-12-13-13-video.mp4",
+   "buffer_post_id": "6b1e3e4b2efac0defcfea7ab",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 83: coaching centre (admission calls, incoming calls 24h, follow-up, appointment, fee payment reminders; coaching/school theme last 12-11, all themes overlap within 3 days, none today; last BA was live dashboard). Type-2 call-out hook 'কোচিং সেন্টার চালান? ভর্তির কল নিয়ে এটা দেখুন।'. 19 beats, 3 diagrams (branch, flow, timeline), 74.4 s. Facebook only. Music index 0 (corporate tech). Flow 8yUGq2Bxa8yYuFNbVuUI."
   }
  ],
  "used_school_topic_ids": [
@@ -954,7 +967,8 @@
   85,
   87,
   86,
-  88
+  88,
+  89
  ],
  "school_history": [
   {
@@ -1743,6 +1757,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 88: parent communication (parent theme last 12-11 23:30, oldest feature overlap; last regular school video was reports), then results reach parents, marksheet PDF/print/share, 'সাথে আরও আছে' (fees, attendance, fingerprint machine, ID card, reports). Type-3 mistake hook 'অভিভাবককে একে একে ফোন করা, এই ভুলেই সময় নষ্ট হচ্ছে।'. 19 beats, 4 diagrams, 71.6 s. Facebook only. Music index 2 (calm lo-fi). Flow BF2c6PdpSSF004Yad8KC."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 89,
+   "file": "posts/school/2026-12-13-1330-video.mp4",
+   "buffer_post_id": "6b1e3e4dbee0e9daaec400ab",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 89: smart ID card + fingerprint attendance machine for madrasa (ID card theme last 12-12 09:30, madrasa 12-11 22:30, oldest overlaps; last school video was parent communication), then student management, reports, 'সাথে আরও আছে' (fees, parents, results, GPA/merit list). Type-2 call-out hook 'মাদ্রাসা পরিচালক ভাই, এই ভিডিওটা আপনার জন্য।'. 19 beats, 4 diagrams, 73.8 s. Facebook only. Music index 0 (corporate tech). Flow BRgPOZLvrdK4AwhweHZu."
   }
  ],
  "handled_comment_ids": [
