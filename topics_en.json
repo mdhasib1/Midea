@@ -6089,5 +6089,441 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 13,
+  "category": "web",
+  "title": "Gym & Fitness Studio Website Design | Class Schedule & Booking Website",
+  "cta": "GYM",
+  "script": "[confident] Gym and studio owners, this one's for you. [curious] Stay till the end, because there's a simple fix. Your class schedule lives in a screenshot, and new people can't figure out how to sign up. So they give up, and they join somewhere else. [confident] Here's what we build instead. First, a fast website designed for phones, with your story, your classes and your coaches. Next, a class schedule that's easy to update, so members always see what's on. Then a simple booking and sign-up form, so a visitor becomes a lead right away. Every new lead lands in one dashboard, so your team can follow up fast. [warm] Want more? We connect it to your social media too. Our AI makes new reels around your members' needs, edits them automatically, and posts them twenty-four seven on Instagram, Facebook, TikTok and YouTube. Each reel points people back to your website. Need a member app or custom software later? Same team, from idea to launch. [excited] Ready for a website that works as hard as you do? Send us a message with the word GYM, and let's build your website.",
+  "scenes": [],
+  "caption": "Gym & studio owners, this one's for you 💪\nIf your class schedule lives in a screenshot, new people give up before they ever sign up. We build websites that turn visitors into new leads.\n\n✅ Fast, mobile-friendly gym & studio website\n✅ Class schedule that's easy to update\n✅ Simple booking & sign-up form → every lead in one dashboard\n✅ Connected to AI reels posted 24/7\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GYM\" to get started.\n\ngym website design | fitness studio website | web design for small business | class booking website | web developer USA & Canada\n\n#GymOwner #FitnessBusiness #WebDesign #SmallBusinessWebsite #StudioOwner",
+  "words": 185,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "GYM OWNERS",
+    "bg": "blue",
+    "echo": "GYM",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "GYM +",
+      "c": "w"
+     },
+     {
+      "t": "STUDIO OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "your class schedule",
+    "bg": "red",
+    "echo": "LOST",
+    "screen": "list",
+    "title": "Schedule.png",
+    "rows": [
+     "Mon ... ?",
+     "Tue ... ?",
+     "How do I join?"
+    ],
+    "lines": [
+     {
+      "t": "SCHEDULE IN",
+      "c": "w"
+     },
+     {
+      "t": "A SCREENSHOT",
+      "c": "r",
+      "at": "screenshot"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "so they give up",
+    "echo": "GONE",
+    "lines": [
+     {
+      "t": "THEY LEAVE",
+      "c": "r"
+     }
+    ],
+    "items": [
+     {
+      "label": "Can't sign up",
+      "icon": "x",
+      "at": "give"
+     },
+     {
+      "label": "Join elsewhere",
+      "icon": "share",
+      "at": "somewhere"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's what we build",
+    "bg": "blue",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "HERE'S WHAT",
+      "c": "w"
+     },
+     {
+      "t": "WE BUILD",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "build"
+   },
+   {
+    "type": "hub",
+    "at": "first a fast",
+    "bg": "navy",
+    "echo": "SITE",
+    "lines": [
+     {
+      "t": "FAST SITE",
+      "c": "w"
+     },
+     {
+      "t": "FOR PHONES",
+      "c": "y",
+      "at": "phones"
+     }
+    ],
+    "center": "Your website",
+    "center_icon": "globe",
+    "nodes": [
+     {
+      "label": "Your story",
+      "icon": "pen",
+      "at": "story"
+     },
+     {
+      "label": "Your classes",
+      "icon": "calendar",
+      "at": "classes"
+     },
+     {
+      "label": "Your coaches",
+      "icon": "users",
+      "at": "coaches"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next a class",
+    "bg": "teal",
+    "echo": "CLASSES",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "EASY",
+      "c": "w"
+     },
+     {
+      "t": "SCHEDULE",
+      "c": "y",
+      "at": "schedule"
+     }
+    ],
+    "label": "UPDATED",
+    "label_c": "g",
+    "label_at": "update"
+   },
+   {
+    "type": "flow",
+    "at": "then a simple",
+    "bg": "blue",
+    "echo": "LEAD",
+    "kicker": "SIGN-UP FLOW",
+    "lines": [
+     {
+      "t": "VISITOR TO",
+      "c": "w"
+     },
+     {
+      "t": "LEAD",
+      "c": "y",
+      "at": "lead"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Visitor",
+      "icon": "users",
+      "at": "visitor"
+     },
+     {
+      "label": "Booking form",
+      "icon": "layout",
+      "at": "booking"
+     },
+     {
+      "label": "New lead",
+      "icon": "mail",
+      "at": "lead"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every new lead",
+    "bg": "navy",
+    "echo": "FOLLOW",
+    "screen": "dashboard",
+    "kpis": [
+     "Leads",
+     "Bookings",
+     "Follow-ups"
+    ],
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "FOLLOW UP",
+    "label_c": "y",
+    "label_at": "follow"
+   },
+   {
+    "type": "headline",
+    "at": "want more",
+    "bg": "purple",
+    "echo": "MORE",
+    "lines": [
+     {
+      "t": "CONNECTED TO",
+      "c": "w"
+     },
+     {
+      "t": "SOCIAL MEDIA",
+      "c": "y",
+      "at": "social"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "link",
+    "icon_at": "connect"
+   },
+   {
+    "type": "timeline",
+    "at": "our ai makes",
+    "bg": "teal",
+    "echo": "AI",
+    "lines": [
+     {
+      "t": "AI REELS",
+      "c": "w"
+     },
+     {
+      "t": "ON AUTOPILOT",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Members' needs",
+      "icon": "target",
+      "at": "needs"
+     },
+     {
+      "label": "Auto edited",
+      "icon": "layers",
+      "at": "edits"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "posts"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "each reel",
+    "bg": "navy",
+    "echo": "BACK",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "EVERY REEL",
+      "c": "w"
+     },
+     {
+      "t": "POINTS HOME",
+      "c": "g",
+      "at": "website"
+     }
+    ],
+    "label": "YOUR SITE",
+    "label_c": "y",
+    "label_at": "website"
+   },
+   {
+    "type": "branch",
+    "at": "need a member",
+    "bg": "navy",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "SAME TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Member app",
+      "icon": "phone",
+      "at": "member"
+     },
+     {
+      "label": "Custom software",
+      "icon": "cog",
+      "at": "software"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "GYM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "A SITE THAT",
+      "c": "w"
+     },
+     {
+      "t": "WORKS HARD",
+      "c": "y",
+      "at": "hard"
+     }
+    ],
+    "word": "GYM"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "category": "mlm",
+  "title": "Custom MLM Software | Genealogy Tree & Commission Software for Network Marketing",
+  "cta": "TEAM",
+  "script": "[confident] Most network marketing companies make this mistake: their members can't see their own team. [curious] Stay till the end, here's the fix. When distributors can't see their downline or their earnings, they call you, they get confused, and they lose trust. [confident] We build custom MLM software that fixes this. First, a live genealogy tree, so every member sees their whole team, level by level. Next, automatic commission calculation for binary, unilevel, matrix or your own custom plan. No more spreadsheets and no more manual math. Then, every member gets a personal dashboard with their team, their commissions and their reports. Your admin panel shows the whole company in one place. [warm] And growth doesn't stop there. Our AI social media system makes new reels around your members' needs, edits them automatically, and posts them twenty-four seven on Instagram, Facebook, TikTok and YouTube. A website, a web app or any custom software? One team, from idea to launch. [excited] Ready to give your members a system they trust? Send us a message with the word TEAM, and let's build your MLM software.",
+  "scenes": [],
+  "caption": "Most MLM companies make this mistake: members can't see their own team 🌳\nWhen distributors can't see their downline or earnings, trust drops. We build custom MLM software that shows everything.\n\n✅ Live genealogy tree, level by level\n✅ Automatic commissions: binary, unilevel, matrix or custom plans\n✅ Personal member dashboards + reports\n✅ AI reels posted 24/7 to grow your team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"TEAM\" to get started.\n\nMLM software | network marketing software | genealogy tree software | MLM commission software | custom software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #SoftwareDevelopment #MLMBusiness",
+  "words": 178,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
