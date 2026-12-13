@@ -115,3 +115,11 @@ Source: Buffer list_posts (sent 12-12, includeMetrics, updated 12-13 04:36 Dhaka
 - Followers (Windsor page_follows): Biznessatlas 54 (12-11) → 57 (12-12, +3); Schoolmanagementbd 21 → 23 (+2).
 - Comments (last 3 days): none. No error posts. Messenger not checked (still #200 as before).
 - Works: promo style on BA (fast cuts, diagrams, type 2/3 hook) — first time 20:00+ reels reached 160-186 (old style got 1). Doesn't: school page reach regardless of style.
+
+## 2026-12-13 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (sent 12-12 13:00 → 12-13 19:30, includeMetrics; 12-13 posts still show 0, Buffer metrics lag) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (12-12 final): promo-style reels 23:00 real-estate follow-up (topic 68, reach 186), 21:00 payment reminders (5, reach 160), 19:00 abandoned cart (80, reach 139); old-style 13:00 telecaller vs AI (3) reach 3. 12-13 reels (09:00-19:00, topics 81-86) no metrics yet.
+- **Facebook Schoolmanagementbd** (12-12 final): all reach 1-3 (19:30 attendance 3 with 1 reaction, 21:30 student info 2, 23:30 fees 1). 12-13 videos incl. owner's lifetime-free offer: no metrics yet.
+- Followers (Windsor page_follows): Biznessatlas 56 (12-11) → 57 (12-12) → 58 (12-13 so far); Schoolmanagementbd 21 → 23 → 23.
+- Comments (last 3 days): none. No error posts.
+- Works: promo style keeps BA reach at 140-190 even after 20:00. Doesn't: school page reach still near zero regardless of topic/style (3rd day).
