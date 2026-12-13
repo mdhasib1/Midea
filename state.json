@@ -78,7 +78,8 @@
   68,
   81,
   82,
-  83
+  83,
+  84
  ],
  "history": [
   {
@@ -887,6 +888,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 83: coaching centre (admission calls, incoming calls 24h, follow-up, appointment, fee payment reminders; coaching/school theme last 12-11, all themes overlap within 3 days, none today; last BA was live dashboard). Type-2 call-out hook 'কোচিং সেন্টার চালান? ভর্তির কল নিয়ে এটা দেখুন।'. 19 beats, 3 diagrams (branch, flow, timeline), 74.4 s. Facebook only. Music index 0 (corporate tech). Flow 8yUGq2Bxa8yYuFNbVuUI."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "15:00",
+   "type": "video",
+   "topic_id": 84,
+   "file": "posts/auto/2026-12-13-15-video.mp4",
+   "buffer_post_id": "6b1e5b6d2efac0defc06ae84",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 84: restaurant (rush-hour incoming calls, booking, order confirmation, follow-up from Excel/CSV, live dashboard, talk-time pricing; restaurant theme last 12-12 09:00, oldest overlap, none today; last BA was coaching). Type-3 mistake hook 'ভিড়ের সময় ফোন না ধরা, এই ভুলেই রেস্টুরেন্টের অর্ডার হারাচ্ছেন।'. 18 beats, 4 diagrams (branch, flow, timeline, hub), 71.4 s. Facebook only. Music index 1 (upbeat piano). Flow 8zM0vc0cZuH8Sjq02HO6."
   }
  ],
  "used_school_topic_ids": [
@@ -968,7 +981,8 @@
   87,
   86,
   88,
-  89
+  89,
+  90
  ],
  "school_history": [
   {
@@ -1769,6 +1783,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 89: smart ID card + fingerprint attendance machine for madrasa (ID card theme last 12-12 09:30, madrasa 12-11 22:30, oldest overlaps; last school video was parent communication), then student management, reports, 'সাথে আরও আছে' (fees, parents, results, GPA/merit list). Type-2 call-out hook 'মাদ্রাসা পরিচালক ভাই, এই ভিডিওটা আপনার জন্য।'. 19 beats, 4 diagrams, 73.8 s. Facebook only. Music index 0 (corporate tech). Flow BRgPOZLvrdK4AwhweHZu."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "15:30",
+   "type": "video",
+   "topic_id": 90,
+   "file": "posts/school/2026-12-13-1530-video.mp4",
+   "buffer_post_id": "6b1e5b6fcc218f1d9793af29",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 90: results (exam/result creation, auto GPA/grade, merit list, marksheet in 3 steps, PDF/print/share, class/subject analysis, results to parents), then 'সাথে আরও আছে' (fees, attendance, ID card, fingerprint machine, reports). Results theme last 12-12 13:30 Dhaka, none in last 4 regular school videos; last school was ID card/fingerprint. Type-3 mistake hook 'খাতায় হাতে নম্বর যোগ করা, এই ভুলেই রেজাল্টে গোলমাল হয়।'. 19 beats, 5 diagrams, 76.8 s. Facebook only. Music index 1 (upbeat piano). Flow c9uUPJsr81jfy3nGiLMx."
   }
  ],
  "handled_comment_ids": [
