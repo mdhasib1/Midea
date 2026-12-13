@@ -80,7 +80,8 @@
   82,
   83,
   84,
-  85
+  85,
+  86
  ],
  "history": [
   {
@@ -913,6 +914,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 85: clinic serial/appointment booking + SMS confirmation (clinic theme last 12-12 11:00 Dhaka, oldest overlap, none today; last BA was restaurant), then incoming calls 24h, Bangla/English, Excel/CSV follow-up, live dashboard, business types, talk-time pricing. Type-2 call-out hook 'ক্লিনিক চালান? রোগীর সিরিয়ালের ঝামেলা নিয়ে এটা দেখুন।'. 18 beats, 4 diagrams (branch, flow, timeline, hub), 71.7 s. Facebook only. Music index 2 (calm lo-fi). Flow QgFohWgIBmh8OhHBe3u1."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 86,
+   "file": "posts/auto/2026-12-13-19-video.mp4",
+   "buffer_post_id": "6b1e92754e5641fbccc05099",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 86: order confirmation for online shops (order-confirm theme last 12-12 10:00 Dhaka, all themes overlap within 3 days, none today; last BA was clinic), then WordPress/Shopify or Excel/CSV, AI says it's AI, Bangla/English, many calls on sale days, 24h, live dashboard, 'সাথে আরও আছে' (payment reminder, cart, follow-up, incoming), talk-time pricing. Type-3 mistake hook 'অর্ডার কনফার্ম না করেই পার্সেল পাঠানো, এই ভুলেই অনেক অর্ডার ক্যানসেল হচ্ছে।'. 17 beats, 5 diagrams (flow, hub, timeline, tree + list), 71.0 s. Facebook only. Music index 0 (corporate tech). Flow VbiOEBv5VedeXrAdLgMv."
   }
  ],
  "used_school_topic_ids": [
@@ -996,7 +1009,8 @@
   88,
   89,
   90,
-  91
+  91,
+  92
  ],
  "school_history": [
   {
@@ -1821,6 +1835,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 91: coaching centre batch attendance (attendance theme last 12-12 19:30 Dhaka, coaching 12-11 13:30; none today; last school video was results), software attendance + fingerprint machine, smart ID card, student management, reports, parent communication, then 'সাথে আরও আছে' (fees, results, GPA/grade, merit list, marksheet). Type-2 call-out hook 'কোচিং সেন্টার চালান? ব্যাচের হাজিরা নিয়ে এটা দেখুন।'. 19 beats, 4 diagrams (hub, flow, branch, tree), 71.2 s. Facebook only. Music index 2 (calm lo-fi). Flow 1dw3pkPT9Tn3KeSJWXKl."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 92,
+   "file": "posts/school/2026-12-13-1930-video.mp4",
+   "buffer_post_id": "6b1e924b57640054287926cf",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 92: teacher time / administrative pressure (theme last 12-12 10:30 Dhaka, oldest feature overlap, none today; last school was coaching attendance), walks through all features: attendance + fingerprint machine + smart ID card, fees, student management, results/GPA/marksheet, reports, parent communication. Type-3 mistake hook 'শিক্ষকদের দিয়ে খাতার হিসাব করানো, এই ভুলেই পড়ানোর সময় কমছে।'. 18 beats, 5 diagrams (timeline, hub, flow, branch, hub), 69.4 s. Facebook only. Music index 0 (corporate tech). Flow BK4m5ouJXppzqQWZDZ5D."
   }
  ],
  "handled_comment_ids": [
