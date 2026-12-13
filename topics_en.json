@@ -5182,6 +5182,454 @@
   "caption": "Coaches & consultants: still editing every reel yourself? 🎬\nWe turn your clients' questions into new reels — scripted, edited and posted for you automatically.\n\n✅ AI scripts around your clients' needs\n✅ Automatic video editing: voiceover, motion graphics, captions, music\n✅ Auto-posting 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Follower, engagement & lead dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"COACH\" to get started.\n\nvideo editing for coaches | AI reels for coaches | social media management for consultants | content creation for coaches\n\n#CoachingBusiness #VideoEditing #ContentCreation #SocialMediaMarketing #OnlineCoach",
   "words": 177,
   "brand": "en",
-  "hook_type": 2
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "COACHES",
+    "bg": "blue",
+    "echo": "COACH",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "COACHES +",
+      "c": "w"
+     },
+     {
+      "t": "CONSULTANTS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "EASY",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "easier"
+   },
+   {
+    "type": "cards",
+    "at": "you know video",
+    "echo": "WEEK",
+    "lines": [
+     {
+      "t": "YOUR WEEK",
+      "c": "r"
+     }
+    ],
+    "items": [
+     {
+      "label": "Filming",
+      "icon": "camera",
+      "at": "filming"
+     },
+     {
+      "label": "Editing",
+      "icon": "pen",
+      "at": "editing"
+     },
+     {
+      "label": "Posting daily",
+      "icon": "calendar",
+      "at": "posting"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "eats",
+    "bg": "red",
+    "echo": "GONE",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "HOURS LOST",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "r",
+      "at": "week"
+     }
+    ],
+    "label": "NO TIME",
+    "label_c": "r",
+    "label_at": "week"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "PLATE",
+    "lines": [
+     {
+      "t": "WE TAKE IT",
+      "c": "w"
+     },
+     {
+      "t": "OFF YOUR PLATE",
+      "c": "y",
+      "at": "plate"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "check",
+    "icon_at": "plate"
+   },
+   {
+    "type": "hub",
+    "at": "first we learn",
+    "bg": "navy",
+    "echo": "LEARN",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR BUSINESS",
+      "c": "y",
+      "at": "offer"
+     }
+    ],
+    "center": "Your brand",
+    "center_icon": "briefcase",
+    "nodes": [
+     {
+      "label": "Your offer",
+      "icon": "target",
+      "at": "offer"
+     },
+     {
+      "label": "Your audience",
+      "icon": "users",
+      "at": "audience"
+     },
+     {
+      "label": "Client questions",
+      "icon": "message",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then ai writes",
+    "bg": "teal",
+    "echo": "SCRIPT",
+    "screen": "list",
+    "title": "AI scripts",
+    "rows": [
+     "Answer: question 1",
+     "Answer: question 2",
+     "Answer: question 3"
+    ],
+    "lines": [
+     {
+      "t": "AI WRITES",
+      "c": "w"
+     },
+     {
+      "t": "THE SCRIPTS",
+      "c": "y",
+      "at": "scripts"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "every reel",
+    "bg": "blue",
+    "echo": "EDIT",
+    "kicker": "AUTO EDITING",
+    "lines": [
+     {
+      "t": "EDITED",
+      "c": "w"
+     },
+     {
+      "t": "AUTOMATICALLY",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "pen",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "each one",
+    "bg": "purple",
+    "echo": "CUSTOM",
+    "lines": [
+     {
+      "t": "MADE FOR",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CLIENTS",
+      "c": "y",
+      "at": "needs"
+     },
+     {
+      "t": "NEVER GENERIC",
+      "c": "g",
+      "at": "generic"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "star",
+    "icon_at": "needs"
+   },
+   {
+    "type": "headline",
+    "at": "next reels",
+    "bg": "teal",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "AUTOMATICALLY",
+      "c": "y",
+      "at": "posted"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "all day",
+    "bg": "navy",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "ALL DAY",
+      "c": "w"
+     },
+     {
+      "t": "ALL NIGHT",
+      "c": "y",
+      "at": "night"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "g",
+    "label_at": "night"
+   },
+   {
+    "type": "headline",
+    "at": "you stay visible",
+    "bg": "blue",
+    "echo": "VISIBLE",
+    "lines": [
+     {
+      "t": "STAY VISIBLE",
+      "c": "y"
+     },
+     {
+      "t": "AS YOU COACH",
+      "c": "w",
+      "at": "coach"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "users",
+    "icon_at": "coach"
+   },
+   {
+    "type": "timeline",
+    "at": "finally",
+    "bg": "teal",
+    "echo": "TRACK",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Followers",
+      "icon": "users",
+      "at": "followers"
+     },
+     {
+      "label": "Engagement",
+      "icon": "star",
+      "at": "engagement"
+     },
+     {
+      "label": "New leads",
+      "icon": "mail",
+      "at": "leads"
+     },
+     {
+      "label": "What's next",
+      "icon": "bulb",
+      "at": "next"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "it's all",
+    "bg": "blue",
+    "echo": "ALL IN 1",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "lines": [
+     {
+      "t": "ALL IN ONE",
+      "c": "y"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "w",
+      "at": "platform"
+     }
+    ],
+    "label": "ONE TEAM",
+    "label_c": "y",
+    "label_at": "team"
+   },
+   {
+    "type": "branch",
+    "at": "need a website",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "too"
+     }
+    ],
+    "root": {
+     "label": "We build",
+     "icon": "code"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Booking page",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "Custom software",
+      "icon": "cog",
+      "at": "software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to grow",
+    "bg": "blue",
+    "echo": "COACH",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "GROW WITHOUT",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "editing"
+     }
+    ],
+    "word": "COACH"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
