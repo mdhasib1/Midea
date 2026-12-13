@@ -1,0 +1,997 @@
+[
+{
+"text": "[confident]",
+"start": 0.0,
+"end": 0.067
+},
+{
+"text": "Real",
+"start": 0.08,
+"end": 0.16
+},
+{
+"text": "estate",
+"start": 0.24,
+"end": 0.48
+},
+{
+"text": "agents,",
+"start": 0.56,
+"end": 1.12
+},
+{
+"text": "don't",
+"start": 1.28,
+"end": 1.52
+},
+{
+"text": "skip",
+"start": 1.64,
+"end": 1.76
+},
+{
+"text": "this",
+"start": 1.84,
+"end": 2.0
+},
+{
+"text": "one.",
+"start": 2.08,
+"end": 2.44
+},
+{
+"text": "[curious]",
+"start": 2.64,
+"end": 2.7
+},
+{
+"text": "Stay",
+"start": 2.72,
+"end": 2.88
+},
+{
+"text": "till",
+"start": 2.96,
+"end": 3.12
+},
+{
+"text": "the",
+"start": 3.16,
+"end": 3.2
+},
+{
+"text": "end,",
+"start": 3.28,
+"end": 3.68
+},
+{
+"text": "because",
+"start": 3.84,
+"end": 4.0
+},
+{
+"text": "here's",
+"start": 4.08,
+"end": 4.32
+},
+{
+"text": "the",
+"start": 4.36,
+"end": 4.4
+},
+{
+"text": "fix.",
+"start": 4.48,
+"end": 5.16
+},
+{
+"text": "Every",
+"start": 5.44,
+"end": 5.76
+},
+{
+"text": "listing",
+"start": 5.84,
+"end": 6.24
+},
+{
+"text": "deserves",
+"start": 6.36,
+"end": 6.64
+},
+{
+"text": "its",
+"start": 6.72,
+"end": 6.88
+},
+{
+"text": "own",
+"start": 6.96,
+"end": 7.2
+},
+{
+"text": "reel.",
+"start": 7.28,
+"end": 7.92
+},
+{
+"text": "But",
+"start": 8.0,
+"end": 8.08
+},
+{
+"text": "who",
+"start": 8.12,
+"end": 8.16
+},
+{
+"text": "has",
+"start": 8.24,
+"end": 8.4
+},
+{
+"text": "time",
+"start": 8.52,
+"end": 8.64
+},
+{
+"text": "to",
+"start": 8.76,
+"end": 8.88
+},
+{
+"text": "film",
+"start": 9.0,
+"end": 9.12
+},
+{
+"text": "and",
+"start": 9.2,
+"end": 9.28
+},
+{
+"text": "edit",
+"start": 9.4,
+"end": 9.52
+},
+{
+"text": "them",
+"start": 9.6,
+"end": 9.68
+},
+{
+"text": "all?",
+"start": 9.8,
+"end": 10.24
+},
+{
+"text": "And",
+"start": 10.32,
+"end": 10.4
+},
+{
+"text": "posting",
+"start": 10.6,
+"end": 10.8
+},
+{
+"text": "once",
+"start": 10.88,
+"end": 11.04
+},
+{
+"text": "in",
+"start": 11.08,
+"end": 11.12
+},
+{
+"text": "a",
+"start": 11.16,
+"end": 11.2
+},
+{
+"text": "while",
+"start": 11.36,
+"end": 11.52
+},
+{
+"text": "is",
+"start": 11.64,
+"end": 11.76
+},
+{
+"text": "not",
+"start": 11.84,
+"end": 11.92
+},
+{
+"text": "enough",
+"start": 12.0,
+"end": 12.24
+},
+{
+"text": "to",
+"start": 12.32,
+"end": 12.4
+},
+{
+"text": "stay",
+"start": 12.52,
+"end": 12.64
+},
+{
+"text": "top",
+"start": 12.72,
+"end": 12.8
+},
+{
+"text": "of",
+"start": 12.88,
+"end": 12.96
+},
+{
+"text": "mind",
+"start": 13.04,
+"end": 13.28
+},
+{
+"text": "with",
+"start": 13.32,
+"end": 13.36
+},
+{
+"text": "local",
+"start": 13.44,
+"end": 13.68
+},
+{
+"text": "buyers.",
+"start": 13.76,
+"end": 14.56
+},
+{
+"text": "[confident]",
+"start": 14.573,
+"end": 14.627
+},
+{
+"text": "Here's",
+"start": 14.64,
+"end": 14.8
+},
+{
+"text": "how",
+"start": 14.88,
+"end": 15.04
+},
+{
+"text": "our",
+"start": 15.12,
+"end": 15.2
+},
+{
+"text": "AI",
+"start": 15.28,
+"end": 15.6
+},
+{
+"text": "content",
+"start": 15.8,
+"end": 16.0
+},
+{
+"text": "system",
+"start": 16.08,
+"end": 16.4
+},
+{
+"text": "helps.",
+"start": 16.52,
+"end": 17.2
+},
+{
+"text": "Step",
+"start": 17.32,
+"end": 17.44
+},
+{
+"text": "one:",
+"start": 17.52,
+"end": 18.08
+},
+{
+"text": "share",
+"start": 18.16,
+"end": 18.32
+},
+{
+"text": "your",
+"start": 18.4,
+"end": 18.48
+},
+{
+"text": "listings,",
+"start": 18.56,
+"end": 19.2
+},
+{
+"text": "your",
+"start": 19.28,
+"end": 19.36
+},
+{
+"text": "area,",
+"start": 19.44,
+"end": 19.92
+},
+{
+"text": "and",
+"start": 20.0,
+"end": 20.08
+},
+{
+"text": "the",
+"start": 20.133,
+"end": 20.187
+},
+{
+"text": "buyers",
+"start": 20.24,
+"end": 20.56
+},
+{
+"text": "and",
+"start": 20.64,
+"end": 20.72
+},
+{
+"text": "sellers",
+"start": 20.76,
+"end": 21.04
+},
+{
+"text": "you",
+"start": 21.12,
+"end": 21.2
+},
+{
+"text": "want",
+"start": 21.28,
+"end": 21.36
+},
+{
+"text": "to",
+"start": 21.44,
+"end": 21.52
+},
+{
+"text": "reach.",
+"start": 21.68,
+"end": 22.24
+},
+{
+"text": "Step",
+"start": 22.36,
+"end": 22.48
+},
+{
+"text": "two:",
+"start": 22.56,
+"end": 23.12
+},
+{
+"text": "AI",
+"start": 23.2,
+"end": 23.52
+},
+{
+"text": "creates",
+"start": 23.72,
+"end": 23.92
+},
+{
+"text": "new",
+"start": 24.0,
+"end": 24.16
+},
+{
+"text": "listing",
+"start": 24.24,
+"end": 24.56
+},
+{
+"text": "reels,",
+"start": 24.6,
+"end": 25.12
+},
+{
+"text": "neighborhood",
+"start": 25.24,
+"end": 25.52
+},
+{
+"text": "tips,",
+"start": 25.6,
+"end": 26.0
+},
+{
+"text": "and",
+"start": 26.08,
+"end": 26.16
+},
+{
+"text": "simple",
+"start": 26.24,
+"end": 26.48
+},
+{
+"text": "market",
+"start": 26.56,
+"end": 26.8
+},
+{
+"text": "explainers.",
+"start": 26.88,
+"end": 27.76
+},
+{
+"text": "Each",
+"start": 27.88,
+"end": 28.0
+},
+{
+"text": "one",
+"start": 28.08,
+"end": 28.24
+},
+{
+"text": "comes",
+"start": 28.32,
+"end": 28.48
+},
+{
+"text": "with",
+"start": 28.56,
+"end": 28.64
+},
+{
+"text": "a",
+"start": 28.693,
+"end": 28.747
+},
+{
+"text": "clear",
+"start": 28.8,
+"end": 28.96
+},
+{
+"text": "script,",
+"start": 29.04,
+"end": 29.68
+},
+{
+"text": "a",
+"start": 29.72,
+"end": 29.76
+},
+{
+"text": "natural",
+"start": 29.92,
+"end": 30.08
+},
+{
+"text": "voiceover,",
+"start": 30.16,
+"end": 30.96
+},
+{
+"text": "motion",
+"start": 31.12,
+"end": 31.28
+},
+{
+"text": "graphics,",
+"start": 31.36,
+"end": 31.92
+},
+{
+"text": "and",
+"start": 31.96,
+"end": 32.0
+},
+{
+"text": "captions.",
+"start": 32.08,
+"end": 32.88
+},
+{
+"text": "Every",
+"start": 33.04,
+"end": 33.2
+},
+{
+"text": "video",
+"start": 33.28,
+"end": 33.6
+},
+{
+"text": "is",
+"start": 33.68,
+"end": 33.84
+},
+{
+"text": "branded",
+"start": 33.88,
+"end": 34.16
+},
+{
+"text": "for",
+"start": 34.24,
+"end": 34.4
+},
+{
+"text": "you",
+"start": 34.48,
+"end": 34.72
+},
+{
+"text": "and",
+"start": 34.84,
+"end": 34.96
+},
+{
+"text": "ready",
+"start": 35.08,
+"end": 35.2
+},
+{
+"text": "to",
+"start": 35.28,
+"end": 35.32
+},
+{
+"text": "post.",
+"start": 35.36,
+"end": 36.16
+},
+{
+"text": "Step",
+"start": 36.28,
+"end": 36.4
+},
+{
+"text": "three:",
+"start": 36.48,
+"end": 37.04
+},
+{
+"text": "your",
+"start": 37.12,
+"end": 37.2
+},
+{
+"text": "reels",
+"start": 37.28,
+"end": 37.52
+},
+{
+"text": "are",
+"start": 37.6,
+"end": 37.68
+},
+{
+"text": "posted",
+"start": 37.88,
+"end": 38.08
+},
+{
+"text": "automatically",
+"start": 38.28,
+"end": 38.8
+},
+{
+"text": "to",
+"start": 38.88,
+"end": 38.96
+},
+{
+"text": "Instagram,",
+"start": 39.04,
+"end": 39.76
+},
+{
+"text": "Facebook,",
+"start": 39.84,
+"end": 40.48
+},
+{
+"text": "TikTok,",
+"start": 40.52,
+"end": 41.04
+},
+{
+"text": "and",
+"start": 41.12,
+"end": 41.2
+},
+{
+"text": "YouTube,",
+"start": 41.28,
+"end": 41.84
+},
+{
+"text": "twenty-four",
+"start": 41.92,
+"end": 42.4
+},
+{
+"text": "seven.",
+"start": 42.48,
+"end": 43.04
+},
+{
+"text": "So",
+"start": 43.08,
+"end": 43.12
+},
+{
+"text": "your",
+"start": 43.2,
+"end": 43.36
+},
+{
+"text": "name",
+"start": 43.44,
+"end": 43.52
+},
+{
+"text": "shows",
+"start": 43.6,
+"end": 43.84
+},
+{
+"text": "up",
+"start": 43.92,
+"end": 44.0
+},
+{
+"text": "again",
+"start": 44.08,
+"end": 44.48
+},
+{
+"text": "and",
+"start": 44.56,
+"end": 44.64
+},
+{
+"text": "again",
+"start": 44.88,
+"end": 45.12
+},
+{
+"text": "in",
+"start": 45.2,
+"end": 45.28
+},
+{
+"text": "front",
+"start": 45.36,
+"end": 45.44
+},
+{
+"text": "of",
+"start": 45.52,
+"end": 45.6
+},
+{
+"text": "local",
+"start": 45.72,
+"end": 45.84
+},
+{
+"text": "buyers.",
+"start": 45.92,
+"end": 46.72
+},
+{
+"text": "Step",
+"start": 46.84,
+"end": 46.96
+},
+{
+"text": "four:",
+"start": 47.04,
+"end": 47.6
+},
+{
+"text": "when",
+"start": 47.68,
+"end": 47.76
+},
+{
+"text": "buyers",
+"start": 47.84,
+"end": 48.08
+},
+{
+"text": "and",
+"start": 48.12,
+"end": 48.16
+},
+{
+"text": "sellers",
+"start": 48.24,
+"end": 48.56
+},
+{
+"text": "message",
+"start": 48.76,
+"end": 48.96
+},
+{
+"text": "you,",
+"start": 49.04,
+"end": 49.28
+},
+{
+"text": "you",
+"start": 49.36,
+"end": 49.44
+},
+{
+"text": "track",
+"start": 49.64,
+"end": 49.84
+},
+{
+"text": "every",
+"start": 49.92,
+"end": 50.16
+},
+{
+"text": "lead",
+"start": 50.24,
+"end": 50.48
+},
+{
+"text": "on",
+"start": 50.56,
+"end": 50.8
+},
+{
+"text": "one",
+"start": 50.88,
+"end": 51.04
+},
+{
+"text": "dashboard.",
+"start": 51.32,
+"end": 52.0
+},
+{
+"text": "[warm]",
+"start": 52.027,
+"end": 52.107
+},
+{
+"text": "Need",
+"start": 52.133,
+"end": 52.16
+},
+{
+"text": "a",
+"start": 52.2,
+"end": 52.24
+},
+{
+"text": "website",
+"start": 52.44,
+"end": 52.64
+},
+{
+"text": "for",
+"start": 52.68,
+"end": 52.72
+},
+{
+"text": "your",
+"start": 52.8,
+"end": 52.88
+},
+{
+"text": "listings,",
+"start": 53.0,
+"end": 53.52
+},
+{
+"text": "or",
+"start": 53.56,
+"end": 53.6
+},
+{
+"text": "a",
+"start": 53.68,
+"end": 53.72
+},
+{
+"text": "custom",
+"start": 53.76,
+"end": 54.08
+},
+{
+"text": "tool",
+"start": 54.2,
+"end": 54.32
+},
+{
+"text": "for",
+"start": 54.4,
+"end": 54.48
+},
+{
+"text": "your",
+"start": 54.52,
+"end": 54.56
+},
+{
+"text": "team?",
+"start": 54.64,
+"end": 55.2
+},
+{
+"text": "We",
+"start": 55.28,
+"end": 55.36
+},
+{
+"text": "build",
+"start": 55.44,
+"end": 55.52
+},
+{
+"text": "that",
+"start": 55.64,
+"end": 55.76
+},
+{
+"text": "too.",
+"start": 55.88,
+"end": 56.4
+},
+{
+"text": "One",
+"start": 56.48,
+"end": 56.64
+},
+{
+"text": "team,",
+"start": 56.92,
+"end": 57.24
+},
+{
+"text": "all",
+"start": 57.28,
+"end": 57.44
+},
+{
+"text": "in",
+"start": 57.52,
+"end": 57.6
+},
+{
+"text": "one",
+"start": 57.68,
+"end": 57.76
+},
+{
+"text": "platform.",
+"start": 57.84,
+"end": 58.64
+},
+{
+"text": "[excited]",
+"start": 58.653,
+"end": 58.707
+},
+{
+"text": "Ready",
+"start": 58.72,
+"end": 58.88
+},
+{
+"text": "to",
+"start": 58.96,
+"end": 59.04
+},
+{
+"text": "be",
+"start": 59.08,
+"end": 59.12
+},
+{
+"text": "the",
+"start": 59.2,
+"end": 59.28
+},
+{
+"text": "agent",
+"start": 59.48,
+"end": 59.68
+},
+{
+"text": "everyone",
+"start": 59.76,
+"end": 60.16
+},
+{
+"text": "sees",
+"start": 60.24,
+"end": 60.4
+},
+{
+"text": "online?",
+"start": 60.48,
+"end": 61.2
+},
+{
+"text": "Send",
+"start": 61.28,
+"end": 61.36
+},
+{
+"text": "us",
+"start": 61.44,
+"end": 61.52
+},
+{
+"text": "a",
+"start": 61.56,
+"end": 61.6
+},
+{
+"text": "message",
+"start": 61.68,
+"end": 61.92
+},
+{
+"text": "with",
+"start": 62.0,
+"end": 62.08
+},
+{
+"text": "the",
+"start": 62.16,
+"end": 62.24
+},
+{
+"text": "word",
+"start": 62.32,
+"end": 62.4
+},
+{
+"text": "AGENT,",
+"start": 62.56,
+"end": 63.12
+},
+{
+"text": "and",
+"start": 63.2,
+"end": 63.28
+},
+{
+"text": "let's",
+"start": 63.32,
+"end": 63.44
+},
+{
+"text": "get",
+"start": 63.52,
+"end": 63.68
+},
+{
+"text": "started.",
+"start": 63.88,
+"end": 64.32
+}
+]
