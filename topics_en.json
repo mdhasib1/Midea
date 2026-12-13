@@ -3606,7 +3606,7 @@
   "category": "automation",
   "title": "Real Estate Social Media Marketing | Listing Reels",
   "cta": "AGENT",
-  "script": "[confident] Real estate agents, every listing deserves a reel. But who has time to edit them all? And posting once a month is not enough to stay top of mind. Here's how our AI content system helps. Step one: share your listings, your area and the buyers you want to reach. Step two: AI creates listing reels, neighborhood tips and market explainers, with voiceover, motion graphics and captions. Every video is branded for you, ready to post. Step three: every reel is posted automatically to Instagram, Facebook, TikTok and YouTube. So your name shows up again and again in front of local buyers. Step four: interested buyers and sellers message you, and you track every lead on one dashboard. Need a website for your listings too? We build that, along with custom tools for your business. [excited] Ready to be the agent everyone sees online? Send us a message with the word AGENT, and let's get started.",
+  "script": "[confident] Real estate agents, don't skip this one. [curious] Stay till the end, because here's the fix. Every listing deserves its own reel. But who has time to film and edit them all? And posting once in a while is not enough to stay top of mind with local buyers. [confident] Here's how our AI content system helps. Step one: share your listings, your area, and the buyers and sellers you want to reach. Step two: AI creates new listing reels, neighborhood tips, and simple market explainers. Each one comes with a clear script, a natural voiceover, motion graphics, and captions. Every video is branded for you and ready to post. Step three: your reels are posted automatically to Instagram, Facebook, TikTok, and YouTube, twenty-four seven. So your name shows up again and again in front of local buyers. Step four: when buyers and sellers message you, you track every lead on one dashboard. [warm] Need a website for your listings, or a custom tool for your team? We build that too. One team, all in one platform. [excited] Ready to be the agent everyone sees online? Send us a message with the word AGENT, and let's get started.",
   "scenes": [
    {
     "type": "hook",
@@ -3719,8 +3719,445 @@
     "icon": "star"
    }
   ],
-  "caption": "Realtors: every listing deserves a reel 🏡\nAI creates listing reels, neighborhood tips and market explainers with voiceover and motion graphics, and posts them for you.\n\n✅ Listing reels without editing\n✅ Auto-posting to IG, Facebook, TikTok & YouTube\n✅ Lead tracking dashboard\n✅ Listing websites & custom tools\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"AGENT\" to get started.\n\nreal estate social media marketing | listing videos | realtor marketing | real estate reels\n\n#RealEstateMarketing #RealtorLife #RealEstateAgent #ListingVideo #RealtorTips",
-  "words": 155
+  "caption": "Real estate agents, don't skip this one 🏡\nEvery listing deserves a reel.\nAI creates listing reels, neighborhood tips and market explainers with voiceover and motion graphics, and posts them for you.\n\n✅ Listing reels without editing\n✅ Auto-posting to IG, Facebook, TikTok & YouTube\n✅ Lead tracking dashboard\n✅ Listing websites & custom tools\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"AGENT\" to get started.\n\nreal estate social media marketing | listing videos | realtor marketing | real estate reels\n\n#RealEstateMarketing #RealtorLife #RealEstateAgent #ListingVideo #RealtorTips",
+  "words": 194,
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "REALTORS",
+    "bg": "blue",
+    "echo": "AGENT",
+    "icon": "target",
+    "lines": [
+     {
+      "t": "REAL ESTATE",
+      "c": "w"
+     },
+     {
+      "t": "AGENTS",
+      "c": "y"
+     },
+     {
+      "t": "DON'T SKIP",
+      "c": "w"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "every listing",
+    "bg": "teal",
+    "echo": "LISTING",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "EVERY LISTING",
+      "c": "w"
+     },
+     {
+      "t": "NEEDS A REEL",
+      "c": "y",
+      "at": "reel"
+     }
+    ],
+    "label": "LISTING",
+    "label_c": "y",
+    "label_at": "own"
+   },
+   {
+    "type": "branch",
+    "at": "but who",
+    "bg": "red",
+    "echo": "NO TIME",
+    "lines": [
+     {
+      "t": "WHO HAS TIME?",
+      "c": "y"
+     }
+    ],
+    "root": {
+     "label": "Doing it yourself",
+     "icon": "users"
+    },
+    "children": [
+     {
+      "label": "Filming",
+      "icon": "camera",
+      "at": "film"
+     },
+     {
+      "label": "Editing",
+      "icon": "pen",
+      "at": "edit"
+     },
+     {
+      "label": "Posting",
+      "icon": "calendar",
+      "at": "posting"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "not enough",
+    "bg": "red",
+    "echo": "UNSEEN",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "OUT OF SIGHT",
+      "c": "w"
+     },
+     {
+      "t": "OUT OF MIND",
+      "c": "r",
+      "at": "mind"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "x",
+    "icon_at": "buyers"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI CONTENT",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "g",
+      "at": "system"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bot",
+    "icon_at": "helps"
+   },
+   {
+    "type": "hub",
+    "at": "step one",
+    "bg": "blue",
+    "echo": "STEP 1",
+    "lines": [
+     {
+      "t": "STEP 1",
+      "c": "y"
+     },
+     {
+      "t": "SHARE",
+      "c": "w",
+      "at": "share"
+     }
+    ],
+    "center": "Your business",
+    "center_icon": "briefcase",
+    "nodes": [
+     {
+      "label": "Listings",
+      "icon": "layout",
+      "at": "listings"
+     },
+     {
+      "label": "Your area",
+      "icon": "target",
+      "at": "area"
+     },
+     {
+      "label": "Buyers",
+      "icon": "users",
+      "at": "buyers"
+     },
+     {
+      "label": "Sellers",
+      "icon": "briefcase",
+      "at": "sellers"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "step two",
+    "bg": "navy",
+    "echo": "STEP 2",
+    "lines": [
+     {
+      "t": "AI CREATES",
+      "c": "y"
+     }
+    ],
+    "root": {
+     "label": "AI content",
+     "icon": "bot"
+    },
+    "children": [
+     {
+      "label": "Listing reels",
+      "icon": "play",
+      "at": "listing"
+     },
+     {
+      "label": "Area tips",
+      "icon": "target",
+      "at": "neighborhood"
+     },
+     {
+      "label": "Explainers",
+      "icon": "chart",
+      "at": "market"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "each one comes",
+    "echo": "REEL",
+    "lines": [
+     {
+      "t": "EVERY REEL GETS",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Clear script",
+      "icon": "pen",
+      "at": "script"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "play",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every video",
+    "bg": "teal",
+    "echo": "BRAND",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "BRANDED",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "branded"
+     }
+    ],
+    "label": "READY",
+    "label_c": "g",
+    "label_at": "ready"
+   },
+   {
+    "type": "phone",
+    "at": "step three",
+    "bg": "blue",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "POSTED",
+      "c": "y",
+      "at": "posted"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "twenty"
+   },
+   {
+    "type": "timeline",
+    "at": "so your name",
+    "bg": "navy",
+    "echo": "SEEN",
+    "lines": [
+     {
+      "t": "TOP OF MIND",
+      "c": "y"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your name",
+      "icon": "star",
+      "at": "name"
+     },
+     {
+      "label": "Again",
+      "icon": "zap",
+      "at": "again"
+     },
+     {
+      "label": "And again",
+      "icon": "trend",
+      "at": "and again"
+     },
+     {
+      "label": "Local buyers",
+      "icon": "users",
+      "at": "local"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "step four",
+    "bg": "blue",
+    "echo": "LEADS",
+    "screen": "dashboard",
+    "title": "Lead overview",
+    "kpis": [
+     "Buyer leads",
+     "Seller leads",
+     "Engagement"
+    ],
+    "lines": [
+     {
+      "t": "TRACK EVERY",
+      "c": "w"
+     },
+     {
+      "t": "LEAD",
+      "c": "y",
+      "at": "lead"
+     }
+    ],
+    "label": "DASHBOARD",
+    "label_c": "g",
+    "label_at": "dashboard"
+   },
+   {
+    "type": "hub",
+    "at": "need a website",
+    "bg": "purple",
+    "echo": "ONE TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "ALL IN ONE",
+      "c": "w",
+      "at": "platform"
+     }
+    ],
+    "center": "One Platform",
+    "center_icon": "layers",
+    "nodes": [
+     {
+      "label": "Listing website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Custom tools",
+      "icon": "tool",
+      "at": "custom"
+     },
+     {
+      "label": "Auto posting",
+      "icon": "calendar",
+      "at": "build"
+     },
+     {
+      "label": "Content engine",
+      "icon": "zap",
+      "at": "one team"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "ready to be",
+    "bg": "green",
+    "echo": "AGENT",
+    "lines": [
+     {
+      "t": "BE THE AGENT",
+      "c": "w"
+     },
+     {
+      "t": "EVERYONE SEES",
+      "c": "y",
+      "at": "everyone"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "star",
+    "icon_at": "online"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "AGENT",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "\"AGENT\"",
+      "c": "y",
+      "at": "agent"
+     }
+    ],
+    "word": "AGENT"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 9,
