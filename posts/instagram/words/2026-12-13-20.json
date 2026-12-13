@@ -1,0 +1,997 @@
+[
+{
+"text": "[confident]",
+"start": 0.0,
+"end": 0.343
+},
+{
+"text": "Contractors",
+"start": 0.411,
+"end": 0.64
+},
+{
+"text": "and",
+"start": 0.68,
+"end": 0.72
+},
+{
+"text": "home",
+"start": 0.8,
+"end": 0.96
+},
+{
+"text": "service",
+"start": 1.04,
+"end": 1.28
+},
+{
+"text": "pros,",
+"start": 1.36,
+"end": 1.92
+},
+{
+"text": "this",
+"start": 2.08,
+"end": 2.24
+},
+{
+"text": "one's",
+"start": 2.32,
+"end": 2.56
+},
+{
+"text": "for",
+"start": 2.64,
+"end": 2.72
+},
+{
+"text": "you.",
+"start": 2.8,
+"end": 3.16
+},
+{
+"text": "[curious]",
+"start": 3.36,
+"end": 3.42
+},
+{
+"text": "Stay",
+"start": 3.44,
+"end": 3.6
+},
+{
+"text": "till",
+"start": 3.68,
+"end": 3.84
+},
+{
+"text": "the",
+"start": 3.88,
+"end": 3.92
+},
+{
+"text": "end,",
+"start": 4.08,
+"end": 4.4
+},
+{
+"text": "because",
+"start": 4.48,
+"end": 4.72
+},
+{
+"text": "there's",
+"start": 4.8,
+"end": 4.96
+},
+{
+"text": "a",
+"start": 5.04,
+"end": 5.12
+},
+{
+"text": "simple",
+"start": 5.28,
+"end": 5.44
+},
+{
+"text": "fix.",
+"start": 5.52,
+"end": 6.2
+},
+{
+"text": "You",
+"start": 6.48,
+"end": 6.56
+},
+{
+"text": "do",
+"start": 6.68,
+"end": 6.8
+},
+{
+"text": "great",
+"start": 6.96,
+"end": 7.12
+},
+{
+"text": "work,",
+"start": 7.2,
+"end": 7.76
+},
+{
+"text": "but",
+"start": 7.88,
+"end": 8.0
+},
+{
+"text": "new",
+"start": 8.08,
+"end": 8.24
+},
+{
+"text": "jobs",
+"start": 8.32,
+"end": 8.64
+},
+{
+"text": "come",
+"start": 8.72,
+"end": 8.8
+},
+{
+"text": "in",
+"start": 8.84,
+"end": 8.88
+},
+{
+"text": "by",
+"start": 8.96,
+"end": 9.04
+},
+{
+"text": "luck.",
+"start": 9.12,
+"end": 9.64
+},
+{
+"text": "A",
+"start": 9.84,
+"end": 9.92
+},
+{
+"text": "referral",
+"start": 10.0,
+"end": 10.32
+},
+{
+"text": "here,",
+"start": 10.4,
+"end": 10.96
+},
+{
+"text": "a",
+"start": 11.0,
+"end": 11.04
+},
+{
+"text": "phone",
+"start": 11.12,
+"end": 11.28
+},
+{
+"text": "call",
+"start": 11.36,
+"end": 11.52
+},
+{
+"text": "there,",
+"start": 11.6,
+"end": 12.24
+},
+{
+"text": "and",
+"start": 12.32,
+"end": 12.4
+},
+{
+"text": "then",
+"start": 12.48,
+"end": 12.8
+},
+{
+"text": "a",
+"start": 12.88,
+"end": 12.96
+},
+{
+"text": "slow",
+"start": 13.04,
+"end": 13.28
+},
+{
+"text": "month.",
+"start": 13.36,
+"end": 13.88
+},
+{
+"text": "Nobody",
+"start": 14.08,
+"end": 14.4
+},
+{
+"text": "finds",
+"start": 14.48,
+"end": 14.68
+},
+{
+"text": "your",
+"start": 14.72,
+"end": 14.8
+},
+{
+"text": "work",
+"start": 14.88,
+"end": 14.96
+},
+{
+"text": "online,",
+"start": 15.04,
+"end": 15.68
+},
+{
+"text": "so",
+"start": 15.8,
+"end": 15.92
+},
+{
+"text": "the",
+"start": 16.0,
+"end": 16.04
+},
+{
+"text": "next",
+"start": 16.08,
+"end": 16.32
+},
+{
+"text": "customer",
+"start": 16.4,
+"end": 16.72
+},
+{
+"text": "calls",
+"start": 16.88,
+"end": 17.12
+},
+{
+"text": "someone",
+"start": 17.24,
+"end": 17.36
+},
+{
+"text": "else.",
+"start": 17.44,
+"end": 17.96
+},
+{
+"text": "[confident]",
+"start": 18.16,
+"end": 18.267
+},
+{
+"text": "Here's",
+"start": 18.293,
+"end": 18.4
+},
+{
+"text": "the",
+"start": 18.48,
+"end": 18.52
+},
+{
+"text": "growth",
+"start": 18.56,
+"end": 18.8
+},
+{
+"text": "system",
+"start": 18.88,
+"end": 19.2
+},
+{
+"text": "we",
+"start": 19.28,
+"end": 19.44
+},
+{
+"text": "build",
+"start": 19.52,
+"end": 19.68
+},
+{
+"text": "for",
+"start": 19.76,
+"end": 19.84
+},
+{
+"text": "you.",
+"start": 19.92,
+"end": 20.28
+},
+{
+"text": "First,",
+"start": 20.48,
+"end": 20.96
+},
+{
+"text": "a",
+"start": 21.04,
+"end": 21.12
+},
+{
+"text": "fast",
+"start": 21.2,
+"end": 21.44
+},
+{
+"text": "website",
+"start": 21.52,
+"end": 21.92
+},
+{
+"text": "made",
+"start": 22.0,
+"end": 22.16
+},
+{
+"text": "for",
+"start": 22.2,
+"end": 22.24
+},
+{
+"text": "phones,",
+"start": 22.4,
+"end": 22.88
+},
+{
+"text": "with",
+"start": 22.96,
+"end": 23.04
+},
+{
+"text": "your",
+"start": 23.12,
+"end": 23.2
+},
+{
+"text": "services,",
+"start": 23.36,
+"end": 24.0
+},
+{
+"text": "your",
+"start": 24.08,
+"end": 24.16
+},
+{
+"text": "service",
+"start": 24.32,
+"end": 24.56
+},
+{
+"text": "area",
+"start": 24.64,
+"end": 24.96
+},
+{
+"text": "and",
+"start": 25.12,
+"end": 25.36
+},
+{
+"text": "your",
+"start": 25.44,
+"end": 25.52
+},
+{
+"text": "best",
+"start": 25.6,
+"end": 25.84
+},
+{
+"text": "projects.",
+"start": 25.92,
+"end": 26.64
+},
+{
+"text": "Next,",
+"start": 26.8,
+"end": 27.28
+},
+{
+"text": "a",
+"start": 27.36,
+"end": 27.44
+},
+{
+"text": "simple",
+"start": 27.52,
+"end": 27.76
+},
+{
+"text": "quote",
+"start": 27.84,
+"end": 28.0
+},
+{
+"text": "request",
+"start": 28.08,
+"end": 28.48
+},
+{
+"text": "form,",
+"start": 28.64,
+"end": 28.88
+},
+{
+"text": "so",
+"start": 29.0,
+"end": 29.12
+},
+{
+"text": "every",
+"start": 29.2,
+"end": 29.36
+},
+{
+"text": "visitor",
+"start": 29.44,
+"end": 29.76
+},
+{
+"text": "can",
+"start": 29.84,
+"end": 29.92
+},
+{
+"text": "become",
+"start": 30.0,
+"end": 30.16
+},
+{
+"text": "a",
+"start": 30.24,
+"end": 30.28
+},
+{
+"text": "lead.",
+"start": 30.32,
+"end": 30.8
+},
+{
+"text": "Every",
+"start": 30.96,
+"end": 31.2
+},
+{
+"text": "lead",
+"start": 31.28,
+"end": 31.52
+},
+{
+"text": "lands",
+"start": 31.6,
+"end": 31.84
+},
+{
+"text": "in",
+"start": 31.92,
+"end": 32.0
+},
+{
+"text": "one",
+"start": 32.08,
+"end": 32.24
+},
+{
+"text": "dashboard,",
+"start": 32.32,
+"end": 32.96
+},
+{
+"text": "so",
+"start": 33.04,
+"end": 33.12
+},
+{
+"text": "your",
+"start": 33.2,
+"end": 33.28
+},
+{
+"text": "team",
+"start": 33.36,
+"end": 33.52
+},
+{
+"text": "can",
+"start": 33.6,
+"end": 33.76
+},
+{
+"text": "follow",
+"start": 33.84,
+"end": 34.0
+},
+{
+"text": "up",
+"start": 34.08,
+"end": 34.24
+},
+{
+"text": "fast.",
+"start": 34.32,
+"end": 35.04
+},
+{
+"text": "[warm]",
+"start": 35.056,
+"end": 35.104
+},
+{
+"text": "Then",
+"start": 35.12,
+"end": 35.28
+},
+{
+"text": "we",
+"start": 35.36,
+"end": 35.44
+},
+{
+"text": "grow",
+"start": 35.52,
+"end": 35.68
+},
+{
+"text": "your",
+"start": 35.76,
+"end": 35.84
+},
+{
+"text": "social",
+"start": 35.92,
+"end": 36.16
+},
+{
+"text": "media",
+"start": 36.24,
+"end": 36.56
+},
+{
+"text": "on",
+"start": 36.64,
+"end": 36.8
+},
+{
+"text": "autopilot.",
+"start": 36.88,
+"end": 37.76
+},
+{
+"text": "Our",
+"start": 37.88,
+"end": 38.0
+},
+{
+"text": "AI",
+"start": 38.08,
+"end": 38.4
+},
+{
+"text": "makes",
+"start": 38.52,
+"end": 38.64
+},
+{
+"text": "new",
+"start": 38.72,
+"end": 38.88
+},
+{
+"text": "reels",
+"start": 38.96,
+"end": 39.2
+},
+{
+"text": "around",
+"start": 39.28,
+"end": 39.52
+},
+{
+"text": "your",
+"start": 39.6,
+"end": 39.68
+},
+{
+"text": "customers'",
+"start": 39.88,
+"end": 40.16
+},
+{
+"text": "needs,",
+"start": 40.36,
+"end": 40.72
+},
+{
+"text": "edits",
+"start": 40.8,
+"end": 41.12
+},
+{
+"text": "every",
+"start": 41.2,
+"end": 41.36
+},
+{
+"text": "video",
+"start": 41.44,
+"end": 41.68
+},
+{
+"text": "automatically,",
+"start": 41.76,
+"end": 42.56
+},
+{
+"text": "and",
+"start": 42.64,
+"end": 42.72
+},
+{
+"text": "posts",
+"start": 42.8,
+"end": 43.04
+},
+{
+"text": "them",
+"start": 43.12,
+"end": 43.2
+},
+{
+"text": "twenty-four",
+"start": 43.28,
+"end": 43.76
+},
+{
+"text": "seven",
+"start": 43.84,
+"end": 44.08
+},
+{
+"text": "on",
+"start": 44.16,
+"end": 44.24
+},
+{
+"text": "Instagram,",
+"start": 44.32,
+"end": 45.04
+},
+{
+"text": "Facebook,",
+"start": 45.28,
+"end": 45.68
+},
+{
+"text": "TikTok",
+"start": 45.72,
+"end": 46.16
+},
+{
+"text": "and",
+"start": 46.32,
+"end": 46.48
+},
+{
+"text": "YouTube.",
+"start": 46.56,
+"end": 47.2
+},
+{
+"text": "You",
+"start": 47.28,
+"end": 47.36
+},
+{
+"text": "track",
+"start": 47.52,
+"end": 47.68
+},
+{
+"text": "followers,",
+"start": 47.96,
+"end": 48.32
+},
+{
+"text": "engagement",
+"start": 48.44,
+"end": 48.96
+},
+{
+"text": "and",
+"start": 49.08,
+"end": 49.2
+},
+{
+"text": "leads",
+"start": 49.28,
+"end": 49.6
+},
+{
+"text": "in",
+"start": 49.64,
+"end": 49.68
+},
+{
+"text": "the",
+"start": 49.76,
+"end": 49.84
+},
+{
+"text": "same",
+"start": 49.92,
+"end": 50.16
+},
+{
+"text": "platform.",
+"start": 50.44,
+"end": 51.04
+},
+{
+"text": "Everything",
+"start": 51.24,
+"end": 51.44
+},
+{
+"text": "in",
+"start": 51.56,
+"end": 51.68
+},
+{
+"text": "one",
+"start": 51.76,
+"end": 51.84
+},
+{
+"text": "place,",
+"start": 51.92,
+"end": 52.4
+},
+{
+"text": "so",
+"start": 52.48,
+"end": 52.56
+},
+{
+"text": "you",
+"start": 52.64,
+"end": 52.72
+},
+{
+"text": "can",
+"start": 52.8,
+"end": 52.88
+},
+{
+"text": "stay",
+"start": 52.96,
+"end": 53.04
+},
+{
+"text": "on",
+"start": 53.08,
+"end": 53.12
+},
+{
+"text": "the",
+"start": 53.2,
+"end": 53.28
+},
+{
+"text": "job",
+"start": 53.36,
+"end": 53.44
+},
+{
+"text": "site.",
+"start": 53.52,
+"end": 54.08
+},
+{
+"text": "Need",
+"start": 54.16,
+"end": 54.24
+},
+{
+"text": "a",
+"start": 54.32,
+"end": 54.4
+},
+{
+"text": "booking",
+"start": 54.52,
+"end": 54.64
+},
+{
+"text": "app",
+"start": 54.72,
+"end": 54.88
+},
+{
+"text": "or",
+"start": 54.96,
+"end": 55.12
+},
+{
+"text": "custom",
+"start": 55.24,
+"end": 55.36
+},
+{
+"text": "software",
+"start": 55.44,
+"end": 55.84
+},
+{
+"text": "later?",
+"start": 55.92,
+"end": 56.48
+},
+{
+"text": "One",
+"start": 56.56,
+"end": 56.72
+},
+{
+"text": "team,",
+"start": 56.8,
+"end": 57.28
+},
+{
+"text": "from",
+"start": 57.36,
+"end": 57.44
+},
+{
+"text": "idea",
+"start": 57.52,
+"end": 58.0
+},
+{
+"text": "to",
+"start": 58.08,
+"end": 58.16
+},
+{
+"text": "launch.",
+"start": 58.24,
+"end": 58.96
+},
+{
+"text": "[excited]",
+"start": 58.973,
+"end": 59.027
+},
+{
+"text": "Ready",
+"start": 59.04,
+"end": 59.2
+},
+{
+"text": "to",
+"start": 59.28,
+"end": 59.32
+},
+{
+"text": "stop",
+"start": 59.36,
+"end": 59.6
+},
+{
+"text": "waiting",
+"start": 59.68,
+"end": 59.92
+},
+{
+"text": "for",
+"start": 60.0,
+"end": 60.04
+},
+{
+"text": "the",
+"start": 60.08,
+"end": 60.16
+},
+{
+"text": "phone",
+"start": 60.24,
+"end": 60.4
+},
+{
+"text": "to",
+"start": 60.44,
+"end": 60.48
+},
+{
+"text": "ring?",
+"start": 60.56,
+"end": 61.12
+},
+{
+"text": "Send",
+"start": 61.2,
+"end": 61.28
+},
+{
+"text": "us",
+"start": 61.36,
+"end": 61.44
+},
+{
+"text": "a",
+"start": 61.48,
+"end": 61.52
+},
+{
+"text": "message",
+"start": 61.68,
+"end": 61.84
+},
+{
+"text": "with",
+"start": 61.92,
+"end": 62.0
+},
+{
+"text": "the",
+"start": 62.04,
+"end": 62.08
+},
+{
+"text": "word",
+"start": 62.16,
+"end": 62.32
+},
+{
+"text": "GROW,",
+"start": 62.48,
+"end": 63.04
+},
+{
+"text": "and",
+"start": 63.12,
+"end": 63.2
+},
+{
+"text": "let's",
+"start": 63.28,
+"end": 63.52
+},
+{
+"text": "grow",
+"start": 63.64,
+"end": 63.76
+},
+{
+"text": "your",
+"start": 63.84,
+"end": 64.0
+},
+{
+"text": "business.",
+"start": 64.24,
+"end": 64.72
+}
+]
