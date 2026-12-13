@@ -7907,5 +7907,462 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 17,
+  "category": "automation",
+  "title": "Salon & Spa Social Media Marketing | AI Social Media Management for Beauty Business",
+  "cta": "SALON",
+  "script": "[confident] Salon and spa owners, this one's for you. [curious] Stay till the end, here's the fix. You do great work all day, but your Instagram stays quiet. No time to film, no time to edit, and posting feels like a second job. So your page stops growing, and new clients never find you. [confident] So we built an AI social media system for beauty businesses. First, it learns your services and what your clients ask for. Next, it makes new reels around those needs, with scripts, voiceover, captions and music. Then, it edits every video automatically, so you never open an editing app again. After that, it schedules and posts twenty-four seven on Instagram, Facebook, TikTok and YouTube. Your dashboard tracks followers, engagement and leads, all in one platform. [warm] Need more than social media? We also build websites, custom web apps, MLM software and any custom software your business needs. One team, from idea to launch. [excited] Ready to fill your page while you work? Send us a message with the word SALON, and let's grow your salon.",
+  "scenes": [],
+  "caption": "Salon & spa owners, this one's for you 💅\nYou do great work all day, but your Instagram stays quiet. Our AI social media system makes and posts reels for you, built around what your clients want.\n\n✅ New reels made around your services and your clients' needs\n✅ Scripts, voiceover, captions & music, edited automatically\n✅ Scheduled and posted 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement & leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SALON\" to get started.\n🌐 autosocialmediamarketing.com\n\nsalon social media marketing | spa marketing | AI social media management | social media automation | Instagram reels for beauty business\n\n#SalonOwner #SpaBusiness #SalonMarketing #SocialMediaMarketing #SmallBusinessOwner",
+  "words": 180,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "SALON OWNERS",
+    "bg": "blue",
+    "echo": "SALON",
+    "icon": "star",
+    "lines": [
+     {
+      "t": "SALON + SPA",
+      "c": "w"
+     },
+     {
+      "t": "OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "you do great",
+    "echo": "QUIET",
+    "lines": [
+     {
+      "t": "GREAT WORK",
+      "c": "w"
+     },
+     {
+      "t": "QUIET PAGE",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "items": [
+     {
+      "label": "Quiet Instagram",
+      "icon": "camera",
+      "at": "quiet"
+     },
+     {
+      "label": "No time to film",
+      "icon": "x",
+      "at": "film"
+     },
+     {
+      "label": "No time to edit",
+      "icon": "clock",
+      "at": "edit"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "posting feels",
+    "bg": "red",
+    "echo": "STUCK",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Instagram",
+    "lines": [
+     {
+      "t": "FEELS LIKE",
+      "c": "w"
+     },
+     {
+      "t": "A 2ND JOB",
+      "c": "r",
+      "at": "job"
+     }
+    ],
+    "label": "NO GROWTH",
+    "label_c": "r",
+    "label_at": "job"
+   },
+   {
+    "type": "headline",
+    "at": "so we built",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "g",
+      "at": "system"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "beauty"
+   },
+   {
+    "type": "flow",
+    "at": "first it learns",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CLIENTS",
+      "c": "y",
+      "at": "clients"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your services",
+      "icon": "briefcase",
+      "at": "services"
+     },
+     {
+      "label": "Client needs",
+      "icon": "users",
+      "at": "clients"
+     },
+     {
+      "label": "Reel ideas",
+      "icon": "bulb",
+      "at": "ask"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next it makes",
+    "bg": "purple",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOUR",
+      "c": "y",
+      "at": "around"
+     },
+     {
+      "t": "CLIENTS",
+      "c": "g",
+      "at": "needs"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "y",
+    "label_at": "needs"
+   },
+   {
+    "type": "hub",
+    "at": "with scripts",
+    "bg": "navy",
+    "echo": "MADE",
+    "lines": [
+     {
+      "t": "ALL MADE",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "music"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "scripts"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then it edits",
+    "bg": "blue",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edits"
+     }
+    ],
+    "label": "NO EDIT APP",
+    "label_c": "g",
+    "label_at": "app"
+   },
+   {
+    "type": "phone",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "title": "Post Calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "posts"
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "navy",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "platform"
+   },
+   {
+    "type": "headline",
+    "at": "need more",
+    "bg": "purple",
+    "echo": "MORE",
+    "lines": [
+     {
+      "t": "NEED",
+      "c": "w"
+     },
+     {
+      "t": "MORE?",
+      "c": "y",
+      "at": "more"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "layers",
+    "icon_at": "social"
+   },
+   {
+    "type": "branch",
+    "at": "we also build",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Any software",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to fill",
+    "bg": "blue",
+    "echo": "SALON",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "FILL YOUR",
+      "c": "w"
+     },
+     {
+      "t": "PAGE NOW",
+      "c": "y",
+      "at": "page"
+     }
+    ],
+    "word": "SALON"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "category": "web",
+  "title": "Restaurant Website Design | Mobile Menu & Online Ordering Website for Restaurants",
+  "cta": "MENU",
+  "script": "[confident] Most restaurants make this one mistake with their website. [curious] Stay till the end, here's the fix. Hungry customers search on their phone, find an old menu, no hours and a page that loads forever, so they order somewhere else. [confident] We design and build restaurant websites that work as hard as your kitchen. First, a fast, mobile-friendly site with your real menu, easy to update. Next, clear hours, location and a simple order or reservation button on every page. Then, a contact form that sends every new lead to one dashboard. And it's built so local customers can find you on Google. [warm] Want people to see your food every day? Our AI social media system makes new reels around your menu and your customers' cravings, edits them automatically, and posts them twenty-four seven on Instagram, Facebook, TikTok and YouTube. Need a web app, MLM software or any custom software? One team, from idea to launch. [excited] Ready for a website that brings people in? Send us a message with the word MENU, and let's build your restaurant website.",
+  "scenes": [],
+  "caption": "Is your restaurant website losing you orders? That's the mistake 🍽️\nCustomers find an old menu, no hours and a slow page, so they order somewhere else. We build restaurant websites that bring people in.\n\n✅ Fast, mobile-friendly site with a menu you can update\n✅ Hours, location & an order or reservation button on every page\n✅ Every new lead in one dashboard\n✅ AI reels of your food posted 24/7\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MENU\" to get started.\n🌐 autosocialmediamarketing.com\n\nrestaurant website design | web design for small business | restaurant marketing | local business website | web developer USA & Canada\n\n#RestaurantOwner #RestaurantMarketing #WebDesign #SmallBusinessWebsite #LocalBusiness",
+  "words": 181,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
