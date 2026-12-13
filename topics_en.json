@@ -4776,5 +4776,412 @@
   ],
   "caption": "Selling online? Your products need video every day 🛒\nAI writes a script for each product, creates the reel with voiceover, motion graphics and music, and posts it everywhere for you.\n\n✅ Automatic product reels\n✅ Auto-posting to IG, Facebook, TikTok & YouTube\n✅ Follower & store-visit dashboard\n✅ E-commerce websites & custom features\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"STORE\" to get started.\n\ne-commerce marketing automation | product video ads | AI product videos | online store marketing\n\n#EcommerceMarketing #EcommerceBusiness #ProductVideo #OnlineBusiness #MarketingAutomation",
   "words": 150
+ },
+ {
+  "id": 11,
+  "category": "web",
+  "title": "Landing Page Design for Small Business | Link in Bio Website That Gets Clients",
+  "cta": "LINK",
+  "script": "[confident] Most businesses make this mistake with their Instagram link. [curious] Stay till the end, because here's the fix. Someone watches your reel, taps your profile, and clicks your link. Then they land on a slow page, or a page that has nothing to do with the reel. No clear offer. No easy way to reach you. So they close it and keep scrolling. [confident] Here's how we fix it. First, we design a fast landing page built around what your customers need. Next, a clear headline and one simple button, so they know what to do. Then your services, your story, and an easy contact form that sends every lead straight to you. Finally, it looks great on every phone. And it works with your social media automation. New reels are made for your business and posted around the clock, and every reel points back to your page. You track followers, visits, and leads on one dashboard. [warm] One team, from idea to launch. We also build custom web apps, MLM software, and any software your business needs. [excited] Want your link to bring clients? Send us a message with the word LINK, and let's build your page.",
+  "scenes": [],
+  "caption": "Most businesses make this mistake with their Instagram link 🔗\nPeople watch your reel, tap your link… and land on a slow page with no clear offer. We build fast landing pages and websites that turn those visitors into leads.\n\n✅ Fast, mobile-friendly landing pages\n✅ Clear offer + one simple button\n✅ Contact form that sends every lead to you\n✅ Connected to AI reels posted 24/7\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"LINK\" to get started.\n\nlanding page design | website design for small business | web development | link in bio website | web designer USA & Canada\n\n#WebDesign #LandingPage #SmallBusinessWebsite #WebDevelopment #InstagramMarketing",
+  "words": 194,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "YOUR BIO LINK",
+      "c": "w"
+     },
+     {
+      "t": "IS LOSING",
+      "c": "y"
+     },
+     {
+      "t": "CLIENTS",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "someone watches",
+    "bg": "blue",
+    "echo": "REEL",
+    "screen": "reels",
+    "title": "@yourbusiness",
+    "lines": [
+     {
+      "t": "THEY WATCH",
+      "c": "w"
+     },
+     {
+      "t": "YOUR REEL",
+      "c": "y",
+      "at": "reel"
+     }
+    ],
+    "label": "TAP LINK",
+    "label_c": "y",
+    "label_at": "clicks"
+   },
+   {
+    "type": "headline",
+    "at": "then they land",
+    "bg": "red",
+    "echo": "SLOW",
+    "lines": [
+     {
+      "t": "SLOW PAGE",
+      "c": "w",
+      "at": "slow"
+     },
+     {
+      "t": "OFF TOPIC",
+      "c": "r",
+      "at": "nothing"
+     }
+    ],
+    "top": 660,
+    "size": 160,
+    "icon": "x"
+   },
+   {
+    "type": "cards",
+    "at": "no clear offer",
+    "echo": "LOST",
+    "lines": [
+     {
+      "t": "WHAT THEY SEE",
+      "c": "r"
+     }
+    ],
+    "items": [
+     {
+      "label": "No clear offer",
+      "icon": "x",
+      "at": "offer"
+     },
+     {
+      "label": "No easy contact",
+      "icon": "mail",
+      "at": "reach"
+     },
+     {
+      "label": "They leave",
+      "icon": "x",
+      "at": "close"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "HERE'S",
+      "c": "w"
+     },
+     {
+      "t": "THE FIX",
+      "c": "y",
+      "at": "fix"
+     }
+    ],
+    "top": 700,
+    "size": 180,
+    "icon": "tool",
+    "icon_at": "fix"
+   },
+   {
+    "type": "flow",
+    "at": "first we design",
+    "bg": "navy",
+    "echo": "BUILD",
+    "kicker": "HOW WE BUILD",
+    "lines": [
+     {
+      "t": "A PAGE THAT",
+      "c": "w"
+     },
+     {
+      "t": "CONVERTS",
+      "c": "y",
+      "at": "landing"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Fast landing page",
+      "icon": "layout",
+      "at": "landing"
+     },
+     {
+      "label": "Clear headline",
+      "icon": "target",
+      "at": "headline"
+     },
+     {
+      "label": "One simple button",
+      "icon": "zap",
+      "at": "button"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "then your services",
+    "echo": "PAGE",
+    "lines": [
+     {
+      "t": "THEN WE ADD",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Your services",
+      "icon": "briefcase",
+      "at": "services"
+     },
+     {
+      "label": "Your story",
+      "icon": "pen",
+      "at": "story"
+     },
+     {
+      "label": "Contact form",
+      "icon": "mail",
+      "at": "form"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "finally",
+    "bg": "teal",
+    "echo": "MOBILE",
+    "screen": "reels",
+    "title": "yourbusiness.com",
+    "lines": [
+     {
+      "t": "LOOKS GREAT",
+      "c": "y",
+      "at": "great"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "w",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE READY",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "hub",
+    "at": "and it works",
+    "bg": "blue",
+    "echo": "CONNECT",
+    "lines": [
+     {
+      "t": "PAGE +",
+      "c": "w"
+     },
+     {
+      "t": "AUTOMATION",
+      "c": "y",
+      "at": "automation"
+     }
+    ],
+    "center": "Your page",
+    "center_icon": "globe",
+    "nodes": [
+     {
+      "label": "Social media",
+      "icon": "camera",
+      "at": "social"
+     },
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "clock"
+     },
+     {
+      "label": "Back to page",
+      "icon": "link",
+      "at": "points"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "you track",
+    "bg": "teal",
+    "echo": "TRACK",
+    "lines": [
+     {
+      "t": "TRACK",
+      "c": "w"
+     },
+     {
+      "t": "EVERYTHING",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Followers",
+      "icon": "users",
+      "at": "followers"
+     },
+     {
+      "label": "Visits",
+      "icon": "globe",
+      "at": "visits"
+     },
+     {
+      "label": "Leads",
+      "icon": "mail",
+      "at": "leads"
+     },
+     {
+      "label": "Dashboard",
+      "icon": "chart",
+      "at": "dashboard"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "purple",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "IDEA → LAUNCH",
+      "c": "w",
+      "at": "launch"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "branch",
+    "at": "we also build",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO",
+      "c": "w"
+     },
+     {
+      "t": "BUILD",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": {
+     "label": "Custom builds",
+     "icon": "code"
+    },
+    "children": [
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "web"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Any software",
+      "icon": "cog",
+      "at": "any"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "want your link",
+    "bg": "blue",
+    "echo": "LINK",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "MAKE YOUR LINK",
+      "c": "w"
+     },
+     {
+      "t": "BRING CLIENTS",
+      "c": "y",
+      "at": "clients"
+     }
+    ],
+    "word": "LINK"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "category": "video",
+  "title": "Automatic Video Editing for Coaches & Consultants | AI Reels",
+  "cta": "COACH",
+  "script": "[confident] Coaches and consultants, this one's for you. [curious] Stay till the end, because there's an easier way. You know video works, but filming, editing and posting every day eats your whole week. [confident] Here's how we take it off your plate. First, we learn your offer, your audience, and the questions your clients ask. Then AI writes short scripts that answer those questions. Every reel is edited automatically, with voiceover, motion graphics, captions and music. Each one is made around your clients' needs, so it never feels generic. Next, reels are scheduled and posted automatically on Instagram, Facebook, TikTok and YouTube, all day and all night. You stay visible while you coach. Finally, one dashboard shows followers, engagement and new leads, so you always know which reels bring you clients and what to make next. [warm] It's all in one platform, with one team behind it. Need a website, a booking page or custom software? We build that too. [excited] Ready to grow without editing a single video? Send us a message with the word COACH, and let's plan your content.",
+  "scenes": [],
+  "caption": "Coaches & consultants: still editing every reel yourself? 🎬\nWe turn your clients' questions into new reels — scripted, edited and posted for you automatically.\n\n✅ AI scripts around your clients' needs\n✅ Automatic video editing: voiceover, motion graphics, captions, music\n✅ Auto-posting 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Follower, engagement & lead dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"COACH\" to get started.\n\nvideo editing for coaches | AI reels for coaches | social media management for consultants | content creation for coaches\n\n#CoachingBusiness #VideoEditing #ContentCreation #SocialMediaMarketing #OnlineCoach",
+  "words": 177,
+  "brand": "en",
+  "hook_type": 2
  }
 ]
