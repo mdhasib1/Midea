@@ -79,7 +79,8 @@
   81,
   82,
   83,
-  84
+  84,
+  85
  ],
  "history": [
   {
@@ -900,6 +901,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 84: restaurant (rush-hour incoming calls, booking, order confirmation, follow-up from Excel/CSV, live dashboard, talk-time pricing; restaurant theme last 12-12 09:00, oldest overlap, none today; last BA was coaching). Type-3 mistake hook 'ভিড়ের সময় ফোন না ধরা, এই ভুলেই রেস্টুরেন্টের অর্ডার হারাচ্ছেন।'. 18 beats, 4 diagrams (branch, flow, timeline, hub), 71.4 s. Facebook only. Music index 1 (upbeat piano). Flow 8zM0vc0cZuH8Sjq02HO6."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "17:00",
+   "type": "video",
+   "topic_id": 85,
+   "file": "posts/auto/2026-12-13-17-video.mp4",
+   "buffer_post_id": "6b1e76904e5641fbccb6dd3c",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 85: clinic serial/appointment booking + SMS confirmation (clinic theme last 12-12 11:00 Dhaka, oldest overlap, none today; last BA was restaurant), then incoming calls 24h, Bangla/English, Excel/CSV follow-up, live dashboard, business types, talk-time pricing. Type-2 call-out hook 'ক্লিনিক চালান? রোগীর সিরিয়ালের ঝামেলা নিয়ে এটা দেখুন।'. 18 beats, 4 diagrams (branch, flow, timeline, hub), 71.7 s. Facebook only. Music index 2 (calm lo-fi). Flow QgFohWgIBmh8OhHBe3u1."
   }
  ],
  "used_school_topic_ids": [
@@ -982,7 +995,8 @@
   86,
   88,
   89,
-  90
+  90,
+  91
  ],
  "school_history": [
   {
@@ -1795,6 +1809,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 90: results (exam/result creation, auto GPA/grade, merit list, marksheet in 3 steps, PDF/print/share, class/subject analysis, results to parents), then 'সাথে আরও আছে' (fees, attendance, ID card, fingerprint machine, reports). Results theme last 12-12 13:30 Dhaka, none in last 4 regular school videos; last school was ID card/fingerprint. Type-3 mistake hook 'খাতায় হাতে নম্বর যোগ করা, এই ভুলেই রেজাল্টে গোলমাল হয়।'. 19 beats, 5 diagrams, 76.8 s. Facebook only. Music index 1 (upbeat piano). Flow c9uUPJsr81jfy3nGiLMx."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "17:30",
+   "type": "video",
+   "topic_id": 91,
+   "file": "posts/school/2026-12-13-1730-video.mp4",
+   "buffer_post_id": "6b1e76924e5641fbccb6dd44",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 91: coaching centre batch attendance (attendance theme last 12-12 19:30 Dhaka, coaching 12-11 13:30; none today; last school video was results), software attendance + fingerprint machine, smart ID card, student management, reports, parent communication, then 'সাথে আরও আছে' (fees, results, GPA/grade, merit list, marksheet). Type-2 call-out hook 'কোচিং সেন্টার চালান? ব্যাচের হাজিরা নিয়ে এটা দেখুন।'. 19 beats, 4 diagrams (hub, flow, branch, tree), 71.2 s. Facebook only. Music index 2 (calm lo-fi). Flow 1dw3pkPT9Tn3KeSJWXKl."
   }
  ],
  "handled_comment_ids": [
