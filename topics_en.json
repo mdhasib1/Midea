@@ -9254,6 +9254,451 @@
   "caption": "Most network marketing companies make this one mistake 📉\nThey run their compensation plan on spreadsheets and old software. We build custom MLM software around your exact plan.\n\n✅ Binary, unilevel, matrix or your own custom plan\n✅ Live genealogy tree for every member\n✅ Commissions calculated automatically\n✅ Member dashboards, reports & one admin panel\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"PLAN\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | compensation plan software | network marketing software | binary MLM software | custom software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #MLMBusiness #SoftwareDevelopment",
   "words": 179,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "MLM PLAN",
+      "c": "w"
+     },
+     {
+      "t": "ON A",
+      "c": "y"
+     },
+     {
+      "t": "SPREADSHEET?",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "they run",
+    "echo": "OLD WAY",
+    "lines": [
+     {
+      "t": "THE OLD",
+      "c": "w"
+     },
+     {
+      "t": "WAY",
+      "c": "r",
+      "at": "old"
+     }
+    ],
+    "items": [
+     {
+      "label": "Spreadsheets",
+      "icon": "database",
+      "at": "spreadsheets"
+     },
+     {
+      "label": "Old software",
+      "icon": "x",
+      "at": "software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "commissions get",
+    "bg": "red",
+    "echo": "MANUAL",
+    "screen": "list",
+    "title": "Payouts",
+    "rows": [
+     "Commission - by hand",
+     "Team - hidden",
+     "Payout - late",
+     "Tickets - piling up"
+    ],
+    "flat": true,
+    "lines": [
+     {
+      "t": "MATH",
+      "c": "w"
+     },
+     {
+      "t": "BY HAND",
+      "c": "r",
+      "at": "hand"
+     }
+    ],
+    "label": "CONFUSED",
+    "label_c": "r",
+    "label_at": "team"
+   },
+   {
+    "type": "headline",
+    "at": "every payout",
+    "bg": "red",
+    "echo": "TICKETS",
+    "lines": [
+     {
+      "t": "PAYOUT DAY",
+      "c": "w"
+     },
+     {
+      "t": "= TICKETS",
+      "c": "r",
+      "at": "tickets"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "message",
+    "icon_at": "support"
+   },
+   {
+    "type": "headline",
+    "at": "so we build",
+    "bg": "blue",
+    "echo": "CUSTOM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "MLM SOFTWARE",
+      "c": "y",
+      "at": "mlm"
+     },
+     {
+      "t": "YOUR PLAN",
+      "c": "g",
+      "at": "exact"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "network",
+    "icon_at": "plan"
+   },
+   {
+    "type": "branch",
+    "at": "first we",
+    "bg": "teal",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "ANY",
+      "c": "w"
+     },
+     {
+      "t": "COMP PLAN",
+      "c": "y",
+      "at": "unilevel"
+     }
+    ],
+    "root": {
+     "label": "Your plan",
+     "icon": "briefcase"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "link",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Custom rules",
+      "at": "custom rules"
+     }
+    ]
+   },
+   {
+    "type": "tree",
+    "at": "next we build",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "LIVE",
+      "c": "w"
+     },
+     {
+      "t": "GENEALOGY",
+      "c": "y",
+      "at": "genealogy"
+     }
+    ],
+    "root": "You",
+    "at_l2": "every member",
+    "at_l3": "whole team",
+    "features": [
+     {
+      "label": "Genealogy tree",
+      "icon": "network",
+      "at": "genealogy"
+     },
+     {
+      "label": "Whole team",
+      "icon": "users",
+      "at": "whole team"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "then commissions",
+    "bg": "teal",
+    "echo": "AUTO",
+    "lines": [
+     {
+      "t": "COMMISSIONS",
+      "c": "w"
+     },
+     {
+      "t": "AUTOMATIC",
+      "c": "g",
+      "at": "automatically"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "zap",
+    "icon_at": "automatically"
+   },
+   {
+    "type": "phone",
+    "at": "after that",
+    "bg": "purple",
+    "echo": "MEMBER",
+    "screen": "dashboard",
+    "title": "My Team",
+    "kpis": [
+     "Team",
+     "Volume",
+     "Reports"
+    ],
+    "lines": [
+     {
+      "t": "MEMBER",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "EVERY MEMBER",
+    "label_c": "g",
+    "label_at": "reports"
+   },
+   {
+    "type": "hub",
+    "at": "your admin",
+    "bg": "blue",
+    "echo": "ADMIN",
+    "lines": [
+     {
+      "t": "ADMIN PANEL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "place"
+     }
+    ],
+    "center": "Admin",
+    "center_icon": "database",
+    "nodes": [
+     {
+      "label": "Members",
+      "icon": "users",
+      "at": "panel"
+     },
+     {
+      "label": "Commissions",
+      "icon": "wallet",
+      "at": "shows"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "everything"
+     },
+     {
+      "label": "Teams",
+      "icon": "network",
+      "at": "place"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "want to grow",
+    "bg": "navy",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "GROW THE",
+      "c": "w"
+     },
+     {
+      "t": "BUSINESS TOO",
+      "c": "y",
+      "at": "business"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "trend",
+    "icon_at": "too"
+   },
+   {
+    "type": "flow",
+    "at": "our ai",
+    "bg": "teal",
+    "echo": "AI",
+    "kicker": "AI SOCIAL",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "y"
+     },
+     {
+      "t": "24/7",
+      "c": "w",
+      "at": "twenty"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Members' needs",
+      "desc": "Ideas",
+      "icon": "users",
+      "at": "needs"
+     },
+     {
+      "label": "New reels",
+      "desc": "Made for you",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Post 24/7",
+      "desc": "Always on",
+      "icon": "calendar",
+      "at": "posts"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "we also build",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO BUILD",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web Apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "Custom Software",
+      "icon": "code",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "purple",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "IDEA → LAUNCH",
+      "c": "w",
+      "at": "launch"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "PLAN",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "FIX YOUR",
+      "c": "w"
+     },
+     {
+      "t": "MLM SYSTEM",
+      "c": "y",
+      "at": "system"
+     }
+    ],
+    "word": "PLAN"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
