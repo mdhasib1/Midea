@@ -8793,5 +8793,467 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 19,
+  "category": "video",
+  "title": "Dental Marketing Videos | AI Video Editing & Instagram Reels for Dentists",
+  "cta": "SMILE",
+  "script": "[confident] Dentists and dental office owners, this one's for you. [curious] Stay till the end, here's the fix. Patients look you up on Instagram, but your page has no videos. Filming feels awkward, editing takes hours, and nobody on your team has time to post. So new patients pick the office that shows up online. [confident] So we built an AI video system for dental offices. First, it learns your services and the questions your patients ask. Next, it makes new reels around those questions, with scripts, voiceover, motion graphics, captions and music. Then, it edits every video automatically, so your team never opens an editing app. After that, it schedules and posts twenty-four seven on Instagram, Facebook, TikTok and YouTube. Your dashboard tracks followers, engagement and leads, all in one platform. [warm] Need more than videos? We also build websites, custom web apps, MLM software and any custom software your business needs. One team, from idea to launch. [excited] Ready for reels that answer your patients? Send us a message with the word SMILE, and let's grow your practice.",
+  "scenes": [],
+  "caption": "Dentists & dental office owners, this one's for you 🦷\nPatients look you up on Instagram, but your page has no videos. Our AI video system makes, edits and posts reels for you, built around your patients' questions.\n\n✅ New reels made around your services and your patients' questions\n✅ Scripts, voiceover, motion graphics, captions & music, edited automatically\n✅ Scheduled and posted 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement & leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SMILE\" to get started.\n🌐 autosocialmediamarketing.com\n\ndental marketing | dental social media | video editing for dentists | AI video editing | Instagram reels for dental practice\n\n#DentalMarketing #Dentist #DentalPractice #VideoMarketing #SocialMediaMarketing",
+  "words": 175,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "DENTISTS",
+    "bg": "blue",
+    "echo": "SMILE",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "DENTAL",
+      "c": "w"
+     },
+     {
+      "t": "OFFICE OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "patients look",
+    "echo": "NO VIDEO",
+    "lines": [
+     {
+      "t": "YOUR PAGE",
+      "c": "w"
+     },
+     {
+      "t": "NO VIDEOS",
+      "c": "r",
+      "at": "videos"
+     }
+    ],
+    "items": [
+     {
+      "label": "No videos",
+      "icon": "camera",
+      "at": "videos"
+     },
+     {
+      "label": "Awkward filming",
+      "icon": "x",
+      "at": "awkward"
+     },
+     {
+      "label": "Hours editing",
+      "icon": "clock",
+      "at": "hours"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "nobody on",
+    "bg": "red",
+    "echo": "STUCK",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Instagram",
+    "lines": [
+     {
+      "t": "NO TIME",
+      "c": "w"
+     },
+     {
+      "t": "TO POST",
+      "c": "r",
+      "at": "post"
+     }
+    ],
+    "label": "NOT FOUND",
+    "label_c": "r",
+    "label_at": "shows"
+   },
+   {
+    "type": "headline",
+    "at": "so we built",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI VIDEO",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "system"
+     },
+     {
+      "t": "FOR DENTISTS",
+      "c": "g",
+      "at": "dental"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "offices"
+   },
+   {
+    "type": "flow",
+    "at": "first it learns",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR PATIENTS",
+      "c": "y",
+      "at": "patients"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your services",
+      "icon": "briefcase",
+      "at": "services"
+     },
+     {
+      "label": "Patient questions",
+      "icon": "users",
+      "at": "questions"
+     },
+     {
+      "label": "Reel ideas",
+      "icon": "bulb",
+      "at": "ask"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next it makes",
+    "bg": "purple",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "ANSWER",
+      "c": "y",
+      "at": "around"
+     },
+     {
+      "t": "QUESTIONS",
+      "c": "g",
+      "at": "questions"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "y",
+    "label_at": "questions"
+   },
+   {
+    "type": "hub",
+    "at": "with scripts",
+    "bg": "navy",
+    "echo": "MADE",
+    "lines": [
+     {
+      "t": "ALL MADE",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "music"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "scripts"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then it edits",
+    "bg": "blue",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edits"
+     }
+    ],
+    "label": "NO EDIT APP",
+    "label_c": "g",
+    "label_at": "app"
+   },
+   {
+    "type": "phone",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "title": "Post Calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "posts"
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "navy",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "platform"
+   },
+   {
+    "type": "headline",
+    "at": "need more",
+    "bg": "purple",
+    "echo": "MORE",
+    "lines": [
+     {
+      "t": "NEED",
+      "c": "w"
+     },
+     {
+      "t": "MORE?",
+      "c": "y",
+      "at": "more"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "layers",
+    "icon_at": "videos"
+   },
+   {
+    "type": "branch",
+    "at": "we also build",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Any software",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready for reels",
+    "bg": "blue",
+    "echo": "SMILE",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "REELS THAT",
+      "c": "w"
+     },
+     {
+      "t": "ANSWER",
+      "c": "y",
+      "at": "answer"
+     }
+    ],
+    "word": "SMILE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "category": "mlm",
+  "title": "MLM Compensation Plan Software | Binary, Unilevel & Matrix Commission Software",
+  "cta": "PLAN",
+  "script": "[confident] Most network marketing companies make this one mistake. [curious] Stay till the end, here's the fix. They run their compensation plan on spreadsheets and old software. Commissions get calculated by hand, members can't see their team, and every payout day turns into support tickets. [confident] So we build custom MLM software around your exact plan. First, we map your plan, binary, unilevel, matrix or your own custom rules. Next, we build a live genealogy tree, so every member sees their whole team. Then, commissions are calculated automatically, the way your plan says. After that, each member gets a dashboard with their team, their volume and their reports. Your admin panel shows everything in one place, so you can see where your business stands. [warm] Want to grow the business too? Our AI social media system makes new reels around your members' needs and posts them twenty-four seven. We also build websites, web apps and any custom software. One team, from idea to launch. [excited] Ready to fix your MLM system? Send us a message with the word PLAN, and let's map your plan.",
+  "scenes": [],
+  "caption": "Most network marketing companies make this one mistake 📉\nThey run their compensation plan on spreadsheets and old software. We build custom MLM software around your exact plan.\n\n✅ Binary, unilevel, matrix or your own custom plan\n✅ Live genealogy tree for every member\n✅ Commissions calculated automatically\n✅ Member dashboards, reports & one admin panel\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"PLAN\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | compensation plan software | network marketing software | binary MLM software | custom software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #MLMBusiness #SoftwareDevelopment",
+  "words": 179,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
