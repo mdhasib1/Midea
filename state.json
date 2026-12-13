@@ -1666,6 +1666,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "Used 57 (fee collection; fee theme last 12-11 13:30, none today; last school video was student management), rewritten in promo style, then 'সাথে আরও আছে' (attendance, fingerprint machine, ID card, GPA/marksheet). Type-2 call-out hook 'স্কুল বা কোচিং চালান? ফি-এর হিসাব নিয়ে এটা দেখুন।'. 17 beats, 5 diagrams, 69.9 s. Facebook only. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "10:00",
+   "type": "video",
+   "topic_id": 85,
+   "file": "posts/school/2026-12-13-1000-offer-video.mp4",
+   "buffer_post_id": "6b1dfeb457640054284f1adf",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "Owner's lifetime-free offer video, 2 min, requested 13 Dec. Owner did not pick v2 (topic 86, 'ফ্রি ফ্রি ফ্রি' hook) before 08:10, so the original version was posted as he said."
   }
  ],
  "handled_comment_ids": [
