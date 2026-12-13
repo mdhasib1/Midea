@@ -76,7 +76,7 @@ let BR={},CTA='GROW';
 const BRANDS={
  en:{wm:'mdhasibdeveloper',wmIcon:'code',wmCol:'#E11D48',bl:'More info: DM @mdhasibdeveloper',ct:c=>`DM “${c}”`,br:'USA · Canada',
   badges:c=>[['camera','#E1306C','Follow @mdhasibdeveloper'],['message','#3B82F6',`DM “${c}”`],['star','#F59E0B','Save this reel'],['share','#16A34A','Send to a business owner']],
-  outro:{a:'MDHASIB',b:'DEVELOPER',sub:'AI AUTOMATION · WEBSITES · SOFTWARE',bg:'radial-gradient(ellipse at 50% 45%,#1565C0,#0A3D7A 55%,#062449)',sw:'#E11D48'}},
+  outro:{a:'AUTO SOCIAL MEDIA',sep:' ',b:'MARKETING',fs:72,sub:'AI SOCIAL MEDIA · WEBSITES · SOFTWARE',url:'autosocialmediamarketing.com',bg:'radial-gradient(ellipse at 50% 45%,#1565C0,#0A3D7A 55%,#062449)',sw:'#E11D48'}},
  ba:{wm:'BiznessAtlas',logo:'../../assets/logo.png',bl:'বিস্তারিত জানতে ইনবক্স করুন',ct:c=>`কমেন্টে “${c}”`,br:'biznessatlas.com',bn:1,
   badges:c=>[['message','#3B82F6','ইনবক্স করুন'],['star','#F59E0B','সেভ করে রাখুন'],['share','#16A34A','ব্যবসায়ী বন্ধুকে পাঠান'],['globe','#0EA5E9','biznessatlas.com']],
   outro:{a:'Bizness',b:'Atlas',sub:'আপনার ব্যবসার AI কণ্ঠ',url:'biznessatlas.com',bg:'radial-gradient(ellipse at 50% 45%,#0F766E,#064E3B 55%,#022C22)',sw:'#FFE14D',logo:'../../assets/logo.png'}},
@@ -180,7 +180,7 @@ BT.tree=(sc,b,T0,keyT)=>{const cu=common(sc,b,T0,keyT,210);const s=svgL(sc);cons
  return t=>{cu(t);pop(r,t,T0+.25,.4);L2.forEach((o,i)=>{o.l(t,a2+i*.1-.3,.3);pop(o.e,t,a2+i*.1,.3)});L3.forEach((o,i)=>{o.l(t,a3+i*.05-.25,.25);pop(o.e,t,a3+i*.05,.25)});ft.forEach(o=>pop(o.e,t,o.at,.3))}};
 BT.outro=(sc,b,T0)=>{const o=BR.outro;E(sc,`<div class="bg" style="background:${o.bg}"></div>`);const bgu=bgEl(sc,'none');sc.querySelector('.bg.none').style.background='transparent';
  const lg=o.logo?E(sc,`<div style="position:absolute;left:420px;top:560px;width:240px;height:240px;border-radius:50px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 50px rgba(0,0,0,.35);overflow:hidden"><img src="${o.logo}" style="width:86%;height:86%;object-fit:contain"></div>`):null;
- const wm=E(sc,`<div style="position:absolute;left:0;right:0;top:850px;text-align:center;font-family:AN,HS;font-size:${o.a.length>12?96:116}px;letter-spacing:1px;text-shadow:0 10px 30px rgba(0,0,0,.35)">${o.logo?'':'<span style="color:#E11D48">●</span> '}${o.a}${o.sep||''}<span style="color:#FFE14D">${o.b}</span></div>`);
+ const wm=E(sc,`<div style="position:absolute;left:0;right:0;top:850px;text-align:center;font-family:AN,HS;font-size:${o.fs||(o.a.length>12?96:116)}px;letter-spacing:1px;text-shadow:0 10px 30px rgba(0,0,0,.35)">${o.logo?'':'<span style="color:#E11D48">●</span> '}${o.a}${o.sep||''}<span style="color:#FFE14D">${o.b}</span></div>`);
  const sw=E(sc,`<div style="position:absolute;left:0;top:830px;width:1080px;height:170px;background:${o.sw}"></div>`);
  const tg=E(sc,`<div style="position:absolute;left:0;right:0;top:1020px;text-align:center;font-family:MS,HS;font-weight:700;font-size:40px;letter-spacing:1px;color:#E0F2FE">${o.sub}</div>`);
  const ur=o.url?E(sc,`<div style="position:absolute;left:0;right:0;top:1110px;text-align:center"><span class="pillp" style="position:relative;display:inline-flex">${icon('globe',40,'#0A0F1E',2.4)}${o.url}</span></div>`):null;

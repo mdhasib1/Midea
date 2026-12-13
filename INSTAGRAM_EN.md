@@ -15,7 +15,8 @@ The Bangla hourly job (AUTOPOST.md) must NOT post to Instagram. This job posts O
 > (hub/flow/branch/timeline/tree), motion always on screen. Example topic: topics_en.json id 2.**
 
 > **Owner 2026-12-13: never use the word "autopilot" (script, on-screen text, captions) — it sounds like a company
-> name. Say "automatically" / "24/7" instead. The owner's company name will be autosocialmediamarketing.com.**
+> name. Say "automatically" / "24/7" instead. The owner's company name is autosocialmediamarketing.com (owner: show it now) — it is on the promo outro, and every
+> caption has the line "🌐 autosocialmediamarketing.com" right after the "👉 DM" line.**
 
 ## STYLE = PROMO (owner, 2026-12-12: "follow this style for my video" — reference: fast-cut gadget promo reel)
 Every reel uses the promo engine `tools/en/promo.html` (render.js picks it when the topic has `beats`). Look: fast cuts
@@ -112,7 +113,7 @@ cta (one DM keyword), script, scenes:[...], caption, words}`
   cart zap clock layers code link message target shield search database layout camera share briefcase mail wallet
   cloud lock star.
 - `caption`: line 1 = the hook question + 1 emoji; 1-2 lines of value; 3-4 "✅" benefit lines; "For small businesses,
-  coaches & brands in the USA 🇺🇸 and Canada 🇨🇦."; "👉 DM "<CTA>" to get started."; one line of search phrases
+  coaches & brands in the USA 🇺🇸 and Canada 🇨🇦."; "👉 DM "<CTA>" to get started."; "🌐 autosocialmediamarketing.com"; one line of search phrases
   separated by " | " (e.g. "AI social media management | social media automation | web design for small business");
   exactly 5 relevant hashtags that USA/Canada buyers use (mix broad + niche).
 - Vary audiences: small business owners, coaches/consultants, real estate agents, local businesses (restaurants,
@@ -125,6 +126,6 @@ cta (one DM keyword), script, scenes:[...], caption, words}`
   and marketing automation systems; website design and web development; custom web apps; MLM / network marketing
   software (genealogy tree, commission calculation for binary / unilevel / matrix / custom plans, member dashboards,
   reports); any custom software. One team from idea to launch.
-- Contact: DM a keyword to @mdhasibdeveloper on Instagram.
+- Company: autosocialmediamarketing.com. Contact: DM a keyword to @mdhasibdeveloper on Instagram.
 - NOT allowed: prices, discounts, numbers of clients/followers/results, guarantees ("guaranteed followers"), testimonials,
   client names or logos, claims of awards or partnerships, fake urgency.
