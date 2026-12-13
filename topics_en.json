@@ -8363,6 +8363,435 @@
   "caption": "Is your restaurant website losing you orders? That's the mistake 🍽️\nCustomers find an old menu, no hours and a slow page, so they order somewhere else. We build restaurant websites that bring people in.\n\n✅ Fast, mobile-friendly site with a menu you can update\n✅ Hours, location & an order or reservation button on every page\n✅ Every new lead in one dashboard\n✅ AI reels of your food posted 24/7\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MENU\" to get started.\n🌐 autosocialmediamarketing.com\n\nrestaurant website design | web design for small business | restaurant marketing | local business website | web developer USA & Canada\n\n#RestaurantOwner #RestaurantMarketing #WebDesign #SmallBusinessWebsite #LocalBusiness",
   "words": 181,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MENU",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "RESTAURANT",
+      "c": "w"
+     },
+     {
+      "t": "WEBSITE",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "hungry customers",
+    "echo": "LOST",
+    "lines": [
+     {
+      "t": "THEY ORDER",
+      "c": "w"
+     },
+     {
+      "t": "ELSEWHERE",
+      "c": "r",
+      "at": "somewhere"
+     }
+    ],
+    "items": [
+     {
+      "label": "Old menu",
+      "icon": "x",
+      "at": "old menu"
+     },
+     {
+      "label": "No hours",
+      "icon": "clock",
+      "at": "hours"
+     },
+     {
+      "label": "Slow page",
+      "icon": "zap",
+      "at": "loads"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "so they order",
+    "bg": "red",
+    "echo": "GONE",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Visits",
+     "Orders",
+     "Bookings"
+    ],
+    "title": "Your Website",
+    "lines": [
+     {
+      "t": "ORDERS",
+      "c": "w"
+     },
+     {
+      "t": "WALK AWAY",
+      "c": "r",
+      "at": "else"
+     }
+    ],
+    "label": "NO ORDERS",
+    "label_c": "r",
+    "label_at": "else"
+   },
+   {
+    "type": "headline",
+    "at": "we design",
+    "bg": "blue",
+    "echo": "WEB",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "WEBSITES",
+      "c": "w"
+     },
+     {
+      "t": "THAT WORK",
+      "c": "y",
+      "at": "work"
+     },
+     {
+      "t": "LIKE KITCHENS",
+      "c": "g",
+      "at": "kitchen"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "globe",
+    "icon_at": "restaurant"
+   },
+   {
+    "type": "flow",
+    "at": "first a fast",
+    "bg": "teal",
+    "echo": "BUILD",
+    "kicker": "THE PLAN",
+    "lines": [
+     {
+      "t": "BUILT FOR",
+      "c": "w"
+     },
+     {
+      "t": "HUNGRY FANS",
+      "c": "y",
+      "at": "site"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Fast & mobile",
+      "icon": "phone",
+      "at": "fast"
+     },
+     {
+      "label": "Real menu",
+      "icon": "layout",
+      "at": "real menu"
+     },
+     {
+      "label": "Easy updates",
+      "icon": "pen",
+      "at": "update"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next clear hours",
+    "bg": "purple",
+    "echo": "ORDER",
+    "screen": "list",
+    "title": "Your Restaurant",
+    "rows": [
+     "Hours",
+     "Location",
+     "Order now",
+     "Reserve a table"
+    ],
+    "lines": [
+     {
+      "t": "ORDER",
+      "c": "w"
+     },
+     {
+      "t": "BUTTON",
+      "c": "y",
+      "at": "order"
+     },
+     {
+      "t": "EVERY PAGE",
+      "c": "g",
+      "at": "every page"
+     }
+    ],
+    "label": "ONE TAP",
+    "label_c": "y",
+    "label_at": "button"
+   },
+   {
+    "type": "hub",
+    "at": "then a contact",
+    "bg": "navy",
+    "echo": "LEADS",
+    "lines": [
+     {
+      "t": "EVERY LEAD",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "center": "Dashboard",
+    "center_icon": "chart",
+    "nodes": [
+     {
+      "label": "Contact form",
+      "icon": "mail",
+      "at": "contact"
+     },
+     {
+      "label": "Orders",
+      "icon": "cart",
+      "at": "sends"
+     },
+     {
+      "label": "Reservations",
+      "icon": "calendar",
+      "at": "new lead"
+     },
+     {
+      "label": "Messages",
+      "icon": "message",
+      "at": "dashboard"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "and it's built",
+    "bg": "teal",
+    "echo": "LOCAL",
+    "lines": [
+     {
+      "t": "FOUND ON",
+      "c": "w"
+     },
+     {
+      "t": "GOOGLE",
+      "c": "y",
+      "at": "google"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "search",
+    "icon_at": "local"
+   },
+   {
+    "type": "headline",
+    "at": "want people",
+    "bg": "purple",
+    "echo": "FOOD",
+    "lines": [
+     {
+      "t": "YOUR FOOD",
+      "c": "w"
+     },
+     {
+      "t": "EVERY DAY",
+      "c": "y",
+      "at": "every day"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "camera",
+    "icon_at": "food"
+   },
+   {
+    "type": "phone",
+    "at": "our ai social",
+    "bg": "blue",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "FROM YOUR",
+      "c": "y",
+      "at": "menu"
+     },
+     {
+      "t": "MENU",
+      "c": "g",
+      "at": "cravings"
+     }
+    ],
+    "label": "AI REELS",
+    "label_c": "y",
+    "label_at": "cravings"
+   },
+   {
+    "type": "phone",
+    "at": "edits them",
+    "bg": "teal",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "EDITED",
+      "c": "w"
+     },
+     {
+      "t": "AUTOMATICALLY",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "label": "NO EDIT APP",
+    "label_c": "g",
+    "label_at": "automatically"
+   },
+   {
+    "type": "timeline",
+    "at": "and posts them",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "need a web",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "web app"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Custom software",
+      "icon": "code",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "MENU",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "BRING PEOPLE",
+      "c": "w"
+     },
+     {
+      "t": "IN NOW",
+      "c": "y",
+      "at": "in"
+     }
+    ],
+    "word": "MENU"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
