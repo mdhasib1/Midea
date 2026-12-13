@@ -7457,6 +7457,455 @@
   "caption": "Still booking appointments by phone and paper? That's the mistake 📅\nMissed calls mean missed bookings. We build custom booking software around the way you work.\n\n✅ Online booking page customers use from their phone\n✅ Automatic reminders\n✅ Staff calendar + admin dashboard with reports\n✅ AI reels posted 24/7 to grow your business\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"BOOK\" to get started.\n🌐 autosocialmediamarketing.com\n\ncustom booking software | appointment scheduling software | custom software development | web app development | AI social media management\n\n#CustomSoftware #AppointmentBooking #SmallBusinessOwner #WebAppDevelopment #BusinessAutomation",
   "words": 177,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "PAPER",
+    "icon": "calendar",
+    "lines": [
+     {
+      "t": "BOOKING BY",
+      "c": "w"
+     },
+     {
+      "t": "PHONE +",
+      "c": "y"
+     },
+     {
+      "t": "PAPER?",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "missed calls",
+    "echo": "LOST",
+    "lines": [
+     {
+      "t": "WHAT IT",
+      "c": "r"
+     },
+     {
+      "t": "COSTS YOU",
+      "c": "w",
+      "at": "bookings"
+     }
+    ],
+    "items": [
+     {
+      "label": "Missed calls",
+      "icon": "x",
+      "at": "missed"
+     },
+     {
+      "label": "Double bookings",
+      "icon": "calendar",
+      "at": "double"
+     },
+     {
+      "label": "Angry customers",
+      "icon": "users",
+      "at": "angry"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your staff",
+    "bg": "red",
+    "echo": "BUSY",
+    "screen": "list",
+    "flat": true,
+    "title": "Front desk",
+    "rows": [
+     "Missed call",
+     "Double booked",
+     "On hold",
+     "Paper notes"
+    ],
+    "lines": [
+     {
+      "t": "ALL DAY ON",
+      "c": "w"
+     },
+     {
+      "t": "THE PHONE",
+      "c": "r",
+      "at": "phone"
+     }
+    ],
+    "label": "TOO BUSY",
+    "label_c": "r",
+    "label_at": "phone"
+   },
+   {
+    "type": "headline",
+    "at": "we build custom",
+    "bg": "blue",
+    "echo": "BUILD",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "BOOKING",
+      "c": "y",
+      "at": "booking"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "g",
+      "at": "software"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "work"
+   },
+   {
+    "type": "flow",
+    "at": "first an online",
+    "bg": "teal",
+    "echo": "BOOK",
+    "kicker": "BOOKING PAGE",
+    "lines": [
+     {
+      "t": "BOOK FROM",
+      "c": "w"
+     },
+     {
+      "t": "ANY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Customer",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "Pick a time",
+      "icon": "clock",
+      "at": "time"
+     },
+     {
+      "label": "Booked 24/7",
+      "icon": "check",
+      "at": "night"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next automatic",
+    "bg": "blue",
+    "echo": "REMIND",
+    "screen": "list",
+    "title": "Reminders",
+    "rows": [
+     "Reminder sent",
+     "Reminder sent",
+     "Booking confirmed"
+    ],
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "REMINDERS",
+      "c": "y",
+      "at": "reminders"
+     }
+    ],
+    "label": "NO-SHOWS",
+    "label_c": "g",
+    "label_at": "forget"
+   },
+   {
+    "type": "phone",
+    "at": "then a staff",
+    "bg": "navy",
+    "echo": "SYNC",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "STAFF",
+      "c": "w"
+     },
+     {
+      "t": "CALENDAR",
+      "c": "y",
+      "at": "calendar"
+     }
+    ],
+    "label": "UPDATES ITSELF",
+    "label_c": "g",
+    "label_at": "itself",
+    "title": "Staff Calendar",
+    "live": "UPDATES ITSELF"
+   },
+   {
+    "type": "hub",
+    "at": "with every booking",
+    "bg": "teal",
+    "echo": "ONE",
+    "lines": [
+     {
+      "t": "ALL IN",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "place"
+     }
+    ],
+    "center": "Booking system",
+    "center_icon": "database",
+    "nodes": [
+     {
+      "label": "Bookings",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "Clients",
+      "icon": "users",
+      "at": "client"
+     },
+     {
+      "label": "Services",
+      "icon": "briefcase",
+      "at": "service"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your admin",
+    "bg": "navy",
+    "echo": "ADMIN",
+    "screen": "dashboard",
+    "kpis": [
+     "Bookings",
+     "Clients",
+     "Reports"
+    ],
+    "lines": [
+     {
+      "t": "ADMIN",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "REPORTS",
+    "label_c": "y",
+    "label_at": "reports",
+    "title": "Admin Dashboard"
+   },
+   {
+    "type": "headline",
+    "at": "want to grow",
+    "bg": "purple",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "WANT TO",
+      "c": "w"
+     },
+     {
+      "t": "GROW TOO?",
+      "c": "y",
+      "at": "grow"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "trend",
+    "icon_at": "grow"
+   },
+   {
+    "type": "timeline",
+    "at": "our ai social",
+    "bg": "teal",
+    "echo": "AI",
+    "lines": [
+     {
+      "t": "AI REELS",
+      "c": "w"
+     },
+     {
+      "t": "MADE FOR YOU",
+      "c": "y",
+      "at": "needs"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Customer needs",
+      "icon": "target",
+      "at": "needs"
+     },
+     {
+      "label": "Auto edited",
+      "icon": "layers",
+      "at": "edits"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "posts"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "a website",
+    "bg": "navy",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "app"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Any custom software",
+      "at": "custom"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to stop",
+    "bg": "blue",
+    "echo": "BOOK",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "STOP BOOKING",
+      "c": "w"
+     },
+     {
+      "t": "ON PAPER",
+      "c": "y",
+      "at": "paper"
+     }
+    ],
+    "word": "BOOK"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
