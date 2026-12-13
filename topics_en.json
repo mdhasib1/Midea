@@ -6519,11 +6519,468 @@
   "category": "mlm",
   "title": "Custom MLM Software | Genealogy Tree & Commission Software for Network Marketing",
   "cta": "TEAM",
-  "script": "[confident] Most network marketing companies make this mistake: their members can't see their own team. [curious] Stay till the end, here's the fix. When distributors can't see their downline or their earnings, they call you, they get confused, and they lose trust. [confident] We build custom MLM software that fixes this. First, a live genealogy tree, so every member sees their whole team, level by level. Next, automatic commission calculation for binary, unilevel, matrix or your own custom plan. No more spreadsheets and no more manual math. Then, every member gets a personal dashboard with their team, their commissions and their reports. Your admin panel shows the whole company in one place. [warm] And growth doesn't stop there. Our AI social media system makes new reels around your members' needs, edits them automatically, and posts them twenty-four seven on Instagram, Facebook, TikTok and YouTube. A website, a web app or any custom software? One team, from idea to launch. [excited] Ready to give your members a system they trust? Send us a message with the word TEAM, and let's build your MLM software.",
+  "script": "[confident] Most network marketing companies make this one mistake. Their members can't see their own team. [curious] Stay till the end, here's the fix. When distributors can't see their downline or their earnings, they call you, they get confused, and they lose trust. [confident] We build custom MLM software that fixes this. First, a live genealogy tree, so every member sees their whole team, level by level. Next, automatic commission calculation for binary, unilevel, matrix or your own custom plan. No more spreadsheets and no more manual math. Then, every member gets a personal dashboard with their team, their commissions and their reports. Your admin panel shows the whole company in one place. [warm] And growth doesn't stop there. Our AI social media system makes new reels around your members' needs, edits them automatically, and posts them twenty-four seven on Instagram, Facebook, TikTok and YouTube. A website, a web app or any custom software? One team, from idea to launch. [excited] Ready to give your members a system they trust? Send us a message with the word TEAM, and let's build your MLM software.",
   "scenes": [],
   "caption": "Most MLM companies make this mistake: members can't see their own team 🌳\nWhen distributors can't see their downline or earnings, trust drops. We build custom MLM software that shows everything.\n\n✅ Live genealogy tree, level by level\n✅ Automatic commissions: binary, unilevel, matrix or custom plans\n✅ Personal member dashboards + reports\n✅ AI reels posted 24/7 to grow your team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"TEAM\" to get started.\n\nMLM software | network marketing software | genealogy tree software | MLM commission software | custom software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #SoftwareDevelopment #MLMBusiness",
-  "words": 178,
+  "words": 179,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "MEMBERS",
+      "c": "w"
+     },
+     {
+      "t": "CAN'T SEE",
+      "c": "y"
+     },
+     {
+      "t": "THEIR TEAM?",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "when distributors",
+    "bg": "red",
+    "echo": "HIDDEN",
+    "screen": "list",
+    "title": "My Team",
+    "rows": [
+     "Downline - ???",
+     "Earnings - ???",
+     "Level 2 - hidden",
+     "Payout - unclear"
+    ],
+    "flat": true,
+    "lines": [
+     {
+      "t": "CAN'T SEE",
+      "c": "w"
+     },
+     {
+      "t": "THE DOWNLINE",
+      "c": "y",
+      "at": "downline"
+     }
+    ],
+    "label": "HIDDEN",
+    "label_c": "r",
+    "label_at": "earnings"
+   },
+   {
+    "type": "headline",
+    "at": "they call you",
+    "bg": "red",
+    "echo": "CALLS",
+    "lines": [
+     {
+      "t": "CALLS",
+      "c": "w"
+     },
+     {
+      "t": "CONFUSION",
+      "c": "y",
+      "at": "confused"
+     },
+     {
+      "t": "LOST TRUST",
+      "c": "r",
+      "at": "trust"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "x",
+    "icon_at": "confused"
+   },
+   {
+    "type": "headline",
+    "at": "we build",
+    "bg": "blue",
+    "echo": "FIX",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "MLM SOFTWARE",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "network",
+    "icon_at": "fixes"
+   },
+   {
+    "type": "tree",
+    "at": "first",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "LIVE",
+      "c": "w"
+     },
+     {
+      "t": "GENEALOGY",
+      "c": "y",
+      "at": "genealogy"
+     }
+    ],
+    "root": "You",
+    "at_l2": "whole",
+    "at_l3": "level",
+    "features": [
+     {
+      "label": "Genealogy tree",
+      "icon": "network",
+      "at": "genealogy"
+     },
+     {
+      "label": "Every level",
+      "icon": "layers",
+      "at": "level"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "next",
+    "bg": "teal",
+    "echo": "PAY",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "y"
+     },
+     {
+      "t": "COMMISSIONS",
+      "c": "w",
+      "at": "commission"
+     }
+    ],
+    "root": {
+     "label": "Your plan",
+     "icon": "wallet"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "link",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Custom plan",
+      "at": "custom"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "no more spreadsheets",
+    "bg": "red",
+    "echo": "EXCEL",
+    "lines": [
+     {
+      "t": "NO MORE",
+      "c": "w"
+     },
+     {
+      "t": "MANUAL MATH",
+      "c": "y",
+      "at": "math"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "x",
+    "icon_at": "manual"
+   },
+   {
+    "type": "phone",
+    "at": "then every member",
+    "bg": "purple",
+    "echo": "MEMBER",
+    "screen": "dashboard",
+    "title": "My Team",
+    "kpis": [
+     "Team",
+     "Commissions",
+     "Reports"
+    ],
+    "lines": [
+     {
+      "t": "PERSONAL",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "EVERY MEMBER",
+    "label_c": "g",
+    "label_at": "reports"
+   },
+   {
+    "type": "hub",
+    "at": "your admin",
+    "bg": "blue",
+    "echo": "ADMIN",
+    "lines": [
+     {
+      "t": "ADMIN PANEL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "place"
+     }
+    ],
+    "center": "Admin",
+    "center_icon": "database",
+    "nodes": [
+     {
+      "label": "Members",
+      "icon": "users",
+      "at": "panel"
+     },
+     {
+      "label": "Commissions",
+      "icon": "wallet",
+      "at": "shows"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "company"
+     },
+     {
+      "label": "Teams",
+      "icon": "network",
+      "at": "place"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "and growth",
+    "bg": "navy",
+    "echo": "GROWTH",
+    "lines": [
+     {
+      "t": "GROWTH",
+      "c": "w"
+     },
+     {
+      "t": "DOESN'T STOP",
+      "c": "y",
+      "at": "stop"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "trend",
+    "icon_at": "stop"
+   },
+   {
+    "type": "flow",
+    "at": "our ai social",
+    "bg": "teal",
+    "echo": "AI",
+    "kicker": "AI SOCIAL",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "y"
+     },
+     {
+      "t": "AUTOMATIC",
+      "c": "w",
+      "at": "automatically"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "desc": "Made for members",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto edit",
+      "desc": "Every video",
+      "icon": "layers",
+      "at": "edits"
+     },
+     {
+      "label": "Post 24/7",
+      "desc": "Always on",
+      "icon": "calendar",
+      "at": "posts"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "instagram",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y"
+     }
+    ],
+    "top": 560,
+    "size": 170,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "a website",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO BUILD",
+      "c": "y"
+     }
+    ],
+    "items": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Web Apps",
+      "icon": "app",
+      "at": "web app"
+     },
+     {
+      "label": "Custom Software",
+      "icon": "code",
+      "at": "software"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "purple",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "y"
+     },
+     {
+      "t": "IDEA → LAUNCH",
+      "c": "w",
+      "at": "launch"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "TEAM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "A SYSTEM",
+      "c": "w"
+     },
+     {
+      "t": "THEY TRUST",
+      "c": "y",
+      "at": "trust"
+     }
+    ],
+    "word": "TEAM"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
