@@ -4634,9 +4634,9 @@
  {
   "id": 10,
   "category": "automation",
-  "title": "E-commerce Marketing Automation | AI Product Reels",
+  "title": "E-commerce Marketing Automation | AI Product Video Reels for Online Stores",
   "cta": "STORE",
-  "script": "[confident] Selling online? Your products need video, every single day. But editing a new video for every product takes forever. Here's how we automate it. Step one: connect your store and your social accounts. Step two: AI picks products, writes a short script for each one, and creates a reel with voiceover, motion graphics, captions and music. Every product gets its own story, not a boring slideshow. Step three: reels are posted automatically across Instagram, Facebook, TikTok and YouTube, so new shoppers keep discovering your brand. Even while you sleep, your products keep getting seen. Step four: you see which videos bring followers and store visits on one simple dashboard. Want a faster store or custom features? We also build e-commerce websites, web apps and any software your business needs. [excited] Ready to turn your products into daily reels? Send us a message with the word STORE, and let's set it up.",
+  "script": "[confident] Most online stores make this one mistake: product photos only. [curious] Stay till the end, because here's the fix. Shoppers scroll right past still photos, and editing a new video for every product takes forever. [confident] So we automate it for you. First, we connect your store and your social accounts. Then AI picks your products and learns what your customers care about. Next, it writes a short script for every product. Every reel is edited automatically, with voiceover, motion graphics, captions and music. Each product gets its own story, made around your shoppers' needs, never a boring slideshow. Then reels are scheduled and posted automatically on Instagram, Facebook, TikTok and YouTube, all day and all night. Even while you sleep, new shoppers keep discovering your brand. Finally, one dashboard shows followers, engagement and new leads, so you always know which reels bring you buyers and what to make next. [warm] It's all in one platform, with one team behind it. Need a faster store, a web app or custom software? We build that too. [excited] Ready to turn your products into daily reels? Send us a message with the word STORE, and let's set it up.",
   "scenes": [
    {
     "type": "hook",
@@ -4774,8 +4774,466 @@
     "icon": "cart"
    }
   ],
-  "caption": "Selling online? Your products need video every day 🛒\nAI writes a script for each product, creates the reel with voiceover, motion graphics and music, and posts it everywhere for you.\n\n✅ Automatic product reels\n✅ Auto-posting to IG, Facebook, TikTok & YouTube\n✅ Follower & store-visit dashboard\n✅ E-commerce websites & custom features\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"STORE\" to get started.\n\ne-commerce marketing automation | product video ads | AI product videos | online store marketing\n\n#EcommerceMarketing #EcommerceBusiness #ProductVideo #OnlineBusiness #MarketingAutomation",
-  "words": 150
+  "caption": "Most online stores make this one mistake: product photos only 🛒\nShoppers scroll past still photos. We turn every product into its own reel — scripted, edited and posted for you automatically.\n\n✅ AI product reels made around your shoppers' needs\n✅ Automatic video editing: voiceover, motion graphics, captions, music\n✅ Auto-posting 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Follower, engagement & lead dashboard + faster stores, web apps & custom software\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"STORE\" to get started.\n\ne-commerce marketing automation | product video ads | AI product videos | Shopify store marketing | online store social media management\n\n#EcommerceMarketing #ProductVideo #ShopifyStore #SmallBusinessOwner #SocialMediaMarketing",
+  "words": 193,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "PHOTOS",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONLINE STORES",
+      "c": "w"
+     },
+     {
+      "t": "ONE MISTAKE",
+      "c": "y"
+     },
+     {
+      "t": "PHOTOS ONLY",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "shoppers scroll",
+    "echo": "SCROLL",
+    "lines": [
+     {
+      "t": "THE PROBLEM",
+      "c": "r"
+     }
+    ],
+    "items": [
+     {
+      "label": "Still photos",
+      "icon": "image",
+      "at": "still"
+     },
+     {
+      "label": "Slow editing",
+      "icon": "pen",
+      "at": "editing"
+     },
+     {
+      "label": "Takes forever",
+      "icon": "clock",
+      "at": "forever"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "so we automate",
+    "bg": "blue",
+    "echo": "AUTO",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "WE AUTOMATE",
+      "c": "w"
+     },
+     {
+      "t": "IT FOR YOU",
+      "c": "y",
+      "at": "you"
+     }
+    ],
+    "label": "AUTO",
+    "label_c": "g",
+    "label_at": "you"
+   },
+   {
+    "type": "hub",
+    "at": "first we connect",
+    "bg": "navy",
+    "echo": "CONNECT",
+    "lines": [
+     {
+      "t": "CONNECT",
+      "c": "w"
+     },
+     {
+      "t": "YOUR STORE",
+      "c": "y",
+      "at": "store"
+     }
+    ],
+    "center": "Your store",
+    "center_icon": "cart",
+    "nodes": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "social"
+     },
+     {
+      "label": "Facebook",
+      "icon": "users",
+      "at": "accounts"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then ai picks",
+    "bg": "teal",
+    "echo": "PICK",
+    "screen": "list",
+    "title": "Your products",
+    "rows": [
+     "Best seller",
+     "New arrival",
+     "Customer favorite"
+    ],
+    "lines": [
+     {
+      "t": "AI PICKS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR PRODUCTS",
+      "c": "y",
+      "at": "products"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "next it writes",
+    "bg": "blue",
+    "echo": "SCRIPT",
+    "lines": [
+     {
+      "t": "A SCRIPT FOR",
+      "c": "w"
+     },
+     {
+      "t": "EVERY PRODUCT",
+      "c": "y",
+      "at": "product"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "pen",
+    "icon_at": "script"
+   },
+   {
+    "type": "flow",
+    "at": "every reel",
+    "bg": "blue",
+    "echo": "EDIT",
+    "kicker": "AUTO EDITING",
+    "lines": [
+     {
+      "t": "EDITED",
+      "c": "w"
+     },
+     {
+      "t": "AUTOMATICALLY",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "pen",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "each product gets",
+    "bg": "purple",
+    "echo": "STORY",
+    "lines": [
+     {
+      "t": "ITS OWN",
+      "c": "w"
+     },
+     {
+      "t": "STORY",
+      "c": "y",
+      "at": "story"
+     },
+     {
+      "t": "NO SLIDESHOWS",
+      "c": "g",
+      "at": "slideshow"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "star",
+    "icon_at": "needs"
+   },
+   {
+    "type": "headline",
+    "at": "then reels are",
+    "bg": "teal",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "AUTOMATICALLY",
+      "c": "y",
+      "at": "posted"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "all day",
+    "bg": "navy",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "ALL DAY",
+      "c": "w"
+     },
+     {
+      "t": "ALL NIGHT",
+      "c": "y",
+      "at": "night"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "g",
+    "label_at": "night"
+   },
+   {
+    "type": "headline",
+    "at": "even while",
+    "bg": "blue",
+    "echo": "SLEEP",
+    "lines": [
+     {
+      "t": "WHILE YOU",
+      "c": "w"
+     },
+     {
+      "t": "SLEEP",
+      "c": "y",
+      "at": "sleep"
+     },
+     {
+      "t": "NEW SHOPPERS",
+      "c": "g",
+      "at": "shoppers"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "users",
+    "icon_at": "discovering"
+   },
+   {
+    "type": "timeline",
+    "at": "finally",
+    "bg": "teal",
+    "echo": "TRACK",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Followers",
+      "icon": "users",
+      "at": "followers"
+     },
+     {
+      "label": "Engagement",
+      "icon": "star",
+      "at": "engagement"
+     },
+     {
+      "label": "New leads",
+      "icon": "mail",
+      "at": "leads"
+     },
+     {
+      "label": "Buyers",
+      "icon": "cart",
+      "at": "buyers"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "it's all",
+    "bg": "blue",
+    "echo": "ALL IN 1",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "lines": [
+     {
+      "t": "ALL IN ONE",
+      "c": "y"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "w",
+      "at": "platform"
+     }
+    ],
+    "label": "ONE TEAM",
+    "label_c": "y",
+    "label_at": "team"
+   },
+   {
+    "type": "branch",
+    "at": "need a faster",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "too"
+     }
+    ],
+    "root": {
+     "label": "We build",
+     "icon": "code"
+    },
+    "children": [
+     {
+      "label": "Faster store",
+      "icon": "cart",
+      "at": "store"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "web app"
+     },
+     {
+      "label": "Custom software",
+      "icon": "cog",
+      "at": "software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to turn",
+    "bg": "blue",
+    "echo": "STORE",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "PRODUCTS INTO",
+      "c": "w"
+     },
+     {
+      "t": "DAILY REELS",
+      "c": "y",
+      "at": "reels"
+     }
+    ],
+    "word": "STORE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 11,
