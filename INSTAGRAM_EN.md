@@ -14,6 +14,9 @@ The Bangla hourly job (AUTOPOST.md) must NOT post to Instagram. This job posts O
 > type 3 (point out a mistake), alternating, never "Stop scrolling"; ≥ 61 s (175-195 words), ≥ 3 diagram beats
 > (hub/flow/branch/timeline/tree), motion always on screen. Example topic: topics_en.json id 2.**
 
+> **Owner 2026-12-13: never use the word "autopilot" (script, on-screen text, captions) — it sounds like a company
+> name. Say "automatically" / "24/7" instead. The owner's company name will be autosocialmediamarketing.com.**
+
 ## STYLE = PROMO (owner, 2026-12-12: "follow this style for my video" — reference: fast-cut gadget promo reel)
 Every reel uses the promo engine `tools/en/promo.html` (render.js picks it when the topic has `beats`). Look: fast cuts
 every 2-4 s with a white flash + punch-in zoom and a whoosh; bright lighting backgrounds (blue / red / teal / navy / white
