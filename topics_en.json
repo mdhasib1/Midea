@@ -6982,5 +6982,481 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 15,
+  "category": "growth",
+  "title": "Contractor Marketing & Lead Generation | Growth System for Home Service Businesses",
+  "cta": "GROW",
+  "script": "[confident] Contractors and home service pros, this one's for you. [curious] Stay till the end, because there's a simple fix. You do great work, but new jobs come in by luck. A referral here, a phone call there, and then a slow month. Nobody finds your work online, so the next customer calls someone else. [confident] Here's the growth system we build for you. First, a fast website made for phones, with your services, your service area and your best projects. Next, a simple quote request form, so every visitor can become a lead. Every lead lands in one dashboard, so your team can follow up fast. [warm] Then we grow your social media on autopilot. Our AI makes new reels around your customers' needs, edits every video automatically, and posts them twenty-four seven on Instagram, Facebook, TikTok and YouTube. You track followers, engagement and leads in the same platform. Everything in one place, so you can stay on the job site. Need a booking app or custom software later? One team, from idea to launch. [excited] Ready to stop waiting for the phone to ring? Send us a message with the word GROW, and let's grow your business.",
+  "scenes": [],
+  "caption": "Contractors & home service pros, this one's for you 🛠️\nIf new jobs only come from luck and referrals, you get slow months. We build one growth system that brings leads in every day.\n\n✅ Fast, mobile-friendly website with your services & service area\n✅ Simple quote request form → every lead in one dashboard\n✅ AI reels made around your customers' needs, edited automatically\n✅ Posted 24/7 to Instagram, Facebook, TikTok & YouTube\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GROW\" to get started.\n\ncontractor marketing | home service business marketing | lead generation for contractors | AI social media management | website for contractors\n\n#ContractorMarketing #HomeServiceBusiness #SmallBusinessGrowth #LeadGeneration #ContractorLife",
+  "words": 194,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "CONTRACTORS",
+    "bg": "blue",
+    "echo": "PROS",
+    "icon": "tool",
+    "lines": [
+     {
+      "t": "CONTRACTORS",
+      "c": "w"
+     },
+     {
+      "t": "+ HOME PROS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "you do great",
+    "bg": "red",
+    "echo": "LUCK",
+    "lines": [
+     {
+      "t": "JOBS BY",
+      "c": "w"
+     },
+     {
+      "t": "LUCK?",
+      "c": "r",
+      "at": "luck"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "x",
+    "icon_at": "luck"
+   },
+   {
+    "type": "phone",
+    "at": "a referral",
+    "bg": "red",
+    "echo": "SLOW",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Calls",
+     "Jobs",
+     "Leads"
+    ],
+    "lines": [
+     {
+      "t": "A SLOW",
+      "c": "w"
+     },
+     {
+      "t": "MONTH",
+      "c": "r",
+      "at": "slow"
+     }
+    ],
+    "label": "NO GROWTH",
+    "label_c": "r",
+    "label_at": "month"
+   },
+   {
+    "type": "cards",
+    "at": "nobody finds",
+    "echo": "GONE",
+    "lines": [
+     {
+      "t": "THEY CALL",
+      "c": "r"
+     },
+     {
+      "t": "SOMEONE ELSE",
+      "c": "w",
+      "at": "someone"
+     }
+    ],
+    "items": [
+     {
+      "label": "Not found online",
+      "icon": "search",
+      "at": "online"
+     },
+     {
+      "label": "Calls a competitor",
+      "icon": "x",
+      "at": "someone"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's the growth",
+    "bg": "blue",
+    "echo": "GROW",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "GROWTH",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "system"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "trend",
+    "icon_at": "system"
+   },
+   {
+    "type": "hub",
+    "at": "first a fast",
+    "bg": "navy",
+    "echo": "SITE",
+    "lines": [
+     {
+      "t": "FAST SITE",
+      "c": "w"
+     },
+     {
+      "t": "FOR PHONES",
+      "c": "y",
+      "at": "phones"
+     }
+    ],
+    "center": "Your website",
+    "center_icon": "globe",
+    "nodes": [
+     {
+      "label": "Services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "Service area",
+      "icon": "target",
+      "at": "area"
+     },
+     {
+      "label": "Best projects",
+      "icon": "star",
+      "at": "projects"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "next a simple",
+    "bg": "teal",
+    "echo": "LEAD",
+    "kicker": "QUOTE FLOW",
+    "lines": [
+     {
+      "t": "VISITOR TO",
+      "c": "w"
+     },
+     {
+      "t": "LEAD",
+      "c": "y",
+      "at": "lead"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Visitor",
+      "icon": "users",
+      "at": "visitor"
+     },
+     {
+      "label": "Quote form",
+      "icon": "layout",
+      "at": "quote"
+     },
+     {
+      "label": "New lead",
+      "icon": "mail",
+      "at": "lead"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every lead lands",
+    "bg": "navy",
+    "echo": "FOLLOW",
+    "screen": "dashboard",
+    "kpis": [
+     "Leads",
+     "Quotes",
+     "Follow-ups"
+    ],
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "FOLLOW UP",
+    "label_c": "g",
+    "label_at": "follow"
+   },
+   {
+    "type": "headline",
+    "at": "then we grow",
+    "bg": "purple",
+    "echo": "AUTO",
+    "lines": [
+     {
+      "t": "SOCIAL MEDIA",
+      "c": "w"
+     },
+     {
+      "t": "ON AUTOPILOT",
+      "c": "y",
+      "at": "autopilot"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "zap",
+    "icon_at": "autopilot"
+   },
+   {
+    "type": "timeline",
+    "at": "our ai makes",
+    "bg": "teal",
+    "echo": "AI",
+    "lines": [
+     {
+      "t": "AI REELS",
+      "c": "w"
+     },
+     {
+      "t": "MADE FOR YOU",
+      "c": "y",
+      "at": "needs"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Customer needs",
+      "icon": "target",
+      "at": "needs"
+     },
+     {
+      "label": "Auto edited",
+      "icon": "layers",
+      "at": "edits"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "posts"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "you track",
+    "bg": "navy",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "lines": [
+     {
+      "t": "TRACK IT",
+      "c": "w"
+     },
+     {
+      "t": "ALL",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "label": "ONE PLATFORM",
+    "label_c": "y",
+    "label_at": "platform"
+   },
+   {
+    "type": "headline",
+    "at": "everything in one",
+    "bg": "teal",
+    "echo": "JOB",
+    "lines": [
+     {
+      "t": "ALL IN ONE",
+      "c": "w"
+     },
+     {
+      "t": "STAY ON",
+      "c": "y",
+      "at": "stay"
+     },
+     {
+      "t": "THE JOB",
+      "c": "g",
+      "at": "job"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "check",
+    "icon_at": "place"
+   },
+   {
+    "type": "branch",
+    "at": "need a booking",
+    "bg": "navy",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "SAME TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Booking app",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "Custom software",
+      "icon": "code",
+      "at": "software"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to stop",
+    "bg": "blue",
+    "echo": "GROW",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "STOP WAITING",
+      "c": "w"
+     },
+     {
+      "t": "FOR CALLS",
+      "c": "y",
+      "at": "ring"
+     }
+    ],
+    "word": "GROW"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "category": "software",
+  "title": "Custom Booking Software | Appointment Scheduling App for Clinics & Service Businesses",
+  "cta": "BOOK",
+  "script": "[confident] Most clinics and service businesses make this one mistake. They still book appointments by phone and paper. [curious] Stay till the end, here's the fix. Missed calls mean missed bookings, double bookings mean angry customers, and your staff spends the whole day on the phone. [confident] We build custom booking software around the way you work. First, an online booking page, so customers pick a time from their phone, day or night. Next, automatic reminders, so fewer people forget. Then, a staff calendar that updates itself, with every booking, every client and every service in one place. Your admin dashboard shows the whole business at a glance, with simple reports. [warm] Want to grow too? Our AI social media system makes new reels around your customers' needs, edits them automatically, and posts them twenty-four seven on Instagram, Facebook, TikTok and YouTube. A website, a web app, MLM software or any custom software? One team, from idea to launch. [excited] Ready to stop booking by phone and paper? Send us a message with the word BOOK, and let's build your booking software.",
+  "scenes": [],
+  "caption": "Still booking appointments by phone and paper? That's the mistake 📅\nMissed calls mean missed bookings. We build custom booking software around the way you work.\n\n✅ Online booking page customers use from their phone\n✅ Automatic reminders\n✅ Staff calendar + admin dashboard with reports\n✅ AI reels posted 24/7 to grow your business\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"BOOK\" to get started.\n\ncustom booking software | appointment scheduling software | custom software development | web app development | AI social media management\n\n#CustomSoftware #AppointmentBooking #SmallBusinessOwner #WebAppDevelopment #BusinessAutomation",
+  "words": 177,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
