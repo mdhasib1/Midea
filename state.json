@@ -76,7 +76,8 @@
   80,
   5,
   68,
-  81
+  81,
+  82
  ],
  "history": [
   {
@@ -861,6 +862,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 81: easy setup (WordPress/Shopify or Excel/CSV) for online shops, then order confirm, cart, payment reminders, follow-up, incoming calls (setup theme last 12-10 21:00, oldest overlap, none today; last BA was real-estate follow-up). Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, এই ভিডিওটা শুধু আপনার জন্য।'. 18 beats, 4 diagrams, 68.6 s. Facebook only. Music index 1 (upbeat piano)."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "11:00",
+   "type": "video",
+   "topic_id": 82,
+   "file": "posts/auto/2026-12-13-11-video.mp4",
+   "buffer_post_id": "6b1e224a5764005428571df6",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 82: live monitoring dashboard (dashboard theme last 12-11 18:00, oldest single-theme overlap, none today; last BA was setup). Type-3 mistake hook 'কয়টা কল হলো, কে আগ্রহী, না জেনেই ব্যবসা চালানো, এটাই বড় ভুল।'. 18 beats, 5 diagrams, 78.0 s. Facebook only. Music index 2 (calm lo-fi). Flow JMbN7LLqyNBzSoM2W8SA."
   }
  ],
  "used_school_topic_ids": [
@@ -940,7 +953,8 @@
   57,
   85,
   87,
-  86
+  86,
+  88
  ],
  "school_history": [
   {
@@ -1717,6 +1731,18 @@
    "hook_type": "owner",
    "style": "promo",
    "note": "Owner asked (13 Dec ~10:15) to post the 'ফ্রি ফ্রি ফ্রি' v2 offer video now on School Management BD. Posted with shareNow, caption of topic 86, mixed video from flow eNFALRSFkss1KRVLPxyT (generation UaX50CznSHm7St6uD5so), 122 s."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 88,
+   "file": "posts/school/2026-12-13-1130-video.mp4",
+   "buffer_post_id": "6b1e224ccc218f1d9783a222",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 88: parent communication (parent theme last 12-11 23:30, oldest feature overlap; last regular school video was reports), then results reach parents, marksheet PDF/print/share, 'সাথে আরও আছে' (fees, attendance, fingerprint machine, ID card, reports). Type-3 mistake hook 'অভিভাবককে একে একে ফোন করা, এই ভুলেই সময় নষ্ট হচ্ছে।'. 19 beats, 4 diagrams, 71.6 s. Facebook only. Music index 2 (calm lo-fi). Flow BF2c6PdpSSF004Yad8KC."
   }
  ],
  "handled_comment_ids": [
