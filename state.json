@@ -75,7 +75,8 @@
   3,
   80,
   5,
-  68
+  68,
+  81
  ],
  "history": [
   {
@@ -848,6 +849,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "All unused BA topics overlap within 3 days; used 68 (real-estate lead follow-up; follow-up theme last 12-11 16:00, real estate 12-11 15:00, none today; last BA video was payment reminders), rewritten in promo style. Type-3 mistake hook 'খোঁজ নেওয়া ক্রেতাকে আবার ফোন না দেওয়া, এই ভুলেই বিক্রি হারাচ্ছেন।'. 17 beats, 4 diagrams, 71.6 s. Facebook only. Music index 0 (corporate tech). Buffer upload_asset refused (connector needs re-permission); video attached by URL as before."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 81,
+   "file": "posts/auto/2026-12-13-09-video.mp4",
+   "buffer_post_id": "6b1e055bcc218f1d977cdecf",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 81: easy setup (WordPress/Shopify or Excel/CSV) for online shops, then order confirm, cart, payment reminders, follow-up, incoming calls (setup theme last 12-10 21:00, oldest overlap, none today; last BA was real-estate follow-up). Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, এই ভিডিওটা শুধু আপনার জন্য।'. 18 beats, 4 diagrams, 68.6 s. Facebook only. Music index 1 (upbeat piano)."
   }
  ],
  "used_school_topic_ids": [
@@ -925,7 +938,8 @@
   84,
   63,
   57,
-  85
+  85,
+  87
  ],
  "school_history": [
   {
@@ -1678,6 +1692,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "Owner's lifetime-free offer video, 2 min, requested 13 Dec. Owner did not pick v2 (topic 86, 'ফ্রি ফ্রি ফ্রি' hook) before 08:10, so the original version was posted as he said."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 87,
+   "file": "posts/school/2026-12-13-0930-video.mp4",
+   "buffer_post_id": "6b1e056174fb133409291e9b",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 87: report generation (report theme last 12-10 22:30, oldest feature overlap; only the owner's all-features offer video at 10:00 today), then class/subject analysis, 'সাথে আরও আছে' (ID card, fingerprint machine, GPA/merit list, marksheet, parents). Type-2 call-out hook 'স্কুলের প্রধান শিক্ষক হলে এই ভিডিওটা মিস করবেন না।'. 17 beats, 5 diagrams, 72.4 s. Facebook only. Music index 0 (corporate tech)."
   }
  ],
  "handled_comment_ids": [
