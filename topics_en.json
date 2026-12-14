@@ -14842,6 +14842,456 @@
   "caption": "Most network marketing companies make this one mistake with their members 🌳\nWhen members can't see their team, rank or commissions, questions pile up and trust fades. Custom MLM software fixes that.\n\n✅ Member dashboards that work on any phone\n✅ Genealogy tree and downline in one place\n✅ Automatic commissions for binary, unilevel, matrix or custom plans\n✅ Reports for you and your leaders, no spreadsheets\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MEMBERS\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | network marketing software | MLM back office | genealogy tree software | MLM commission software\n\n#MLMSoftware #NetworkMarketing #DirectSales #SoftwareDevelopment #BusinessAutomation",
   "words": 177,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MLM",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOUR",
+      "c": "y"
+     },
+     {
+      "t": "MEMBERS",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "members join",
+    "bg": "red",
+    "echo": "LOGIN",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Team",
+     "Rank",
+     "Commissions"
+    ],
+    "title": "Back Office",
+    "lines": [
+     {
+      "t": "CAN'T SEE",
+      "c": "w",
+      "at": "they log"
+     },
+     {
+      "t": "THEIR TEAM",
+      "c": "r",
+      "at": "team"
+     }
+    ],
+    "label": "NO DATA",
+    "label_c": "r",
+    "label_at": "commissions"
+   },
+   {
+    "type": "cards",
+    "at": "questions pile",
+    "echo": "INBOX",
+    "lines": [
+     {
+      "t": "INBOX",
+      "c": "w"
+     },
+     {
+      "t": "OVERLOAD",
+      "c": "r",
+      "at": "leaders"
+     }
+    ],
+    "items": [
+     {
+      "label": "Questions",
+      "icon": "message",
+      "at": "questions"
+     },
+     {
+      "label": "Late nights",
+      "icon": "clock",
+      "at": "nights"
+     },
+     {
+      "label": "Trust fades",
+      "icon": "x",
+      "at": "trust"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "MLM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM MLM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "network",
+    "icon_at": "software"
+   },
+   {
+    "type": "phone",
+    "at": "first every",
+    "bg": "teal",
+    "echo": "PHONE",
+    "screen": "dashboard",
+    "kpis": [
+     "Team",
+     "Rank",
+     "Progress"
+    ],
+    "title": "Member Dashboard",
+    "lines": [
+     {
+      "t": "CLEAN",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "ANY PHONE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "tree",
+    "at": "they see",
+    "bg": "navy",
+    "echo": "TREE",
+    "lines": [
+     {
+      "t": "GENEALOGY",
+      "c": "w",
+      "at": "genealogy"
+     },
+     {
+      "t": "TREE",
+      "c": "y",
+      "at": "tree"
+     }
+    ],
+    "root": "You",
+    "at_l2": "downline",
+    "at_l3": "progress",
+    "features": [
+     {
+      "label": "Downline",
+      "icon": "users",
+      "at": "downline"
+     },
+     {
+      "label": "Progress",
+      "icon": "trend",
+      "at": "progress"
+     },
+     {
+      "label": "One place",
+      "icon": "layers",
+      "at": "one place"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "next commissions",
+    "bg": "blue",
+    "echo": "PAY",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "COMMISSIONS",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "root": {
+     "label": "Your plan",
+     "icon": "cog"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "network",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Custom plan",
+      "at": "custom plan"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "then reports",
+    "bg": "purple",
+    "echo": "REPORTS",
+    "kicker": "LEADERS",
+    "lines": [
+     {
+      "t": "REPORTS",
+      "c": "w"
+     },
+     {
+      "t": "ANYTIME",
+      "c": "y",
+      "at": "anytime"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Data",
+      "icon": "database",
+      "at": "reports"
+     },
+     {
+      "label": "Leaders",
+      "icon": "users",
+      "at": "leaders"
+     },
+     {
+      "label": "Anytime",
+      "icon": "clock",
+      "at": "anytime"
+     },
+     {
+      "label": "No sheets",
+      "icon": "check",
+      "at": "spreadsheets"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "and because",
+    "bg": "teal",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "GROWS WITH",
+      "c": "w"
+     },
+     {
+      "t": "YOUR COMPANY",
+      "c": "y",
+      "at": "company"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your plan",
+      "icon": "target",
+      "at": "plan"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "it can"
+     },
+     {
+      "label": "Scale",
+      "icon": "trend",
+      "at": "grow"
+     },
+     {
+      "label": "Expand",
+      "icon": "chart",
+      "at": "company grows"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "want more",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "GROW",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w",
+      "at": "ai"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "social"
+     },
+     {
+      "t": "MANAGEMENT",
+      "c": "g",
+      "at": "management"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "management"
+   },
+   {
+    "type": "phone",
+    "at": "with reels",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "REELS MADE",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "posted"
+     }
+    ],
+    "label": "AUTO",
+    "label_c": "y",
+    "label_at": "automatically"
+   },
+   {
+    "type": "hub",
+    "at": "seven",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "center": "One team",
+    "center_icon": "rocket",
+    "nodes": [
+     {
+      "label": "Software",
+      "icon": "code",
+      "at": "seven"
+     },
+     {
+      "label": "Reels",
+      "icon": "play",
+      "at": "one team"
+     },
+     {
+      "label": "Posting",
+      "icon": "calendar",
+      "at": "idea"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "LOVE",
+    "lines": [
+     {
+      "t": "A BACK OFFICE",
+      "c": "w"
+     },
+     {
+      "t": "THEY LOVE",
+      "c": "y",
+      "at": "love"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "star",
+    "icon_at": "love"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "MEMBERS",
+      "c": "y",
+      "at": "members"
+     }
+    ],
+    "word": "MEMBERS"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
