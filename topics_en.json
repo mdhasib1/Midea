@@ -12991,6 +12991,499 @@
   "caption": "Still tracking rentals on spreadsheets and texts? That's the mistake ❌\nLost repair requests and endless owner updates slow you down. We build custom property management software around the way you work.\n\n✅ Every property, unit and tenant in one dashboard\n✅ Repair requests from the tenant's phone, seen instantly\n✅ Automatic reminders and clean owner reports\n✅ Plus AI social media, websites & custom web apps from one team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"KEYS\" to get started.\n🌐 autosocialmediamarketing.com\n\nproperty management software | custom software development | rental management app | custom web app development | business automation\n\n#PropertyManagement #RealEstateInvesting #CustomSoftware #SoftwareDevelopment #SmallBusiness",
   "words": 178,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "RENTALS",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "PROPERTY",
+      "c": "w"
+     },
+     {
+      "t": "MANAGERS",
+      "c": "y"
+     },
+     {
+      "t": "ONE MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "they track",
+    "echo": "MESS",
+    "lines": [
+     {
+      "t": "SCATTERED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "r",
+      "at": "spreadsheets"
+     }
+    ],
+    "items": [
+     {
+      "label": "Spreadsheets",
+      "icon": "layout",
+      "at": "spreadsheets"
+     },
+     {
+      "label": "Texts",
+      "icon": "message",
+      "at": "texts"
+     },
+     {
+      "label": "Sticky notes",
+      "icon": "pen",
+      "at": "sticky"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "a repair request",
+    "bg": "red",
+    "echo": "LOST",
+    "screen": "list",
+    "title": "Repair Requests",
+    "rows": [
+     "Leaky faucet",
+     "Broken heater",
+     "Door lock",
+     "???"
+    ],
+    "lines": [
+     {
+      "t": "REQUEST",
+      "c": "w"
+     },
+     {
+      "t": "LOST",
+      "c": "r",
+      "at": "lost"
+     }
+    ],
+    "label": "TENANT WAITS",
+    "label_c": "r",
+    "label_at": "waits"
+   },
+   {
+    "type": "headline",
+    "at": "and owners keep",
+    "bg": "red",
+    "echo": "UPDATES",
+    "kicker": "THE COST",
+    "lines": [
+     {
+      "t": "OWNERS",
+      "c": "w"
+     },
+     {
+      "t": "KEEP ASKING",
+      "c": "r",
+      "at": "asking"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "message",
+    "icon_at": "updates"
+   },
+   {
+    "type": "headline",
+    "at": "so we build",
+    "bg": "blue",
+    "echo": "CUSTOM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "PROPERTY",
+      "c": "y",
+      "at": "property"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "g",
+      "at": "software"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "work"
+   },
+   {
+    "type": "hub",
+    "at": "first every property",
+    "bg": "teal",
+    "echo": "ONE",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "center": "Dashboard",
+    "center_icon": "database",
+    "nodes": [
+     {
+      "label": "Properties",
+      "icon": "briefcase",
+      "at": "property"
+     },
+     {
+      "label": "Units",
+      "icon": "layers",
+      "at": "unit"
+     },
+     {
+      "label": "Tenants",
+      "icon": "users",
+      "at": "tenant"
+     },
+     {
+      "label": "Rent",
+      "icon": "wallet",
+      "at": "lives"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next tenants send",
+    "bg": "blue",
+    "echo": "REPAIRS",
+    "screen": "list",
+    "title": "New Requests",
+    "rows": [
+     "Unit 2B - Heater",
+     "Unit 4A - Sink",
+     "Unit 1C - Lock"
+    ],
+    "lines": [
+     {
+      "t": "REPAIRS",
+      "c": "w"
+     },
+     {
+      "t": "FROM PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "INSTANT",
+    "label_c": "g",
+    "label_at": "instantly"
+   },
+   {
+    "type": "flow",
+    "at": "then rent",
+    "bg": "navy",
+    "echo": "AUTO",
+    "kicker": "AUTOMATIC",
+    "lines": [
+     {
+      "t": "REMINDERS",
+      "c": "w"
+     },
+     {
+      "t": "ON TIME",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Rent due",
+      "icon": "wallet",
+      "at": "rent"
+     },
+     {
+      "label": "Lease",
+      "icon": "calendar",
+      "at": "lease"
+     },
+     {
+      "label": "Auto send",
+      "icon": "zap",
+      "at": "automatically"
+     },
+     {
+      "label": "No slips",
+      "icon": "check",
+      "at": "cracks"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "after that owners",
+    "bg": "blue",
+    "echo": "REPORTS",
+    "screen": "dashboard",
+    "kpis": [
+     "Occupancy",
+     "Rent",
+     "Repairs"
+    ],
+    "title": "Owner Reports",
+    "lines": [
+     {
+      "t": "OWNER",
+      "c": "w"
+     },
+     {
+      "t": "REPORTS",
+      "c": "y",
+      "at": "reports"
+     }
+    ],
+    "label": "NO CALLS",
+    "label_c": "g",
+    "label_at": "call"
+   },
+   {
+    "type": "branch",
+    "at": "and when you want",
+    "bg": "purple",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "MORE",
+      "c": "w"
+     },
+     {
+      "t": "TENANTS",
+      "c": "y",
+      "at": "tenants"
+     }
+    ],
+    "root": {
+     "label": "Growth",
+     "icon": "trend"
+    },
+    "children": [
+     {
+      "label": "More tenants",
+      "icon": "users",
+      "at": "tenants"
+     },
+     {
+      "label": "More owners",
+      "icon": "briefcase",
+      "at": "owners"
+     },
+     {
+      "label": "AI social",
+      "icon": "bot",
+      "at": "social"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Management",
+      "at": "management"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "new reels",
+    "bg": "purple",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "AUTO EDITED",
+      "c": "y",
+      "at": "edited"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "g",
+    "label_at": "properties"
+   },
+   {
+    "type": "flow",
+    "at": "and posted",
+    "bg": "navy",
+    "echo": "24/7",
+    "kicker": "AUTOMATIC",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "tree",
+    "at": "we also build",
+    "bg": "teal",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO",
+      "c": "w"
+     },
+     {
+      "t": "BUILD",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": "One team",
+    "at_l2": "websites",
+    "at_l3": "software",
+    "features": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "Software",
+      "icon": "code",
+      "at": "software"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "IDEA TO",
+      "c": "w"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Idea",
+      "icon": "bulb",
+      "at": "one team"
+     },
+     {
+      "label": "Design",
+      "icon": "pen",
+      "at": "from"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "idea"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to stop",
+    "bg": "blue",
+    "echo": "KEYS",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "NO MORE",
+      "c": "w"
+     },
+     {
+      "t": "PAPERWORK",
+      "c": "y",
+      "at": "paperwork"
+     }
+    ],
+    "word": "KEYS"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
