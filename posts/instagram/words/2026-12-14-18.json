@@ -1,0 +1,922 @@
+[
+{
+"text": "[confident]",
+"start": 0.0,
+"end": 0.133
+},
+{
+"text": "Most",
+"start": 0.16,
+"end": 0.32
+},
+{
+"text": "network",
+"start": 0.4,
+"end": 0.72
+},
+{
+"text": "marketing",
+"start": 0.92,
+"end": 1.12
+},
+{
+"text": "companies",
+"start": 1.2,
+"end": 1.6
+},
+{
+"text": "make",
+"start": 1.68,
+"end": 1.84
+},
+{
+"text": "this",
+"start": 2.0,
+"end": 2.16
+},
+{
+"text": "one",
+"start": 2.32,
+"end": 2.48
+},
+{
+"text": "mistake",
+"start": 2.64,
+"end": 2.96
+},
+{
+"text": "with",
+"start": 3.04,
+"end": 3.12
+},
+{
+"text": "commissions.",
+"start": 3.2,
+"end": 3.92
+},
+{
+"text": "[curious]",
+"start": 4.08,
+"end": 4.14
+},
+{
+"text": "Stay",
+"start": 4.16,
+"end": 4.32
+},
+{
+"text": "till",
+"start": 4.4,
+"end": 4.48
+},
+{
+"text": "the",
+"start": 4.56,
+"end": 4.64
+},
+{
+"text": "end,",
+"start": 4.72,
+"end": 5.2
+},
+{
+"text": "here's",
+"start": 5.28,
+"end": 5.44
+},
+{
+"text": "the",
+"start": 5.52,
+"end": 5.6
+},
+{
+"text": "fix.",
+"start": 5.8,
+"end": 6.48
+},
+{
+"text": "They",
+"start": 6.56,
+"end": 6.64
+},
+{
+"text": "run",
+"start": 6.72,
+"end": 6.8
+},
+{
+"text": "the",
+"start": 6.92,
+"end": 7.04
+},
+{
+"text": "whole",
+"start": 7.2,
+"end": 7.36
+},
+{
+"text": "team",
+"start": 7.52,
+"end": 7.68
+},
+{
+"text": "on",
+"start": 7.76,
+"end": 7.84
+},
+{
+"text": "spreadsheets.",
+"start": 7.92,
+"end": 8.96
+},
+{
+"text": "One",
+"start": 9.04,
+"end": 9.12
+},
+{
+"text": "wrong",
+"start": 9.2,
+"end": 9.44
+},
+{
+"text": "formula,",
+"start": 9.68,
+"end": 10.08
+},
+{
+"text": "and",
+"start": 10.12,
+"end": 10.16
+},
+{
+"text": "a",
+"start": 10.24,
+"end": 10.32
+},
+{
+"text": "payout",
+"start": 10.36,
+"end": 10.72
+},
+{
+"text": "goes",
+"start": 10.8,
+"end": 10.96
+},
+{
+"text": "out",
+"start": 11.04,
+"end": 11.12
+},
+{
+"text": "wrong.",
+"start": 11.2,
+"end": 11.92
+},
+{
+"text": "Members",
+"start": 12.12,
+"end": 12.32
+},
+{
+"text": "can't",
+"start": 12.4,
+"end": 12.56
+},
+{
+"text": "see",
+"start": 12.64,
+"end": 12.72
+},
+{
+"text": "their",
+"start": 12.8,
+"end": 12.88
+},
+{
+"text": "downline.",
+"start": 12.96,
+"end": 13.76
+},
+{
+"text": "Leaders",
+"start": 14.0,
+"end": 14.24
+},
+{
+"text": "wait",
+"start": 14.32,
+"end": 14.4
+},
+{
+"text": "for",
+"start": 14.48,
+"end": 14.56
+},
+{
+"text": "reports.",
+"start": 14.88,
+"end": 15.44
+},
+{
+"text": "And",
+"start": 15.52,
+"end": 15.6
+},
+{
+"text": "trust",
+"start": 15.68,
+"end": 16.0
+},
+{
+"text": "starts",
+"start": 16.24,
+"end": 16.56
+},
+{
+"text": "to",
+"start": 16.64,
+"end": 16.72
+},
+{
+"text": "slip.",
+"start": 16.8,
+"end": 17.6
+},
+{
+"text": "[confident]",
+"start": 17.613,
+"end": 17.667
+},
+{
+"text": "So",
+"start": 17.68,
+"end": 17.76
+},
+{
+"text": "we",
+"start": 17.84,
+"end": 18.0
+},
+{
+"text": "build",
+"start": 18.12,
+"end": 18.24
+},
+{
+"text": "custom",
+"start": 18.32,
+"end": 18.72
+},
+{
+"text": "MLM",
+"start": 18.8,
+"end": 19.2
+},
+{
+"text": "software",
+"start": 19.28,
+"end": 19.76
+},
+{
+"text": "around",
+"start": 19.92,
+"end": 20.08
+},
+{
+"text": "your",
+"start": 20.24,
+"end": 20.48
+},
+{
+"text": "exact",
+"start": 20.56,
+"end": 21.04
+},
+{
+"text": "plan.",
+"start": 21.12,
+"end": 21.84
+},
+{
+"text": "First,",
+"start": 22.0,
+"end": 22.4
+},
+{
+"text": "a",
+"start": 22.44,
+"end": 22.48
+},
+{
+"text": "live",
+"start": 22.56,
+"end": 22.8
+},
+{
+"text": "genealogy",
+"start": 22.88,
+"end": 23.44
+},
+{
+"text": "tree",
+"start": 23.52,
+"end": 23.76
+},
+{
+"text": "shows",
+"start": 23.92,
+"end": 24.08
+},
+{
+"text": "every",
+"start": 24.16,
+"end": 24.4
+},
+{
+"text": "member",
+"start": 24.48,
+"end": 24.88
+},
+{
+"text": "and",
+"start": 25.0,
+"end": 25.12
+},
+{
+"text": "every",
+"start": 25.2,
+"end": 25.36
+},
+{
+"text": "level.",
+"start": 25.44,
+"end": 26.08
+},
+{
+"text": "Next,",
+"start": 26.28,
+"end": 26.64
+},
+{
+"text": "commissions",
+"start": 26.72,
+"end": 27.12
+},
+{
+"text": "calculate",
+"start": 27.2,
+"end": 27.68
+},
+{
+"text": "automatically",
+"start": 27.84,
+"end": 28.4
+},
+{
+"text": "for",
+"start": 28.52,
+"end": 28.64
+},
+{
+"text": "binary,",
+"start": 28.92,
+"end": 29.36
+},
+{
+"text": "unilevel,",
+"start": 29.44,
+"end": 30.08
+},
+{
+"text": "matrix",
+"start": 30.32,
+"end": 30.56
+},
+{
+"text": "or",
+"start": 30.72,
+"end": 30.88
+},
+{
+"text": "your",
+"start": 30.96,
+"end": 31.04
+},
+{
+"text": "own",
+"start": 31.12,
+"end": 31.2
+},
+{
+"text": "custom",
+"start": 31.28,
+"end": 31.52
+},
+{
+"text": "plan.",
+"start": 31.6,
+"end": 32.24
+},
+{
+"text": "Then,",
+"start": 32.4,
+"end": 32.8
+},
+{
+"text": "every",
+"start": 32.92,
+"end": 33.04
+},
+{
+"text": "member",
+"start": 33.12,
+"end": 33.36
+},
+{
+"text": "gets",
+"start": 33.44,
+"end": 33.6
+},
+{
+"text": "a",
+"start": 33.64,
+"end": 33.68
+},
+{
+"text": "dashboard",
+"start": 33.76,
+"end": 34.24
+},
+{
+"text": "with",
+"start": 34.32,
+"end": 34.4
+},
+{
+"text": "their",
+"start": 34.48,
+"end": 34.56
+},
+{
+"text": "team,",
+"start": 34.64,
+"end": 35.12
+},
+{
+"text": "their",
+"start": 35.16,
+"end": 35.2
+},
+{
+"text": "reports",
+"start": 35.28,
+"end": 35.84
+},
+{
+"text": "and",
+"start": 36.0,
+"end": 36.24
+},
+{
+"text": "their",
+"start": 36.32,
+"end": 36.4
+},
+{
+"text": "next",
+"start": 36.48,
+"end": 36.56
+},
+{
+"text": "steps.",
+"start": 36.64,
+"end": 37.36
+},
+{
+"text": "After",
+"start": 37.52,
+"end": 37.68
+},
+{
+"text": "that,",
+"start": 37.76,
+"end": 38.16
+},
+{
+"text": "admins",
+"start": 38.36,
+"end": 38.56
+},
+{
+"text": "get",
+"start": 38.64,
+"end": 38.8
+},
+{
+"text": "clean",
+"start": 38.96,
+"end": 39.12
+},
+{
+"text": "reports",
+"start": 39.36,
+"end": 39.6
+},
+{
+"text": "in",
+"start": 39.72,
+"end": 39.84
+},
+{
+"text": "one",
+"start": 39.92,
+"end": 40.0
+},
+{
+"text": "place,",
+"start": 40.08,
+"end": 40.56
+},
+{
+"text": "without",
+"start": 40.72,
+"end": 40.88
+},
+{
+"text": "copying",
+"start": 40.96,
+"end": 41.36
+},
+{
+"text": "a",
+"start": 41.44,
+"end": 41.56
+},
+{
+"text": "single",
+"start": 41.68,
+"end": 41.92
+},
+{
+"text": "cell.",
+"start": 42.0,
+"end": 42.64
+},
+{
+"text": "[warm]",
+"start": 42.653,
+"end": 42.693
+},
+{
+"text": "And",
+"start": 42.707,
+"end": 42.72
+},
+{
+"text": "when",
+"start": 42.8,
+"end": 42.88
+},
+{
+"text": "your",
+"start": 42.96,
+"end": 43.04
+},
+{
+"text": "team",
+"start": 43.12,
+"end": 43.2
+},
+{
+"text": "needs",
+"start": 43.28,
+"end": 43.44
+},
+{
+"text": "to",
+"start": 43.52,
+"end": 43.56
+},
+{
+"text": "grow,",
+"start": 43.6,
+"end": 44.08
+},
+{
+"text": "we",
+"start": 44.16,
+"end": 44.32
+},
+{
+"text": "also",
+"start": 44.4,
+"end": 44.64
+},
+{
+"text": "handle",
+"start": 44.72,
+"end": 44.96
+},
+{
+"text": "AI",
+"start": 45.12,
+"end": 45.36
+},
+{
+"text": "social",
+"start": 45.52,
+"end": 45.76
+},
+{
+"text": "media",
+"start": 45.84,
+"end": 46.08
+},
+{
+"text": "management.",
+"start": 46.16,
+"end": 46.96
+},
+{
+"text": "New",
+"start": 47.04,
+"end": 47.12
+},
+{
+"text": "reels",
+"start": 47.2,
+"end": 47.52
+},
+{
+"text": "made",
+"start": 47.6,
+"end": 47.76
+},
+{
+"text": "around",
+"start": 47.92,
+"end": 48.08
+},
+{
+"text": "your",
+"start": 48.16,
+"end": 48.24
+},
+{
+"text": "business,",
+"start": 48.48,
+"end": 48.88
+},
+{
+"text": "edited",
+"start": 49.08,
+"end": 49.28
+},
+{
+"text": "automatically,",
+"start": 49.36,
+"end": 50.24
+},
+{
+"text": "and",
+"start": 50.32,
+"end": 50.4
+},
+{
+"text": "posted",
+"start": 50.6,
+"end": 50.8
+},
+{
+"text": "twenty-four",
+"start": 50.96,
+"end": 51.28
+},
+{
+"text": "seven",
+"start": 51.36,
+"end": 51.68
+},
+{
+"text": "on",
+"start": 51.76,
+"end": 51.92
+},
+{
+"text": "Instagram,",
+"start": 52.0,
+"end": 52.72
+},
+{
+"text": "Facebook,",
+"start": 52.96,
+"end": 53.36
+},
+{
+"text": "TikTok",
+"start": 53.44,
+"end": 53.92
+},
+{
+"text": "and",
+"start": 54.0,
+"end": 54.16
+},
+{
+"text": "YouTube.",
+"start": 54.24,
+"end": 54.96
+},
+{
+"text": "We",
+"start": 55.04,
+"end": 55.12
+},
+{
+"text": "also",
+"start": 55.2,
+"end": 55.44
+},
+{
+"text": "build",
+"start": 55.56,
+"end": 55.68
+},
+{
+"text": "websites,",
+"start": 55.76,
+"end": 56.4
+},
+{
+"text": "custom",
+"start": 56.48,
+"end": 56.8
+},
+{
+"text": "web",
+"start": 56.88,
+"end": 56.96
+},
+{
+"text": "apps",
+"start": 57.04,
+"end": 57.36
+},
+{
+"text": "and",
+"start": 57.48,
+"end": 57.6
+},
+{
+"text": "any",
+"start": 57.72,
+"end": 57.84
+},
+{
+"text": "custom",
+"start": 57.92,
+"end": 58.16
+},
+{
+"text": "software",
+"start": 58.32,
+"end": 58.72
+},
+{
+"text": "you",
+"start": 58.8,
+"end": 58.88
+},
+{
+"text": "need.",
+"start": 59.0,
+"end": 59.44
+},
+{
+"text": "One",
+"start": 59.52,
+"end": 59.68
+},
+{
+"text": "team,",
+"start": 59.76,
+"end": 60.24
+},
+{
+"text": "from",
+"start": 60.32,
+"end": 60.4
+},
+{
+"text": "idea",
+"start": 60.72,
+"end": 61.04
+},
+{
+"text": "to",
+"start": 61.08,
+"end": 61.12
+},
+{
+"text": "launch.",
+"start": 61.2,
+"end": 61.92
+},
+{
+"text": "[excited]",
+"start": 61.933,
+"end": 61.987
+},
+{
+"text": "Ready",
+"start": 62.0,
+"end": 62.16
+},
+{
+"text": "to",
+"start": 62.24,
+"end": 62.32
+},
+{
+"text": "stop",
+"start": 62.4,
+"end": 62.56
+},
+{
+"text": "fighting",
+"start": 62.64,
+"end": 62.88
+},
+{
+"text": "spreadsheets?",
+"start": 62.96,
+"end": 63.84
+},
+{
+"text": "Send",
+"start": 63.92,
+"end": 64.0
+},
+{
+"text": "us",
+"start": 64.08,
+"end": 64.16
+},
+{
+"text": "a",
+"start": 64.2,
+"end": 64.24
+},
+{
+"text": "message",
+"start": 64.44,
+"end": 64.64
+},
+{
+"text": "with",
+"start": 64.68,
+"end": 64.72
+},
+{
+"text": "the",
+"start": 64.8,
+"end": 64.88
+},
+{
+"text": "word",
+"start": 65.0,
+"end": 65.12
+},
+{
+"text": "TREE,",
+"start": 65.2,
+"end": 65.68
+},
+{
+"text": "and",
+"start": 65.76,
+"end": 65.84
+},
+{
+"text": "let's",
+"start": 65.92,
+"end": 66.16
+},
+{
+"text": "build",
+"start": 66.28,
+"end": 66.4
+},
+{
+"text": "your",
+"start": 66.48,
+"end": 66.56
+},
+{
+"text": "platform.",
+"start": 66.84,
+"end": 67.36
+}
+]

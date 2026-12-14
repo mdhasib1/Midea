@@ -12062,6 +12062,468 @@
   "caption": "Running your MLM commissions on spreadsheets? That's the mistake ❌\nOne wrong formula and trust slips. We build custom MLM software around your exact compensation plan.\n\n✅ Live genealogy tree for every member and level\n✅ Automatic commissions for binary, unilevel, matrix or custom plans\n✅ Member dashboards and clean admin reports\n✅ Plus AI social media, websites & custom web apps from one team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"TREE\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | network marketing software | MLM commission software | genealogy tree software | custom software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #SoftwareDevelopment #SmallBusiness",
   "words": 179,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MLM",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOUR",
+      "c": "y"
+     },
+     {
+      "t": "COMMISSIONS",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "they run",
+    "echo": "SHEETS",
+    "lines": [
+     {
+      "t": "SPREADSHEET",
+      "c": "w"
+     },
+     {
+      "t": "PAYOUTS",
+      "c": "r",
+      "at": "payout"
+     }
+    ],
+    "items": [
+     {
+      "label": "Spreadsheets",
+      "icon": "database",
+      "at": "spreadsheets"
+     },
+     {
+      "label": "Wrong formula",
+      "icon": "x",
+      "at": "formula"
+     },
+     {
+      "label": "Wrong payout",
+      "icon": "wallet",
+      "at": "payout"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "members can't",
+    "bg": "red",
+    "echo": "TRUST",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Members",
+     "Payouts",
+     "Reports"
+    ],
+    "title": "Your Team",
+    "lines": [
+     {
+      "t": "NO VISIBILITY",
+      "c": "w"
+     },
+     {
+      "t": "TRUST SLIPS",
+      "c": "r",
+      "at": "trust"
+     }
+    ],
+    "label": "WAITING...",
+    "label_c": "r",
+    "label_at": "leaders"
+   },
+   {
+    "type": "headline",
+    "at": "so we build",
+    "bg": "blue",
+    "echo": "MLM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM MLM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     },
+     {
+      "t": "YOUR PLAN",
+      "c": "g",
+      "at": "plan"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "network",
+    "icon_at": "software"
+   },
+   {
+    "type": "tree",
+    "at": "first a live",
+    "bg": "teal",
+    "echo": "TREE",
+    "lines": [
+     {
+      "t": "LIVE",
+      "c": "w"
+     },
+     {
+      "t": "GENEALOGY",
+      "c": "y",
+      "at": "genealogy"
+     }
+    ],
+    "root": "You",
+    "at_l2": "every member",
+    "at_l3": "every level",
+    "features": [
+     {
+      "label": "Every member",
+      "icon": "users",
+      "at": "every member"
+     },
+     {
+      "label": "Every level",
+      "icon": "layers",
+      "at": "every level"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "next commissions",
+    "bg": "navy",
+    "echo": "PAY",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "COMMISSIONS",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "root": {
+     "label": "Your plan",
+     "icon": "cog"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "network",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Custom plan",
+      "at": "custom plan"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every member",
+    "bg": "blue",
+    "echo": "TEAM",
+    "screen": "dashboard",
+    "kpis": [
+     "Team",
+     "Reports",
+     "Next steps"
+    ],
+    "title": "Member Dashboard",
+    "lines": [
+     {
+      "t": "EVERY MEMBER",
+      "c": "w"
+     },
+     {
+      "t": "SEES IT ALL",
+      "c": "y",
+      "at": "reports"
+     }
+    ],
+    "label": "MY TEAM",
+    "label_c": "g",
+    "label_at": "next steps"
+   },
+   {
+    "type": "flow",
+    "at": "after that",
+    "bg": "purple",
+    "echo": "ADMIN",
+    "kicker": "ADMINS",
+    "lines": [
+     {
+      "t": "CLEAN",
+      "c": "w"
+     },
+     {
+      "t": "REPORTS",
+      "c": "y",
+      "at": "reports"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Tree",
+      "icon": "network",
+      "at": "admins"
+     },
+     {
+      "label": "Payouts",
+      "icon": "wallet",
+      "at": "clean"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "one place"
+     },
+     {
+      "label": "No copying",
+      "icon": "check",
+      "at": "single cell"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "and when your team",
+    "bg": "blue",
+    "echo": "GROW",
+    "kicker": "GROW",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "social"
+     },
+     {
+      "t": "MANAGEMENT",
+      "c": "g",
+      "at": "management"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "management"
+   },
+   {
+    "type": "phone",
+    "at": "new reels",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOUR BIZ",
+      "c": "y",
+      "at": "business"
+     }
+    ],
+    "label": "AUTO EDITED",
+    "label_c": "y",
+    "label_at": "edited"
+   },
+   {
+    "type": "headline",
+    "at": "posted",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "we also build",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "IT ALL",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "center": "One team",
+    "center_icon": "rocket",
+    "nodes": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "Custom software",
+      "icon": "code",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "IDEA TO",
+      "c": "w"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Idea",
+      "icon": "bulb",
+      "at": "one team"
+     },
+     {
+      "label": "Design",
+      "icon": "pen",
+      "at": "from"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "idea"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to stop",
+    "bg": "blue",
+    "echo": "TREE",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DITCH THE",
+      "c": "w"
+     },
+     {
+      "t": "SPREADSHEET",
+      "c": "y",
+      "at": "spreadsheets"
+     }
+    ],
+    "word": "TREE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
