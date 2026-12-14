@@ -10199,6 +10199,469 @@
   "caption": "Most growing businesses make this one mistake with their tools 🧩\nSpreadsheets, sticky notes and apps that don't talk to each other. We build custom software around the way your business actually works.\n\n✅ One system for customers, orders, tasks & reports\n✅ Fast, secure web app for any phone or computer\n✅ Connected to your forms, payments & existing tools\n✅ Plus AI social media management, posted 24/7\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SYSTEM\" to get started.\n🌐 autosocialmediamarketing.com\n\ncustom software development | business management software | custom web app development | workflow automation | software for small business\n\n#CustomSoftware #SoftwareDevelopment #WebAppDevelopment #SmallBusinessTools #BusinessAutomation",
   "words": 191,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOUR",
+      "c": "y"
+     },
+     {
+      "t": "TOOLS",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "they run",
+    "echo": "CHAOS",
+    "lines": [
+     {
+      "t": "THE WHOLE",
+      "c": "w"
+     },
+     {
+      "t": "COMPANY ON",
+      "c": "r",
+      "at": "spreadsheets"
+     }
+    ],
+    "items": [
+     {
+      "label": "Spreadsheets",
+      "icon": "layout",
+      "at": "spreadsheets"
+     },
+     {
+      "label": "Sticky notes",
+      "icon": "pen",
+      "at": "sticky"
+     },
+     {
+      "label": "Five apps",
+      "icon": "app",
+      "at": "five"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "orders live",
+    "bg": "red",
+    "echo": "SCATTERED",
+    "lines": [
+     {
+      "t": "DATA",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "r",
+      "at": "another"
+     }
+    ],
+    "center": "Your data",
+    "center_icon": "database",
+    "nodes": [
+     {
+      "label": "Orders",
+      "icon": "cart",
+      "at": "orders"
+     },
+     {
+      "label": "Customers",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "reports"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "so the team",
+    "bg": "red",
+    "echo": "WASTED",
+    "lines": [
+     {
+      "t": "HOURS",
+      "c": "w"
+     },
+     {
+      "t": "WASTED",
+      "c": "r",
+      "at": "wastes"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "clock",
+    "icon_at": "copying",
+    "sub": "Copying the same data",
+    "sub_at": "copying"
+   },
+   {
+    "type": "headline",
+    "at": "so we build",
+    "bg": "blue",
+    "echo": "CUSTOM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     },
+     {
+      "t": "YOUR WAY",
+      "c": "g",
+      "at": "actually"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "business"
+   },
+   {
+    "type": "flow",
+    "at": "first we learn",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR PROCESS",
+      "c": "y",
+      "at": "process"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Step one",
+      "icon": "search",
+      "at": "process"
+     },
+     {
+      "label": "Step two",
+      "icon": "cog",
+      "at": "step by"
+     },
+     {
+      "label": "Your workflow",
+      "icon": "check",
+      "at": "step next"
+     }
+    ]
+   },
+   {
+    "type": "tree",
+    "at": "next we design",
+    "bg": "navy",
+    "echo": "SYSTEM",
+    "lines": [
+     {
+      "t": "ONE SIMPLE",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "system"
+     }
+    ],
+    "root": "One system",
+    "at_l2": "system",
+    "at_l3": "customers",
+    "features": [
+     {
+      "label": "Customers",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "Orders",
+      "icon": "cart",
+      "at": "orders"
+     },
+     {
+      "label": "Tasks",
+      "icon": "check",
+      "at": "tasks"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "reports"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then we build",
+    "bg": "blue",
+    "echo": "WEB APP",
+    "screen": "list",
+    "title": "Your Web App",
+    "rows": [
+     "Customers",
+     "Orders",
+     "Tasks",
+     "Reports"
+    ],
+    "lines": [
+     {
+      "t": "FAST SECURE",
+      "c": "w",
+      "at": "fast"
+     },
+     {
+      "t": "WEB APP",
+      "c": "y",
+      "at": "web"
+     }
+    ],
+    "label": "ANY DEVICE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "branch",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "CONNECT",
+    "lines": [
+     {
+      "t": "CONNECTED",
+      "c": "w"
+     },
+     {
+      "t": "TO YOUR TOOLS",
+      "c": "y",
+      "at": "tools"
+     }
+    ],
+    "root": {
+     "label": "Your system",
+     "icon": "link"
+    },
+    "children": [
+     {
+      "label": "Forms",
+      "icon": "layout",
+      "at": "forms"
+     },
+     {
+      "label": "Payments",
+      "icon": "wallet",
+      "at": "payments"
+     },
+     {
+      "label": "Your tools",
+      "icon": "tool",
+      "at": "already"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "navy",
+    "echo": "LIVE",
+    "screen": "dashboard",
+    "kpis": [
+     "Orders",
+     "Tasks",
+     "Customers"
+    ],
+    "title": "Live Dashboard",
+    "lines": [
+     {
+      "t": "SEE IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "REAL TIME",
+      "c": "y",
+      "at": "real"
+     }
+    ],
+    "label": "LIVE",
+    "label_c": "g",
+    "label_at": "time"
+   },
+   {
+    "type": "headline",
+    "at": "and when",
+    "bg": "purple",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "READY TO",
+      "c": "w"
+     },
+     {
+      "t": "GROW ONLINE?",
+      "c": "y",
+      "at": "online"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "trend",
+    "icon_at": "online"
+   },
+   {
+    "type": "phone",
+    "at": "we also run",
+    "bg": "blue",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     }
+    ],
+    "label": "NEW REELS",
+    "label_c": "y",
+    "label_at": "reels"
+   },
+   {
+    "type": "timeline",
+    "at": "made around",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Customer needs",
+      "icon": "users",
+      "at": "needs"
+     },
+     {
+      "label": "New reel",
+      "icon": "play",
+      "at": "posted"
+     },
+     {
+      "label": "Posted",
+      "icon": "calendar",
+      "at": "twenty"
+     },
+     {
+      "label": "24/7",
+      "icon": "clock",
+      "at": "seven"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "teal",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to replace",
+    "bg": "blue",
+    "echo": "SYSTEM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "REPLACE THE",
+      "c": "w"
+     },
+     {
+      "t": "CHAOS",
+      "c": "y",
+      "at": "chaos"
+     }
+    ],
+    "word": "SYSTEM"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
