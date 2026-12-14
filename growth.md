@@ -131,3 +131,11 @@ Source: Buffer list_posts (sent 12-11 → 12-13, includeMetrics) + Windsor faceb
 - Followers (Windsor page_follows): Biznessatlas 57 (12-12) → 59 (12-13); Schoolmanagementbd 23 → 23.
 - Comments (last 3 days): none. No new error posts.
 - Works: BA promo reels hold 110-250 reach at any hour; on the school page only the owner's offer posts get reach (25x the regular videos). Doesn't: regular school videos (4th day near zero).
+
+## 2026-12-14 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (sent 12-13 08:00 → 12-14 19:30, includeMetrics) + Windsor facebook_organic. 12-14 posts still show 0 (Buffer metrics not refreshed since send).
+- **Facebook Biznessatlas** (12-13 final, same as morning): best 09:00 online-shop setup (81, reach 251), 11:00 live dashboard (82, 155), 23:00 pricing (88, 137), 21:00 AI transparency (87, 133, 2 reactions), 13:00 coaching (83, 119); worst 19:00 order confirm (86, 108). 12-14: 11:00 payment reminder (90) ended in error (already reported).
+- **Facebook Schoolmanagementbd** (12-13 final): owner's free-offer post 10:00 reach 125 (2 reactions), 10:15 v2 reach 25; regular promo videos reach 1-5. 12-14: 11:30 parent communication (96) ended in error (already reported).
+- Followers (Windsor page_follows): Biznessatlas 58 (12-12) → 60 (12-13) → 60 (12-14 so far); Schoolmanagementbd 23 → 23 → 23.
+- Comments (last 3 days): none. Messenger not checked (#200 as before).
+- Works: BA promo reels steady 108-251 reach; live-dashboard theme did well (155) so it was picked again for 21:00. Doesn't: regular school videos (5th day near zero); only the owner's offer post gets reach.

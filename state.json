@@ -89,7 +89,8 @@
   91,
   92,
   93,
-  94
+  94,
+  95
  ],
  "history": [
   {
@@ -1030,6 +1031,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 94: lead follow-up / enquiring customers never called back (lead follow-up theme last 12-12 23:00 Dhaka, oldest overlap, none today; last BA was 24h incoming), then Excel/CSV or WordPress/Shopify, AI calls every lead, AI says it's AI, Bangla/English, many calls, 24h, live dashboard, 'সাথে আরও আছে' (order confirm, payment reminder, appointment, incoming), business types, talk-time pricing. Type-3 mistake hook 'খোঁজ নেওয়া কাস্টমারকে আর ফোন না দেওয়া, এই ভুলেই বিক্রি হারাচ্ছেন।'. 19 beats, 6 diagrams (branch, flow, hub, timeline, tree, branch), 77.2 s. Facebook only. Music index 2 (calm lo-fi). Flow YhndvJOoDYt3adw9cI8Y. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 95,
+   "file": "posts/auto/2026-12-14-21-video.mp4",
+   "buffer_post_id": "6b1fffa644482655869264ad",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 95: live monitoring dashboard / nobody knows how many calls, who is interested (dashboard theme last 12-13 11:00 Dhaka, oldest overlap, none today; last BA was lead follow-up), then Excel/CSV or WordPress/Shopify, AI says it's AI, Bangla/English, many calls, live dashboard (calls in progress, interested, confirmed), 'সাথে আরও আছে' (payment reminder, appointment, lead follow-up, 24h incoming), business types, talk-time pricing. Type-2 call-out hook 'ব্যবসার মালিক ভাই, কলের হিসাব নিয়ে এই ভিডিওটা আপনার জন্য।'. 17 beats, 6 diagrams (branch, flow, hub, timeline, tree, hub), 78.0 s. Facebook only. Music index 0 (corporate tech). Flow IFc2W6jvSJklCZJHw7dT. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1122,7 +1135,8 @@
   97,
   98,
   99,
-  100
+  100,
+  101
  ],
  "school_history": [
   {
@@ -2055,6 +2069,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 100: student management / student info scattered in registers (student-info theme last 12-13 21:30 Dhaka, oldest feature overlap allowed today; attendance skipped because ID-card/fingerprint ran today; last school was admin pressure), one platform, student info in one place, linked fees + attendance + fingerprint machine + smart ID card, parent communication, reports, 'সাথে আরও আছে' (results, GPA/grade, merit list, marksheet 3 steps). Type-3 mistake hook 'শিক্ষার্থীর তথ্য খাতায় খাতায় রাখা, এই ভুলেই দরকারের সময় কিছুই খুঁজে পান না।'. 17 beats, 5 diagrams (branch, hub, flow, timeline, tree + lists), 75.6 s. Facebook only. Music index 2 (calm lo-fi). Flow IZLpX4pgHBSwfmChqNx1. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 101,
+   "file": "posts/school/2026-12-14-2130-video.mp4",
+   "buffer_post_id": "6b1fffa78f81ea77ce77b84d",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 101: fee collection / month-end dues for head teachers (fees theme last 12-13 23:30 Dhaka, oldest feature overlap allowed today; attendance skipped because fingerprint/ID ran today; last school was student management), one platform, student info + fee collection linked, who paid / dues at a glance, fee report, parent communication, 'সাথে আরও আছে' (attendance + fingerprint machine, smart ID card, results, GPA, marksheet 3 steps). Type-2 call-out hook 'স্কুলের প্রধান শিক্ষক হলে, ফি-এর হিসাব নিয়ে এটা মিস করবেন না।'. 16 beats, 5 diagrams (branch, hub, flow, timeline, tree + lists), 72.1 s. Facebook only. Music index 0 (corporate tech). Flow 1EIgWBNkaWvC3A6c0xRL. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
