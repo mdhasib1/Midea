@@ -9700,5 +9700,505 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 21,
+  "category": "growth",
+  "title": "Startup Marketing & Growth System | AI Social Media + Marketing Automation for Startups",
+  "cta": "LAUNCH",
+  "script": "[confident] Startup founders, this one's for you. [curious] Stay till the end, here's the fix. You built a great product, but almost nobody knows it exists. You post when you remember, your website feels unfinished, and new leads slip through the cracks. So growth stalls while you're busy building. [confident] So we built one growth system for startups, all in one platform. First, it learns your product and what your customers need. Next, it makes new reels around those needs, with scripts, voiceover, motion graphics, captions and music. Then, it edits every video automatically and posts twenty-four seven on Instagram, Facebook, TikTok and YouTube. After that, marketing automation helps you follow up with every new lead, so fewer people slip away. Your dashboard tracks followers, engagement and leads in one place. [warm] Need a better website too? We design websites and build custom web apps, MLM software and any custom software your startup needs. One team, from idea to launch. [excited] Ready to grow your followers and your business together? Send us a message with the word LAUNCH, and let's grow your startup.",
+  "scenes": [],
+  "caption": "Startup founders, this one's for you 🚀\nGreat product, but almost nobody knows it exists? Our all-in-one growth system creates, edits and posts your content automatically, and helps you follow up with every new lead.\n\n✅ New reels made around your product and your customers' needs\n✅ Scripts, voiceover, motion graphics, captions & music, edited automatically\n✅ Posted 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Marketing automation + followers, engagement & leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"LAUNCH\" to get started.\n🌐 autosocialmediamarketing.com\n\nstartup marketing | startup growth strategy | marketing automation for startups | AI social media management | web development for startups\n\n#StartupMarketing #StartupGrowth #MarketingAutomation #GrowthMarketing #SocialMediaMarketing",
+  "words": 183,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "FOUNDERS",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "icon": "rocket",
+    "lines": [
+     {
+      "t": "STARTUP",
+      "c": "w"
+     },
+     {
+      "t": "FOUNDERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "you built",
+    "bg": "red",
+    "echo": "UNSEEN",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Startup",
+    "lines": [
+     {
+      "t": "GREAT PRODUCT",
+      "c": "w"
+     },
+     {
+      "t": "NOBODY KNOWS",
+      "c": "r",
+      "at": "nobody"
+     }
+    ],
+    "label": "INVISIBLE",
+    "label_c": "r",
+    "label_at": "exists"
+   },
+   {
+    "type": "cards",
+    "at": "you post",
+    "echo": "STUCK",
+    "lines": [
+     {
+      "t": "THE REAL",
+      "c": "w"
+     },
+     {
+      "t": "PROBLEM",
+      "c": "r",
+      "at": "website"
+     }
+    ],
+    "items": [
+     {
+      "label": "Random posts",
+      "icon": "calendar",
+      "at": "remember"
+     },
+     {
+      "label": "Unfinished website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Lost leads",
+      "icon": "x",
+      "at": "leads"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "so growth",
+    "bg": "red",
+    "echo": "STALLS",
+    "lines": [
+     {
+      "t": "GROWTH",
+      "c": "w"
+     },
+     {
+      "t": "STALLS",
+      "c": "r",
+      "at": "stalls"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "trend",
+    "icon_at": "building"
+   },
+   {
+    "type": "headline",
+    "at": "so we built",
+    "bg": "blue",
+    "echo": "GROW",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "ONE GROWTH",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "system"
+     },
+     {
+      "t": "ALL IN ONE",
+      "c": "g",
+      "at": "platform"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "layers",
+    "icon_at": "startups"
+   },
+   {
+    "type": "flow",
+    "at": "first it learns",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CUSTOMERS",
+      "c": "y",
+      "at": "customers"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your product",
+      "icon": "briefcase",
+      "at": "product"
+     },
+     {
+      "label": "Customer needs",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "Reel ideas",
+      "icon": "bulb",
+      "at": "need"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next it makes",
+    "bg": "purple",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOUR",
+      "c": "y",
+      "at": "around"
+     },
+     {
+      "t": "CUSTOMERS",
+      "c": "g",
+      "at": "needs"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "y",
+    "label_at": "needs"
+   },
+   {
+    "type": "hub",
+    "at": "with scripts",
+    "bg": "navy",
+    "echo": "MADE",
+    "lines": [
+     {
+      "t": "ALL MADE",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "music"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "scripts"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then it edits",
+    "bg": "blue",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edits"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "automatically"
+   },
+   {
+    "type": "headline",
+    "at": "posts twenty",
+    "bg": "teal",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "after that",
+    "bg": "navy",
+    "echo": "LEADS",
+    "lines": [
+     {
+      "t": "FOLLOW UP",
+      "c": "w"
+     },
+     {
+      "t": "EVERY LEAD",
+      "c": "y",
+      "at": "lead"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New lead",
+      "icon": "target",
+      "at": "new lead"
+     },
+     {
+      "label": "Follow-up",
+      "icon": "message",
+      "at": "follow"
+     },
+     {
+      "label": "Reply",
+      "icon": "mail",
+      "at": "fewer"
+     },
+     {
+      "label": "Next step",
+      "icon": "check",
+      "at": "away"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "blue",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "place"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "place"
+   },
+   {
+    "type": "headline",
+    "at": "need a better",
+    "bg": "purple",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "BETTER",
+      "c": "w"
+     },
+     {
+      "t": "WEBSITE?",
+      "c": "y",
+      "at": "website"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "globe",
+    "icon_at": "website"
+   },
+   {
+    "type": "branch",
+    "at": "we design",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Any software",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to grow",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "GROW IT",
+      "c": "w"
+     },
+     {
+      "t": "TOGETHER",
+      "c": "y",
+      "at": "together"
+     }
+    ],
+    "word": "LAUNCH"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "category": "software",
+  "title": "Custom Business Software Development | Replace Spreadsheets with One Web App",
+  "cta": "SYSTEM",
+  "script": "[confident] Most growing businesses make this one mistake with their tools. [curious] Stay till the end, here's the fix. They run the whole company on spreadsheets, sticky notes and five apps that don't talk to each other. Orders live in one place, customers in another, and reports take all weekend. So the team wastes hours copying the same data again and again. [confident] So we build custom software around the way your business actually works. First, we learn your process, step by step. Next, we design one simple system with your customers, orders, tasks and reports in one place. Then, we build it as a fast, secure web app your team can use on any phone or computer. After that, we connect your forms, payments and the tools you already use. Your dashboard shows what's happening, in real time. [warm] And when you're ready to grow online, we also run AI social media management, with new reels made around your customers' needs and posted twenty-four seven. One team, from idea to launch. [excited] Ready to replace the spreadsheet chaos? Send us a message with the word SYSTEM, and let's build yours.",
+  "scenes": [],
+  "caption": "Most growing businesses make this one mistake with their tools 🧩\nSpreadsheets, sticky notes and apps that don't talk to each other. We build custom software around the way your business actually works.\n\n✅ One system for customers, orders, tasks & reports\n✅ Fast, secure web app for any phone or computer\n✅ Connected to your forms, payments & existing tools\n✅ Plus AI social media management, posted 24/7\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SYSTEM\" to get started.\n🌐 autosocialmediamarketing.com\n\ncustom software development | business management software | custom web app development | workflow automation | software for small business\n\n#CustomSoftware #SoftwareDevelopment #WebAppDevelopment #SmallBusinessTools #BusinessAutomation",
+  "words": 191,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
