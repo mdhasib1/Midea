@@ -10663,5 +10663,488 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 23,
+  "category": "automation",
+  "title": "Coffee Shop & Bakery Social Media Marketing | AI Social Media Management for Cafes",
+  "cta": "FRESH",
+  "script": "[confident] Coffee shop and bakery owners, this one's for you. [curious] Stay till the end, here's the fix. You bake before sunrise, you serve all day, and at night you still need to post. Some weeks your page goes quiet. New neighbors never see your fresh drinks, your seasonal menu, or your weekend specials. [confident] So we built AI social media management that works for you, all in one platform. First, it learns your shop, your menu and what your customers love. Next, it makes new reels around those needs, with scripts, voiceover, motion graphics, captions and music. Then, it edits every video automatically and posts twenty-four seven on Instagram, Facebook, TikTok and YouTube. Your content calendar fills itself, so your page never goes quiet again. Your dashboard tracks followers, engagement and leads in one place. [warm] Want people to order online too? We design websites and build custom web apps, MLM software and any custom software your business needs. One team, from idea to launch. [excited] Ready to grow your followers and your business together? Send us a message with the word FRESH, and let's grow your shop.",
+  "scenes": [],
+  "caption": "Coffee shop & bakery owners, this one's for you ☕\nYou bake, you serve, and at night you still have to post? Our AI social media management creates, edits and posts your content automatically, so your page never goes quiet.\n\n✅ New reels made around your menu and what your customers love\n✅ Scripts, voiceover, motion graphics, captions & music, edited automatically\n✅ Posted 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement & leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"FRESH\" to get started.\n🌐 autosocialmediamarketing.com\n\ncoffee shop marketing | bakery social media marketing | cafe Instagram marketing | AI social media management | social media automation for small business\n\n#CoffeeShopMarketing #BakeryMarketing #CafeMarketing #SocialMediaMarketing #SmallBusinessMarketing",
+  "words": 184,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "CAFE OWNERS",
+    "bg": "blue",
+    "echo": "FRESH",
+    "icon": "star",
+    "lines": [
+     {
+      "t": "COFFEE SHOP",
+      "c": "w"
+     },
+     {
+      "t": "& BAKERY",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "you bake",
+    "echo": "TIRED",
+    "lines": [
+     {
+      "t": "NO TIME",
+      "c": "w"
+     },
+     {
+      "t": "TO POST",
+      "c": "r",
+      "at": "post"
+     }
+    ],
+    "items": [
+     {
+      "label": "Bake at sunrise",
+      "icon": "clock",
+      "at": "sunrise"
+     },
+     {
+      "label": "Serve all day",
+      "icon": "users",
+      "at": "serve"
+     },
+     {
+      "label": "Post at night",
+      "icon": "camera",
+      "at": "night"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "some weeks",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Cafe",
+    "lines": [
+     {
+      "t": "YOUR PAGE",
+      "c": "w"
+     },
+     {
+      "t": "GOES QUIET",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "label": "UNSEEN",
+    "label_c": "r",
+    "label_at": "neighbors"
+   },
+   {
+    "type": "headline",
+    "at": "your fresh",
+    "bg": "red",
+    "echo": "MISSED",
+    "lines": [
+     {
+      "t": "NOBODY SEES",
+      "c": "w"
+     },
+     {
+      "t": "YOUR MENU",
+      "c": "r",
+      "at": "menu"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "x",
+    "icon_at": "specials"
+   },
+   {
+    "type": "headline",
+    "at": "so we built",
+    "bg": "blue",
+    "echo": "GROW",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     },
+     {
+      "t": "ALL IN ONE",
+      "c": "g",
+      "at": "platform"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "layers",
+    "icon_at": "platform"
+   },
+   {
+    "type": "flow",
+    "at": "first it learns",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CUSTOMERS",
+      "c": "y",
+      "at": "customers"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your shop",
+      "icon": "briefcase",
+      "at": "shop"
+     },
+     {
+      "label": "Your menu",
+      "icon": "layout",
+      "at": "menu"
+     },
+     {
+      "label": "What they love",
+      "icon": "star",
+      "at": "love"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next it makes",
+    "bg": "purple",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOUR",
+      "c": "y",
+      "at": "around"
+     },
+     {
+      "t": "CUSTOMERS",
+      "c": "g",
+      "at": "needs"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "y",
+    "label_at": "needs"
+   },
+   {
+    "type": "hub",
+    "at": "with scripts",
+    "bg": "navy",
+    "echo": "MADE",
+    "lines": [
+     {
+      "t": "ALL MADE",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "music"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "scripts"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then it edits",
+    "bg": "blue",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edits"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "automatically"
+   },
+   {
+    "type": "headline",
+    "at": "posts twenty",
+    "bg": "teal",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your content",
+    "bg": "teal",
+    "echo": "PLAN",
+    "screen": "calendar",
+    "title": "Auto-Post Calendar",
+    "lines": [
+     {
+      "t": "CALENDAR",
+      "c": "w"
+     },
+     {
+      "t": "FILLS ITSELF",
+      "c": "y",
+      "at": "itself"
+     }
+    ],
+    "label": "NEVER QUIET",
+    "label_c": "g",
+    "label_at": "again"
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "blue",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "place"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "place"
+   },
+   {
+    "type": "headline",
+    "at": "want people",
+    "bg": "purple",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "ORDER",
+      "c": "w"
+     },
+     {
+      "t": "ONLINE?",
+      "c": "y",
+      "at": "online"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "globe",
+    "icon_at": "online"
+   },
+   {
+    "type": "branch",
+    "at": "we design",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Any software",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to grow",
+    "bg": "blue",
+    "echo": "FRESH",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "GROW IT",
+      "c": "w"
+     },
+     {
+      "t": "TOGETHER",
+      "c": "y",
+      "at": "together"
+     }
+    ],
+    "word": "FRESH"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "category": "web",
+  "title": "Law Firm & Accounting Website Design | Professional Services Web Development",
+  "cta": "SITE",
+  "script": "[confident] Most law firms and accounting offices make this one mistake with their website. [curious] Stay till the end, here's the fix. The site looks old, it's slow on a phone, and there's no easy way to book a call. A visitor lands on your page, gets confused, and calls someone else. [confident] So we design websites that are built to turn visitors into clients. First, we learn your services and what your clients ask most. Next, we design a clean, fast website that works great on every phone. Then, we add simple booking, contact forms and clear calls to action, so every visitor knows the next step. Need more than a website? We build custom web apps, client portals, MLM software and any custom software your firm needs. [warm] We can keep your social media running too. Our AI makes new reels around your clients' needs, edits them automatically, and posts twenty-four seven on Instagram, Facebook, TikTok and YouTube. Your dashboard tracks followers, engagement and leads in one place. One team, from idea to launch. [excited] Ready for a website that works as hard as you do? Send us a message with the word SITE, and let's build it.",
+  "scenes": [],
+  "caption": "Most law firms & accounting offices make this website mistake ⚖️\nOld, slow on a phone, and no easy way to book a call? Visitors leave and call someone else. We design fast, clean websites built to turn visitors into clients.\n\n✅ Modern website design that works great on every phone\n✅ Simple booking, contact forms & clear calls to action\n✅ Custom web apps, client portals & any custom software\n✅ AI social media: reels made, edited & posted 24/7\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SITE\" to get started.\n🌐 autosocialmediamarketing.com\n\nlaw firm website design | accounting firm website | professional services web design | web development for small business | client portal development\n\n#LawFirmMarketing #WebsiteDesign #AccountingFirm #WebDevelopment #SmallBusinessWebsite",
+  "words": 195,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
