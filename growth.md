@@ -123,3 +123,11 @@ Source: Buffer list_posts (sent 12-12 13:00 → 12-13 19:30, includeMetrics; 12-
 - Followers (Windsor page_follows): Biznessatlas 56 (12-11) → 57 (12-12) → 58 (12-13 so far); Schoolmanagementbd 21 → 23 → 23.
 - Comments (last 3 days): none. No error posts.
 - Works: promo style keeps BA reach at 140-190 even after 20:00. Doesn't: school page reach still near zero regardless of topic/style (3rd day).
+
+## 2026-12-14 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (sent 12-11 → 12-13, includeMetrics) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (12-13, 8 promo reels): best 09:00 online-shop setup (topic 81, reach 251), 11:00 live dashboard (82, reach 155, 1 reaction), 17:00 clinic serial (85, reach 149), 21:00 AI transparency (87, reach 133, 2 reactions), 23:00 talk-time pricing (88, reach 137). Worst: 15:00 restaurant (84, no metrics yet), 19:00 order confirm (86, reach 108), 13:00 coaching (83, reach 119). All promo reels 108-251 every slot.
+- **Facebook Schoolmanagementbd** (12-13): owner's free-offer posts far ahead: 10:00 "খরচের ভয়ে এখনো খাতায়..." reach 125 (2 reactions), 10:15 'ফ্রি ফ্রি ফ্রি' v2 reach 25 (1 reaction). Regular promo videos reach 1-5 (best 17:30 coaching attendance 5).
+- Followers (Windsor page_follows): Biznessatlas 57 (12-12) → 59 (12-13); Schoolmanagementbd 23 → 23.
+- Comments (last 3 days): none. No new error posts.
+- Works: BA promo reels hold 110-250 reach at any hour; on the school page only the owner's offer posts get reach (25x the regular videos). Doesn't: regular school videos (4th day near zero).

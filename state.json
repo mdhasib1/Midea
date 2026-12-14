@@ -83,7 +83,8 @@
   85,
   86,
   87,
-  88
+  88,
+  89
  ],
  "history": [
   {
@@ -952,6 +953,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 88: talk-time pricing 'যতক্ষণ কথা, ততক্ষণ খরচ' + minute packages, no prices in video (pricing theme last 12-12 13:00 Dhaka, oldest unused-today overlap; last BA was AI transparency), then order confirm, payment reminder, appointment, follow-up, incoming, AI says it's AI, 24h, Excel/CSV or WordPress/Shopify, live dashboard. Type-3 mistake hook 'শুধু খরচের ভয়ে কাস্টমারকে কল না করা, এই ভুলেই বিক্রি হারাচ্ছেন।'. 17 beats, 4 diagrams (branch, timeline, hub, flow), 74.2 s. Facebook only. Music index 2 (calm lo-fi). Flow n9xdVtXVuwcX3S02TzQp."
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 89,
+   "file": "posts/auto/2026-12-14-09-video.mp4",
+   "buffer_post_id": "6b1f5678bee0e9daae196dcd",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 89: abandoned cart for online shops (cart theme last 12-12 19:00 Dhaka, oldest overlap, none today; last BA was talk-time pricing), then WordPress/Shopify or Excel/CSV, AI says it's AI, shop's own discount, order confirm, Bangla/English, many calls, 24h, live dashboard, talk-time pricing. Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, কার্টের অর্ডার নিয়ে এই ভিডিওটা শুধু আপনার জন্য।'. 16 beats, 4 diagrams (flow, hub, flow, branch), 67.7 s. Facebook only. Music index 0 (corporate tech). Flow TR3nE3r8ipVEJXt1iMke."
   }
  ],
  "used_school_topic_ids": [
@@ -1038,7 +1051,8 @@
   91,
   92,
   93,
-  94
+  94,
+  95
  ],
  "school_history": [
   {
@@ -1899,6 +1913,18 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 94: fee collection (fee theme last 12-12 23:30 Dhaka, the only feature not used today; last school was student management), then who paid/who owes at a glance, reports, parent communication, 'সাথে আরও আছে' (attendance + fingerprint machine, ID card, student management, results/GPA/marksheet). Type-3 mistake hook 'বেশিরভাগ স্কুল ফি আদায়ে এই ভুলটা করে।'. 17 beats, 5 diagrams (branch, hub, flow, tree, timeline), 69.5 s. Facebook only. Music index 2 (calm lo-fi). Flow 2LTMRnVAF6beJKD1dxYp."
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 95,
+   "file": "posts/school/2026-12-14-0930-video.mp4",
+   "buffer_post_id": "6b1f57115f81751efe43ed79",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 95: report generation for the committee meeting (reports theme last 12-13 09:30 Dhaka, oldest feature overlap, none today; last school was fees), one platform, student info + fees + attendance + results in one place, class/subject result analysis, marksheet PDF/print/share, parent communication, 'সাথে আরও আছে' (fingerprint machine, ID card, student management, GPA, merit list). Type-2 call-out hook 'স্কুল কমিটির সভাপতি হলে, মিটিংয়ের আগে এই ভিডিওটা দেখুন।'. 17 beats, 6 diagrams (branch, hub, flow, timeline, tree, timeline), 75.2 s. Facebook only. Music index 0 (corporate tech). Flow eSU8m8yBiM63wb2LoRLg."
   }
  ],
  "handled_comment_ids": [
