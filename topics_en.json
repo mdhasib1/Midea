@@ -12525,5 +12525,472 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 27,
+  "category": "growth",
+  "title": "Pet Grooming Business Marketing | AI Social Media Management & Automatic Reels",
+  "cta": "PAWS",
+  "script": "[confident] Pet groomers and pet care business owners, this one's for you. [curious] Stay till the end, here's the fix. You do great work every single day. But your Instagram has been quiet for weeks. No time to film. No time to edit. No time to post. So new customers find someone else first. [confident] Here's how we grow your business in one all-in-one platform. First, AI plans your content around your services and your customers' needs. Next, new reels are made for your business, with voiceover, motion graphics, captions and music. Then, every video is edited automatically, so you never touch an editing app. After that, everything is scheduled and posted twenty-four seven on Instagram, Facebook, TikTok and YouTube. [warm] And you watch it all on one dashboard. Followers, engagement and leads, in one place. Need more than social media? We also build websites, custom web apps, and marketing automation that follows up with every lead. One team, from idea to launch. [excited] Ready to grow while you work? Send us a message with the word PAWS, and let's grow your business together.",
+  "scenes": [],
+  "caption": "Pet groomer or pet care business owner? This one's for you 🐾\nYou do great work every day, but your Instagram stays quiet. We grow your business with AI social media management in one all-in-one platform.\n\n✅ New reels made around your services and your customers' needs\n✅ Automatic video editing with voiceover, captions and music\n✅ Posted 24/7 on Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"PAWS\" to get started.\n🌐 autosocialmediamarketing.com\n\npet grooming marketing | social media for pet business | AI social media management | Instagram reels for small business | marketing automation\n\n#PetGrooming #PetBusiness #SmallBusinessMarketing #SocialMediaMarketing #InstagramReels",
+  "words": 179,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "PET BUSINESS",
+    "bg": "blue",
+    "echo": "PETS",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "PET GROOMERS",
+      "c": "w"
+     },
+     {
+      "t": "THIS ONE'S",
+      "c": "y"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "but your instagram",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Page",
+    "lines": [
+     {
+      "t": "GREAT WORK",
+      "c": "w"
+     },
+     {
+      "t": "QUIET PAGE",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "label": "NO POSTS",
+    "label_c": "r",
+    "label_at": "weeks"
+   },
+   {
+    "type": "cards",
+    "at": "no time to film",
+    "echo": "TIME",
+    "lines": [
+     {
+      "t": "NO TIME",
+      "c": "w"
+     },
+     {
+      "t": "FOR IT",
+      "c": "r",
+      "at": "time to post"
+     }
+    ],
+    "items": [
+     {
+      "label": "Film",
+      "icon": "camera",
+      "at": "film"
+     },
+     {
+      "label": "Edit",
+      "icon": "pen",
+      "at": "edit"
+     },
+     {
+      "label": "Post",
+      "icon": "share",
+      "at": "time to post"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "so new customers",
+    "bg": "red",
+    "echo": "LOST",
+    "kicker": "THE COST",
+    "lines": [
+     {
+      "t": "CUSTOMERS",
+      "c": "w"
+     },
+     {
+      "t": "GO ELSEWHERE",
+      "c": "r",
+      "at": "else"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "x",
+    "icon_at": "first"
+   },
+   {
+    "type": "hub",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "ALL-IN-ONE",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "center": "Your business",
+    "center_icon": "rocket",
+    "nodes": [
+     {
+      "label": "Plan",
+      "icon": "bulb",
+      "at": "here's"
+     },
+     {
+      "label": "Create",
+      "icon": "play",
+      "at": "grow"
+     },
+     {
+      "label": "Edit",
+      "icon": "pen",
+      "at": "business"
+     },
+     {
+      "label": "Post",
+      "icon": "share",
+      "at": "all-in-one"
+     },
+     {
+      "label": "Track",
+      "icon": "chart",
+      "at": "platform"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "first ai plans",
+    "bg": "teal",
+    "echo": "PLAN",
+    "screen": "list",
+    "title": "Content Plan",
+    "rows": [
+     "Grooming tips",
+     "Before & after",
+     "Meet the team",
+     "Booking reminder"
+    ],
+    "lines": [
+     {
+      "t": "AI PLANS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CONTENT",
+      "c": "y",
+      "at": "content"
+     }
+    ],
+    "label": "FOR YOU",
+    "label_c": "y",
+    "label_at": "needs"
+   },
+   {
+    "type": "phone",
+    "at": "next new reels",
+    "bg": "purple",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "MADE FOR YOU",
+      "c": "y",
+      "at": "business"
+     }
+    ],
+    "label": "VOICE+MUSIC",
+    "label_c": "g",
+    "label_at": "music"
+   },
+   {
+    "type": "phone",
+    "at": "then every video",
+    "bg": "blue",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edited"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "automatically"
+   },
+   {
+    "type": "flow",
+    "at": "after that",
+    "bg": "navy",
+    "echo": "24/7",
+    "kicker": "AUTOMATIC",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and you watch",
+    "bg": "blue",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "place"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "headline",
+    "at": "need more",
+    "bg": "teal",
+    "echo": "MORE",
+    "kicker": "NEED MORE?",
+    "lines": [
+     {
+      "t": "BEYOND",
+      "c": "w"
+     },
+     {
+      "t": "SOCIAL",
+      "c": "y",
+      "at": "social"
+     },
+     {
+      "t": "MEDIA",
+      "c": "g",
+      "at": "media"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "layers",
+    "icon_at": "media"
+   },
+   {
+    "type": "branch",
+    "at": "we also build",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO",
+      "c": "w"
+     },
+     {
+      "t": "BUILD",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "Automation",
+      "icon": "zap",
+      "at": "automation"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Lead follow-up",
+      "at": "follows up"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "IDEA TO",
+      "c": "w"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Idea",
+      "icon": "bulb",
+      "at": "one team"
+     },
+     {
+      "label": "Design",
+      "icon": "pen",
+      "at": "from"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "idea"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "launch"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready to grow",
+    "bg": "blue",
+    "echo": "PAWS",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "GROW WHILE",
+      "c": "w"
+     },
+     {
+      "t": "YOU WORK",
+      "c": "y",
+      "at": "work"
+     }
+    ],
+    "word": "PAWS"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "category": "software",
+  "title": "Custom Property Management Software | Rental, Tenant & Repair Tracking App",
+  "cta": "KEYS",
+  "script": "[confident] Most property managers make this one mistake with their rentals. [curious] Stay till the end, here's the fix. They track tenants, rent and repairs across spreadsheets, texts and sticky notes. A repair request gets lost. A tenant waits. And owners keep asking for updates. [confident] So we build custom property management software around the way you work. First, every property, unit and tenant lives in one dashboard. Next, tenants send repair requests from their phone, and your team sees them instantly. Then, rent and lease reminders go out automatically, so nothing slips through the cracks. After that, owners get clean reports in one place, without a single phone call. [warm] And when you want more tenants and more owners, we also handle AI social media management. New reels made around your properties, edited automatically, and posted twenty-four seven on Instagram, Facebook, TikTok and YouTube. We also build websites, custom web apps and any custom software you need. One team, from idea to launch. [excited] Ready to stop chasing paperwork? Send us a message with the word KEYS, and let's build your system.",
+  "scenes": [],
+  "caption": "Still tracking rentals on spreadsheets and texts? That's the mistake ❌\nLost repair requests and endless owner updates slow you down. We build custom property management software around the way you work.\n\n✅ Every property, unit and tenant in one dashboard\n✅ Repair requests from the tenant's phone, seen instantly\n✅ Automatic reminders and clean owner reports\n✅ Plus AI social media, websites & custom web apps from one team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"KEYS\" to get started.\n🌐 autosocialmediamarketing.com\n\nproperty management software | custom software development | rental management app | custom web app development | business automation\n\n#PropertyManagement #RealEstateInvesting #CustomSoftware #SoftwareDevelopment #SmallBusiness",
+  "words": 178,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
