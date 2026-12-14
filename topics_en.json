@@ -13988,6 +13988,398 @@
   "caption": "Is this one mistake costing your website bookings? 📸\nA pretty website isn't enough if it's slow on phones and hard to book from. We design and build fast websites for photographers and event businesses.\n\n✅ Fast, mobile-friendly design\n✅ Quick-loading gallery and simple inquiry form\n✅ Online booking with automatic follow-up\n✅ Update photos and packages yourself\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"BOOKED\" to get started.\n🌐 autosocialmediamarketing.com\n\nphotography website design | website for event business | web design for small business | booking website | web development USA\n\n#PhotographyBusiness #WebDesign #WebsiteDesign #SmallBusinessMarketing #EventPlanner",
   "words": 176,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     },
+     {
+      "t": "LOST BOOKINGS",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "most event",
+    "echo": "PRETTY",
+    "lines": [
+     {
+      "t": "PRETTY BUT",
+      "c": "w"
+     },
+     {
+      "t": "NOT BOOKING",
+      "c": "r",
+      "at": "slowly"
+     }
+    ],
+    "items": [
+     {
+      "label": "Slow on phones",
+      "icon": "phone",
+      "at": "slowly"
+     },
+     {
+      "label": "Hard to scroll",
+      "icon": "image",
+      "at": "scroll"
+     },
+     {
+      "label": "No way to book",
+      "icon": "calendar",
+      "at": "check"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "so visitors",
+    "bg": "red",
+    "echo": "LOST",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "VISITORS",
+      "c": "w"
+     },
+     {
+      "t": "LEAVE",
+      "c": "r",
+      "at": "leave"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Visits your site",
+      "icon": "globe",
+      "at": "visitors"
+     },
+     {
+      "label": "Leaves",
+      "icon": "x",
+      "at": "leave"
+     },
+     {
+      "label": "Books someone else",
+      "icon": "calendar",
+      "at": "someone"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "BOOKINGS",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "A WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "THAT WORKS",
+      "c": "y",
+      "at": "works"
+     }
+    ],
+    "top": 660,
+    "size": 160,
+    "icon": "target",
+    "icon_at": "works"
+   },
+   {
+    "type": "hub",
+    "at": "first we plan",
+    "bg": "teal",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "PLANNED FOR",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CLIENTS",
+      "c": "y",
+      "at": "clients"
+     }
+    ],
+    "center": "Your studio",
+    "center_icon": "camera",
+    "nodes": [
+     {
+      "label": "Your clients",
+      "icon": "users",
+      "at": "clients"
+     },
+     {
+      "label": "Their questions",
+      "icon": "message",
+      "at": "questions"
+     },
+     {
+      "label": "Your website",
+      "icon": "globe",
+      "at": "ask"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next we design",
+    "bg": "blue",
+    "echo": "FAST",
+    "screen": "list",
+    "title": "Your Studio",
+    "rows": [
+     "Gallery",
+     "Packages",
+     "Check a date",
+     "Book now"
+    ],
+    "lines": [
+     {
+      "t": "CLEAN & FAST",
+      "c": "w",
+      "at": "clean"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "branch",
+    "at": "then we add",
+    "bg": "navy",
+    "echo": "BOOK",
+    "lines": [
+     {
+      "t": "EASY TO",
+      "c": "w"
+     },
+     {
+      "t": "BOOK YOU",
+      "c": "y",
+      "at": "booking"
+     }
+    ],
+    "root": {
+     "label": "Your website",
+     "icon": "globe"
+    },
+    "children": [
+     {
+      "label": "Fast gallery",
+      "icon": "image",
+      "at": "gallery"
+     },
+     {
+      "label": "Inquiry form",
+      "icon": "mail",
+      "at": "inquiry"
+     },
+     {
+      "label": "Online booking",
+      "icon": "calendar",
+      "at": "booking"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "FOLLOW UP",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "FOLLOW-UP",
+      "c": "g",
+      "at": "follows"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New inquiry",
+      "icon": "mail",
+      "at": "inquiry"
+     },
+     {
+      "label": "One place",
+      "icon": "database",
+      "at": "place"
+     },
+     {
+      "label": "Auto follow-up",
+      "icon": "zap",
+      "at": "follows"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "you can update",
+    "echo": "UPDATE",
+    "lines": [
+     {
+      "t": "UPDATE IT",
+      "c": "w"
+     },
+     {
+      "t": "YOURSELF",
+      "c": "y",
+      "at": "yourself"
+     }
+    ],
+    "items": [
+     {
+      "label": "Photos",
+      "icon": "image",
+      "at": "photos"
+     },
+     {
+      "label": "Packages",
+      "icon": "layers",
+      "at": "packages"
+     },
+     {
+      "label": "From your phone",
+      "icon": "phone",
+      "at": "phone"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "need more",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "REELS MADE",
+      "c": "w",
+      "at": "reels"
+     },
+     {
+      "t": "POSTED 24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "pen",
+      "at": "automatically"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "seven"
+     },
+     {
+      "label": "More visitors",
+      "icon": "users",
+      "at": "visitors"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "BOOKED",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "A SITE THAT",
+      "c": "w"
+     },
+     {
+      "t": "BOOKS CLIENTS",
+      "c": "y",
+      "at": "books"
+     }
+    ],
+    "word": "BOOKED"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
