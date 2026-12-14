@@ -14453,6 +14453,11 @@
     ],
     "items": [
      {
+      "label": "Clients check IG",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
       "label": "Same old clip",
       "icon": "play",
       "at": "clip"
