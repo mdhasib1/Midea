@@ -11606,5 +11606,462 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 25,
+  "category": "video",
+  "title": "Auto Repair Shop Marketing | AI Video Editing & Instagram Reels for Auto Shops & Detailers",
+  "cta": "GARAGE",
+  "script": "[confident] Auto repair and detailing shop owners, this one's for you. [curious] Stay till the end, here's the fix. Drivers check Instagram before they book a service. But your page has not posted in weeks. You are under the hood all day. Filming feels like extra work, and editing eats your evenings. So the shop down the road gets the call. [confident] Here's how our AI video system fixes that. Step one, it learns your services and the questions drivers ask, like brakes, oil changes or ceramic coating. Step two, it makes new reels around those questions, with scripts, voiceover, motion graphics, captions and music. Step three, it edits every video automatically. No editing app, no late nights. Step four, it schedules and posts twenty-four seven on Instagram, Facebook, TikTok and YouTube. Then your dashboard tracks followers, engagement and leads, all in one platform. [warm] Need a website too? We also build websites, custom web apps, MLM software and any custom software your business needs. One team, from idea to launch. [excited] Ready for reels that keep your bays busy? Send us a message with the word GARAGE, and let's grow your shop.",
+  "scenes": [],
+  "caption": "Auto repair & detailing shop owners, this one's for you 🚗\nDrivers check Instagram before they book. Our AI video system makes, edits and posts reels for your shop, built around the questions drivers ask.\n\n✅ New reels made around your services and your customers' questions\n✅ Scripts, voiceover, motion graphics, captions & music, edited automatically\n✅ Scheduled and posted 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement & leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GARAGE\" to get started.\n🌐 autosocialmediamarketing.com\n\nauto repair shop marketing | auto detailing marketing | video editing for small business | AI video editing | Instagram reels for auto shops\n\n#AutoRepairShop #AutoDetailing #AutoShopMarketing #VideoMarketing #SmallBusinessMarketing",
+  "words": 188,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "AUTO SHOPS",
+    "bg": "blue",
+    "echo": "GARAGE",
+    "icon": "tool",
+    "lines": [
+     {
+      "t": "AUTO SHOP",
+      "c": "w"
+     },
+     {
+      "t": "OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "drivers check",
+    "echo": "QUIET",
+    "lines": [
+     {
+      "t": "YOUR PAGE",
+      "c": "w"
+     },
+     {
+      "t": "IS QUIET",
+      "c": "r",
+      "at": "weeks"
+     }
+    ],
+    "items": [
+     {
+      "label": "No posts in weeks",
+      "icon": "calendar",
+      "at": "weeks"
+     },
+     {
+      "label": "Under the hood",
+      "icon": "tool",
+      "at": "hood"
+     },
+     {
+      "label": "Editing all evening",
+      "icon": "clock",
+      "at": "evenings"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "so the shop",
+    "bg": "red",
+    "echo": "LOST",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Instagram",
+    "lines": [
+     {
+      "t": "THEY CALL",
+      "c": "w"
+     },
+     {
+      "t": "THE OTHER SHOP",
+      "c": "r",
+      "at": "road"
+     }
+    ],
+    "label": "MISSED CALL",
+    "label_c": "r",
+    "label_at": "call"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI VIDEO",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "system"
+     },
+     {
+      "t": "FOR AUTO SHOPS",
+      "c": "g",
+      "at": "fixes"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "fixes"
+   },
+   {
+    "type": "flow",
+    "at": "step one",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "LEARNS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR SHOP",
+      "c": "y",
+      "at": "services"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Brakes",
+      "icon": "cog",
+      "at": "brakes"
+     },
+     {
+      "label": "Oil changes",
+      "icon": "tool",
+      "at": "oil"
+     },
+     {
+      "label": "Ceramic coating",
+      "icon": "shield",
+      "at": "coating"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "step two",
+    "bg": "purple",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "FOR DRIVERS",
+      "c": "y",
+      "at": "questions"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "y",
+    "label_at": "questions"
+   },
+   {
+    "type": "hub",
+    "at": "with scripts",
+    "bg": "navy",
+    "echo": "MADE",
+    "lines": [
+     {
+      "t": "ALL MADE",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "music"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "scripts"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "step three",
+    "bg": "blue",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edits"
+     }
+    ],
+    "label": "NO LATE NIGHTS",
+    "label_c": "g",
+    "label_at": "nights"
+   },
+   {
+    "type": "phone",
+    "at": "step four",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "title": "Post Calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "posts"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "schedules"
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then your dashboard",
+    "bg": "navy",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "platform"
+   },
+   {
+    "type": "headline",
+    "at": "need a website",
+    "bg": "purple",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "NEED A",
+      "c": "w"
+     },
+     {
+      "t": "WEBSITE?",
+      "c": "y",
+      "at": "website"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "globe",
+    "icon_at": "too"
+   },
+   {
+    "type": "branch",
+    "at": "we also build",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Any software",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready for reels",
+    "bg": "blue",
+    "echo": "GARAGE",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "KEEP YOUR",
+      "c": "w"
+     },
+     {
+      "t": "BAYS BUSY",
+      "c": "y",
+      "at": "bays"
+     }
+    ],
+    "word": "GARAGE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "category": "mlm",
+  "title": "MLM Commission Software | Stop Running Network Marketing Payouts on Spreadsheets",
+  "cta": "TREE",
+  "script": "[confident] Most network marketing companies make this one mistake with commissions. [curious] Stay till the end, here's the fix. They run the whole team on spreadsheets. One wrong formula, and a payout goes out wrong. Members can't see their downline. Leaders wait for reports. And trust starts to slip. [confident] So we build custom MLM software around your exact plan. First, a live genealogy tree shows every member and every level. Next, commissions calculate automatically for binary, unilevel, matrix or your own custom plan. Then, every member gets a dashboard with their team, their reports and their next steps. After that, admins get clean reports in one place, without copying a single cell. [warm] And when your team needs to grow, we also handle AI social media management. New reels made around your business, edited automatically, and posted twenty-four seven on Instagram, Facebook, TikTok and YouTube. We also build websites, custom web apps and any custom software you need. One team, from idea to launch. [excited] Ready to stop fighting spreadsheets? Send us a message with the word TREE, and let's build your platform.",
+  "scenes": [],
+  "caption": "Running your MLM commissions on spreadsheets? That's the mistake ❌\nOne wrong formula and trust slips. We build custom MLM software around your exact compensation plan.\n\n✅ Live genealogy tree for every member and level\n✅ Automatic commissions for binary, unilevel, matrix or custom plans\n✅ Member dashboards and clean admin reports\n✅ Plus AI social media, websites & custom web apps from one team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"TREE\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | network marketing software | MLM commission software | genealogy tree software | custom software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #SoftwareDevelopment #SmallBusiness",
+  "words": 179,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
