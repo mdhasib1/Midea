@@ -14381,5 +14381,462 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 31,
+  "category": "video",
+  "title": "Personal Trainer Marketing | AI Video Editing & Instagram Reels for Fitness Coaches",
+  "cta": "TRAINER",
+  "script": "[confident] Personal trainers and fitness coaches, this one's for you. [curious] Stay till the end, here's the fix. People choose a trainer on Instagram before they walk into a gym. But your page shows the same old workout clip from last month. You coach clients all day. Filming and editing feels like a second job. So new clients follow the trainer who posts every day. [confident] Here's how our AI video system fixes that. Step one, it learns your training style and the questions your clients ask, like fat loss, strength or home workouts. Step two, it makes new reels around those questions, with scripts, voiceover, motion graphics, captions and music. Step three, it edits every video automatically. No editing app, no late nights. Step four, it schedules and posts twenty-four seven on Instagram, Facebook, TikTok and YouTube. Then your dashboard tracks followers, engagement and leads, all in one platform. [warm] Need a booking website too? We also build websites, custom web apps, MLM software and any custom software your business needs. One team, from idea to launch. [excited] Ready for reels that fill your sessions? Send us a message with the word TRAINER, and let's grow your business.",
+  "scenes": [],
+  "caption": "Personal trainers & fitness coaches, this one's for you 💪\nClients pick a trainer on Instagram before they ever walk into a gym. Our AI video system makes, edits and posts reels for you, built around the questions your clients ask.\n\n✅ New reels made around your training style and your clients' questions\n✅ Scripts, voiceover, motion graphics, captions & music, edited automatically\n✅ Scheduled and posted 24/7 to Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement & leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"TRAINER\" to get started.\n🌐 autosocialmediamarketing.com\n\npersonal trainer marketing | fitness coach Instagram | AI video editing | Instagram reels for personal trainers | social media for fitness business\n\n#PersonalTrainer #FitnessCoach #FitnessMarketing #VideoMarketing #SmallBusinessMarketing",
+  "words": 194,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "TRAINERS",
+    "bg": "blue",
+    "echo": "FIT",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "PERSONAL",
+      "c": "w"
+     },
+     {
+      "t": "TRAINERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "people choose",
+    "echo": "OLD",
+    "lines": [
+     {
+      "t": "YOUR PAGE",
+      "c": "w"
+     },
+     {
+      "t": "LOOKS OLD",
+      "c": "r",
+      "at": "month"
+     }
+    ],
+    "items": [
+     {
+      "label": "Same old clip",
+      "icon": "play",
+      "at": "clip"
+     },
+     {
+      "label": "Coaching all day",
+      "icon": "clock",
+      "at": "coach"
+     },
+     {
+      "label": "Editing is a 2nd job",
+      "icon": "pen",
+      "at": "editing"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "so new clients",
+    "bg": "red",
+    "echo": "LOST",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Instagram",
+    "lines": [
+     {
+      "t": "THEY FOLLOW",
+      "c": "w"
+     },
+     {
+      "t": "SOMEONE ELSE",
+      "c": "r",
+      "at": "posts"
+     }
+    ],
+    "label": "LOST CLIENTS",
+    "label_c": "r",
+    "label_at": "follow"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI VIDEO",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "system"
+     },
+     {
+      "t": "FOR TRAINERS",
+      "c": "g",
+      "at": "fixes"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "fixes"
+   },
+   {
+    "type": "flow",
+    "at": "step one",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "LEARNS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR STYLE",
+      "c": "y",
+      "at": "style"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Fat loss",
+      "icon": "trend",
+      "at": "fat"
+     },
+     {
+      "label": "Strength",
+      "icon": "zap",
+      "at": "strength"
+     },
+     {
+      "label": "Home workouts",
+      "icon": "target",
+      "at": "home"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "step two",
+    "bg": "purple",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "FOR CLIENTS",
+      "c": "y",
+      "at": "questions"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "y",
+    "label_at": "questions"
+   },
+   {
+    "type": "hub",
+    "at": "with scripts",
+    "bg": "navy",
+    "echo": "MADE",
+    "lines": [
+     {
+      "t": "ALL MADE",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "music"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Script",
+      "icon": "pen",
+      "at": "scripts"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "step three",
+    "bg": "blue",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edits"
+     }
+    ],
+    "label": "NO LATE NIGHTS",
+    "label_c": "g",
+    "label_at": "nights"
+   },
+   {
+    "type": "phone",
+    "at": "step four",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "title": "Post Calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "posts"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "schedules"
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then your dashboard",
+    "bg": "navy",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "platform"
+   },
+   {
+    "type": "headline",
+    "at": "need a booking",
+    "bg": "purple",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "NEED A",
+      "c": "w"
+     },
+     {
+      "t": "WEBSITE?",
+      "c": "y",
+      "at": "website"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "globe",
+    "icon_at": "too"
+   },
+   {
+    "type": "branch",
+    "at": "we also build",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "launch"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Any software",
+      "at": "custom software"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "ready for reels",
+    "bg": "blue",
+    "echo": "TRAINER",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "FILL YOUR",
+      "c": "w"
+     },
+     {
+      "t": "SESSIONS",
+      "c": "y",
+      "at": "sessions"
+     }
+    ],
+    "word": "TRAINER"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "category": "mlm",
+  "title": "MLM Back Office Software | Member Dashboards, Genealogy Tree & Commission Software",
+  "cta": "MEMBERS",
+  "script": "[confident] Most network marketing companies make this one mistake with their members. [curious] Stay till the end, here's the fix. Members join excited. Then they log in, and they can't see their team, their rank or their commissions. Questions pile up in your inbox. Leaders spend their nights answering the same messages. And trust slowly fades. [confident] Here's how we fix it with custom MLM software. First, every member gets a clean dashboard that works on any phone. They see their genealogy tree, their downline and their progress in one place. Next, commissions are calculated automatically, for binary, unilevel, matrix or your own custom plan. Then, reports are ready for you and your leaders, anytime, without spreadsheets. And because we build it around your plan, it can grow as your company grows. [warm] Want more members? We also run AI social media management, with reels made and posted automatically, twenty-four seven. One team, from idea to launch. [excited] Ready to give your members a back office they love? Send us a message with the word MEMBERS, and let's build your MLM software.",
+  "scenes": [],
+  "caption": "Most network marketing companies make this one mistake with their members 🌳\nWhen members can't see their team, rank or commissions, questions pile up and trust fades. Custom MLM software fixes that.\n\n✅ Member dashboards that work on any phone\n✅ Genealogy tree and downline in one place\n✅ Automatic commissions for binary, unilevel, matrix or custom plans\n✅ Reports for you and your leaders, no spreadsheets\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MEMBERS\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | network marketing software | MLM back office | genealogy tree software | MLM commission software\n\n#MLMSoftware #NetworkMarketing #DirectSales #SoftwareDevelopment #BusinessAutomation",
+  "words": 177,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
