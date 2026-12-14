@@ -11145,6 +11145,466 @@
   "caption": "Most law firms & accounting offices make this website mistake ⚖️\nOld, slow on a phone, and no easy way to book a call? Visitors leave and call someone else. We design fast, clean websites built to turn visitors into clients.\n\n✅ Modern website design that works great on every phone\n✅ Simple booking, contact forms & clear calls to action\n✅ Custom web apps, client portals & any custom software\n✅ AI social media: reels made, edited & posted 24/7\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SITE\" to get started.\n🌐 autosocialmediamarketing.com\n\nlaw firm website design | accounting firm website | professional services web design | web development for small business | client portal development\n\n#LawFirmMarketing #WebsiteDesign #AccountingFirm #WebDevelopment #SmallBusinessWebsite",
   "words": 195,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     },
+     {
+      "t": "LAW & CPA",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "the site looks",
+    "echo": "OLD SITE",
+    "lines": [
+     {
+      "t": "YOUR SITE",
+      "c": "w"
+     },
+     {
+      "t": "IS HURTING",
+      "c": "r",
+      "at": "old"
+     }
+    ],
+    "items": [
+     {
+      "label": "Looks old",
+      "icon": "layout",
+      "at": "old"
+     },
+     {
+      "label": "Slow on phone",
+      "icon": "phone",
+      "at": "slow"
+     },
+     {
+      "label": "No booking",
+      "icon": "calendar",
+      "at": "book"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "a visitor lands",
+    "bg": "red",
+    "echo": "LOST",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "VISITORS",
+      "c": "w"
+     },
+     {
+      "t": "LEAVE",
+      "c": "r",
+      "at": "confused"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Lands on page",
+      "icon": "globe",
+      "at": "lands"
+     },
+     {
+      "label": "Gets confused",
+      "icon": "x",
+      "at": "confused"
+     },
+     {
+      "label": "Calls someone else",
+      "icon": "phone",
+      "at": "someone"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "so we design",
+    "bg": "blue",
+    "echo": "CLIENTS",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "WEBSITES",
+      "c": "w"
+     },
+     {
+      "t": "THAT TURN",
+      "c": "y",
+      "at": "turn"
+     },
+     {
+      "t": "VISITORS",
+      "c": "g",
+      "at": "visitors"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "target",
+    "icon_at": "clients"
+   },
+   {
+    "type": "hub",
+    "at": "first we learn",
+    "bg": "teal",
+    "echo": "LEARN",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR FIRM",
+      "c": "y",
+      "at": "services"
+     }
+    ],
+    "center": "Your firm",
+    "center_icon": "briefcase",
+    "nodes": [
+     {
+      "label": "Services",
+      "icon": "layers",
+      "at": "services"
+     },
+     {
+      "label": "Clients",
+      "icon": "users",
+      "at": "clients"
+     },
+     {
+      "label": "Top questions",
+      "icon": "message",
+      "at": "ask"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next we design",
+    "bg": "blue",
+    "echo": "FAST",
+    "screen": "list",
+    "title": "Your Firm",
+    "rows": [
+     "Practice areas",
+     "About us",
+     "Book a call",
+     "Contact"
+    ],
+    "lines": [
+     {
+      "t": "CLEAN & FAST",
+      "c": "w",
+      "at": "clean"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "branch",
+    "at": "then we add",
+    "bg": "navy",
+    "echo": "NEXT STEP",
+    "lines": [
+     {
+      "t": "A CLEAR",
+      "c": "w"
+     },
+     {
+      "t": "NEXT STEP",
+      "c": "y",
+      "at": "next"
+     }
+    ],
+    "root": {
+     "label": "Your website",
+     "icon": "globe"
+    },
+    "children": [
+     {
+      "label": "Booking",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "Contact forms",
+      "icon": "mail",
+      "at": "contact"
+     },
+     {
+      "label": "Calls to action",
+      "icon": "target",
+      "at": "calls"
+     }
+    ]
+   },
+   {
+    "type": "tree",
+    "at": "need more",
+    "bg": "teal",
+    "echo": "SOFTWARE",
+    "lines": [
+     {
+      "t": "ANY CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "root": "Your firm",
+    "at_l2": "apps",
+    "at_l3": "portals",
+    "features": [
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "Client portals",
+      "icon": "lock",
+      "at": "portals"
+     },
+     {
+      "label": "MLM software",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Custom tools",
+      "icon": "tool",
+      "at": "needs"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "we can keep",
+    "bg": "blue",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA TOO",
+      "c": "y",
+      "at": "social"
+     }
+    ],
+    "label": "NEW REELS",
+    "label_c": "y",
+    "label_at": "reels"
+   },
+   {
+    "type": "timeline",
+    "at": "our ai",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "MADE, EDITED",
+      "c": "w"
+     },
+     {
+      "t": "POSTED 24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Client needs",
+      "icon": "users",
+      "at": "needs"
+     },
+     {
+      "label": "New reel",
+      "icon": "play",
+      "at": "edits"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "pen",
+      "at": "automatically"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "seven"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "teal",
+    "echo": "EVERYWHERE",
+    "lines": [
+     {
+      "t": "EVERY",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "facebook"
+     }
+    ],
+    "top": 620,
+    "size": 160,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "navy",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT",
+      "c": "w"
+     },
+     {
+      "t": "ALL IN ONE",
+      "c": "y",
+      "at": "one"
+     }
+    ],
+    "label": "LEADS",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "SITE",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "A SITE THAT",
+      "c": "w"
+     },
+     {
+      "t": "WORKS HARD",
+      "c": "y",
+      "at": "hard"
+     }
+    ],
+    "word": "SITE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
