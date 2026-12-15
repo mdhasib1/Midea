@@ -18080,7 +18080,497 @@
   "caption": "Med spa owners, this one's for you ✨\nYou do amazing work, but your Instagram goes quiet when you're busy. We make new reels around your treatments and post them automatically.\n\n✅ AI content plans built around your treatments and clients' questions\n✅ Reels made from your clips with voiceover, captions and music\n✅ Automatic posting 24/7 on Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GLOW\" to get started.\n🌐 autosocialmediamarketing.com\n\nmed spa marketing | med spa social media management | AI social media management | Instagram reels for med spas | aesthetic clinic marketing\n\n#MedSpaMarketing #MedSpa #SocialMediaMarketing #SmallBusinessMarketing #InstagramReels",
   "words": 179,
   "brand": "en",
-  "hook_type": 2
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "MED SPA OWNERS",
+    "bg": "blue",
+    "echo": "GLOW",
+    "icon": "star",
+    "lines": [
+     {
+      "t": "MED SPA",
+      "c": "w"
+     },
+     {
+      "t": "OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOU",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "you do amazing",
+    "bg": "teal",
+    "echo": "WORK",
+    "lines": [
+     {
+      "t": "AMAZING",
+      "c": "w"
+     },
+     {
+      "t": "WORK",
+      "c": "g",
+      "at": "work"
+     },
+     {
+      "t": "EVERY DAY",
+      "c": "y",
+      "at": "every"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "star",
+    "icon_at": "work"
+   },
+   {
+    "type": "phone",
+    "at": "but your instagram",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Spa",
+    "lines": [
+     {
+      "t": "QUIET FOR",
+      "c": "w"
+     },
+     {
+      "t": "WEEKS",
+      "c": "r",
+      "at": "weeks"
+     }
+    ],
+    "label": "NO POSTS",
+    "label_c": "r",
+    "label_at": "weeks"
+   },
+   {
+    "type": "cards",
+    "at": "no time to film",
+    "echo": "TIME",
+    "lines": [
+     {
+      "t": "NO TIME",
+      "c": "w"
+     },
+     {
+      "t": "FOR CONTENT",
+      "c": "r",
+      "at": "edit"
+     }
+    ],
+    "items": [
+     {
+      "label": "No filming",
+      "icon": "camera",
+      "at": "film"
+     },
+     {
+      "label": "No editing",
+      "icon": "pen",
+      "at": "edit"
+     },
+     {
+      "label": "No posting",
+      "icon": "x",
+      "at": "post"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "your clients are",
+    "bg": "red",
+    "echo": "FEED",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY PICK",
+      "c": "w",
+      "at": "pick"
+     },
+     {
+      "t": "WHO SHOWS UP",
+      "c": "y",
+      "at": "shows"
+     }
+    ],
+    "top": 660,
+    "size": 140,
+    "icon": "users",
+    "icon_at": "clients"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "GROW",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "ALL-IN-ONE",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "layers",
+    "icon_at": "platform"
+   },
+   {
+    "type": "hub",
+    "at": "first our ai",
+    "bg": "teal",
+    "echo": "AI",
+    "lines": [
+     {
+      "t": "AI PLANS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CONTENT",
+      "c": "y",
+      "at": "content"
+     }
+    ],
+    "center": "Your spa",
+    "center_icon": "star",
+    "nodes": [
+     {
+      "label": "AI plan",
+      "icon": "bot",
+      "at": "ai"
+     },
+     {
+      "label": "Treatments",
+      "icon": "layers",
+      "at": "treatments"
+     },
+     {
+      "label": "Clients",
+      "icon": "users",
+      "at": "clients"
+     },
+     {
+      "label": "Questions",
+      "icon": "message",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "next we turn",
+    "bg": "purple",
+    "echo": "REELS",
+    "kicker": "NEW REELS",
+    "lines": [
+     {
+      "t": "CLIPS TO",
+      "c": "w"
+     },
+     {
+      "t": "REELS",
+      "c": "y",
+      "at": "reels"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Clips",
+      "icon": "camera",
+      "at": "clips"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Captions",
+      "icon": "pen",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every reel",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "AUTO",
+    "label_c": "y",
+    "label_at": "automatically"
+   },
+   {
+    "type": "branch",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "EVERY",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "root": {
+     "label": "Your reel",
+     "icon": "play"
+    },
+    "children": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "YouTube",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "navy",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Dashboard",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "TRACKED",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "headline",
+    "at": "and when clients",
+    "bg": "purple",
+    "echo": "READY",
+    "lines": [
+     {
+      "t": "LOOKS AS",
+      "c": "w",
+      "at": "looks"
+     },
+     {
+      "t": "GOOD AS",
+      "c": "y",
+      "at": "good"
+     },
+     {
+      "t": "YOUR WORK",
+      "c": "g",
+      "at": "work"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "message",
+    "icon_at": "message"
+   },
+   {
+    "type": "timeline",
+    "at": "need a website",
+    "bg": "teal",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "WEBSITE +",
+      "c": "w"
+     },
+     {
+      "t": "BOOKING",
+      "c": "y",
+      "at": "booking"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Booking",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "Design",
+      "icon": "layout",
+      "at": "design"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "navy",
+    "echo": "FILL",
+    "lines": [
+     {
+      "t": "FILL YOUR",
+      "c": "w"
+     },
+     {
+      "t": "FEED",
+      "c": "y",
+      "at": "feed"
+     },
+     {
+      "t": "+ CALENDAR",
+      "c": "g",
+      "at": "calendar"
+     }
+    ],
+    "top": 660,
+    "size": 140,
+    "icon": "calendar",
+    "icon_at": "calendar"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "GLOW",
+      "c": "y",
+      "at": "glow"
+     }
+    ],
+    "word": "GLOW"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  },
  {
   "id": 40,
