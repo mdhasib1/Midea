@@ -1,0 +1,727 @@
+{
+ "story_id": 1,
+ "part": 3,
+ "parts_total": 3,
+ "title": "রফিকের ফেরা",
+ "end_line": "আপনার প্রবাসী মানুষটাকে আজ একটা ফোন দিন",
+ "timeline_note": "Year 6. Noor is 3. Rafik's last visit was 4 years ago. Mother dies at dawn, burial after Zuhr the same day (Muslim custom); Rafik reaches the village in the afternoon, after the burial.",
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "vK5SRcN4hEqPNzagajAj"
+  },
+  "rafik": {
+   "name": "রফিক",
+   "voice": "vk91MhJE73Z3oZlv7LCD"
+  },
+  "mim": {
+   "name": "মিম",
+   "voice": "bAflOx3qWJ0dSskWpOUH"
+  },
+  "sathi": {
+   "name": "সাথী",
+   "voice": "bryAGjUvyuKznXufUdjk"
+  },
+  "noor": {
+   "name": "নূর",
+   "voice": "R2uhvdwof9yeSKHWh3sX"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[sad] আগের পর্বে দেখেছি, রফিকের মা খুব অসুস্থ। কিন্তু সুপারভাইজার ছুটি দিচ্ছে না।",
+   "gen": "9kwqkP6JhAUcyvfEKyPO",
+   "dur": 7.52,
+   "env": "01122110026777576896878963111000047776899875126765443221100000000455536689999843459978864210000"
+  },
+  {
+   "id": 2,
+   "who": "narrator",
+   "text": "সেই রাতে ক্যাম্পের সবাই রফিকের পাশে দাঁড়ায়। পরদিন সবাই মিলে কোম্পানির ম্যানেজারের কাছে যায়।",
+   "gen": "YTR1NuFgDwQ2ZfWMsgyo",
+   "dur": 6.72,
+   "env": "1599875542365454356995345545444443222000000005976633367997653245445556766633322221000"
+  },
+  {
+   "id": 3,
+   "who": "rafik",
+   "text": "[sad] স্যার, আমার মা হয়তো আর বেশিদিন নেই। একবার শুধু মাকে দেখতে দিন।",
+   "gen": "8XigL7lZyrvzaJ7xRDzp",
+   "dur": 5.84,
+   "env": "00123899311111124689989984576444665322100010011003544433389864454223331000"
+  },
+  {
+   "id": 4,
+   "who": "narrator",
+   "text": "অবশেষে কোম্পানি ছুটি দেয়, পাসপোর্ট ফেরত দেয়। টিকিটের টাকা কম পড়লে ক্যাম্পের ভাইয়েরা মিলে সাহায্য করে।",
+   "gen": "KJcOKGnthOi0aC8dkQY4",
+   "dur": 7.52,
+   "env": "48998767647756545455220000068635631675323100000099598797646877985432686675357765544564222211000"
+  },
+  {
+   "id": 5,
+   "who": "narrator",
+   "text": "রফিক মায়ের জন্য কেনে নরম একটা শাল, মিমের জন্য সেই লাল জামা, আর নূরের জন্য একটা পুতুল।",
+   "gen": "oOb2FNetMa1GnWb6gegt",
+   "dur": 7.44,
+   "env": "0698686113699656765687534564334343100000158996775445664577543111000045335997665523444244221000"
+  },
+  {
+   "id": 6,
+   "who": "narrator",
+   "text": "প্লেনে বসে সে মনে মনে বলে, মা, আর কয়েক ঘণ্টা। একটু অপেক্ষা করো।",
+   "gen": "vfO3aBKsWrdLTfYPXlQ7",
+   "dur": 6.0,
+   "env": "0999999766568777666677652000000256753110001366455222111000003302553322111000"
+  },
+  {
+   "id": 7,
+   "who": "narrator",
+   "text": "ঢাকায় নেমে ফোন অন করতেই মিমের অনেকগুলো মিসড কল। রফিক ফোন দেয়। ওপাশে মিম কিছু বলতে পারে না, শুধু কাঁদে।",
+   "gen": "saRKnE9qMiIIQDvuZGXs",
+   "dur": 8.72,
+   "env": "36989999653587458768779943689731489568644322100000008999244322100001588776567544544544433210000123331332100000"
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "text": "বাস, তারপর সিএনজি, তারপর কাদামাটির পথ। বিকেলে বাড়ির উঠানে অনেক মানুষ। কেউ কিছু বলে না।",
+   "gen": "kyy9T9MeFAn3ta9Fy5Kc",
+   "dur": 7.76,
+   "env": "26995454210069767589986642005635528977432111110000003997978987554542247733311110000244444444321000"
+  },
+  {
+   "id": 9,
+   "who": "sathi",
+   "text": "[sad] মা আজ ভোরে চলে গেছেন। জোহরের পর জানাজা হয়ে গেছে।",
+   "gen": "aqwAZv8woiflhyzBlUqB",
+   "dur": 5.44,
+   "env": "004899641001476215654577653233100000036997862898312787677675432321000"
+  },
+  {
+   "id": 10,
+   "who": "mim",
+   "text": "[sad] ভাইয়া, মা শেষ পর্যন্ত দরজার দিকে তাকিয়ে ছিল। বলছিল, আমার রফিক আসবে।",
+   "gen": "xqegD8FSLwr4TsYWJLu2",
+   "dur": 6.8,
+   "env": "00236767631000146534422333344565454233322233122210000001899249994024667863345311210000"
+  },
+  {
+   "id": 11,
+   "who": "narrator",
+   "text": "রফিক মায়ের কবরের পাশে বসে পড়ে। হাতের শালটা মাটির ওপর রাখে।",
+   "gen": "IPEz7S028k9xMjSV0BU0",
+   "dur": 5.12,
+   "env": "39969931269963775653444334322210000004566446556533554542222211000"
+  },
+  {
+   "id": 12,
+   "who": "rafik",
+   "text": "[sad] মা, দেখো, তোমার জন্য শাল এনেছি। আর একটু অপেক্ষা করতে পারলে না?",
+   "gen": "eWV4bemlUvDRz0oMtXfZ",
+   "dur": 6.56,
+   "env": "00111113799621111355343111111124775566799984222111110112111211453333322233222110000"
+  },
+  {
+   "id": 13,
+   "who": "narrator",
+   "text": "হঠাৎ পেছন থেকে ছোট্ট একটা হাত তার জামা টানে। তিন বছরের নূর।",
+   "gen": "eaMAMrb9oVJajdc0rapZ",
+   "dur": 5.36,
+   "env": "17899713677654443442255256599411565675422100000007998755653453100000"
+  },
+  {
+   "id": 14,
+   "who": "noor",
+   "text": "তুমি… ফোনের আব্বু?",
+   "gen": "PDBBr1vyAstyoWD4lafq",
+   "dur": 2.16,
+   "env": "0479999741000012456654564100"
+  },
+  {
+   "id": 15,
+   "who": "narrator",
+   "text": "[softly] রফিক মেয়েকে বুকে জড়িয়ে ধরে। এতদিনের জমানো কান্না সেদিন আর থামে না।",
+   "gen": "S08SEeRP51Bapr8SxRJ4",
+   "dur": 5.92,
+   "env": "001895773213785653455433332210000001778999988877556676314555422443232211000"
+  },
+  {
+   "id": 16,
+   "who": "narrator",
+   "text": "সেই রাতে মায়ের বালিশের নিচে পাওয়া যায় রফিকের একটা পুরনো ছবি, যত্ন করে ভাঁজ করা।",
+   "gen": "JaulAEckk1v25vMp4Nz0",
+   "dur": 6.32,
+   "env": "14999967766799858966787665676664212554444323203665423210000013541443442332222100"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "রফিক বোঝে, সে টাকা পাঠিয়েছে ঠিকই। কিন্তু মায়ের সবচেয়ে দরকার ছিল সে নিজে।",
+   "gen": "7dOAorCsyHeYnMtEHQoe",
+   "dur": 6.4,
+   "env": "069977479864311001586786566687666862210000057786556544321599764555554345535542100"
+  },
+  {
+   "id": 18,
+   "who": "narrator",
+   "text": "[sad] প্রবাসীরা দেশে টাকা পাঠান। ঘর ওঠে, বোনের পড়াশোনা চলে। কিন্তু তারা হারিয়ে ফেলেন মায়ের শেষ কথা, সন্তানের প্রথম ডাক।",
+   "gen": "H74VooZCPRzbiB26BJ0l",
+   "dur": 10.08,
+   "env": "0189999776686334433333210000014556654552100035676355443222110000000016778899789858998776555576232321000002376334312224432211100"
+  },
+  {
+   "id": 19,
+   "who": "narrator",
+   "text": "আপনার পরিবারের যে মানুষটা প্রবাসে আছেন, আজই তাকে একটা ফোন দিন। বলুন, আমরা তোমাকে ভালোবাসি।",
+   "gen": "K9WP5ZTbQMxIyyPPKzH2",
+   "dur": 6.8,
+   "env": "07778489989769955434357776555532100147877554443332110000039985200034434454345533310000"
+  },
+  {
+   "id": 20,
+   "who": "narrator",
+   "text": "কমেন্টে লিখুন আপনি কোন দেশে আছেন। আর ফলো করে রাখুন, সামনে আসছে নতুন গল্প।",
+   "gen": "DhUMuBEDfcZv29EQHYDA",
+   "dur": 5.84,
+   "env": "07998886564335543367775432210000044238989998443100255556446644655543111000"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "w1",
+     "x": 170,
+     "y": 1720,
+     "s": 0.72,
+     "mute": true,
+     "face": "sad",
+     "pose": "sit",
+     "outfit": "work"
+    },
+    {
+     "c": "w2",
+     "x": 930,
+     "y": 1700,
+     "s": 0.8,
+     "mute": true,
+     "face": "sad",
+     "flip": true,
+     "outfit": "work"
+    },
+    {
+     "c": "rafik",
+     "x": 560,
+     "s": 1.1,
+     "face": "sad",
+     "pose": "sit",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "at": "পরদিন সবাই",
+   "bg": "payoffice",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "chars": [
+    {
+     "c": "w1",
+     "x": 620,
+     "y": 1720,
+     "s": 0.82,
+     "mute": true,
+     "face": "worried",
+     "outfit": "work"
+    },
+    {
+     "c": "w3",
+     "x": 780,
+     "y": 1700,
+     "s": 0.82,
+     "mute": true,
+     "face": "worried",
+     "outfit": "work"
+    },
+    {
+     "c": "rafik",
+     "x": [
+      200,
+      420
+     ],
+     "s": 1.1,
+     "face": "worried",
+     "outfit": "work",
+     "pose": "walk",
+     "mute": true,
+     "dt2": 2.0
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "bg": "payoffice",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "chars": [
+    {
+     "c": "manager",
+     "x": 300,
+     "s": 1.15,
+     "face": "neutral",
+     "mute": true
+    },
+    {
+     "c": "rafik",
+     "x": 790,
+     "s": 1.15,
+     "face": "cry",
+     "flip": true,
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "camp",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "w1",
+     "x": 190,
+     "y": 1760,
+     "s": 0.85,
+     "mute": true,
+     "face": "smile",
+     "outfit": "work"
+    },
+    {
+     "c": "w3",
+     "x": 900,
+     "y": 1760,
+     "s": 0.85,
+     "mute": true,
+     "face": "smile",
+     "outfit": "work",
+     "flip": true
+    },
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.15,
+     "face": "cry",
+     "outfit": "work",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "bg": "market",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 420,
+     "s": 1.1,
+     "face": "smile",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "bg": "plane_seat",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 740,
+     "y": 1760,
+     "s": 0.95,
+     "pose": "sit",
+     "flip": true,
+     "face": "sad",
+     "look": -1,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "airport_arr",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 560,
+     "s": 1.2,
+     "face": "worried",
+     "prop": "phone",
+     "bag": true,
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "mim",
+    "face": "cry"
+   }
+  },
+  {
+   "line": 8,
+   "bg": "field",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": [
+      1150,
+      420
+     ],
+     "s": 1.05,
+     "face": "worried",
+     "pose": "walk",
+     "flip": true,
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "at": "বিকেলে বাড়ির",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "w4",
+     "x": 150,
+     "y": 1650,
+     "s": 0.7,
+     "mute": true,
+     "face": "sad"
+    },
+    {
+     "c": "w2",
+     "x": 330,
+     "y": 1640,
+     "s": 0.68,
+     "mute": true,
+     "face": "sad"
+    },
+    {
+     "c": "w1",
+     "x": 920,
+     "y": 1650,
+     "s": 0.7,
+     "mute": true,
+     "face": "sad",
+     "flip": true
+    },
+    {
+     "c": "rafik",
+     "x": 620,
+     "s": 1.1,
+     "face": "worried",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sathi",
+     "x": 250,
+     "s": 1.0,
+     "face": "cry"
+    },
+    {
+     "c": "mim",
+     "x": 480,
+     "s": 0.95,
+     "face": "cry"
+    },
+    {
+     "c": "rafik",
+     "x": 820,
+     "s": 1.15,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "bg": "graveyard",
+   "tint": "dusk",
+   "shawl": true,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 880,
+     "y": 1820,
+     "s": 0.95,
+     "pose": "sit",
+     "flip": true,
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "bg": "graveyard",
+   "tint": "dusk",
+   "shawl": true,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 880,
+     "y": 1820,
+     "s": 0.95,
+     "pose": "sit",
+     "flip": true,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "noor",
+     "x": [
+      100,
+      560
+     ],
+     "y": 1840,
+     "s": 0.55,
+     "face": "neutral",
+     "pose": "walk",
+     "dt2": 1.0
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "bg": "graveyard",
+   "tint": "dusk",
+   "shawl": true,
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "chars": [
+    {
+     "c": "noor",
+     "x": 600,
+     "y": 1840,
+     "s": 0.6,
+     "face": "neutral"
+    },
+    {
+     "c": "rafik",
+     "x": 860,
+     "y": 1820,
+     "s": 0.95,
+     "pose": "sit",
+     "flip": true,
+     "face": "cry",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "bg": "graveyard",
+   "tint": "dusk",
+   "shawl": true,
+   "fx": "dust",
+   "zoom": [
+    1.15,
+    1.25
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 760,
+     "y": 1820,
+     "s": 0.95,
+     "pose": "sit",
+     "flip": true,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "noor",
+     "x": 660,
+     "y": 1850,
+     "s": 0.6,
+     "face": "cry",
+     "z": 1,
+     "mute": true,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "bg": "bedside",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.05,
+     "pose": "sit",
+     "face": "cry",
+     "prop": "photo",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "bg": "village_river",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": []
+  },
+  {
+   "line": 18,
+   "at": "কিন্তু তারা",
+   "bg": "room",
+   "tint": "sepia",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mother",
+     "x": 540,
+     "s": 1.15,
+     "face": "happy",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 19,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "w2",
+     "x": 540,
+     "s": 1.2,
+     "face": "happy",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "sathi",
+    "face": "happy",
+    "label": "পরিবার"
+   }
+  },
+  {
+   "line": 20,
+   "bg": "village_river",
+   "tint": "day",
+   "zoom": [
+    1.05,
+    1.0
+   ],
+   "chars": []
+  }
+ ],
+ "voice_flow": "GRMScK6lcKkj7HCJnfvW"
+}

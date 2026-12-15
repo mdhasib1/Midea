@@ -53,6 +53,8 @@ const CH={
  w2:{skin:'#B07A52',hair:'#211812',shirt:'#7A8F5C',shirt2:'#5F7347',low:'#3a4250',type:'m',hairStyle:'young',beard:true},
  w3:{skin:'#8F5E40',hair:'#120d0a',shirt:'#9A6B9E',shirt2:'#7C5280',low:'#3a4250',type:'m',hairStyle:'short'},
  w4:{skin:'#A97352',hair:'#1c140f',shirt:'#C0763A',shirt2:'#9E5C27',low:'#3a4250',type:'m',hairStyle:'back',mustache:true},
+ manager:{skin:'#B07A52',hair:'#1a130e',shirt:'#E5E7EB',shirt2:'#9CA3AF',low:'#1F2937',type:'m',hairStyle:'back',mustache:true},
+ noor:{skin:'#D19A6E',hair:'#140d0a',kameez:'#F472B6',kameez2:'#DB2777',orna:'#FDE68A',low:'#FBCFE8',type:'g'},
  sathi:{skin:'#CC9168',hair:'#120c09',saree:'#C2185B',border:'#FFD54A',blouse:'#FFD54A',type:'f',cover:false},
 };
 const WORK={shirt:'#5B7A99',shirt2:'#46617C',low:'#3a4250'};
@@ -126,6 +128,8 @@ function arm(x,y,a1,a2,col,col2,sk,len=1,sleeve='long',prop=''){ // shoulder x,y
 }
 function character(id,st){ // feet at 0,0, ~1000 tall
  const o=Object.assign({},CH[id]);if(st.outfit==='work'&&o.type==='m')Object.assign(o,WORK);
+ if(st.outfit==='groom')Object.assign(o,{shirt:'#F5E6C8',shirt2:'#D4AF37',low:'#F5E6C8'});
+ if(st.outfit==='bride')Object.assign(o,{saree:'#C1121F',border:'#F5C542',blouse:'#C1121F',cover:true});
  const t=st.t,br=1+Math.sin(t*2.1+st.seed)*.006,tk=st.talking;
  const hx=Math.sin(t*.9+st.seed)*3+(tk?Math.sin(t*5.3)*2.2:0),hr=Math.sin(t*.7+st.seed)*1.6+(tk?Math.sin(t*3.1+1)*2.2:0);
  let s='',sk=o.skin;
@@ -138,6 +142,8 @@ function character(id,st){ // feet at 0,0, ~1000 tall
  if(st.prop==='earring'){la1=-40;la2=-70;lprop='earring'}
  if(st.prop==='book'){ra1=-20;ra2=-88;rprop='book'}
  if(st.prop==='spade'){const w=Math.sin(t*3.2);ra1=-35+w*22;ra2=-50+w*15;la1=35-w*22;la2=50;rprop='spade'}
+ if(st.prop==='photo'){ra1=-30;ra2=-100}
+ if(st.prop==='baby'||st.prop==='plate'){ra1=-35;ra2=-95;la1=35;la2=95}
  if(st.prop==='bricks'){ra1=-168;ra2=-12;la1=-168;la2=-12}
  if(st.prop==='wipe'){ra1=-150;ra2=-128+Math.sin(t*6)*10}
  if(st.pose==='walk'){const w=Math.sin(t*6);if(!st.prop){ra1=w*18;la1=-w*18}}
@@ -150,8 +156,10 @@ function character(id,st){ // feet at 0,0, ~1000 tall
  s+=`<g transform="translate(0 ${dy}) scale(1 ${br})">`;
  if(o.type==='m'){
   // legs / lungi or pants
-  if(!sit)s+=`<path d="M-80 ${-legH-20} L-92 -20 L-20 -20 L0 ${-legH+60} L20 -20 L92 -20 L80 ${-legH-20}Z" fill="${o.low}" stroke="${OL}" stroke-width="3"/>`;
-  if(!sit)s+=`<ellipse cx="-56" cy="-10" rx="44" ry="16" fill="#3b2a20"/><ellipse cx="56" cy="-10" rx="44" ry="16" fill="#3b2a20"/>`;
+  const wk=st.pose==='walk'?Math.sin(t*6)*16:0;
+  if(wk){for(const [lx,a] of [[-42,wk],[42,-wk]])s+=`<g transform="translate(${lx} ${-legH-10}) rotate(${a})"><rect x="-46" y="0" width="92" height="${legH}" rx="22" fill="${o.low}" stroke="${OL}" stroke-width="3"/><ellipse cx="8" cy="${legH}" rx="48" ry="16" fill="#3b2a20"/></g>`}
+  else if(!sit)s+=`<path d="M-80 ${-legH-20} L-92 -20 L-20 -20 L0 ${-legH+60} L20 -20 L92 -20 L80 ${-legH-20}Z" fill="${o.low}" stroke="${OL}" stroke-width="3"/>`;
+  if(!sit&&!wk)s+=`<ellipse cx="-56" cy="-10" rx="44" ry="16" fill="#3b2a20"/><ellipse cx="56" cy="-10" rx="44" ry="16" fill="#3b2a20"/>`;
   // back arm
   s+=arm(-112,-700,-la1,-la2,o.shirt,o.shirt2,sk,1,'long',lprop);
   // torso (kurta/shirt)
@@ -189,6 +197,10 @@ function character(id,st){ // feet at 0,0, ~1000 tall
  if(o.type==='g')s+=`<path d="M-70 ${hy+40} C-110 ${hy+120} -96 ${hy+220} -84 ${hy+260}" stroke="${o.hair}" stroke-width="22" fill="none" stroke-linecap="round"/><path d="M70 ${hy+40} C110 ${hy+120} 96 ${hy+220} 84 ${hy+260}" stroke="${o.hair}" stroke-width="22" fill="none" stroke-linecap="round"/><circle cx="-84" cy="${hy+262}" r="10" fill="#E0567A"/><circle cx="84" cy="${hy+262}" r="10" fill="#E0567A"/>`;
  if(o.type==='f'&&!o.cover)s+=`<circle cx="0" cy="${hy-70}" r="44" fill="${o.hair}" stroke="${OL}" stroke-width="2"/>`;
  s+=`<g transform="translate(${hx} ${hy}) rotate(${hr})">${face(o,st)}</g>`;
+ if(st.prop==='baby'){const by=o.type==='g'?-520:-620;s+=`<g transform="translate(0 ${by})"><ellipse cx="0" cy="0" rx="120" ry="62" fill="#FDE68A" stroke="${OL}" stroke-width="4"/><path d="M-120 0 Q0 40 120 0" stroke="#F59E0B" stroke-width="6" fill="none"/><circle cx="-70" cy="-16" r="44" fill="${o.skin}" stroke="${OL}" stroke-width="3"/><path d="M-86 -20 q6 4 12 0 M-62 -20 q6 4 12 0" stroke="${OL}" stroke-width="3" fill="none"/><path d="M-76 2 q6 5 12 0" stroke="${OL}" stroke-width="3" fill="none"/></g>`}
+ if(st.prop==='photo'){s+=`<g transform="translate(70 -560) rotate(-8)"><rect x="-50" y="-62" width="100" height="124" fill="#F8F4E8" stroke="${OL}" stroke-width="4"/><rect x="-38" y="-50" width="76" height="80" fill="#C9A06A"/><circle cx="0" cy="-22" r="16" fill="#8B5E3C"/><path d="M-26 30 q26 -36 52 0z" fill="#5E93B8"/><path d="M-50 0 H50" stroke="rgba(0,0,0,.25)" stroke-width="3"/></g>`}
+ if(st.prop==='plate'){s+=`<g transform="translate(0 -500)"><ellipse rx="120" ry="30" fill="#E5E7EB" stroke="${OL}" stroke-width="4"/><ellipse cx="-30" cy="-10" rx="50" ry="14" fill="#D4A55A"/><ellipse cx="40" cy="-8" rx="34" ry="12" fill="#F2B134"/></g>`}
+ if(st.outfit==='groom')s+=`<path d="M-90 -720 Q0 -520 90 -720" stroke="#F59E0B" stroke-width="26" fill="none" stroke-dasharray="18 8"/><path d="M-90 -720 Q0 -540 90 -720" stroke="#E11D48" stroke-width="10" fill="none" stroke-dasharray="8 18"/>`;
  if(st.prop==='bricks')s+=`<g transform="translate(0 ${hy-150})">${[0,1,2].map(r=>[0,1].map(c=>`<rect x="${-110+c*110+(r%2)*20}" y="${-r*50}" width="100" height="48" fill="#B5472E" stroke="${OL}" stroke-width="3"/>`).join('')).join('')}</g>`;
  if(st.sweat)s+=`<path d="M60 ${hy-40+((t*40)%60)} q-7 12 0 16 q7 -4 0 -16Z" fill="#8fd3ff" stroke="#4aa3d8" stroke-width="1.5"/>`;
  s+='</g>';
@@ -249,13 +261,13 @@ function background(name,tint,t,lt=0){
   const fl=tint==='night'?(.85+Math.sin(t*9)*.08+Math.sin(t*23)*.05):0;
   s+=`<g transform="translate(900 860)"><rect x="-24" y="-30" width="48" height="30" fill="#7a6a4a" stroke="${OL}" stroke-width="3"/><path d="M-30 -30 C-40 -90 40 -90 30 -30Z" fill="rgba(255,240,200,.5)" stroke="${OL}" stroke-width="3"/><ellipse cx="0" cy="-62" rx="8" ry="16" fill="#FFB020"/><path d="M-20 -105 Q0 -125 20 -105" stroke="${OL}" stroke-width="4" fill="none"/></g>`;
   if(tint==='night')s+=`<radialGradient id="lamp"><stop offset="0" stop-color="rgba(255,190,90,${.5*fl})"/><stop offset="1" stop-color="rgba(255,190,90,0)"/></radialGradient><circle cx="900" cy="800" r="520" fill="url(#lamp)"/>`;
- }else if(name==='airport'){
+ }else if(name==='airport'||name==='airport_arr'){
   s+=`<rect width="1080" height="1920" fill="#E8EEF2"/><rect x="0" y="200" width="1080" height="760" fill="#BFE3F7" stroke="#94A3B8" stroke-width="8"/>`;
   s+=cloud(300+((t*10)%1400)-300,420,.9);
   s+=`<g transform="translate(${-200+((t*35)%1500)} 560)"><path d="M0 0 L240 0 C270 0 290 10 300 20 L240 28 L0 28Z" fill="#fff" stroke="#64748B" stroke-width="3"/><path d="M110 10 L60 -50 L90 -50 L170 10Z" fill="#E11D48"/><path d="M20 4 L0 -40 L24 -40 L50 4Z" fill="#E11D48"/></g>`;
   s+=`<path d="M0 880 L1080 880 L1080 960 L0 960Z" fill="#7D8B99"/>`;
   for(let i=0;i<7;i++)s+=`<line x1="${i*180}" y1="200" x2="${i*180}" y2="960" stroke="#94A3B8" stroke-width="10"/>`;
-  s+=`<rect x="250" y="110" width="440" height="80" rx="12" fill="#1F2937"/><text x="470" y="164" text-anchor="middle" font-family="HS" font-weight="700" font-size="40" fill="#FACC15">বহির্গমন  DEPARTURE ✈</text>`;
+  s+=`<rect x="250" y="110" width="440" height="80" rx="12" fill="#1F2937"/><text x="470" y="164" text-anchor="middle" font-family="HS" font-weight="700" font-size="40" fill="#FACC15">${name==='airport_arr'?'আগমন  ARRIVAL ✈':'বহির্গমন  DEPARTURE ✈'}</text>`;
   s+=`<rect x="0" y="960" width="1080" height="960" fill="#CBD5E1"/>`;
   for(let i=0;i<12;i++)s+=`<line x1="${i*100}" y1="960" x2="${-300+i*160}" y2="1920" stroke="#B6C2D0" stroke-width="4"/>`;
   for(let i=0;i<5;i++)s+=`<g fill="rgba(51,65,85,.35)"><circle cx="${80+i*230}" cy="900" r="26"/><rect x="${56+i*230}" y="928" width="48" height="90" rx="20"/></g>`;
@@ -340,6 +352,39 @@ function background(name,tint,t,lt=0){
   s+=`<path d="M520 850 Q520 760 600 760 L880 760 Q960 760 960 850 L960 1760 L520 1760Z" fill="#1E3A8A" stroke="${OL}" stroke-width="5"/><rect x="600" y="780" width="280" height="90" rx="20" fill="#E5E7EB" stroke="${OL}" stroke-width="3"/>`;
   s+=`<rect x="0" y="1760" width="1080" height="160" fill="#64748B"/>`;
  }
+ else if(name==='wedding'){
+  s+=background('village','dusk',t,lt);
+  s+=`<rect x="80" y="760" width="920" height="40" fill="#B45309" stroke="${OL}" stroke-width="4"/><rect x="100" y="800" width="26" height="900" fill="#B45309"/><rect x="954" y="800" width="26" height="900" fill="#B45309"/>`;
+  for(let r=0;r<3;r++)s+=`<path d="M100 ${810+r*40} Q540 ${950+r*40} 980 ${810+r*40}" stroke="${['#F59E0B','#E11D48','#FACC15'][r]}" stroke-width="22" fill="none" stroke-dasharray="20 6"/>`;
+  for(let i=0;i<24;i++){const x=110+i*37,on=Math.sin(t*4+i)>0;s+=`<circle cx="${x}" cy="${780+Math.sin(i*.5)*14}" r="9" fill="${on?'#FFF3B0':'#B8860B'}"/>`}
+  for(let i=0;i<14;i++)s+=`<path d="M${120+i*62} 700 l28 0 l-14 36z" fill="${['#DC2626','#16A34A','#2563EB','#F59E0B'][i%4]}"/>`;s+=`<path d="M100 700 L980 700" stroke="#444" stroke-width="3"/>`;
+  return s;
+ }
+ else if(name==='hospital'){
+  s+=`<rect width="1080" height="1920" fill="#CDE8D6"/><rect x="0" y="1300" width="1080" height="620" fill="#E8F0EA"/><path d="M0 1300 H1080" stroke="${OL}" stroke-width="5"/>`;
+  s+=`<rect x="640" y="380" width="300" height="300" fill="#9ED8F5" stroke="${OL}" stroke-width="6"/><path d="M790 380 V680 M640 530 H940" stroke="#fff" stroke-width="10"/>`;
+  s+=`<g transform="translate(200 460)"><rect x="-70" y="-70" width="140" height="140" rx="20" fill="#fff" stroke="${OL}" stroke-width="4"/><path d="M-15 -45 h30 v30 h30 v30 h-30 v30 h-30 v-30 h-30 v-30 h30z" fill="#DC2626"/></g>`;
+  s+=`<rect x="100" y="1340" width="880" height="60" fill="#94A3B8" stroke="${OL}" stroke-width="4"/><rect x="110" y="1270" width="860" height="80" rx="20" fill="#F8FAFC" stroke="${OL}" stroke-width="4"/><rect x="120" y="1400" width="24" height="420" fill="#64748B"/><rect x="936" y="1400" width="24" height="420" fill="#64748B"/><rect x="80" y="1100" width="30" height="300" fill="#94A3B8"/>`;
+  s+=`<g transform="translate(1000 700)"><rect x="-6" y="0" width="12" height="1000" fill="#9CA3AF"/><path d="M-40 0 h80 v120 q-40 30 -80 0z" fill="rgba(180,220,255,.8)" stroke="${OL}" stroke-width="3"/></g>`;
+  return s;
+ }
+ else if(name==='market'){
+  s+=sky('#F3C98B','#FBE3B9');
+  s+=`<rect x="0" y="620" width="1080" height="700" fill="#E9D3A8" stroke="${OL}" stroke-width="4"/>`;
+  const cols=['#DC2626','#2563EB','#16A34A','#F59E0B'];
+  for(let i=0;i<4;i++){const x=i*270;s+=`<path d="M${x} 620 L${x+270} 620 L${x+250} 740 L${x+20} 740Z" fill="${cols[i]}" stroke="${OL}" stroke-width="4"/>${[0,1,2,3,4,5].map(k=>`<path d="M${x+20+k*40} 740 q20 30 40 0" fill="${k%2?'#fff':cols[i]}" stroke="${OL}" stroke-width="2"/>`).join('')}<rect x="${x+20}" y="740" width="230" height="580" fill="#3f2a1d" opacity=".25"/>`}
+  const cl=[['#C1121F',60],['#E8E2CF',140],['#7C3AED',330],['#F472B6',420],['#16A34A',610],['#FACC15',690],['#E11D48',880],['#0EA5E9',960]];
+  for(const [c,x] of cl)s+=`<path d="M${x-40} 780 L${x+40} 780 L${x+55} 990 L${x-55} 990Z" fill="${c}" stroke="${OL}" stroke-width="3"/><path d="M${x-12} 780 q12 18 24 0" fill="none" stroke="${OL}" stroke-width="3"/>`;
+  s+=`<g transform="translate(780 1180)"><circle r="40" fill="#F9A8D4" stroke="${OL}" stroke-width="3"/><circle cy="-60" r="30" fill="#FDE68A" stroke="${OL}" stroke-width="3"/></g>`;
+  s+=`<rect x="0" y="1320" width="1080" height="600" fill="#A8A29E"/><path d="M0 1320 H1080" stroke="${OL}" stroke-width="5"/>`;
+  return s;
+ }
+ else if(name==='graveyard'){
+  s+=background('village','dusk',t,lt).replace(/<g transform="translate\(560 1160\) scale\(1.05\)">[\s\S]*?<\/g>(?=<g transform="translate\(120 1240\))/,'');
+  s+=`<g transform="translate(560 1500)"><path d="M-220 0 Q0 -120 220 0Z" fill="#6B4A2E" stroke="${OL}" stroke-width="4"/>${[-260,-200,-140,-80,-20,40,100,160,220].map(x=>`<rect x="${x}" y="-110" width="14" height="${x%120==40||x%120==-80?130:118}" rx="4" fill="#A3863F" stroke="${OL}" stroke-width="2"/>`).join('')}<rect x="-270" y="-80" width="510" height="10" fill="#A3863F" stroke="${OL}" stroke-width="2"/><rect x="-270" y="-40" width="510" height="10" fill="#A3863F" stroke="${OL}" stroke-width="2"/></g>`;
+  for(let i=0;i<6;i++)s+=`<path d="M${40+i*14} 1500 C${30+i*14} 1200 ${60+i*10} 1000 ${80+i*8} 800" stroke="#4E7A2A" stroke-width="10" fill="none"/>`;
+  return s;
+ }
  // tint overlays
  if(tint==='night')s+=`<rect width="1080" height="1920" fill="rgba(12,22,70,.42)"/>`;
  if(tint==='dusk')s+=`<rect width="1080" height="1920" fill="rgba(240,120,40,.18)"/>`;
@@ -368,28 +413,43 @@ function SETUP(ep){EP=ep;const byId={};ep.lines.forEach(l=>byId[l.id]=l);
  $('end').children[0].textContent=ep.end_line||(ep.part<ep.parts_total?`পর্ব ${BN(ep.part+1)} আসছে শীঘ্রই`:'আপনার প্রবাসী মানুষটাকে আজ একটা ফোন দিন');
  $('end').children[1].textContent='কমেন্টে লিখুন আপনি কোন দেশে আছেন';
  return END}
-function render(t){
- const sh=SHOTS.find(s=>t>=s.start&&t<s.end)||SHOTS[SHOTS.length-1];
- const u=P(t,sh.start,sh.end),z=L(sh.zoom[0],sh.zoom[1],ei(u));
- let svg=background(sh.bg,sh.tint,t,t-sh.start);
- const cur=LINES.find(l=>t>=l.start-0.05&&t<=l.start+l.dur+0.05);
+function sceneSVG(sh,t,cur){
+ const u=P(t,sh.start,sh.end),z=L(sh.zoom[0],sh.zoom[1],ei(u)),pan=sh.pan?L(sh.pan[0],sh.pan[1],ei(u)):0;
+ let svg=`<g transform="translate(${pan*0.45} 0)">`+background(sh.bg,sh.tint,t,t-sh.start)+(sh.shawl?`<path d="M420 1450 Q560 1400 700 1450 L690 1480 Q560 1440 430 1480Z" fill="#E8E2CF" stroke="${OL}" stroke-width="3"/><path d="M430 1478 Q560 1440 690 1478" stroke="#2E7D4F" stroke-width="6" fill="none"/>`:'')+`</g><g transform="translate(${pan} 0)">`;
  const chars=[...sh.chars].sort((a,b)=>(a.z||0)-(b.z||0));
  for(const [i,c] of chars.entries()){
   const talking=cur&&cur.who===c.c&&!c.mute;const X=Array.isArray(c.x)?L(c.x[0],c.x[1],ei(P(t,sh.start+(c.dt||0),sh.end-(c.dt2||0)))):c.x;
+  const walking=c.pose==='walk'&&Array.isArray(c.x)&&P(t,sh.start+(c.dt||0),sh.end-(c.dt2||0))<1;
   const blinkP=(t+i*1.7+(X/97))%3.6;const blink=c.eyes==='closed'?1:(blinkP<.13?Math.sin(blinkP/.13*Math.PI):0);
-  const st={t,seed:i*1.3+X/100,blink,mouth:talking?mouthAt(cur,t):0,talking,face:c.face,prop:c.prop,pose:c.pose,outfit:c.outfit,sweat:c.sweat,look:c.look!=null?c.look:(c.flip?-.6:.6),tear:c.face==='cry'?(t*.7%1):0};
+  const st={t,seed:i*1.3+X/100,blink,mouth:talking?mouthAt(cur,t):0,talking,face:c.face,prop:c.prop,pose:walking||c.pose!=='walk'?c.pose:'',outfit:c.outfit,sweat:c.sweat,look:c.look!=null?c.look:(c.flip?-.6:.6),tear:c.face==='cry'?(t*.7%1):0};
   const y=c.y||1880;
-  if(c.pose==='lie'){svg+=`<g transform="translate(${X} ${y}) rotate(-90) scale(${c.s})">${character(c.c,{...st,look:0})}</g>`;
+  if(c.pose==='lie'){
+   if(c.mattress)svg+=`<rect x="${X-880*c.s}" y="${y+60*c.s}" width="${940*c.s}" height="${70*c.s}" rx="20" fill="#CBD5E1" stroke="${OL}" stroke-width="4"/>`;
+   svg+=`<g transform="translate(${X} ${y}) rotate(-90) scale(${c.s})">${character(c.c,{...st,look:0})}</g>`;
+   if(c.cast)svg+=`<rect x="${X-330*c.s}" y="${y-40*c.s}" width="${340*c.s}" height="${110*c.s}" rx="30" fill="#F8FAFC" stroke="${OL}" stroke-width="4"/>`;
    if(c.blanket){const x0=X+30,x1=X-(c.blanket==='face'?820:600)*c.s,br=Math.sin(t*1.7)*4;svg+=`<path d="M${x0} ${y+110*c.s} L${x0} ${y-140*c.s+br} Q${(x0+x1)/2} ${y-175*c.s+br} ${x1} ${y-140*c.s+br} L${x1} ${y+110*c.s}Z" fill="#7C2D12" stroke="${OL}" stroke-width="4"/>${[0,1,2,3,4,5].map(k=>`<path d="M${x1+k*(x0-x1)/6+20} ${y-120*c.s} l30 30 l30 -30" stroke="#F5C542" stroke-width="5" fill="none"/>`).join('')}`}
   }else svg+=`<g transform="translate(${X} ${y}) scale(${(c.flip?-1:1)*c.s} ${c.s})">${character(c.c,st)}</g>`;
-  if(c.mattress&&c.pose==='lie')svg=svg.replace(/(<g transform="translate\([^"]*rotate\(-90\)[^"]*">)(?![\s\S]*rotate\(-90\))/,`<rect x="${X-880*c.s}" y="${y+60*c.s}" width="${940*c.s}" height="${70*c.s}" rx="20" fill="#CBD5E1" stroke="${OL}" stroke-width="4"/>$1`);
   if(c.prop==='bag'||c.bag)svg+=`<g transform="translate(${X+(c.flip?-170:170)*c.s} ${y})"><rect x="-70" y="-190" width="140" height="190" rx="18" fill="#1F2937" stroke="${OL}" stroke-width="4"/><rect x="-30" y="-215" width="60" height="30" rx="10" fill="none" stroke="${OL}" stroke-width="8"/></g>`;
+  if(c.crutch)svg+=`<g transform="translate(${X+(c.flip?-150:150)*c.s} ${y}) scale(${c.s})"><rect x="-8" y="-720" width="16" height="720" fill="#9CA3AF" stroke="${OL}" stroke-width="3"/><rect x="-40" y="-740" width="80" height="24" rx="10" fill="#6B7280" stroke="${OL}" stroke-width="3"/></g>`;
  }
+ svg+='</g>';
+ if(sh.fx==='dust'||sh.fx==='rain'||sh.fx==='petals'){for(let k=0;k<40;k++){const sp=sh.fx==='rain'?900:40,x=(k*263+(sh.fx==='rain'?t*80:Math.sin(t*.3+k)*60))%1080,yy=((k*397)+t*sp)%1920;
+   svg+=sh.fx==='rain'?`<line x1="${x}" y1="${yy}" x2="${x-8}" y2="${yy+46}" stroke="rgba(200,220,255,.55)" stroke-width="3"/>`:sh.fx==='petals'?`<ellipse cx="${x}" cy="${yy}" rx="9" ry="5" fill="${k%2?'#F59E0B':'#E11D48'}" transform="rotate(${t*90+k*40} ${x} ${yy})"/>`:`<circle cx="${x}" cy="${yy}" r="${2+k%3}" fill="rgba(255,240,200,${.25+.25*Math.sin(t*2+k)})"/>`}}
  if(sh.glass){svg+=`<rect width="1080" height="1920" fill="rgba(190,225,245,.22)"/>`;for(let k=0;k<4;k++)svg+=`<rect x="${k*360-14}" y="0" width="28" height="1920" fill="#94A3B8" stroke="${OL}" stroke-width="3"/>`;svg+=`<path d="M120 300 L320 120 M160 380 L420 140 M700 900 L900 700" stroke="rgba(255,255,255,.45)" stroke-width="16"/>`}
  if(sh.inset){const ic=sh.inset,talking=cur&&cur.who===ic.c,blinkP=(t+.9)%3.4,blink=blinkP<.13?Math.sin(blinkP/.13*Math.PI):0;
-  const st={t,seed:5,blink,mouth:talking?mouthAt(cur,t):0,talking,face:ic.face,look:.3,prop:''};
-  svg+=`<defs><clipPath id="ins"><circle cx="0" cy="0" r="190"/></clipPath></defs><g transform="translate(800 560)"><circle r="200" fill="#fff"/><g clip-path="url(#ins)"><rect x="-200" y="-200" width="400" height="400" fill="#D9C29A"/><rect x="-60" y="-170" width="160" height="150" fill="#9ED8F5" stroke="${OL}" stroke-width="4"/><g transform="translate(0 760) scale(.78)">${character(ic.c,st)}</g></g><circle r="194" fill="none" stroke="#16A34A" stroke-width="10"/><text x="0" y="250" text-anchor="middle" font-family="HS" font-weight="700" font-size="44" fill="#fff" stroke="#000" stroke-width="8" paint-order="stroke">📞 ${EP.cast[ic.c].name}</text></g>`}
- $('scene').innerHTML=svg;$('cam').style.transform=`scale(${z})`;
+  const st={t,seed:5,blink,mouth:talking?mouthAt(cur,t):0,talking,face:ic.face,look:.3,prop:ic.prop||'',outfit:ic.outfit};
+  const ib=ic.bg==='hospital'?`<rect x="-200" y="-200" width="400" height="400" fill="#CDE8D6"/><rect x="-200" y="60" width="400" height="140" fill="#E8F0EA"/><path d="M-150 -150 h60 v-30 h30 v30 h60 v30 h-60 v30 h-30 v-30 h-60z" fill="#16A34A" opacity=".5"/>`:`<rect x="-200" y="-200" width="400" height="400" fill="#D9C29A"/><rect x="-60" y="-170" width="160" height="150" fill="#9ED8F5" stroke="${OL}" stroke-width="4"/>`;
+  svg+=`<defs><clipPath id="ins"><circle cx="0" cy="0" r="190"/></clipPath></defs><g transform="translate(800 560)"><circle r="200" fill="#fff"/><g clip-path="url(#ins)">${ib}<g transform="${ic.prop==='baby'?'translate(0 480) scale(.5)':'translate(0 760) scale(.78)'}">${character(ic.c,st)}</g></g><circle r="194" fill="none" stroke="#16A34A" stroke-width="10"/><text x="0" y="250" text-anchor="middle" font-family="HS" font-weight="700" font-size="44" fill="#fff" stroke="#000" stroke-width="8" paint-order="stroke">${ic.video?'📹':'📞'} ${ic.label||EP.cast[ic.c].name}</text></g>`}
+ svg+=`<radialGradient id="vgn" cx="50%" cy="45%" r="75%"><stop offset=".6" stop-color="rgba(0,0,0,0)"/><stop offset="1" stop-color="rgba(0,0,0,.35)"/></radialGradient><rect width="1080" height="1920" fill="url(#vgn)"/>`;
+ return `<g transform="translate(540 920) scale(${z}) translate(-540 -920)">${svg}</g>`}
+function render(t){
+ const si=SHOTS.findIndex(s=>t>=s.start&&t<s.end);const i=si<0?SHOTS.length-1:si,sh=SHOTS[i];
+ const cur=LINES.find(l=>t>=l.start-0.05&&t<=l.start+l.dur+0.05);
+ let out=sceneSVG(sh,t,cur);const X=0.35;
+ if(i>0&&t-sh.start<X){const pv=SHOTS[i-1];const a=ei(P(t,sh.start,sh.start+X));
+  const pre=sceneSVG(pv,t,cur).replace(/id="([\w-]+)"/g,'id="p_$1"').replace(/url\(#([\w-]+)\)/g,'url(#p_$1)');
+  out=pre+`<g opacity="${a}">${out}</g>`}
+ $('scene').innerHTML=out;$('cam').style.transform='none';
  // subtitles
  const sb=$('sub');
  if(cur&&t<=cur.start+cur.dur+0.25){const nm=EP.cast[cur.who].name;let txt=cur.text.replace(/\[[^\]]*\]\s*/g,'');
@@ -399,7 +459,7 @@ function render(t){
   sb.style.opacity=1}else{sb.style.opacity=0;sb.dataset.k=''}
  // title, fades, end
  $('ttl').style.opacity=t<0.3?P(t,0,.3):1-P(t,3.0,3.6);$('ttl').style.transform=`scale(${1+P(t,0,.4)*.04})`;
- let f=0;for(const s of SHOTS){if(s.start>0){f=Math.max(f,1-Math.abs(t-s.start)/0.22)}}$('fade').style.opacity=C(f)*.9+(t<.25?1-t/.25:0);
+ $('fade').style.opacity=(t<.25?1-t/.25:0);
  const eo=P(t,END-3.3,END-2.7);$('end').style.opacity=eo;
 }
 </script></body></html>

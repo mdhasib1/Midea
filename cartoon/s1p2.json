@@ -1,0 +1,840 @@
+{
+ "story_id": 1,
+ "part": 2,
+ "parts_total": 3,
+ "title": "রফিকের ফেরা",
+ "timeline_note": "Rafik leaves at 24 (year 0). Salary first paid after 3 months. Year 2: 1-month leave, marries Sathi. ~Year 3: Noor born (video call). Jamal injured, sent home. Year 6: Noor is 3, mother falls ill.",
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "vK5SRcN4hEqPNzagajAj"
+  },
+  "rafik": {
+   "name": "রফিক",
+   "voice": "vk91MhJE73Z3oZlv7LCD"
+  },
+  "mother": {
+   "name": "মা",
+   "voice": "Dsv7xciwtYFhz0QmcuQl"
+  },
+  "mim": {
+   "name": "মিম",
+   "voice": "bAflOx3qWJ0dSskWpOUH"
+  },
+  "sathi": {
+   "name": "সাথী",
+   "voice": "bryAGjUvyuKznXufUdjk"
+  },
+  "jamal": {
+   "name": "জামাল ভাই",
+   "voice": "pQGRPxzOWSYYd5hldquE"
+  },
+  "foreman": {
+   "name": "সুপারভাইজার",
+   "voice": "AQwO9VJtoBgYu6lkncCV"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[sad] আগের পর্বে আমরা দেখেছি, মায়ের কানের দুল আর বাবার জমি বন্ধক রেখে রফিক সৌদি এসেছে। কিন্তু বেতন আসেনি, পাসপোর্টও জমা।",
+   "gen": "HsJy2UpCN19VpqM9nu4B",
+   "dur": 12.24,
+   "env": "0011211000025565465797545444447742000000003999974689846764311355687874678756443333431000343333554433344210000000000157766879979963110000003454555542110000"
+  },
+  {
+   "id": 2,
+   "who": "narrator",
+   "text": "এভাবে তিন মাস কাটে। শেষে সব শ্রমিক মিলে কোম্পানির অফিসে গিয়ে বেতনের দাবি জানায়। অবশেষে বেতন আসে, তবে কথার চেয়ে অনেক কম।",
+   "gen": "gIP0UqBjLdIivdBK6IgX",
+   "dur": 10.4,
+   "env": "59998734897766533110000002899873479935775577535646755546874443466455477542110000000688997777755333100000246751133553564125750221000"
+  },
+  {
+   "id": 3,
+   "who": "narrator",
+   "text": "রফিক নিজের খাবারের জন্য সামান্য রেখে বাকি সব টাকা দেশে পাঠায়। মিমের স্কুলের বেতন শোধ হয়, মায়ের ওষুধ কেনা হয়।",
+   "gen": "R3wMOMsXqXGtu8oGguUe",
+   "dur": 9.04,
+   "env": "289789612689844688646655544678875244202774544675465444653222110000007998534899677664542321000025775244552342221000"
+  },
+  {
+   "id": 4,
+   "who": "mother",
+   "text": "বাবা, তুই না থাকলে আমরা কী করতাম! তুই ঠিকমতো খাস তো?",
+   "gen": "81uOKajw0Ih8eYxK61Gp",
+   "dur": 4.96,
+   "env": "259999521000357754448776126689535521000002686225556537733895100"
+  },
+  {
+   "id": 5,
+   "who": "rafik",
+   "text": "হ্যাঁ মা, খাই। তুমি চিন্তা কোরো না।",
+   "gen": "h5LkECloTX1wpK7MeuHb",
+   "dur": 2.64,
+   "env": "1488995101378310002454457886321000"
+  },
+  {
+   "id": 6,
+   "who": "narrator",
+   "text": "অথচ সে দিনে একবেলা খায়, শুধু রুটি আর ডাল। ক্যাম্পে তার এক বন্ধু হয়, নোয়াখালীর জামাল ভাই। দশ বছর ধরে প্রবাসে।",
+   "gen": "95H6lUjVR4BHuRvvt3lb",
+   "dur": 10.0,
+   "env": "468778741368887437857743221000025666645644654541000000009999983798636753322100026997576547887422100000128996675884553333321000"
+  },
+  {
+   "id": 7,
+   "who": "jamal",
+   "text": "রফিক, প্রবাস মানে শুধু টাকা না রে। প্রবাস মানে প্রিয় মানুষগুলো থেকে দূরে থাকা।",
+   "gen": "6ySg8yZSi70BSLiD0r63",
+   "dur": 6.4,
+   "env": "299784000000059983689962465443675332000000058745787300016997786355424424541111000"
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "text": "দুই বছর পর রফিক এক মাসের ছুটি পায়। ঢাকা এয়ারপোর্টে মা আর মিম তাকে দেখে কেঁদে ফেলে।",
+   "gen": "9O8lrq5FNWbE9EfbAJGF",
+   "dur": 7.2,
+   "env": "1499995647974213665641354245433432232000000025867985565553468753444664213334333145552211000"
+  },
+  {
+   "id": 9,
+   "who": "mother",
+   "text": "আমার বাবা ফিরেছে! কত শুকিয়ে গেছিস রে!",
+   "gen": "ZAI14GrneFR7CeJ9bCNB",
+   "dur": 3.68,
+   "env": "24686689944799255210000012123323235775552453000"
+  },
+  {
+   "id": 10,
+   "who": "narrator",
+   "text": "মায়ের পছন্দে পাশের গ্রামের সাথীর সাথে রফিকের বিয়ে হয়। কিন্তু এক মাস যেন চোখের পলকে শেষ হয়ে যায়।",
+   "gen": "e8Nig797St28IAxxIahO",
+   "dur": 7.52,
+   "env": "39998786899956988868977564774544446545543432210000000388640686478756545531454664554455432221100"
+  },
+  {
+   "id": 11,
+   "who": "sathi",
+   "text": "[sad] তাড়াতাড়ি ফিরে এসো। আমি তোমার পথ চেয়ে থাকব।",
+   "gen": "KKKxm97Ug48ECf2gxWAg",
+   "dur": 4.0,
+   "env": "001797788527997555200000005656797369621378455145300"
+  },
+  {
+   "id": 12,
+   "who": "narrator",
+   "text": "রফিক আবার সৌদি ফিরে যায়। কয়েক মাস পর এক রাতে সাথীর ফোন আসে।",
+   "gen": "Sa1GaLuXHIbx1j7TYXE8",
+   "dur": 5.44,
+   "env": "289777216999845644332221000000019966862786312662543323434423543221000"
+  },
+  {
+   "id": 13,
+   "who": "sathi",
+   "text": "শোনো, তুমি বাবা হতে যাচ্ছো।",
+   "gen": "L44U1nPd8MQEccoYjXwA",
+   "dur": 2.4,
+   "env": "0189641000454369899657522332000"
+  },
+  {
+   "id": 14,
+   "who": "narrator",
+   "text": "[softly] পরের বছর হাসপাতাল থেকে ভিডিও কলে রফিক প্রথম দেখে তার মেয়েকে। ছোট্ট একটা মুখ। নাম রাখে নূর। ফোনের স্ক্রিনেই সে মেয়ের গালে আঙুল ছোঁয়ায়।",
+   "gen": "mmhB4AV3UPymNoixsgXG",
+   "dur": 11.12,
+   "env": "00378655666532224764554355667756653114454034467544433221110000000134205533431122000002798753576763110000018999949998446899967864445543211000"
+  },
+  {
+   "id": 15,
+   "who": "narrator",
+   "text": "একদিন সাইটে দুর্ঘটনা। উঁচু মাচা থেকে পড়ে জামাল ভাইয়ের পা ভেঙে যায়। কয়েক সপ্তাহ পর কোম্পানি তাকে দেশে পাঠিয়ে দেয়।",
+   "gen": "Apjwu52DWcBzuve7wSx5",
+   "dur": 8.72,
+   "env": "19969955867747744321100000005778977765676754478775565279843222110000000089966568589952465564445557754322221000"
+  },
+  {
+   "id": 16,
+   "who": "jamal",
+   "text": "সময় থাকতে বাড়ি যাইস, ভাই। টাকা পরে কামানো যায়, মাকে না।",
+   "gen": "57SZ7ndvYrvcR1jXDMvc",
+   "dur": 4.24,
+   "env": "136986549986788632321000003365389766532210003554432100"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "আরও তিন বছর কেটে যায়। ধার প্রায় শোধ। নূরের বয়স এখন তিন। তারপর এক রাতে মিমের ফোন।",
+   "gen": "zfe6XxA1auj4kzch1hBY",
+   "dur": 8.08,
+   "env": "499845897644333232100000024565412455432111000002699968744344332453100000000995763146546534367752221000"
+  },
+  {
+   "id": 18,
+   "who": "mim",
+   "text": "[sad] ভাইয়া, মা খুব অসুস্থ। শুধু তোমার নাম ধরে ডাকছে।",
+   "gen": "AIWL04qCujLva6YzY4l7",
+   "dur": 5.68,
+   "env": "000133567753100001355311355773220011100000013552579999975586431112210000"
+  },
+  {
+   "id": 19,
+   "who": "rafik",
+   "text": "স্যার, আমার মা খুব অসুস্থ। আমাকে ছুটি দিন।",
+   "gen": "bzJ1A4OFdbU79zjJuToN",
+   "dur": 3.84,
+   "env": "1269931111344998631555544212210002443223554311000"
+  },
+  {
+   "id": 20,
+   "who": "foreman",
+   "text": "এখন ছুটি হবে না। প্রজেক্ট শেষ হলে যাবে।",
+   "gen": "G7JjPjFO4KSZTtVETNA4",
+   "dur": 3.2,
+   "env": "36689547898532110000069976348846642110000"
+  },
+  {
+   "id": 21,
+   "who": "narrator",
+   "text": "[sad] রফিক জানে না, সময় তার জন্য অপেক্ষা করবে কি না। শেষ পর্বে জানবেন। ফলো করে রাখুন।",
+   "gen": "p9pjJhTIXRfwrHvYyeBD",
+   "dur": 7.44,
+   "env": "0011335545554321000000124556423334442333323233221100000000014999479766422100000399978632220000"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "memory_earring",
+   "tint": "sepia",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": []
+  },
+  {
+   "line": 1,
+   "at": "কিন্তু বেতন",
+   "bg": "payoffice",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.15,
+     "face": "worried",
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.2,
+     "face": "sad",
+     "outfit": "work",
+     "pose": "sit"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "at": "শেষে সব",
+   "bg": "payoffice",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "pan": [
+    -30,
+    30
+   ],
+   "chars": [
+    {
+     "c": "w1",
+     "x": 960,
+     "y": 1700,
+     "s": 0.85,
+     "mute": true,
+     "outfit": "work",
+     "face": "stern"
+    },
+    {
+     "c": "w2",
+     "x": 780,
+     "y": 1720,
+     "s": 0.85,
+     "mute": true,
+     "outfit": "work",
+     "face": "stern"
+    },
+    {
+     "c": "w3",
+     "x": 600,
+     "y": 1740,
+     "s": 0.85,
+     "mute": true,
+     "outfit": "work",
+     "face": "worried"
+    },
+    {
+     "c": "rafik",
+     "x": 330,
+     "s": 1.1,
+     "face": "stern",
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "at": "অবশেষে বেতন",
+   "bg": "payoffice",
+   "tint": "hot",
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 480,
+     "s": 1.15,
+     "face": "smile",
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "bg": "camp",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.15,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "at": "মিমের স্কুলের",
+   "bg": "room",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "fx": "dust",
+   "chars": [
+    {
+     "c": "mother",
+     "x": 300,
+     "s": 1.05,
+     "face": "happy",
+     "mute": true
+    },
+    {
+     "c": "mim",
+     "x": 740,
+     "s": 0.95,
+     "face": "happy",
+     "prop": "book",
+     "mute": true,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 560,
+     "s": 1.25,
+     "face": "sad",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "mother",
+    "face": "happy"
+   }
+  },
+  {
+   "line": 6,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.15,
+     "face": "sad",
+     "pose": "sit",
+     "prop": "plate",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "at": "ক্যাম্পে তার",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "jamal",
+     "x": 300,
+     "s": 1.05,
+     "face": "neutral",
+     "pose": "sit",
+     "outfit": "work"
+    },
+    {
+     "c": "rafik",
+     "x": 820,
+     "s": 1.05,
+     "face": "sad",
+     "pose": "sit",
+     "flip": true,
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "bg": "airport_arr",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "chars": [
+    {
+     "c": "mother",
+     "x": 230,
+     "s": 1.05,
+     "face": "cry"
+    },
+    {
+     "c": "mim",
+     "x": 450,
+     "s": 0.95,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "rafik",
+     "x": [
+      1150,
+      790
+     ],
+     "s": 1.12,
+     "face": "happy",
+     "flip": true,
+     "pose": "walk",
+     "bag": true,
+     "dt2": 2.0,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "bg": "wedding",
+   "tint": "dusk",
+   "fx": "petals",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 380,
+     "s": 1.1,
+     "face": "happy",
+     "outfit": "groom",
+     "mute": true
+    },
+    {
+     "c": "sathi",
+     "x": 720,
+     "s": 1.0,
+     "face": "smile",
+     "outfit": "bride",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "at": "কিন্তু এক মাস",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mother",
+     "x": 180,
+     "s": 0.95,
+     "face": "sad",
+     "mute": true
+    },
+    {
+     "c": "sathi",
+     "x": 400,
+     "s": 1.0,
+     "face": "sad"
+    },
+    {
+     "c": "rafik",
+     "x": 790,
+     "s": 1.12,
+     "face": "sad",
+     "flip": true,
+     "bag": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "bg": "plane",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chars": []
+  },
+  {
+   "line": 12,
+   "at": "কয়েক মাস",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 560,
+     "s": 1.25,
+     "face": "neutral",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "sathi",
+    "face": "smile"
+   }
+  },
+  {
+   "line": 14,
+   "bg": "hospital",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mother",
+     "x": 250,
+     "s": 1.0,
+     "face": "happy",
+     "mute": true
+    },
+    {
+     "c": "sathi",
+     "x": 680,
+     "s": 0.95,
+     "face": "smile",
+     "prop": "baby",
+     "pose": "sit",
+     "flip": true,
+     "mute": true,
+     "y": 1650
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "নাম রাখে",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "sathi",
+    "face": "smile",
+    "prop": "baby",
+    "bg": "hospital",
+    "video": true,
+    "label": "সাথী ও নূর"
+   }
+  },
+  {
+   "line": 15,
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "jamal",
+     "x": 330,
+     "s": 1.05,
+     "face": "tired",
+     "outfit": "work",
+     "prop": "bricks",
+     "mute": true
+    },
+    {
+     "c": "rafik",
+     "x": 780,
+     "s": 1.05,
+     "face": "tired",
+     "outfit": "work",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "at": "উঁচু মাচা",
+   "bg": "hospital",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "jamal",
+     "x": 930,
+     "y": 1250,
+     "s": 0.8,
+     "pose": "lie",
+     "cast": true,
+     "face": "sad",
+     "outfit": "work",
+     "mute": true
+    },
+    {
+     "c": "rafik",
+     "x": 300,
+     "s": 1.0,
+     "face": "worried",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "at": "কয়েক সপ্তাহ",
+   "bg": "airport",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "jamal",
+     "x": 330,
+     "s": 1.1,
+     "face": "sad",
+     "crutch": true,
+     "bag": true
+    },
+    {
+     "c": "rafik",
+     "x": 800,
+     "s": 1.1,
+     "face": "sad",
+     "flip": true,
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sathi",
+     "x": 420,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "noor",
+     "x": 700,
+     "s": 0.55,
+     "face": "happy",
+     "mute": true,
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "at": "তারপর এক",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 560,
+     "s": 1.25,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "mim",
+    "face": "cry"
+   }
+  },
+  {
+   "line": 19,
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "foreman",
+     "x": 290,
+     "s": 1.2,
+     "face": "stern"
+    },
+    {
+     "c": "rafik",
+     "x": 790,
+     "s": 1.15,
+     "face": "cry",
+     "flip": true,
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 21,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.2,
+     "face": "sad",
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 21,
+   "at": "শেষ পর্বে",
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "chars": [
+    {
+     "c": "rafik",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry",
+     "outfit": "work"
+    }
+   ]
+  }
+ ],
+ "voice_flow": "H5O0zJ7bXhYcdWiLZNyy"
+}
