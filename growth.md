@@ -147,3 +147,11 @@ Source: Buffer list_posts (sent 12-08 → 12-15, includeMetrics, updated 12-15 0
 - Followers (Windsor page_follows): Biznessatlas 60 (12-13) → 59 (12-14) → 60 (12-15); Schoolmanagementbd 23 → 24 → 23.
 - Comments (last 3 days): none. Messenger not checked (#200 as before).
 - Works: setup / "it's easy to start" angle is the strongest BA theme twice (topic 81 reach 251, topic 92 reach 422) — the 09:00 telecaller-vs-AI reel today also includes the setup step. Doesn't: regular school videos (6th day near zero).
+
+## 2026-12-15 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (Biznessatlas sent 12-14 20:00 → 12-15 19:00, includeMetrics) + Windsor facebook_organic.
+- **Facebook Biznessatlas**: all 12-15 reels (97-102) still show 0 in Buffer (metrics only refreshed ~2 min after each send, not since). 12-14 21:00 dashboard (95) reach 10, 1 reaction; 23:00 clinic (96) 0. No errors.
+- **Facebook Schoolmanagementbd**: not re-read in detail (Buffer metrics for 12-15 not refreshed); no errors seen in scheduled list.
+- Followers (Windsor page_follows): Biznessatlas 60 (12-13) → 59 (12-14) → 60 (12-15); Schoolmanagementbd 23 → 24 → 24.
+- Comments (last 3 days): none. Messenger not checked (#200 as before).
+- Works: setup / "easy to start" angle (topic 92 reach 422) — 21:00 talk-time pricing reel (103) leads with cost then the setup steps. Doesn't: regular school videos stay near zero.
