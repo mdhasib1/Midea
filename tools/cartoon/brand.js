@@ -46,3 +46,16 @@ function thumb(o){ // YouTube thumbnail 1280x720
  <text x="40" y="${H*.64}" font-family="HS" font-weight="700" font-size="92" fill="#fff" stroke="#000" stroke-width="12" style="paint-order:stroke">${o.l3||''}</text>
  <rect x="40" y="${H*.74}" width="250" height="84" rx="18" fill="#E11D48" stroke="#000" stroke-width="5"/><text x="165" y="${H*.74+60}" text-anchor="middle" font-family="HS" font-weight="700" font-size="52" fill="#fff">${o.badge}</text>
  <g transform="translate(${W-95} 95)">${emblem(70)}</g></svg>`}
+function cover(o){ // vertical 1080x1920 Shorts/Reels cover = first frame of the video
+ const W=1080,H=1920;const g=(x,y,s,id,st,flip)=>`<g transform="translate(${x} ${y}) scale(${(flip?-1:1)*s} ${s})">${character(id,ST(st))}</g>`;
+ return FONT+`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${background(o.bg||'room',o.tint||'night',2,2)}
+ <rect width="${W}" height="${H}" fill="rgba(0,0,0,.15)"/>
+ ${(o.chars||[]).map(c=>g(c.x,c.y,c.s,c.c,c,c.flip)).join('')}
+ <defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(0,0,0,.85)"/><stop offset="1" stop-color="rgba(0,0,0,0)"/></linearGradient></defs>
+ <rect width="${W}" height="820" fill="url(#tg)"/>
+ <text x="540" y="250" text-anchor="middle" font-family="HS" font-weight="700" font-size="118" fill="#FFD54A" stroke="#000" stroke-width="16" style="paint-order:stroke">${o.l1}</text>
+ <text x="540" y="400" text-anchor="middle" font-family="HS" font-weight="700" font-size="118" fill="#fff" stroke="#000" stroke-width="16" style="paint-order:stroke">${o.l2}</text>
+ <text x="540" y="550" text-anchor="middle" font-family="HS" font-weight="700" font-size="104" fill="#fff" stroke="#000" stroke-width="16" style="paint-order:stroke">${o.l3||''}</text>
+ <rect x="390" y="610" width="300" height="96" rx="22" fill="#E11D48" stroke="#000" stroke-width="6"/><text x="540" y="680" text-anchor="middle" font-family="HS" font-weight="700" font-size="60" fill="#fff">${o.badge}</text>
+ <rect x="0" y="1660" width="${W}" height="260" fill="rgba(0,0,0,.6)"/><text x="540" y="1790" text-anchor="middle" font-family="HS" font-weight="700" font-size="76" fill="#FFD54A">${o.series||'দূর পরবাসে ✈ প্রবাসীর গল্প'}</text>
+ <g transform="translate(${W-110} 110)">${emblem(80)}</g></svg>`}
