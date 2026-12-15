@@ -16728,5 +16728,426 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 36,
+  "category": "web",
+  "title": "HVAC & Plumbing Website Design | Contractor Website with Tap-to-Call, Quote Form & Booking",
+  "cta": "CALLS",
+  "script": "[confident] Most plumbing and HVAC companies make this one mistake with their website. [curious] Stay till the end, here's the fix. A homeowner has a leak or a broken heater. They grab their phone and find your site. But there's no call button. The quote form is buried. And the page takes forever to load. So they hit back, and call your competitor. [confident] Here's how we fix it. First, we plan your website around your services and the areas you cover. Next, we design a fast, clean site that works great on every phone. Then, we add a big tap-to-call button, a simple quote form, and online booking for service visits. After that, every new request lands in one dashboard, and automation follows up for you, day or night. [warm] You can update your services, photos, and offers yourself, right from your phone. Need more? We also create reels automatically and post them twenty-four seven, so more homeowners find you. One team, from idea to launch. [excited] Ready for a website that brings in service calls? Send us a message with the word CALLS, and let's build your new website together.",
+  "scenes": [],
+  "caption": "Most plumbing & HVAC companies make this website mistake. Is yours one of them? 🔧\nWhen a homeowner has a leak, they won't hunt for your phone number. We design and build fast websites that make it easy to call, request a quote, or book a visit.\n\n✅ Fast, mobile-friendly website design\n✅ Big tap-to-call button and simple quote form\n✅ Online booking for service visits\n✅ Every request in one dashboard with automatic follow-up\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"CALLS\" to get started.\n🌐 autosocialmediamarketing.com\n\nplumber website design | HVAC website design | contractor website | web design for small business | web development USA\n\n#PlumbingBusiness #HVACBusiness #WebDesign #ContractorMarketing #SmallBusinessWebsite",
+  "words": 187,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "PLUMBERS",
+      "c": "w"
+     },
+     {
+      "t": "HVAC PROS",
+      "c": "y"
+     },
+     {
+      "t": "ONE MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "a homeowner",
+    "echo": "LEAK",
+    "lines": [
+     {
+      "t": "THEY NEED",
+      "c": "w"
+     },
+     {
+      "t": "YOU NOW",
+      "c": "r",
+      "at": "phone"
+     }
+    ],
+    "items": [
+     {
+      "label": "No call button",
+      "icon": "phone",
+      "at": "call"
+     },
+     {
+      "label": "Quote form buried",
+      "icon": "mail",
+      "at": "buried"
+     },
+     {
+      "label": "Slow to load",
+      "icon": "clock",
+      "at": "forever"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "so they",
+    "bg": "red",
+    "echo": "LOST",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY CALL",
+      "c": "w"
+     },
+     {
+      "t": "SOMEONE ELSE",
+      "c": "r",
+      "at": "competitor"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Finds your site",
+      "icon": "globe",
+      "at": "so"
+     },
+     {
+      "label": "Hits back",
+      "icon": "x",
+      "at": "back"
+     },
+     {
+      "label": "Calls a competitor",
+      "icon": "phone",
+      "at": "competitor"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "CALLS",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "A WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "THAT CALLS",
+      "c": "y",
+      "at": "fix"
+     }
+    ],
+    "top": 660,
+    "size": 160,
+    "icon": "target",
+    "icon_at": "fix"
+   },
+   {
+    "type": "hub",
+    "at": "first we plan",
+    "bg": "teal",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR SERVICES",
+      "c": "y",
+      "at": "services"
+     }
+    ],
+    "center": "Your company",
+    "center_icon": "tool",
+    "nodes": [
+     {
+      "label": "Your services",
+      "icon": "cog",
+      "at": "services"
+     },
+     {
+      "label": "Areas you cover",
+      "icon": "target",
+      "at": "areas"
+     },
+     {
+      "label": "Your website",
+      "icon": "globe",
+      "at": "cover"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next we design",
+    "bg": "blue",
+    "echo": "FAST",
+    "screen": "list",
+    "title": "Your Company",
+    "rows": [
+     "Tap to call",
+     "Get a quote",
+     "Book a visit",
+     "Service areas"
+    ],
+    "lines": [
+     {
+      "t": "CLEAN & FAST",
+      "c": "w",
+      "at": "clean"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "branch",
+    "at": "then we add",
+    "bg": "navy",
+    "echo": "BOOK",
+    "lines": [
+     {
+      "t": "EASY TO",
+      "c": "w"
+     },
+     {
+      "t": "REACH YOU",
+      "c": "y",
+      "at": "booking"
+     }
+    ],
+    "root": {
+     "label": "Your website",
+     "icon": "globe"
+    },
+    "children": [
+     {
+      "label": "Tap to call",
+      "icon": "phone",
+      "at": "tap"
+     },
+     {
+      "label": "Quote form",
+      "icon": "mail",
+      "at": "quote"
+     },
+     {
+      "label": "Online booking",
+      "icon": "calendar",
+      "at": "booking"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "FOLLOW UP",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "FOLLOW-UP",
+      "c": "g",
+      "at": "follows"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New request",
+      "icon": "mail",
+      "at": "request"
+     },
+     {
+      "label": "One dashboard",
+      "icon": "chart",
+      "at": "dashboard"
+     },
+     {
+      "label": "Auto follow-up",
+      "icon": "zap",
+      "at": "follows"
+     },
+     {
+      "label": "Day or night",
+      "icon": "clock",
+      "at": "night"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "you can update",
+    "echo": "UPDATE",
+    "lines": [
+     {
+      "t": "UPDATE IT",
+      "c": "w"
+     },
+     {
+      "t": "YOURSELF",
+      "c": "y",
+      "at": "yourself"
+     }
+    ],
+    "items": [
+     {
+      "label": "Services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "Photos & offers",
+      "icon": "image",
+      "at": "photos"
+     },
+     {
+      "label": "From your phone",
+      "icon": "phone",
+      "at": "phone"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "need more",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "REELS MADE",
+      "c": "w",
+      "at": "reels"
+     },
+     {
+      "t": "POSTED 24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "pen",
+      "at": "automatically"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "seven"
+     },
+     {
+      "label": "More homeowners",
+      "icon": "users",
+      "at": "homeowners"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "CALLS",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "MORE SERVICE",
+      "c": "w"
+     },
+     {
+      "t": "CALLS",
+      "c": "y",
+      "at": "calls"
+     }
+    ],
+    "word": "CALLS"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "category": "video",
+  "title": "Yoga & Pilates Studio Marketing | AI Video Editing & Automatic Instagram Reels",
+  "cta": "STUDIO",
+  "script": "[confident] Yoga and Pilates studio owners, this one's for you. [curious] Stay till the end, here's the fix. You teach all day. Then at night, you try to film, edit, and post a reel. Clips sit in your camera roll. Captions never get written. And weeks go by with nothing new on your page. [confident] Here's how we change that. First, we learn your studio, your classes, and the people you want to reach. Next, our system writes short scripts around your students' needs. Then, it edits videos automatically, with voiceover, motion graphics, captions, and music. Every reel is new, and made for your studio. After that, your reels are scheduled and posted twenty-four seven, on Instagram, Facebook, TikTok, and YouTube. [warm] You see followers, engagement, and new leads in one simple dashboard. So you can focus on teaching, while your page keeps working. Need a new website or a booking app too? We build that as well. One team, from idea to launch. [excited] Ready to fill more classes? Send us a message with the word STUDIO, and let's grow your studio together.",
+  "scenes": [],
+  "caption": "Yoga & Pilates studio owners, this one's for you 🧘\nTeaching all day and editing reels all night? We create, edit and post new reels for your studio automatically, so your page keeps growing while you teach.\n\n✅ Short scripts made around your students' needs\n✅ Automatic video editing with voiceover, captions and music\n✅ Scheduled and posted 24/7 on Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement and leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"STUDIO\" to get started.\n🌐 autosocialmediamarketing.com\n\nyoga studio marketing | pilates studio marketing | AI video editing | Instagram reels for fitness studio | social media management USA\n\n#YogaStudio #PilatesStudio #FitnessMarketing #InstagramReels #SocialMediaManagement",
+  "words": 179,
+  "brand": "en",
+  "hook_type": 2
  }
 ]
