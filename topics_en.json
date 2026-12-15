@@ -15293,5 +15293,928 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 33,
+  "category": "growth",
+  "title": "Boutique & Clothing Store Marketing | AI Social Media Management & Automatic Reels for Retail",
+  "cta": "BOUTIQUE",
+  "script": "[confident] Boutique and clothing store owners, this one's for you. [curious] Stay till the end, here's the fix. New styles arrive every week. But posting them takes hours. Photos sit on your phone. Captions never get written. And customers forget you between visits. Meanwhile, the store down the street posts every single day. [confident] Here's how we grow your store with one all-in-one platform. First, AI social media management plans your content around your shop and your customers' needs. Next, automatic video editing turns your new arrivals into fresh reels, with voiceover, captions and music. Then, every reel is scheduled and posted automatically, twenty-four seven, on Instagram, Facebook, TikTok and YouTube. And one simple dashboard tracks your followers, engagement and leads. It all runs while you focus on your customers. [warm] Need more than social media? We also build fast websites and custom web apps for your business. And marketing automation helps you follow up with every new lead. One team, from idea to launch. [excited] Ready to grow your boutique without the extra hours? Send us a message with the word BOUTIQUE, and let's grow your store together.",
+  "scenes": [],
+  "caption": "Boutique or clothing store owner? This one's for you 👗\nNew styles arrive every week, but posting them takes hours. We grow your store with AI social media management in one all-in-one platform.\n\n✅ Content planned around your shop and your customers' needs\n✅ Automatic video editing turns new arrivals into reels\n✅ Posted 24/7 on Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"BOUTIQUE\" to get started.\n🌐 autosocialmediamarketing.com\n\nboutique marketing | clothing store social media | AI social media management | Instagram reels for retail | social media automation\n\n#BoutiqueOwner #RetailMarketing #SmallBusinessMarketing #SocialMediaMarketing #InstagramReels",
+  "words": 184,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "BOUTIQUE OWNERS",
+    "bg": "blue",
+    "echo": "STYLE",
+    "icon": "cart",
+    "lines": [
+     {
+      "t": "BOUTIQUE",
+      "c": "w"
+     },
+     {
+      "t": "OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOU",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "new styles",
+    "bg": "red",
+    "echo": "HOURS",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "NEW STYLES",
+      "c": "w"
+     },
+     {
+      "t": "HOURS TO",
+      "c": "y",
+      "at": "posting"
+     },
+     {
+      "t": "POST",
+      "c": "r",
+      "at": "hours"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "clock",
+    "icon_at": "hours"
+   },
+   {
+    "type": "cards",
+    "at": "photos sit",
+    "echo": "STUCK",
+    "lines": [
+     {
+      "t": "STUCK",
+      "c": "w"
+     },
+     {
+      "t": "ON YOUR PHONE",
+      "c": "r",
+      "at": "phone"
+     }
+    ],
+    "items": [
+     {
+      "label": "Photos",
+      "icon": "camera",
+      "at": "photos"
+     },
+     {
+      "label": "No captions",
+      "icon": "pen",
+      "at": "captions"
+     },
+     {
+      "label": "Forgotten",
+      "icon": "x",
+      "at": "forget"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and customers",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Store",
+    "lines": [
+     {
+      "t": "QUIET",
+      "c": "w"
+     },
+     {
+      "t": "PAGE",
+      "c": "r",
+      "at": "visits"
+     }
+    ],
+    "label": "NO GROWTH",
+    "label_c": "r",
+    "label_at": "visits"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "GROW",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "ALL-IN-ONE",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "layers",
+    "icon_at": "platform"
+   },
+   {
+    "type": "hub",
+    "at": "first ai",
+    "bg": "teal",
+    "echo": "AI",
+    "lines": [
+     {
+      "t": "AI PLANS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CONTENT",
+      "c": "y",
+      "at": "content"
+     }
+    ],
+    "center": "Your shop",
+    "center_icon": "cart",
+    "nodes": [
+     {
+      "label": "AI plan",
+      "icon": "bot",
+      "at": "social"
+     },
+     {
+      "label": "Your shop",
+      "icon": "briefcase",
+      "at": "shop"
+     },
+     {
+      "label": "Customers",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "Their needs",
+      "icon": "target",
+      "at": "needs"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next automatic",
+    "bg": "navy",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "VIDEO EDITING",
+      "c": "y",
+      "at": "editing"
+     }
+    ],
+    "label": "NEW REELS",
+    "label_c": "g",
+    "label_at": "reels"
+   },
+   {
+    "type": "flow",
+    "at": "new arrivals",
+    "bg": "purple",
+    "echo": "REELS",
+    "kicker": "EVERY WEEK",
+    "lines": [
+     {
+      "t": "ARRIVALS",
+      "c": "w"
+     },
+     {
+      "t": "TO REELS",
+      "c": "y",
+      "at": "reels"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Arrivals",
+      "icon": "cart",
+      "at": "arrivals"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Captions",
+      "icon": "pen",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "AUTO",
+    "label_c": "y",
+    "label_at": "automatically"
+   },
+   {
+    "type": "branch",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "EVERY",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "root": {
+     "label": "Your reel",
+     "icon": "play"
+    },
+    "children": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "YouTube",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and one simple",
+    "bg": "navy",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Dashboard",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "TRACKED",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "timeline",
+    "at": "need more",
+    "bg": "teal",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "MORE THAN",
+      "c": "w"
+     },
+     {
+      "t": "SOCIAL",
+      "c": "y",
+      "at": "social"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "Automation",
+      "icon": "zap",
+      "at": "automation"
+     },
+     {
+      "label": "Follow up",
+      "icon": "mail",
+      "at": "follow"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "TIME",
+    "lines": [
+     {
+      "t": "GROW WITHOUT",
+      "c": "w"
+     },
+     {
+      "t": "EXTRA HOURS",
+      "c": "y",
+      "at": "hours"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "trend",
+    "icon_at": "hours"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "BOUTIQUE",
+      "c": "y",
+      "at": "boutique"
+     }
+    ],
+    "word": "BOUTIQUE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "category": "software",
+  "title": "Custom Order Management Software | Inventory & Order Tracking Web App for Small Business",
+  "cta": "ORDERS",
+  "script": "[confident] Most growing businesses make this mistake with their orders. [curious] Stay till the end, here's the fix. Orders come in by text, email and phone calls. Someone copies them into a spreadsheet. Stock numbers don't match. Deliveries get missed. And nobody knows what's really going on. Customers wait for answers you can't give. [confident] Here's how we fix it with custom software, built around the way you work. First, every order lands in one simple web app, from any channel. Next, your stock updates automatically with each order. Then, your team sees what to pack, ship and deliver, on any phone or computer. And a live dashboard shows your orders, stock and customers in one place. Everyone works from the same up-to-date information. No more copying. No more guessing. [warm] We build websites, custom web apps, MLM software and any custom software you need. And to bring in more customers, our AI social media management makes and posts reels automatically, twenty-four seven. One team, from idea to launch. [excited] Ready to run your orders in one place? Send us a message with the word ORDERS, and let's build your software.",
+  "scenes": [],
+  "caption": "Most growing businesses make this mistake with their orders 📦\nOrders by text, email and phone, copied into spreadsheets, stock that never matches. Custom software puts it all in one place.\n\n✅ Every order in one simple web app, from any channel\n✅ Stock updates automatically with each order\n✅ Your team sees what to pack, ship and deliver on any device\n✅ A live dashboard for orders, stock and customers\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"ORDERS\" to get started.\n🌐 autosocialmediamarketing.com\n\ncustom software development | order management software | inventory management app | custom web app development | business automation\n\n#CustomSoftware #OrderManagement #InventoryManagement #SmallBusinessOwner #BusinessAutomation",
+  "words": 186,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "ORDERS",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOUR",
+      "c": "y"
+     },
+     {
+      "t": "ORDERS",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "orders come",
+    "echo": "CHAOS",
+    "lines": [
+     {
+      "t": "ORDERS",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "r",
+      "at": "email"
+     }
+    ],
+    "items": [
+     {
+      "label": "Texts",
+      "icon": "message",
+      "at": "text"
+     },
+     {
+      "label": "Emails",
+      "icon": "mail",
+      "at": "email"
+     },
+     {
+      "label": "Calls",
+      "icon": "phone",
+      "at": "phone calls"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "someone copies",
+    "bg": "red",
+    "echo": "SHEETS",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "COPY",
+      "c": "w"
+     },
+     {
+      "t": "PASTE",
+      "c": "y",
+      "at": "spreadsheet"
+     },
+     {
+      "t": "REPEAT",
+      "c": "r",
+      "at": "spreadsheet"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "database",
+    "icon_at": "spreadsheet"
+   },
+   {
+    "type": "phone",
+    "at": "stock numbers",
+    "bg": "red",
+    "echo": "MISSED",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Orders",
+     "Stock",
+     "Deliveries"
+    ],
+    "title": "Spreadsheet",
+    "lines": [
+     {
+      "t": "NOTHING",
+      "c": "w"
+     },
+     {
+      "t": "MATCHES",
+      "c": "r",
+      "at": "match"
+     }
+    ],
+    "label": "MISSED",
+    "label_c": "r",
+    "label_at": "missed"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "CODE",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "software"
+   },
+   {
+    "type": "hub",
+    "at": "first every",
+    "bg": "teal",
+    "echo": "ONE APP",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "WEB APP",
+      "c": "y",
+      "at": "web app"
+     }
+    ],
+    "center": "Web app",
+    "center_icon": "app",
+    "nodes": [
+     {
+      "label": "Texts",
+      "icon": "message",
+      "at": "order"
+     },
+     {
+      "label": "Emails",
+      "icon": "mail",
+      "at": "lands"
+     },
+     {
+      "label": "Calls",
+      "icon": "phone",
+      "at": "web app"
+     },
+     {
+      "label": "Any channel",
+      "icon": "link",
+      "at": "channel"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next your",
+    "bg": "navy",
+    "echo": "STOCK",
+    "screen": "list",
+    "title": "Stock",
+    "rows": [
+     "Order in",
+     "Stock -1",
+     "Updated"
+    ],
+    "lines": [
+     {
+      "t": "STOCK",
+      "c": "w"
+     },
+     {
+      "t": "AUTO UPDATE",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "label": "LIVE",
+    "label_c": "g",
+    "label_at": "each order"
+   },
+   {
+    "type": "flow",
+    "at": "then your team",
+    "bg": "purple",
+    "echo": "SHIP",
+    "kicker": "YOUR TEAM",
+    "lines": [
+     {
+      "t": "PACK SHIP",
+      "c": "w"
+     },
+     {
+      "t": "DELIVER",
+      "c": "y",
+      "at": "deliver"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Order",
+      "icon": "cart",
+      "at": "team"
+     },
+     {
+      "label": "Pack",
+      "icon": "layers",
+      "at": "pack"
+     },
+     {
+      "label": "Ship",
+      "icon": "rocket",
+      "at": "ship"
+     },
+     {
+      "label": "Deliver",
+      "icon": "check",
+      "at": "deliver"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and a live",
+    "bg": "teal",
+    "echo": "LIVE",
+    "screen": "dashboard",
+    "kpis": [
+     "Orders",
+     "Stock",
+     "Customers"
+    ],
+    "title": "Live Dashboard",
+    "lines": [
+     {
+      "t": "LIVE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "ONE PLACE",
+    "label_c": "g",
+    "label_at": "one place"
+   },
+   {
+    "type": "headline",
+    "at": "no more copying",
+    "bg": "blue",
+    "echo": "DONE",
+    "lines": [
+     {
+      "t": "NO COPYING",
+      "c": "w"
+     },
+     {
+      "t": "NO GUESSING",
+      "c": "g",
+      "at": "guessing"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "check",
+    "icon_at": "guessing"
+   },
+   {
+    "type": "tree",
+    "at": "we build",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "IT ALL",
+      "c": "y",
+      "at": "custom software"
+     }
+    ],
+    "root": "One team",
+    "at_l2": "web apps",
+    "at_l3": "mlm",
+    "features": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "MLM",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Custom",
+      "icon": "code",
+      "at": "any custom"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and to bring",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "MORE",
+      "c": "w"
+     },
+     {
+      "t": "CUSTOMERS",
+      "c": "y",
+      "at": "customers"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "seven"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "ORDERS",
+    "lines": [
+     {
+      "t": "ORDERS IN",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "one place"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "layers",
+    "icon_at": "place"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "ORDERS",
+      "c": "y",
+      "at": "orders"
+     }
+    ],
+    "word": "ORDERS"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
