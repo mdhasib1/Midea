@@ -42,5 +42,31 @@
    "buffer_post_id": "6b218564701e6e971ebacc5c",
    "url": "https://www.youtube.com/watch?v=n_OCD-CgJYo"
   }
+ ],
+ "cartoon": [
+  {
+   "story_id": 1,
+   "part": 1,
+   "posted": "2026-12-16 00:37 Dhaka (shareNow)",
+   "youtube_post": "6b2188ce8d03dfd0b2206b86",
+   "instagram_post": "6b2188c3701e6e971ebc226c",
+   "note": "old YouTube copy without cover: 6b218564701e6e971ebacc5c (owner asked to delete in Studio)"
+  },
+  {
+   "story_id": 1,
+   "part": 2,
+   "slot": "2026-12-16 20:00",
+   "youtube_post": "6b21929e93c5b5ab8e49c262",
+   "instagram_post": "6b21929f775bf43bef05f2dd",
+   "file": "posts/cartoon/s1p2-cover.mp4"
+  },
+  {
+   "story_id": 1,
+   "part": 3,
+   "slot": "2026-12-17 20:00",
+   "youtube_post": "6b2192a0775bf43bef05f2de",
+   "instagram_post": "6b2192a08d03dfd0b223bed3",
+   "file": "posts/cartoon/s1p3-cover.mp4"
+  }
  ]
 }
