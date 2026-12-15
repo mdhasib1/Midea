@@ -17619,5 +17619,479 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 38,
+  "category": "mlm",
+  "title": "Custom MLM Software Development | Commission Software Built Around Your Compensation Plan",
+  "cta": "CUSTOM",
+  "script": "[confident] Most network marketing companies make this mistake when they launch. [curious] Stay till the end, here's the fix. They buy a ready-made template. Then they bend their compensation plan to fit the software. Bonuses get dropped. Ranks get simplified. And members feel the difference in every payout. [confident] Here's the better way. Custom MLM software, built around your plan. First, we map your plan, step by step, with you. Next, we build the commission engine for binary, unilevel, matrix or your own custom rules. Then, every member gets a dashboard on any phone, with their genealogy tree, their team and their reports. Your leaders see everything in one place. And when your plan changes, the software changes with it. [warm] Need a website or a web app for your company too? We design and build that as well. And our AI social media management makes new reels and posts them automatically, twenty-four seven. One team, from idea to launch. [excited] Ready to launch your plan the way you designed it? Send us a message with the word CUSTOM, and let's build your MLM software.",
+  "scenes": [],
+  "caption": "Most network marketing companies make this mistake when they launch ⚠️\nThey buy a ready-made template and bend their compensation plan to fit it. Custom MLM software is built around YOUR plan instead.\n\n✅ We map your compensation plan with you, step by step\n✅ Commission engine for binary, unilevel, matrix or custom rules\n✅ Member dashboards with genealogy tree, team and reports on any phone\n✅ Software that changes when your plan changes\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"CUSTOM\" to get started.\n🌐 autosocialmediamarketing.com\n\ncustom MLM software | MLM software development | network marketing software | MLM compensation plan software | direct sales software\n\n#MLMSoftware #NetworkMarketing #DirectSales #CustomSoftware #MLMStartup",
+  "words": 180,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MLM",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "LAUNCH",
+      "c": "w"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     },
+     {
+      "t": "MOST MAKE",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "they buy",
+    "bg": "red",
+    "echo": "TEMPLATE",
+    "screen": "list",
+    "title": "Template",
+    "rows": [
+     "Fixed plan",
+     "Few bonuses",
+     "Basic ranks"
+    ],
+    "lines": [
+     {
+      "t": "READY-MADE",
+      "c": "w"
+     },
+     {
+      "t": "TEMPLATE",
+      "c": "r",
+      "at": "template"
+     }
+    ],
+    "label": "ONE SIZE",
+    "label_c": "r",
+    "label_at": "template",
+    "flat": true
+   },
+   {
+    "type": "cards",
+    "at": "then they",
+    "echo": "BEND",
+    "lines": [
+     {
+      "t": "PLAN BENT",
+      "c": "w"
+     },
+     {
+      "t": "TO FIT",
+      "c": "r",
+      "at": "fit"
+     }
+    ],
+    "items": [
+     {
+      "label": "Bonuses dropped",
+      "icon": "x",
+      "at": "bonuses"
+     },
+     {
+      "label": "Ranks simplified",
+      "icon": "layers",
+      "at": "ranks"
+     },
+     {
+      "label": "Payouts feel off",
+      "icon": "wallet",
+      "at": "members feel"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's the",
+    "bg": "blue",
+    "echo": "CUSTOM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM MLM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "network",
+    "icon_at": "built"
+   },
+   {
+    "type": "flow",
+    "at": "first we",
+    "bg": "teal",
+    "echo": "MAP",
+    "kicker": "STEP 1",
+    "lines": [
+     {
+      "t": "MAP YOUR",
+      "c": "w"
+     },
+     {
+      "t": "PLAN",
+      "c": "y",
+      "at": "plan"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your plan",
+      "icon": "target",
+      "at": "map"
+     },
+     {
+      "label": "Step by step",
+      "icon": "layers",
+      "at": "step by"
+     },
+     {
+      "label": "With you",
+      "icon": "users",
+      "at": "with you"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "next we",
+    "bg": "blue",
+    "echo": "PAY",
+    "lines": [
+     {
+      "t": "COMMISSION",
+      "c": "w"
+     },
+     {
+      "t": "ENGINE",
+      "c": "y",
+      "at": "engine"
+     }
+    ],
+    "root": {
+     "label": "Your rules",
+     "icon": "cog"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "network",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Custom rules",
+      "at": "custom rules"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every",
+    "bg": "teal",
+    "echo": "PHONE",
+    "screen": "dashboard",
+    "kpis": [
+     "Team",
+     "Rank",
+     "Reports"
+    ],
+    "title": "Member Dashboard",
+    "lines": [
+     {
+      "t": "DASHBOARD",
+      "c": "w"
+     },
+     {
+      "t": "ANY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "MEMBERS",
+    "label_c": "g",
+    "label_at": "member"
+   },
+   {
+    "type": "tree",
+    "at": "with their",
+    "bg": "navy",
+    "echo": "TREE",
+    "lines": [
+     {
+      "t": "GENEALOGY",
+      "c": "w",
+      "at": "genealogy"
+     },
+     {
+      "t": "TREE",
+      "c": "y",
+      "at": "tree"
+     }
+    ],
+    "root": "You",
+    "at_l2": "team",
+    "at_l3": "reports",
+    "features": [
+     {
+      "label": "Team",
+      "icon": "users",
+      "at": "team"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "reports"
+     },
+     {
+      "label": "Leaders",
+      "icon": "star",
+      "at": "leaders"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "and when",
+    "bg": "purple",
+    "echo": "CHANGE",
+    "lines": [
+     {
+      "t": "CHANGES",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOU",
+      "c": "y",
+      "at": "with it"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "plan changes"
+     },
+     {
+      "label": "New rule",
+      "icon": "pen",
+      "at": "software"
+     },
+     {
+      "label": "Update",
+      "icon": "cog",
+      "at": "changes with"
+     },
+     {
+      "label": "Grow",
+      "icon": "trend",
+      "at": "it"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "need a",
+    "bg": "blue",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "WEBSITE +",
+      "c": "w"
+     },
+     {
+      "t": "WEB APP",
+      "c": "y",
+      "at": "web app"
+     }
+    ],
+    "center": "Your company",
+    "center_icon": "briefcase",
+    "nodes": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Web app",
+      "icon": "app",
+      "at": "web app"
+     },
+     {
+      "label": "Design",
+      "icon": "layout",
+      "at": "design"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and our",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w",
+      "at": "reels"
+     },
+     {
+      "t": "MADE FOR YOU",
+      "c": "y",
+      "at": "makes"
+     }
+    ],
+    "label": "AUTO",
+    "label_c": "y",
+    "label_at": "automatically"
+   },
+   {
+    "type": "phone",
+    "at": "twenty four",
+    "bg": "navy",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "ONE TEAM",
+    "label_c": "g",
+    "label_at": "one team"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "YOUR PLAN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR WAY",
+      "c": "y",
+      "at": "designed"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "designed"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "CUSTOM",
+      "c": "y",
+      "at": "custom"
+     }
+    ],
+    "word": "CUSTOM"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "category": "growth",
+  "title": "Med Spa Marketing | AI Social Media Management & Automatic Reels for Med Spas",
+  "cta": "GLOW",
+  "script": "[confident] Med spa owners, this one's for you. [curious] Stay till the end, here's the fix. You do amazing work every day. But your Instagram goes quiet for weeks. No time to film. No time to edit. No time to post. Your clients are already scrolling. And new clients pick the spa that shows up in their feed. [confident] Here's how we grow your med spa, all in one platform. First, our AI plans content around your treatments and your clients' questions. Next, we turn your clips and photos into new reels, with voiceover, captions and music. Then, every reel is posted automatically, twenty-four seven, on Instagram, Facebook, TikTok and YouTube. Your dashboard shows followers, engagement and new leads in one place. And when clients send a message, you're ready, because your page finally looks as good as your work. [warm] Need a website with online booking too? We design and build that as well. One team, from idea to launch. [excited] Ready to fill your feed and your calendar? Send us a message with the word GLOW, and let's grow your med spa.",
+  "scenes": [],
+  "caption": "Med spa owners, this one's for you ✨\nYou do amazing work, but your Instagram goes quiet when you're busy. We make new reels around your treatments and post them automatically.\n\n✅ AI content plans built around your treatments and clients' questions\n✅ Reels made from your clips with voiceover, captions and music\n✅ Automatic posting 24/7 on Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GLOW\" to get started.\n🌐 autosocialmediamarketing.com\n\nmed spa marketing | med spa social media management | AI social media management | Instagram reels for med spas | aesthetic clinic marketing\n\n#MedSpaMarketing #MedSpa #SocialMediaMarketing #SmallBusinessMarketing #InstagramReels",
+  "words": 179,
+  "brand": "en",
+  "hook_type": 2
+ },
+ {
+  "id": 40,
+  "category": "software",
+  "title": "Custom Field Service Software | Job Scheduling & Crew App for Service Businesses",
+  "cta": "CREW",
+  "script": "[confident] Most service businesses make this mistake with their team. [curious] Stay till the end, here's the fix. Jobs are scheduled in group texts. Notes live on paper. Photos are lost in someone's phone. And the office calls everyone, all day, just to ask, is it done? Customers wait. Details get missed. [confident] Here's the fix. A custom field service web app, built around how your team works. First, the office creates a job and assigns it in seconds. Next, your crew sees the schedule, the address and the notes on their phone. Then, they check off tasks and upload photos right from the job. The office watches every job move from booked to done on one live dashboard. And reports are ready anytime, no spreadsheets. Your crew stays focused on the work. [warm] Need a website or AI social media management too? We build websites, and we make new reels and post them automatically, twenty-four seven. One team, from idea to launch. [excited] Ready to run every job from one app? Send us a message with the word CREW, and let's build your software.",
+  "scenes": [],
+  "caption": "Most service businesses make this mistake with their team 📋\nGroup texts, paper notes and lost photos slow every job down. A custom field service web app keeps it all in one place.\n\n✅ Create and assign jobs in seconds\n✅ Crew sees schedule, address and notes on their phone\n✅ Task check-offs and job photos from the field\n✅ Live dashboard and reports, no spreadsheets\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"CREW\" to get started.\n🌐 autosocialmediamarketing.com\n\nfield service software | custom web app development | job scheduling app | custom business software | software for contractors\n\n#FieldService #CustomSoftware #SmallBusiness #WebAppDevelopment #BusinessAutomation",
+  "words": 180,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
