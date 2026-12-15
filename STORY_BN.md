@@ -78,7 +78,8 @@ So one full story = one day, and stories carry on part by part even after a skip
   phone hospital grave city road gifts letters eid child. `mood` one of: night dawn dusk desert rain grey warm day sad.
   Optional `kicker` (≤ 18 chars: place, time jump "৪ বছর পর", or chapter label). Use `grave` only for a death in the
   story, never in part 1.
-- `caption`: "<title> | পর্ব <n>/৩ 💔", one teaser line, one line about the next part (or the closing message), the
+- `caption`: "<title> | পর্ব <n>/৩ 💔", one teaser line, one line about the next part (part 1 posts at 21:00, so
+  "পর্ব ২ আসছে কাল দুপুর ১টায়।"; part 2: "শেষ পর্ব আসছে আজ বিকেল ৫টায়।") or the closing message, the
   fiction note, "👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন প্রবাসীর গল্প।", "💬 কমেন্টে লিখুন আপনি কোন দেশে আছেন।",
   then 8 hashtags: #প্রবাসী #প্রবাসীর_গল্প #probashi #bangladesh #banglastory #emotionalstory #<country tag> #প্রবাসী_জীবন.
 - Part 3 may set `end_line` (the big line on the final card, ≤ 40 chars).

@@ -1,4 +1,14 @@
 {
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-15",
+   "slot": "22:00",
+   "story_id": 1,
+   "part": 1,
+   "file": "posts/story/2026-12-15-s1-p1.mp4",
+   "buffer_post_id": "6b215a75a5adad9cf725adb1",
+   "flow_id": "0ObRTA1ZWuY6ezKzmPjD"
+  }
+ ],
  "notices": {}
 }
