@@ -1,6 +1,6 @@
 // Brand assets for the probashi cartoon channel (owner 2026-12-16): logo, YouTube banner, Facebook cover, thumbnails.
 // Loaded into tools/cartoon/cartoon.html (reuses character()/background() drawing). Each fn returns full-page HTML.
-const BRAND={name:'গল্পের গ্রাম',en:'Golper Gram',tag:'বাংলা কার্টুন গল্প • জীবনের গল্প',series:'দূর পরবাসে'};
+const BRAND={name:'বাংলা মাটির গল্প',en:'Bangla Matir Golpo',tag:'বাংলা কার্টুন গল্প • জীবনের গল্প',series:'দূর পরবাসে'};
 const ST=(o)=>Object.assign({t:1.3,seed:0,blink:0,mouth:0,talking:false,face:'neutral',look:.5,tear:0},o||{});
 const FONT=`<style>@font-face{font-family:HS;src:url(../../assets/HindSiliguri-Bold.ttf);font-weight:700}@font-face{font-family:MS;src:url(../../assets/fonts/Montserrat-VF.ttf);font-weight:100 900}*{margin:0;padding:0}body{overflow:hidden;background:#000}</style>`;
 function emblem(r){ // round emblem: village house at the bottom, plane flying away on a dotted heart path, moon
@@ -15,8 +15,8 @@ function emblem(r){ // round emblem: village house at the bottom, plane flying a
  </g><circle r="${r}" fill="none" stroke="#FFD54A" stroke-width="${r*.05}"/></g>`}
 function logo(){const S=1024;return FONT+`<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><rect width="${S}" height="${S}" fill="#0E2A4F"/>
  <g transform="translate(512 430)">${emblem(360)}</g>
- <rect x="112" y="760" width="800" height="190" rx="95" fill="#FFD54A" stroke="#3A2418" stroke-width="10"/>
- <text x="512" y="892" text-anchor="middle" font-family="HS" font-weight="700" font-size="128" fill="#3A2418">${BRAND.name}</text></svg>`}
+ <rect x="62" y="768" width="900" height="176" rx="88" fill="#FFD54A" stroke="#3A2418" stroke-width="10"/>
+ <text x="512" y="892" text-anchor="middle" font-family="HS" font-weight="700" font-size="100" fill="#3A2418">${BRAND.name}</text></svg>`}
 function scenePanorama(W,H){ // left: Bangladesh village with mother & sister; right: desert work camp with Rafik on the phone; plane between
  const g=(x,y,s,id,st,flip)=>`<g transform="translate(${x} ${y}) scale(${(flip?-1:1)*s} ${s})">${character(id,ST(st))}</g>`;
  return `<defs><linearGradient id="bs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7EC8F0"/><stop offset=".5" stop-color="#F3B57A"/><stop offset="1" stop-color="#F08A3C"/></linearGradient></defs>

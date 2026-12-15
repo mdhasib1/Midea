@@ -19,7 +19,7 @@ YOU make the video in code — use ElevenLabs ONLY for voices (no AI images/vide
 - Episode file: cartoon/s<id>p<n>.json {title, cast{who:{name,voice}}, lines[{id,who,text,gen,dur,env}], shots[{lines,bg,tint,zoom,chars,inset?}]}.
 - One TTS (eleven_v4, generations_count 1) per line with that character's voice; ≤ 21 lines per part.
 - Story 1 plot fix: Rafik gets a short leave after 2 years, marries Sathi at home, returns; Noor is born after he leaves.
-- Brand (owner 2026-12-16, name proposed 'দূর পরবাসে', not yet confirmed): logo/YouTube banner/Facebook cover/thumbnails via
+- Brand (owner 2026-12-16, channel name 'বাংলা মাটির গল্প' (@banglamatirgolpo), probashi series 'দূর পরবাসে'; setup doc https://claude.ai/artifact/5myYveGHrXtcNb5U7qAprc): logo/YouTube banner/Facebook cover/thumbnails via
   `node tools/cartoon/render_brand.js <outdir> cartoon/thumbs_s<id>.json` (assets/brand/). ALWAYS make a 1280x720 thumbnail per part.
 - Preview cartoon/s1p1.json made 2026-12-15 (voice flow rPT9MW4pfFsZRtcuGE8I). Waiting for owner approval.
 
