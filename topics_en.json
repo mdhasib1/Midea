@@ -18582,6 +18582,466 @@
   "caption": "Most service businesses make this mistake with their team 📋\nGroup texts, paper notes and lost photos slow every job down. A custom field service web app keeps it all in one place.\n\n✅ Create and assign jobs in seconds\n✅ Crew sees schedule, address and notes on their phone\n✅ Task check-offs and job photos from the field\n✅ Live dashboard and reports, no spreadsheets\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"CREW\" to get started.\n🌐 autosocialmediamarketing.com\n\nfield service software | custom web app development | job scheduling app | custom business software | software for contractors\n\n#FieldService #CustomSoftware #SmallBusiness #WebAppDevelopment #BusinessAutomation",
   "words": 180,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "CREW",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOUR",
+      "c": "y"
+     },
+     {
+      "t": "TEAM",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "jobs are",
+    "echo": "CHAOS",
+    "lines": [
+     {
+      "t": "JOBS",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "r",
+      "at": "paper"
+     }
+    ],
+    "items": [
+     {
+      "label": "Group texts",
+      "icon": "message",
+      "at": "group"
+     },
+     {
+      "label": "Paper notes",
+      "icon": "pen",
+      "at": "paper"
+     },
+     {
+      "label": "Lost photos",
+      "icon": "camera",
+      "at": "photos"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and the office",
+    "bg": "red",
+    "echo": "CALLS",
+    "screen": "call",
+    "status": "Is it done?",
+    "lines": [
+     {
+      "t": "CALLS",
+      "c": "w"
+     },
+     {
+      "t": "ALL DAY",
+      "c": "r",
+      "at": "all day"
+     }
+    ],
+    "label": "IS IT DONE?",
+    "label_c": "r",
+    "label_at": "done",
+    "title": "Office"
+   },
+   {
+    "type": "headline",
+    "at": "customers wait",
+    "bg": "red",
+    "echo": "MISSED",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "CUSTOMERS",
+      "c": "w"
+     },
+     {
+      "t": "WAIT",
+      "c": "y",
+      "at": "wait"
+     },
+     {
+      "t": "DETAILS MISSED",
+      "c": "r",
+      "at": "missed"
+     }
+    ],
+    "top": 640,
+    "size": 130,
+    "icon": "clock",
+    "icon_at": "wait"
+   },
+   {
+    "type": "headline",
+    "at": "here's the fix a",
+    "bg": "blue",
+    "echo": "APP",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "FIELD",
+      "c": "w"
+     },
+     {
+      "t": "SERVICE APP",
+      "c": "y",
+      "at": "web app"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "app",
+    "icon_at": "custom"
+   },
+   {
+    "type": "timeline",
+    "at": "first the office",
+    "bg": "teal",
+    "echo": "JOBS",
+    "lines": [
+     {
+      "t": "EVERY JOB",
+      "c": "w"
+     },
+     {
+      "t": "ON TRACK",
+      "c": "y",
+      "at": "assigns"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Create",
+      "icon": "pen",
+      "at": "creates"
+     },
+     {
+      "label": "Assign",
+      "icon": "users",
+      "at": "assigns"
+     },
+     {
+      "label": "Crew phone",
+      "icon": "phone",
+      "at": "crew sees"
+     },
+     {
+      "label": "Done",
+      "icon": "check",
+      "at": "check off"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next your crew",
+    "bg": "navy",
+    "echo": "CREW",
+    "screen": "list",
+    "title": "Today's jobs",
+    "rows": [
+     "Schedule",
+     "Address",
+     "Notes"
+    ],
+    "lines": [
+     {
+      "t": "CREW",
+      "c": "w"
+     },
+     {
+      "t": "ON PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "SCHEDULE",
+    "label_c": "g",
+    "label_at": "schedule"
+   },
+   {
+    "type": "flow",
+    "at": "then they",
+    "bg": "purple",
+    "echo": "FIELD",
+    "kicker": "IN THE FIELD",
+    "lines": [
+     {
+      "t": "CHECK OFF",
+      "c": "w"
+     },
+     {
+      "t": "+ PHOTOS",
+      "c": "y",
+      "at": "upload"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Arrive",
+      "icon": "target",
+      "at": "then"
+     },
+     {
+      "label": "Tasks",
+      "icon": "check",
+      "at": "tasks"
+     },
+     {
+      "label": "Photos",
+      "icon": "camera",
+      "at": "photos"
+     },
+     {
+      "label": "Synced",
+      "icon": "cloud",
+      "at": "right from"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "the office watches",
+    "bg": "teal",
+    "echo": "LIVE",
+    "screen": "dashboard",
+    "kpis": [
+     "Booked",
+     "On the way",
+     "Done"
+    ],
+    "title": "Live Dashboard",
+    "lines": [
+     {
+      "t": "LIVE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "BOOKED→DONE",
+    "label_c": "g",
+    "label_at": "done"
+   },
+   {
+    "type": "headline",
+    "at": "and reports",
+    "bg": "blue",
+    "echo": "REPORTS",
+    "lines": [
+     {
+      "t": "REPORTS",
+      "c": "w"
+     },
+     {
+      "t": "ANYTIME",
+      "c": "y",
+      "at": "anytime"
+     },
+     {
+      "t": "NO SHEETS",
+      "c": "g",
+      "at": "spreadsheets"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "chart",
+    "icon_at": "reports"
+   },
+   {
+    "type": "headline",
+    "at": "your crew stays",
+    "bg": "navy",
+    "echo": "FOCUS",
+    "lines": [
+     {
+      "t": "CREW STAYS",
+      "c": "w"
+     },
+     {
+      "t": "FOCUSED",
+      "c": "g",
+      "at": "focused"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "tool",
+    "icon_at": "work"
+   },
+   {
+    "type": "hub",
+    "at": "need a website",
+    "bg": "blue",
+    "echo": "ALL IN ONE",
+    "lines": [
+     {
+      "t": "NEED MORE?",
+      "c": "w"
+     },
+     {
+      "t": "WE DO IT",
+      "c": "y",
+      "at": "we build"
+     }
+    ],
+    "center": "One team",
+    "center_icon": "rocket",
+    "nodes": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "AI social",
+      "icon": "bot",
+      "at": "social media"
+     },
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto posting",
+      "icon": "calendar",
+      "at": "automatically"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "post them",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "seven"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "CREW",
+    "lines": [
+     {
+      "t": "EVERY JOB",
+      "c": "w"
+     },
+     {
+      "t": "ONE APP",
+      "c": "y",
+      "at": "one app"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "layers",
+    "icon_at": "app"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "CREW",
+      "c": "y",
+      "at": "crew"
+     }
+    ],
+    "word": "CREW"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
