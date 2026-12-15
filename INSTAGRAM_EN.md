@@ -1,11 +1,17 @@
-# Instagram English job (every 2 hours) — runbook
+# Instagram English job (every 4 hours, @autosocialmediamarketing) — runbook
 
-Owner's instructions (2026-12-12): Instagram "mdhasibdeveloper" is ENGLISH ONLY. Target: USA and Canada clients.
+> **Owner 2026-12-15: English promo reels now go ONLY to the new Instagram account "autosocialmediamarketing"
+> (Buffer channel `6b215173b77058c040d1f8ba`), one every 4 hours. "mdhasibdeveloper" no longer gets promo reels — it now
+> gets Bangla probashi stories (STORY_BN.md, separate task). Never post promo to mdhasibdeveloper. The 39 old reels
+> (topics 1-39) are re-scheduled on the new account at 01/05/09/13/17/21 h until 2026-12-22 05:00; new promo slots are
+> 03/07/11/15/19/23 h so they never collide.**
+
+Owner's instructions (2026-12-12, account changed 2026-12-15): this English promo job is for Instagram "autosocialmediamarketing". Target: USA and Canada clients.
 Topics: help businesses grow, web development, MLM and any software development, AI social media management +
 automatic posting + automatic video editing (new reels made around each business's needs, grow followers and grow the
 business, all in one platform), 24-hour automation. Every video ~1 minute (55-65 s), professional motion-graphics
 infographic / visual diagram animation, native American English voice (ElevenLabs). Titles, captions and hashtags use
-the words USA/Canada buyers search for. The focus is getting clients. One video every 2 hours.
+the words USA/Canada buyers search for. The focus is getting clients. One video every 4 hours (since 2026-12-15).
 
 The Bangla hourly job (AUTOPOST.md) must NOT post to Instagram. This job posts ONLY to Instagram.
 
@@ -44,7 +50,8 @@ Use `tools/en/mix_promo.sh` instead of mix_en.sh: command = `export CUTS="<the C
 of tools/en/mix_promo.sh (inputs video.mp4, voice.mp3, music.mp3 as before). Music index as before.
 
 ## Fixed IDs
-- Buffer organization `6b16364008247dae68857437`; Instagram **mdhasibdeveloper** channel `6b168bdc5ead0a865d42d733`. No other channel.
+- Buffer organization `6b16364008247dae68857437`; Instagram **autosocialmediamarketing** channel `6b215173b77058c040d1f8ba`. No other channel
+  (NOT mdhasibdeveloper `6b168bdc5ead0a865d42d733` any more).
 - ElevenLabs narrator: `MnXpgT0t34GbXS2z7PH2` ("Alan - Deep & Smooth Commercial Narrator", American), model `eleven_v4`,
   generations_count 1. Music (reuse only, never generate): `v03s76oOYVI9m36kRXtO`, `54WKp20ZeGOTD6QqdKeH`,
   `rXkCgAddFyahkbxNua5t`; index = (entries in `state_en.json` history) mod 3.
@@ -57,7 +64,7 @@ of tools/en/mix_promo.sh (inputs video.mp4, voice.mp3, music.mp3 as before). Mus
 - Output: `posts/instagram/<YYYY-MM-DD>-<HH>-en<id>.mp4` (silent render), words: `posts/instagram/words/<YYYY-MM-DD>-<HH>.json`.
 
 ## Steps
-1. `git pull`. Buffer `get_account` → currentTime. SLOT = the next EVEN full hour (00, 02, ... 22 Dhaka) that is at least
+1. `git pull`. Buffer `get_account` → currentTime. SLOT = the next full hour of 03, 07, 11, 15, 19, 23 (Dhaka) that is at least
    25 minutes away. `list_posts` Instagram channel, dueAt from SLOT-100 min to SLOT+50 min, status scheduled/sending/sent:
    if one exists, stop (slot filled; keeps reels at least ~2 hours apart).
 2. ElevenLabs `account_get_usage`: credits left = character_limit - character_count. If < 6000: do not post; push-notify
@@ -81,8 +88,9 @@ of tools/en/mix_promo.sh (inputs video.mp4, voice.mp3, music.mp3 as before). Mus
    full contents of `tools/en/mix_promo.sh` (promo style). Then `creative_generate_in_flow` node_type `composition`, model
    `eleven_composition`, connect_from [mixed node], prompt "Output this video exactly as it is, with its own audio
    unchanged.", generations_count 1. Wait, `creative_get_generations` → `full_res_url`.
-9. Buffer `create_post`: channelId Instagram, schedulingType `automatic`, mode `customScheduled`, dueAt = SLOT,
-   text = topic `caption`, assets `[{video:{url:<full_res_url>, metadata:{title:<topic title>, thumbnailOffset:600}}}]`,
+9. Buffer `upload_asset` url=<full_res_url> → asset id. `create_post`: channelId autosocialmediamarketing, schedulingType
+   `automatic`, mode `customScheduled`, dueAt = SLOT, text = topic `caption`,
+   assets `[{video:{id:<asset id>, metadata:{title:<topic title>, thumbnailOffset:600}}}]`,
    metadata `{instagram:{type:"reel", shouldShareToFeed:true}}`.
 10. Append to `state_en.json` history `{date, slot, topic_id, category, file, buffer_post_id, flow_id}`; pull --rebase,
     commit, push.
@@ -119,13 +127,13 @@ cta (one DM keyword), script, scenes:[...], caption, words}`
 - Vary audiences: small business owners, coaches/consultants, real estate agents, local businesses (restaurants,
   salons, gyms), e-commerce stores, network marketers, startups, agencies.
 
-## Allowed facts (English brand @mdhasibdeveloper)
+## Allowed facts (English brand @autosocialmediamarketing)
 - Services: AI social media management; automatic content creation (scripts, voiceover, motion graphics, captions, music);
   automatic video editing; new reels made around each business and its customers' needs; automatic scheduling and
   posting 24/7 (Instagram, Facebook, TikTok, YouTube); follower / engagement / lead tracking dashboard; business growth
   and marketing automation systems; website design and web development; custom web apps; MLM / network marketing
   software (genealogy tree, commission calculation for binary / unilevel / matrix / custom plans, member dashboards,
   reports); any custom software. One team from idea to launch.
-- Company: autosocialmediamarketing.com. Contact: DM a keyword to @mdhasibdeveloper on Instagram.
+- Company: autosocialmediamarketing.com. Contact: DM a keyword to @autosocialmediamarketing on Instagram.
 - NOT allowed: prices, discounts, numbers of clients/followers/results, guarantees ("guaranteed followers"), testimonials,
   client names or logos, claims of awards or partnerships, fake urgency.

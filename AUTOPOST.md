@@ -7,8 +7,8 @@ The scheduled task runs every 2 hours at :25 from 08:25 to 22:25 (Asia/Dhaka) â€
 - **Job B, School Management BD**: one short VIDEO (Bangla voiceover) at HH:30 of that same hour (09:30 ... 23:30).
   Post to the Facebook page **Schoolmanagementbd** AND to Instagram **mdhasibdeveloper**, same content, same time.
 
-> **INSTAGRAM CHANGE (owner, 2026-12-12):** Instagram "mdhasibdeveloper" is ENGLISH ONLY and is handled by a SEPARATE
-> scheduled task that follows INSTAGRAM_EN.md (one English motion-graphics video every 2 hours). This hourly job posts to
+> **INSTAGRAM CHANGE (owner, 2026-12-12; updated 2026-12-15):** Instagram is handled by SEPARATE scheduled tasks
+> ("mdhasibdeveloper" = Bangla probashi stories, STORY_BN.md; "autosocialmediamarketing" = English promo, INSTAGRAM_EN.md). This hourly job posts to
 > the two FACEBOOK pages ONLY. Do NOT post anything to Instagram here (skip every "AND Instagram" / "create_post TWICE"
 > Instagram step below and leave `instagram_post_id` empty).
 

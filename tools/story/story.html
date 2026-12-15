@@ -1,0 +1,175 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- STORY engine (owner 2026-12-15): Bangla emotional probashi stories for Instagram @mdhasibdeveloper.
+     Cinematic illustrated scenes (SVG silhouettes, slow camera, weather particles), word-synced Bangla subtitles,
+     part badge, intro title and "next part" outro. No AI images. 1080x1920. -->
+<style>
+@font-face{font-family:HS;src:url(../../assets/HindSiliguri-Bold.ttf);font-weight:700 900}
+@font-face{font-family:HS;src:url(../../assets/HindSiliguri-SemiBold.ttf);font-weight:500 600}
+@font-face{font-family:MS;src:url(../../assets/fonts/Montserrat-VF.ttf);font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:HS,MS,sans-serif;color:#fff}
+.sc{position:absolute;inset:0;overflow:hidden;opacity:0}
+.sky{position:absolute;inset:-80px}
+.ill{position:absolute;left:-60px;top:250px;width:1200px;height:1250px;transform-origin:50% 60%}
+.ill svg{width:100%;height:100%;overflow:visible}
+.fx{position:absolute;inset:0;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 80%,rgba(0,0,0,.85) 100%)}
+.shade{position:absolute;left:0;right:0;bottom:0;height:720px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.78) 45%,rgba(0,0,0,.92))}
+.kick{position:absolute;top:205px;left:0;right:0;text-align:center}
+.kick span{display:inline-block;padding:10px 30px;border-radius:40px;background:rgba(0,0,0,.45);border:2px solid rgba(255,255,255,.35);font-weight:600;font-size:40px;letter-spacing:.5px;backdrop-filter:blur(4px)}
+#sub{position:absolute;left:60px;right:60px;top:1440px;text-align:center;font-family:HS;font-weight:700;font-size:70px;line-height:1.42}
+#sub .w{display:inline-block;margin:0 9px;paint-order:stroke fill;-webkit-text-stroke:8px rgba(0,0,0,.85);color:rgba(255,255,255,.93);text-shadow:0 6px 18px rgba(0,0,0,.6)}
+#sub .w.on{color:#FFD54A}
+#badge{position:absolute;top:70px;left:56px;padding:10px 26px;border-radius:14px;background:#E11D48;font-weight:700;font-size:40px;box-shadow:0 8px 0 rgba(0,0,0,.3)}
+#wm{position:absolute;top:76px;right:56px;display:flex;align-items:center;gap:12px;font-family:MS;font-weight:800;font-size:32px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+#wm b{width:48px;height:48px;border-radius:14px;background:linear-gradient(45deg,#F59E0B,#E11D48,#7C3AED);display:flex;align-items:center;justify-content:center}
+#ttl{position:absolute;left:0;right:0;top:640px;text-align:center;opacity:0}
+#ttl .t1{font-weight:700;font-size:44px;color:#FFD54A;letter-spacing:1px}
+#ttl .t2{font-weight:700;font-size:150px;line-height:1.25;paint-order:stroke fill;-webkit-text-stroke:10px rgba(0,0,0,.8);text-shadow:0 14px 40px rgba(0,0,0,.7)}
+#ttl .t3{display:inline-block;margin-top:24px;padding:12px 34px;border-radius:40px;background:#fff;color:#111;font-weight:700;font-size:48px}
+#end{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#1b2440,#05070f 70%);opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:40px}
+#end .e1{font-weight:700;font-size:96px;line-height:1.3;padding:0 60px}
+#end .e2{font-weight:600;font-size:48px;color:#FFD54A}
+#end .e3{display:flex;align-items:center;gap:18px;padding:22px 44px;border-radius:24px;background:#fff;color:#111;font-family:MS;font-weight:800;font-size:44px}
+#flash{position:absolute;inset:0;background:#000;opacity:0}
+#prog{position:absolute;left:0;bottom:0;height:8px;background:#FFD54A}
+</style></head><body>
+<div id="stage"></div>
+<div id="sub"></div>
+<div id="ttl"><div class="t1"></div><div class="t2"></div><div class="t3"></div></div>
+<div id="badge"></div>
+<div id="wm"><b><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></b><span>mdhasibdeveloper</span></div>
+<div id="end"><div class="e1"></div><div class="e2"></div><div class="e3"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#E11D48" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#E11D48"/></svg>@mdhasibdeveloper</div></div>
+<div id="flash"></div>
+<div id="prog"></div>
+<script>
+const W=1080,H=1920,VO=1.0;
+const C=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),P=(t,a,b)=>C((t-a)/(b-a)),eo=x=>1-Math.pow(1-x,3),ei=x=>x*x*(3-2*x);
+const $=id=>document.getElementById(id),st=$('stage');
+function E(par,html){const d=document.createElement('div');d.innerHTML=html.trim();const e=d.firstChild;par.appendChild(e);return e}
+const BN=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const norm=s=>String(s).toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}\p{M}]+/gu,'');let WR=[];
+function findKey(key,from){if(key==null)return -1;const ks=String(key).split(/\s+/).map(norm).filter(Boolean);if(!ks.length)return -1;
+ for(let i=Math.max(0,from);i<WR.length;i++){let ok=true;for(let j=0;j<ks.length;j++)if(!WR[i+j]||WR[i+j].n!==ks[j]){ok=false;break}if(ok)return i}
+ for(let i=Math.max(0,from);i<WR.length;i++){if(WR[i].n.startsWith(ks[0])&&ks[0].length>=2)return i}return -1}
+
+/* ---------- moods: sky gradient + particle type ---------- */
+const MOOD={
+ night:{sky:'linear-gradient(180deg,#050a1f 0%,#0d1b3d 45%,#1c2f5a 75%,#24365e 100%)',fx:'stars',sil:'#03060f'},
+ dawn:{sky:'linear-gradient(180deg,#1d1b4a 0%,#6b3a6e 35%,#e0795a 70%,#f6b26b 100%)',fx:'dust',sil:'#1a0f1f'},
+ dusk:{sky:'linear-gradient(180deg,#120c2b 0%,#3d1f4d 35%,#a24a4a 70%,#e08a52 100%)',fx:'dust',sil:'#140a14'},
+ desert:{sky:'linear-gradient(180deg,#f3c27a 0%,#e99a4b 40%,#c2622d 75%,#7a3315 100%)',fx:'heat',sil:'#3a1a0b'},
+ rain:{sky:'linear-gradient(180deg,#0e141c 0%,#1d2a36 45%,#2f3f4d 80%,#3a4a57 100%)',fx:'rain',sil:'#06090d'},
+ grey:{sky:'linear-gradient(180deg,#1a1d24 0%,#2c313b 50%,#454b55 100%)',fx:'dust',sil:'#0b0c10'},
+ warm:{sky:'radial-gradient(ellipse at 50% 55%,#f4a548 0%,#a3541f 35%,#3d1a0a 70%,#120603 100%)',fx:'fire',sil:'#140803'},
+ day:{sky:'linear-gradient(180deg,#5aa9e6 0%,#8cc7ee 45%,#cfe6f2 80%,#e9e3c9 100%)',fx:'dust',sil:'#1b2a1b'},
+ sad:{sky:'linear-gradient(180deg,#071318 0%,#0f2a33 45%,#1d4450 80%,#2b5560 100%)',fx:'dust',sil:'#02080a'}
+};
+
+/* ---------- illustrations (1200x1250 viewBox, ground ~ y 980) ---------- */
+const S=(c)=>c;
+function moonSun(m){if(m==='desert')return `<circle class="glow" cx="860" cy="240" r="120" fill="#fff4c4" opacity=".9"/>`;
+ if(m==='night'||m==='rain'||m==='sad'||m==='grey')return `<circle class="glow" cx="900" cy="200" r="70" fill="#f4f1de" opacity=".85"/><circle cx="930" cy="185" r="62" fill="rgba(0,0,0,.18)"/>`;
+ if(m==='dawn'||m==='dusk')return `<circle class="glow" cx="600" cy="760" r="170" fill="#ffd38a" opacity=".85"/>`;return `<circle class="glow" cx="900" cy="220" r="90" fill="#fff6d0" opacity=".9"/>`}
+function palm(x,y,s,c){return `<g transform="translate(${x} ${y}) scale(${s})" fill="${c}"><path d="M-8 0 C-4 -120 6 -220 2 -330 L14 -330 C18 -220 10 -110 10 0Z"/><g class="sway" style="transform-origin:8px -330px">${[-70,-35,0,35,70,105,-105].map(a=>`<path transform="rotate(${a} 8 -330)" d="M8 -330 C60 -360 120 -350 170 -300 C120 -330 60 -330 8 -322Z"/>`).join('')}</g></g>`}
+function hut(x,y,s,c,lit){return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-170 0 V-150 H170 V0Z" fill="${c}"/><path d="M-210 -140 L0 -280 L210 -140Z" fill="${c}"/>${lit?`<rect class="flick" x="-50" y="-110" width="70" height="80" fill="#ffb34d"/><rect x="60" y="-120" width="70" height="120" fill="#1a0e05"/>`:`<rect x="-50" y="-110" width="70" height="80" fill="rgba(255,255,255,.08)"/>`}</g>`}
+function person(x,y,s,c,pose){const p={stand:'M0 -150 a26 26 0 1 1 0.1 0 M-30 -118 Q0 -128 30 -118 L38 -40 L22 -40 L18 0 L4 0 L0 -40 L-4 0 L-18 0 L-22 -40 L-38 -40Z',
+ sit:'M0 -118 a24 24 0 1 1 0.1 0 M-28 -90 Q0 -98 28 -90 L34 -30 L60 -26 L60 0 L-34 0 L-34 -30Z',
+ mother:'M0 -150 a25 25 0 1 1 0.1 0 M-34 -150 Q0 -190 34 -150 L46 0 L-46 0Z',
+ child:'M0 -92 a18 18 0 1 1 0.1 0 M-20 -70 Q0 -76 20 -70 L26 0 L-26 0Z',
+ bag:'M0 -150 a26 26 0 1 1 0.1 0 M-30 -118 Q0 -128 30 -118 L38 -40 L22 -40 L18 0 L4 0 L0 -40 L-4 0 L-18 0 L-22 -40 L-38 -40Z M40 -70 h46 v56 h-46z M52 -70 v-12 h22 v12',
+ kneel:'M0 -112 a24 24 0 1 1 0.1 0 M-26 -86 Q0 -94 26 -86 L40 -36 L70 -30 L70 0 L-30 0 L-36 -40Z'}[pose||'stand'];
+ return `<path transform="translate(${x} ${y}) scale(${s})" d="${p}" fill="${c}"/>`}
+const ILL={
+ village:(m,c)=>`${moonSun(m)}<path d="M0 760 Q300 640 600 720 T1200 700 V1250 H0Z" fill="${c}" opacity=".55"/>${palm(170,990,1.25,c)}${palm(1040,990,1.05,c)}${palm(880,990,.8,c)}${hut(560,990,1.25,c,m!=='day')}
+  <path d="M0 990 H1200 V1250 H0Z" fill="${c}"/><path class="river" d="M0 1080 Q300 1050 600 1080 T1200 1070" stroke="rgba(255,255,255,.25)" stroke-width="6" fill="none" stroke-dasharray="40 30"/>`,
+ home:(m,c)=>`${moonSun(m)}${palm(140,990,1.1,c)}${hut(600,990,1.55,c,true)}${person(800,990,1.2,c,'mother')}<path d="M0 990 H1200 V1250 H0Z" fill="${c}"/>`,
+ lamp:(m,c)=>`<rect x="0" y="0" width="1200" height="1250" fill="rgba(0,0,0,.25)"/><g class="flick"><circle cx="600" cy="560" r="300" fill="rgba(255,190,90,.22)"/><circle cx="600" cy="560" r="150" fill="rgba(255,200,110,.25)"/></g>
+  <path d="M570 600 h60 l10 120 h-80z" fill="#2a1406"/><path class="flame" d="M600 520 C620 555 620 585 600 600 C580 585 580 555 600 520Z" fill="#ffcf6b"/>${person(360,990,1.7,c,'mother')}${person(840,990,1.6,c,'sit')}<path d="M0 990 H1200 V1250 H0Z" fill="${c}"/>`,
+ airport:(m,c)=>`${moonSun(m)}<path d="M80 990 V720 Q600 600 1120 720 V990Z" fill="${c}" opacity=".9"/>${[0,1,2,3,4,5,6,7].map(i=>`<rect x="${150+i*115}" y="760" width="80" height="150" fill="rgba(255,220,150,.35)"/>`).join('')}
+  <rect x="560" y="560" width="70" height="170" fill="${c}"/><rect x="520" y="520" width="150" height="60" rx="10" fill="${c}"/>${person(300,1120,1.1,c,'bag')}${person(470,1120,1,c,'mother')}${person(860,1120,1.05,c,'bag')}<path d="M0 1120 H1200 V1250 H0Z" fill="${c}"/>`,
+ plane:(m,c)=>`${moonSun(m)}<g class="cloud">${[0,1,2].map(i=>`<ellipse cx="${200+i*420}" cy="${820+(i%2)*120}" rx="210" ry="55" fill="rgba(255,255,255,.18)"/>`).join('')}</g>
+  <g class="fly"><path d="M300 560 L900 520 Q960 520 960 540 Q960 560 900 562 L300 600Z M560 545 L460 420 L520 420 L680 540Z M560 590 L470 700 L530 700 L690 575Z M300 570 L250 490 L290 490 L360 570Z" fill="${c}"/>${[0,1,2,3,4,5,6].map(i=>`<circle cx="${420+i*60}" cy="552" r="7" fill="rgba(255,220,150,.8)"/>`).join('')}</g>`,
+ window:(m,c)=>`<rect x="0" y="0" width="1200" height="1250" fill="#0b0e14"/><rect x="250" y="200" width="700" height="900" rx="320" fill="url(#gw)"/><rect x="250" y="200" width="700" height="900" rx="320" fill="none" stroke="#2b313d" stroke-width="40"/>
+  <defs><linearGradient id="gw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b6aa8"/><stop offset=".6" stop-color="#9cc3e8"/><stop offset="1" stop-color="#e8d6b0"/></linearGradient></defs><g class="cloud">${[0,1,2,3].map(i=>`<ellipse cx="${300+i*220}" cy="${700+(i%2)*160}" rx="150" ry="40" fill="rgba(255,255,255,.7)"/>`).join('')}</g>${person(1050,1250,2.6,'#05070b','sit')}`,
+ desert:(m,c)=>`${moonSun(m)}<path d="M0 860 Q250 780 520 860 T1200 840 V1250 H0Z" fill="${c}" opacity=".55"/><g fill="${c}"><rect x="700" y="420" width="18" height="560"/><rect x="560" y="420" width="420" height="16"/><rect x="960" y="436" width="6" height="140"/><rect x="940" y="576" width="46" height="40"/>
+  <rect x="250" y="620" width="300" height="360" opacity=".9"/>${[0,1,2,3].map(r=>[0,1,2].map(k=>`<rect x="${270+k*95}" y="${640+r*85}" width="70" height="55" fill="rgba(255,200,140,.25)"/>`).join('')).join('')}</g>
+  ${person(860,990,1.05,c,'stand')}${person(980,990,.95,c,'bag')}<path d="M0 990 Q600 950 1200 990 V1250 H0Z" fill="${c}"/>`,
+ camp:(m,c)=>`${moonSun(m)}<g fill="${c}"><rect x="60" y="700" width="1080" height="290"/>${[0,1,2,3,4,5,6,7].map(i=>`<rect class="${i%3==0?'flick':''}" x="${110+i*130}" y="760" width="70" height="60" fill="${i%3==1?'rgba(0,0,0,.4)':'rgba(255,214,140,.55)'}"/>`).join('')}<path d="M40 700 L600 640 L1160 700Z"/></g>
+  <path d="M0 990 H1200 V1250 H0Z" fill="${c}"/>${person(300,990,1,c,'sit')}<path d="M0 960 H1200" stroke="rgba(255,255,255,.15)" stroke-width="4" stroke-dasharray="20 18"/>`,
+ room:(m,c)=>`<rect x="0" y="0" width="1200" height="1250" fill="rgba(0,0,0,.35)"/><g fill="none" stroke="#3a4250" stroke-width="16">${[0,1,2].map(i=>`<rect x="${120+i*340}" y="420" width="280" height="560"/><path d="M${120+i*340} 700 h280"/>`).join('')}</g>
+  ${[0,1,2].map(i=>`<rect x="${130+i*340}" y="650" width="260" height="40" fill="#222833"/><rect x="${130+i*340}" y="930" width="260" height="40" fill="#222833"/>`).join('')}<rect class="flick" x="520" y="150" width="160" height="22" fill="#cfe3ff"/><path d="M0 990 H1200 V1250 H0Z" fill="#06080c"/>${person(600,990,1.6,'#06080c','sit')}`,
+ phone:(m,c)=>`<g class="float"><rect x="330" y="250" width="540" height="1000" rx="70" fill="#0a0d14" stroke="#3a4250" stroke-width="8"/><rect x="355" y="275" width="490" height="950" rx="52" fill="#16202f"/>
+  <circle class="ring" cx="600" cy="560" r="130" fill="none" stroke="rgba(74,222,128,.6)" stroke-width="8"/><circle cx="600" cy="560" r="110" fill="#2b3b52"/>${person(600,650,1.1,'#5b6d86','mother')}
+  <text x="600" y="780" text-anchor="middle" font-family="HS" font-weight="700" font-size="72" fill="#fff">মা</text><text x="600" y="850" text-anchor="middle" font-family="HS" font-size="40" fill="#9fb0c6">ভিডিও কল…</text>
+  <circle cx="480" cy="1080" r="55" fill="#E11D48"/><circle cx="720" cy="1080" r="55" fill="#16A34A"/></g>`,
+ hospital:(m,c)=>`<rect x="0" y="0" width="1200" height="1250" fill="rgba(220,240,255,.06)"/><g fill="${c}"><rect x="200" y="800" width="800" height="60" rx="10"/><rect x="220" y="860" width="20" height="130"/><rect x="960" y="860" width="20" height="130"/><rect x="200" y="700" width="40" height="160"/></g>
+  <path class="ecg" d="M100 400 H420 l30 -60 l30 120 l30 -150 l30 90 H1100" fill="none" stroke="#4ADE80" stroke-width="8" stroke-dasharray="1400" />${person(420,800,1.1,c,'mother')}<path d="M0 990 H1200 V1250 H0Z" fill="${c}"/>`,
+ grave:(m,c)=>`${moonSun(m)}<g fill="${c}"><path d="M60 990 C80 700 120 500 150 300 L170 300 C150 520 120 720 110 990Z"/><path d="M230 990 C240 760 270 580 300 420 L318 420 C290 600 268 780 262 990Z"/><path d="M1080 990 C1070 760 1050 600 1020 430 L1040 430 C1072 600 1092 760 1110 990Z"/></g>
+  <path d="M480 990 Q600 900 760 990Z" fill="#3a2a1a"/><rect x="560" y="880" width="18" height="110" fill="${c}"/><rect x="530" y="905" width="78" height="14" fill="${c}"/>${person(880,990,1.25,c,'kneel')}<path d="M0 990 H1200 V1250 H0Z" fill="${c}"/>`,
+ city:(m,c)=>`${moonSun(m)}<g fill="${c}">${[[60,560],[180,420],[300,620],[400,300],[520,520],[640,380],[760,600],[880,260],[1000,480],[1110,600]].map(([x,y],i)=>`<rect x="${x}" y="${y}" width="${90+(i%3)*20}" height="${990-y}"/>`).join('')}</g>
+  ${Array.from({length:60}).map((_,i)=>`<rect class="${i%5==0?'flick':''}" x="${70+(i*97)%1080}" y="${420+(i*173)%540}" width="14" height="18" fill="rgba(255,215,140,${.25+(i%4)*.12})"/>`).join('')}<path d="M0 990 H1200 V1250 H0Z" fill="${c}"/>${person(600,1200,1.3,c,'stand')}`,
+ road:(m,c)=>`${moonSun(m)}<path d="M0 990 H1200 V1250 H0Z" fill="${c}"/><path d="M420 990 L560 640 L640 640 L780 990Z" fill="rgba(255,255,255,.06)"/>${palm(150,990,1,c)}${palm(1050,990,.9,c)}${person(600,990,.9,c,'bag')}<path d="M600 990 L600 640" stroke="rgba(255,255,255,.2)" stroke-width="6" stroke-dasharray="30 30"/>`,
+ gifts:(m,c)=>`<g class="float"><rect x="260" y="560" width="300" height="260" rx="14" fill="#b91c1c"/><rect x="395" y="560" width="30" height="260" fill="#fbbf24"/><rect x="260" y="660" width="300" height="30" fill="#fbbf24"/>
+  <rect x="620" y="620" width="320" height="200" rx="14" fill="#2563eb"/><rect x="765" y="620" width="30" height="200" fill="#fde68a"/>${person(470,1000,1.3,c,'child')}<circle cx="760" cy="880" r="60" fill="#f9a8d4"/></g>${person(900,1100,1.4,c,'bag')}<path d="M0 1100 H1200 V1250 H0Z" fill="${c}"/>`,
+ letters:(m,c)=>`<g class="float">${[0,1,2,3,4].map(i=>`<g transform="translate(${330+i*60} ${450+i*70}) rotate(${-12+i*6})"><rect width="460" height="300" rx="10" fill="#f5ecd7" stroke="#cbb994" stroke-width="4"/><path d="M0 0 L230 160 L460 0" fill="none" stroke="#cbb994" stroke-width="4"/></g>`).join('')}</g>`,
+ eid:(m,c)=>`${moonSun('night')}<path d="M880 210 a80 80 0 1 0 60 140 a64 64 0 1 1 -60 -140Z" fill="#fde68a"/>${ILL.camp(m,c)}`,
+ child:(m,c)=>`${moonSun(m)}${person(470,990,2.2,c,'kneel')}${person(700,990,2.1,c,'child')}<path d="M0 990 H1200 V1250 H0Z" fill="${c}"/>`
+};
+
+/* ---------- particles ---------- */
+function fxLayer(sc,kind){const cv=E(sc,`<canvas class="fx" width="${W}" height="${H}"></canvas>`);const g=cv.getContext('2d');
+ const N=kind==='rain'?160:kind==='stars'?120:70;const ps=Array.from({length:N}).map((_,i)=>({x:(i*263.7)%W,y:(i*571.3)%H,s:1+((i*7)%5),v:.6+((i*13)%10)/10,ph:i*.7}));
+ return t=>{g.clearRect(0,0,W,H);ps.forEach(p=>{
+  if(kind==='rain'){const y=(p.y+t*1400*p.v)%H,x=(p.x-t*160*p.v)%W;g.strokeStyle='rgba(200,220,255,.35)';g.lineWidth=2;g.beginPath();g.moveTo((x+W)%W,y);g.lineTo((x+W)%W-12,y+46);g.stroke()}
+  else if(kind==='stars'){const a=.25+.6*Math.abs(Math.sin(t*1.2+p.ph));g.fillStyle=`rgba(255,255,240,${a})`;g.beginPath();g.arc(p.x,(p.y*.55)%1150,p.s*.8,0,7);g.fill()}
+  else if(kind==='fire'){const y=(p.y-t*60*p.v+H*4)%H;g.fillStyle=`rgba(255,190,90,${.15+.35*Math.abs(Math.sin(t+p.ph))})`;g.beginPath();g.arc(p.x+Math.sin(t+p.ph)*30,y,p.s*1.4,0,7);g.fill()}
+  else if(kind==='heat'){const y=(p.y-t*30*p.v+H*4)%H;g.fillStyle=`rgba(255,240,200,${.12+.2*Math.abs(Math.sin(t*.8+p.ph))})`;g.beginPath();g.arc(p.x+Math.sin(t*.6+p.ph)*50,y,p.s*1.6,0,7);g.fill()}
+  else{const y=(p.y-t*25*p.v+H*4)%H;g.fillStyle=`rgba(255,255,255,${.08+.22*Math.abs(Math.sin(t*.7+p.ph))})`;g.beginPath();g.arc(p.x+Math.sin(t*.5+p.ph)*40,y,p.s,0,7);g.fill()}})}}
+
+/* ---------- build ---------- */
+let SCN=[],END=0,SUBS=[],STORY,PART;
+function SETUP(story,part,words,end){STORY=story;PART=part;END=end;
+ WR=words.filter(w=>!/^\[.*\]$/.test(w.text.trim())).map(w=>({...w,n:norm(w.text)})).filter(w=>w.n);
+ const total=story.parts.length;$('badge').textContent=`পর্ব ${BN(part.n)}/${BN(total)}`;
+ $('ttl').querySelector('.t1').textContent=story.series||'প্রবাসীর গল্প';$('ttl').querySelector('.t2').textContent=story.title;$('ttl').querySelector('.t3').textContent=`পর্ব ${BN(part.n)}`;
+ const last=part.n>=total;$('end').querySelector('.e1').textContent=last?(part.end_line||'গল্প শেষ। কিন্তু অনেক প্রবাসীর জীবনে এটাই বাস্তব।'):`পর্ব ${BN(part.n+1)} আসছে…`;
+ $('end').querySelector('.e2').textContent=last?'কমেন্টে লিখুন আপনি কোন দেশে আছেন':'ফলো করে রাখুন, যেন মিস না হয়';
+ let wi=0;const sc=part.scenes;const starts=sc.map((s,i)=>{if(i==0)return 0;const k=findKey(s.at,wi);if(k<0){console.warn('scene key not found',s.at);return null}wi=k+1;return WR[k].start+VO-.15});
+ for(let i=1;i<starts.length;i++)if(starts[i]==null||starts[i]<=starts[i-1]+1.5)starts[i]=starts[i-1]+Math.max(2,(END-starts[i-1])/(starts.length-i+1));
+ const wordsEnd=WR[WR.length-1].end+VO;
+ SCN=sc.map((s,i)=>{const m=MOOD[s.mood]||MOOD.night;const el=E(st,`<div class="sc"><div class="sky" style="background:${m.sky}"></div><div class="ill"><svg viewBox="0 0 1200 1250">${(ILL[s.img]||ILL.village)(s.mood,m.sil)}</svg></div></div>`);
+  const fx=fxLayer(el,s.fx||m.fx);E(el,'<div class="vig"></div>');E(el,'<div class="shade"></div>');const kk=s.kicker?E(el,`<div class="kick"><span>${s.kicker}</span></div>`):null;
+  return {el,a:starts[i],b:i<sc.length-1?starts[i+1]:wordsEnd+0.6,fx,kk,ill:el.querySelector('.ill'),q:sel=>el.querySelectorAll(sel),dir:i%2?1:-1}});
+ // subtitles: phrases split at punctuation, max 7 words
+ const raw=words.filter(w=>!/^\[.*\]$/.test(w.text.trim())&&norm(w.text));let cur=[];
+ raw.forEach((w,i)=>{cur.push(w);const endP=/[।?!,;:.]$/.test(w.text.trim())||cur.length>=7;if(endP||i==raw.length-1){SUBS.push(cur);cur=[]}});
+}
+let lastSub=-1;
+function render(t){
+ SCN.forEach((s,i)=>{const on=t>=s.a-.6&&t<s.b+.6;s.el.style.display=on?'block':'none';if(!on)return;
+  const fin=i==0?1:ei(P(t,s.a-.5,s.a+.5)),fout=i==SCN.length-1?1-ei(P(t,END-4.4,END-3.6)):1;s.el.style.opacity=Math.min(fin,fout);
+  const k=P(t,s.a,s.b);s.ill.style.transform=`scale(${1.04+.1*k}) translateX(${s.dir*(-30+60*k)}px)`;s.fx(t);
+  s.q('.sway').forEach((e,j)=>e.style.transform=`rotate(${Math.sin(t*1.3+j)*3}deg)`);
+  s.q('.flick').forEach((e,j)=>e.style.opacity=.75+.25*Math.sin(t*9+j*2)*Math.sin(t*3.3+j));
+  s.q('.flame').forEach(e=>e.style.transform=`scaleY(${1+.08*Math.sin(t*11)})`);
+  s.q('.cloud').forEach(e=>e.style.transform=`translateX(${-(t-s.a)*40}px)`);
+  s.q('.fly').forEach(e=>e.style.transform=`translate(${(t-s.a)*28-80}px,${Math.sin(t*1.5)*10-(t-s.a)*6}px)`);
+  s.q('.float').forEach(e=>e.style.transform=`translateY(${Math.sin(t*1.2)*14}px)`);
+  s.q('.ring').forEach(e=>{const r=(t*1.2)%1;e.setAttribute('r',110+r*90);e.style.opacity=1-r});
+  s.q('.glow').forEach(e=>e.style.opacity=.75+.15*Math.sin(t*.8));
+  s.q('.river').forEach(e=>e.style.strokeDashoffset=-t*40);
+  s.q('.ecg').forEach(e=>e.style.strokeDashoffset=1400-((t*500)%2800));
+  if(s.kk){const kk=P(t,s.a+.2,s.a+.7);s.kk.style.opacity=kk*(1-P(t,s.a+4.5,s.a+5.2));s.kk.style.transform=`translateY(${(1-eo(kk))*-30}px)`}});
+ // title card
+ const tt=$('ttl');const ka=P(t,.15,.8),kb=1-P(t,3.2,3.9);tt.style.opacity=Math.min(ka,kb);tt.style.transform=`scale(${1.12-.12*eo(ka)})`;
+ // subtitles
+ const sb=$('sub');let idx=-1;for(let i=0;i<SUBS.length;i++){const g=SUBS[i];if(t>=g[0].start+VO-.12&&t<=(SUBS[i+1]?Math.min(SUBS[i+1][0].start+VO-.12,g[g.length-1].end+VO+1.2):g[g.length-1].end+VO+1.2)){idx=i;break}}
+ if(idx!==lastSub){sb.innerHTML=idx<0?'':SUBS[idx].map(w=>`<span class="w">${w.text}</span>`).join(' ');lastSub=idx}
+ if(idx>=0){const ws=sb.querySelectorAll('.w');SUBS[idx].forEach((w,j)=>ws[j].classList.toggle('on',t>=w.start+VO-.05&&t<=w.end+VO+.08));const k=P(t,SUBS[idx][0].start+VO-.12,SUBS[idx][0].start+VO+.15);sb.style.opacity=k;sb.style.transform=`translateY(${(1-eo(k))*16}px)`}
+ // end card
+ const en=$('end');const ke=P(t,END-4,END-3.3);en.style.opacity=ke;en.style.transform=`scale(${1.06-.06*eo(ke)})`;$('sub').style.display=ke>0.5?'none':'block';
+ $('flash').style.opacity=t<.4?1-t/.4:0;$('prog').style.width=(100*t/END)+'%';
+}
+</script></body></html>
