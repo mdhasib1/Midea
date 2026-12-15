@@ -9,7 +9,7 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
  const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto('file://'+path.resolve(__dirname,'cartoon.html'));await p.evaluate(()=>document.fonts.ready);
  const END=await p.evaluate(e=>SETUP(e),ep);
- const starts=await p.evaluate(()=>LINES.map(l=>[l.id,+l.start.toFixed(3)]));
+ const starts=await p.evaluate(()=>LINES.map(l=>[l.id,+l.start.toFixed(3)]));const shots=await p.evaluate(()=>SHOTS.map(s=>[s.bg,+s.start.toFixed(2),+s.end.toFixed(2)]));console.error('SHOTS',JSON.stringify(shots));
  if(errs.length){console.error('PAGE ERRORS',errs);process.exit(1)}
  if(frames){for(const t of frames){await p.evaluate(t=>render(t),t);await p.screenshot({path:`${out}_${t}.png`})}await b.close();if(errs.length)console.error('PAGE ERRORS',errs);console.log('END',END);console.log('STARTS',JSON.stringify(starts));return}
  const FPS=25;const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate',String(FPS),'-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',out],{stdio:['pipe','inherit','inherit']});
