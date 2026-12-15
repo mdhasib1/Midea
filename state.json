@@ -96,7 +96,8 @@
   98,
   99,
   100,
-  101
+  101,
+  102
  ],
  "history": [
   {
@@ -1121,6 +1122,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 101: restaurant / rush-hour order calls missed (restaurant theme last 12-13 15:00 Dhaka, oldest business-type overlap, none today; last BA was coaching), staff busy serving/billing, line busy, customer orders elsewhere, then AI receives incoming calls 24h, many calls at once, says it's AI, Bangla/English, calls to confirm new orders + booking, Excel/CSV or WordPress/Shopify, live dashboard, 'সাথে আরও আছে' (payment reminder, lead follow-up), business types, talk-time pricing. Type-2 call-out hook 'রেস্টুরেন্টের মালিক হলে, এটা মিস করবেন না।' (HOOKS.md example). 18 beats, 7 diagrams (timeline, branch, hub, flow, flow, hub, tree, hub), 78.4 s. Facebook only. Music index 1 (upbeat piano). Flow rkclBpwMHSm8ewkCW4ly. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 102,
+   "file": "posts/auto/2026-12-15-19-video.mp4",
+   "buffer_post_id": "6b21352f2de750ba086f8812",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 102: AI transparency / caller not introducing themselves (AI-transparency theme last 12-13 21:00 Dhaka, oldest BA theme overlap, none today; last BA was restaurant), unknown number + straight offer, customer confused and hangs up, then AI says it's AI at the start of every call, Bangla/English, order confirm, payment reminder, appointment, lead follow-up, incoming, 24h, many calls, Excel/CSV or WordPress/Shopify, live dashboard, business types, talk-time pricing. Type-3 mistake hook 'কলের শুরুতেই পরিচয় না দেওয়া, এই ভুলেই কাস্টমারের আস্থা হারাচ্ছেন।'. 17 beats, 7 diagrams (branch, flow, hub, tree, hub, flow, hub), 75.6 s. Facebook only. Music index 2 (calm lo-fi). Flow 0DwUW1K0NzczHSVjsdpH. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1220,7 +1233,8 @@
   104,
   105,
   106,
-  107
+  107,
+  108
  ],
  "school_history": [
   {
@@ -2237,6 +2251,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 107: results for madrasa directors (exam/result creation, auto GPA/grade, merit list, class/subject-wise analysis, marksheet 3 steps, PDF/print/share, results reach parents; results theme last 12-14 15:30 Dhaka, oldest feature overlap, none in the last 4 school videos so within 1-in-4; last school was teachers' time), 'সাথে আরও আছে' (student management, fees, attendance, fingerprint machine, smart ID card, reports), institution types, prices on website. Type-2 call-out hook 'মাদ্রাসা পরিচালক ভাই, পরীক্ষার রেজাল্ট নিয়ে এটা আপনার জন্য।'. 19 beats, 8 diagrams (timeline, flow, tree, branch, flow, hub, hub, branch, hub), 75.4 s. Facebook only. Music index 0 (corporate tech). Flow 3sGiIrlgII9vU2Yy8GVM. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 108,
+   "file": "posts/school/2026-12-15-1930-video.mp4",
+   "buffer_post_id": "6b2135309bfeeb7aabae9797",
+   "instagram_post_id": null,
+   "hook_type": 2,
+   "style": "promo",
+   "note": "New topic 108: student management / one student's info in four registers (student-management theme last 12-14 19:30 Dhaka, oldest feature overlap, none today; last school was results), one platform, student profile with fees + attendance + results, smart ID card, fingerprint machine, reports, parent communication, 'সাথে আরও আছে' (exam/results, auto GPA/grade, merit list, marksheet 3 steps), less manual work, institution types, prices on website. Type-2 call-out hook 'স্কুলের প্রধান শিক্ষক হলে, শিক্ষার্থীর তথ্য নিয়ে এটা মিস করবেন না।'. 17 beats, 7 diagrams (timeline, branch, hub, flow, flow, tree, hub + list/cards), 73.3 s. Facebook only. Music index 1 (upbeat piano). Flow n5H49fnG3W2pMLQyMbch. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
