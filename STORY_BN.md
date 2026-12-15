@@ -1,3 +1,9 @@
+# ⛔ HOLD (owner, 2026-12-15 22:00 Dhaka): DO NOT POST ANYTHING to @mdhasibdeveloper.
+The owner rejected the current style (no real 2D animation, only one voice) and story 1 has a plot hole
+(Rafik's daughter is born while he never came home). Parts 2-3 were moved to Buffer drafts. Until the owner
+approves the new style (multi-voice + real 2D animation) and this HOLD line is removed, a scheduled run must
+make nothing, spend no ElevenLabs credits, post nothing, and just stop (no notification needed).
+
 # Instagram @mdhasibdeveloper — Bangla probashi story job (runbook)
 
 Owner's instructions (2026-12-15): "stop making promo reels for mdhasibdeveloper. Publish Bangla stories here —

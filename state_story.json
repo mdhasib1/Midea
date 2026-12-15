@@ -7,7 +7,8 @@
    "part": 1,
    "file": "posts/story/2026-12-15-s1-p1.mp4",
    "buffer_post_id": "6b215a75a5adad9cf725adb1",
-   "flow_id": "0ObRTA1ZWuY6ezKzmPjD"
+   "flow_id": "0ObRTA1ZWuY6ezKzmPjD",
+   "status": "sent 2026-12-15 21:32 Dhaka (owner unhappy)"
   },
   {
    "date": "2026-12-16",
@@ -16,7 +17,8 @@
    "part": 2,
    "file": "posts/story/2026-12-16-s1-p2.mp4",
    "buffer_post_id": "6b215f4f9e475a81e1ab6310",
-   "flow_id": "HuJekjx4qjkSIxDqyq1w"
+   "flow_id": "HuJekjx4qjkSIxDqyq1w",
+   "status": "draft (owner: do not publish)"
   },
   {
    "date": "2026-12-16",
@@ -25,8 +27,11 @@
    "part": 3,
    "file": "posts/story/2026-12-16-s1-p3.mp4",
    "buffer_post_id": "6b2163af5ba3092c1b71e741",
-   "flow_id": "Y28mSGTEbHGcFffTSJsJ"
+   "flow_id": "Y28mSGTEbHGcFffTSJsJ",
+   "status": "draft (owner: do not publish)"
   }
  ],
- "notices": {}
+ "notices": {
+  "hold": "2026-12-15 owner: stop posting, remake with multi-voice + 2D animation"
+ }
 }
