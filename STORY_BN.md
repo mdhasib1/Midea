@@ -1,8 +1,22 @@
-# ⛔ HOLD (owner, 2026-12-15 22:00 Dhaka): DO NOT POST ANYTHING to @mdhasibdeveloper.
-The owner rejected the current style (no real 2D animation, only one voice) and story 1 has a plot hole
-(Rafik's daughter is born while he never came home). Parts 2-3 were moved to Buffer drafts. Until the owner
-approves the new style (multi-voice + real 2D animation) and this HOLD line is removed, a scheduled run must
-make nothing, spend no ElevenLabs credits, post nothing, and just stop (no notification needed).
+# ⛔ HOLD for NEW stories (owner, 2026-12-16): scheduled runs must NOT write or post new stories on their own.
+Story 1 (রফিকের ফেরা) was remade in the new cartoon style by hand; parts 2-3 are scheduled in Buffer (see state_story.json).
+A scheduled run: make nothing, spend no ElevenLabs credits, post nothing, stop (no notification) — until the owner
+says automatic new stories may resume and this HOLD is removed. Old silhouette-style drafts must never be published.
+
+## OWNER RULES — ALWAYS FOLLOW (2026-12-16)
+1. Talk to the owner in Bangla.
+2. Story logic must be realistic and possible: check the timeline (ages, years, who is where), customs (Muslim burial
+   the same day, village life), travel (flight → bus → CNG), work rules (leave after ~2 years, passports, salary). Write a
+   `timeline_note` in every episode file before writing lines. Nothing impossible (e.g. a child born while the father
+   never came home).
+3. Every voice line must have a matching scene: cut shots on the exact phrase (`line` + `at` anchors), show what is said.
+4. Video quality like human-made 2D cartoon: crossfade cuts, slow camera zoom/pan, walking legs, blinks, lip-sync,
+   expressions, props; look at sample frames before the full render; fix anything that does not match.
+5. Multiple voices (one ElevenLabs voice per character); ElevenLabs is used ONLY for voices (no AI images/video/music).
+6. Every part gets an eye-catching vertical cover burned into the first 0.6 s (thumbnail for Shorts/Reels; thumbnailOffset 200)
+   and a 1280x720 thumbnail; eye-catching Bangla title, description, hashtags (see the setup doc).
+7. Post to YouTube (channel 6b217f26b77058c040d5046f, type short, category 1, not for kids) AND Instagram
+   (mdhasibdeveloper 6b168bdc5ead0a865d42d733, reel). Facebook page once connected.
 
 # Instagram @mdhasibdeveloper — Bangla probashi story job (runbook)
 
