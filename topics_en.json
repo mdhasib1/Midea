@@ -17148,6 +17148,476 @@
   "caption": "Yoga & Pilates studio owners, this one's for you 🧘\nTeaching all day and editing reels all night? We create, edit and post new reels for your studio automatically, so your page keeps growing while you teach.\n\n✅ Short scripts made around your students' needs\n✅ Automatic video editing with voiceover, captions and music\n✅ Scheduled and posted 24/7 on Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement and leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"STUDIO\" to get started.\n🌐 autosocialmediamarketing.com\n\nyoga studio marketing | pilates studio marketing | AI video editing | Instagram reels for fitness studio | social media management USA\n\n#YogaStudio #PilatesStudio #FitnessMarketing #InstagramReels #SocialMediaManagement",
   "words": 179,
   "brand": "en",
-  "hook_type": 2
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "STUDIO OWNERS",
+    "bg": "blue",
+    "echo": "YOGA",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "YOGA &",
+      "c": "w"
+     },
+     {
+      "t": "PILATES",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "you teach",
+    "echo": "TIRED",
+    "lines": [
+     {
+      "t": "TEACH ALL DAY",
+      "c": "w"
+     },
+     {
+      "t": "EDIT AT NIGHT",
+      "c": "r",
+      "at": "night"
+     }
+    ],
+    "items": [
+     {
+      "label": "Teaching all day",
+      "icon": "clock",
+      "at": "teach"
+     },
+     {
+      "label": "Filming at night",
+      "icon": "camera",
+      "at": "film"
+     },
+     {
+      "label": "Editing reels",
+      "icon": "pen",
+      "at": "edit"
+     },
+     {
+      "label": "Posting by hand",
+      "icon": "share",
+      "at": "post"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "clips sit",
+    "bg": "red",
+    "echo": "STUCK",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "CLIPS JUST",
+      "c": "w"
+     },
+     {
+      "t": "SIT THERE",
+      "c": "r",
+      "at": "roll"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "x",
+    "icon_at": "captions"
+   },
+   {
+    "type": "phone",
+    "at": "and weeks",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Instagram",
+    "lines": [
+     {
+      "t": "NOTHING NEW",
+      "c": "w"
+     },
+     {
+      "t": "FOR WEEKS",
+      "c": "r",
+      "at": "page"
+     }
+    ],
+    "label": "NO GROWTH",
+    "label_c": "r",
+    "label_at": "nothing"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI VIDEO",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "change"
+     },
+     {
+      "t": "FOR STUDIOS",
+      "c": "g",
+      "at": "that"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "change"
+   },
+   {
+    "type": "flow",
+    "at": "first",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR STUDIO",
+      "c": "y",
+      "at": "studio"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your studio",
+      "icon": "briefcase",
+      "at": "studio"
+     },
+     {
+      "label": "Your classes",
+      "icon": "calendar",
+      "at": "classes"
+     },
+     {
+      "label": "Your people",
+      "icon": "users",
+      "at": "people"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next",
+    "bg": "purple",
+    "echo": "SCRIPT",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "SCRIPTS FOR",
+      "c": "w"
+     },
+     {
+      "t": "YOUR STUDENTS",
+      "c": "y",
+      "at": "students"
+     }
+    ],
+    "label": "THEIR NEEDS",
+    "label_c": "y",
+    "label_at": "needs"
+   },
+   {
+    "type": "hub",
+    "at": "then it edits",
+    "bg": "navy",
+    "echo": "EDIT",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every reel",
+    "bg": "blue",
+    "echo": "NEW",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "EVERY REEL",
+      "c": "w"
+     },
+     {
+      "t": "IS NEW",
+      "c": "y",
+      "at": "new"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "g",
+    "label_at": "studio"
+   },
+   {
+    "type": "phone",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "title": "Post Calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "twenty"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "scheduled"
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "you see",
+    "bg": "navy",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "dashboard"
+   },
+   {
+    "type": "headline",
+    "at": "so you can",
+    "bg": "teal",
+    "echo": "FOCUS",
+    "lines": [
+     {
+      "t": "YOU TEACH",
+      "c": "w",
+      "at": "teaching"
+     },
+     {
+      "t": "PAGE WORKS",
+      "c": "g",
+      "at": "working"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "check",
+    "icon_at": "working"
+   },
+   {
+    "type": "branch",
+    "at": "need a new",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": {
+     "label": "Your studio",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Booking app",
+      "icon": "app",
+      "at": "booking"
+     },
+     {
+      "label": "Any software",
+      "icon": "code",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to fill",
+    "bg": "blue",
+    "echo": "STUDIO",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "FILL MORE",
+      "c": "w"
+     },
+     {
+      "t": "CLASSES",
+      "c": "y",
+      "at": "classes"
+     }
+    ],
+    "word": "STUDIO"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
