@@ -92,7 +92,8 @@
   94,
   95,
   96,
-  97
+  97,
+  98
  ],
  "history": [
   {
@@ -1069,6 +1070,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 97: telecaller vs AI / extra calls (telecaller theme last 12-12 13:00 Dhaka, oldest overlap, none today; last BA was clinic), one person one call, office hours, then AI 24h, many calls, says it's AI, Bangla/English, order confirm, payment reminder, appointment, lead follow-up, incoming, easy setup (Excel/CSV, WordPress/Shopify — best-performing theme), live dashboard, business types, talk-time pricing. Type-2 call-out hook 'ব্যবসার মালিক ভাই, টেলিকলার রাখার আগে এই ভিডিওটা দেখুন।'. 18 beats, 6 diagrams (branch, timeline, hub, tree, flow, hub), 73.0 s. Facebook only. Music index 0 (corporate tech). Flow KV1m7K67CKvlvL0mRl8s. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "11:00",
+   "type": "video",
+   "topic_id": 98,
+   "file": "posts/auto/2026-12-15-11-video.mp4",
+   "buffer_post_id": "6b20c37b54d6a426ba9beaa7",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 98: order confirmation / late confirmation calls lead to cancellations (order-confirmation theme last 12-13 19:00 Dhaka, oldest overlap, none today; last BA was telecaller), one person calls one by one, AI calls new-order customers and confirms, says it's AI, Bangla/English, 24h, many calls, Excel/CSV or WordPress/Shopify, live dashboard, 'সাথে আরও আছে' (payment reminder, appointment, lead follow-up, incoming), business types, talk-time pricing. Type-3 mistake hook 'এই একটা ভুলের জন্য আপনার অনেক অর্ডার ক্যানসেল হচ্ছে।' (HOOKS.md example). 16 beats, 6 diagrams (timeline, flow, hub, flow, tree, hub), 74.0 s. Facebook only. Music index 1 (upbeat piano; 97 used 0). Flow bWcXkOsFMLxPSwtoo2nx. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1164,7 +1177,8 @@
   100,
   101,
   102,
-  103
+  103,
+  104
  ],
  "school_history": [
   {
@@ -2133,6 +2147,18 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 103: parent communication (notice/diary, one-by-one calls, office flooded with parents' questions; parent-communication theme last sent 12-13 11:30 Dhaka — the 12-14 11:30 one errored — oldest feature overlap, none today; last school was attendance), one platform, student info + fees + attendance + results in one place, results reach students and parents, fingerprint machine + smart ID card, reports, 'সাথে আরও আছে' (exam/results, auto GPA/grade, merit list, marksheet 3 steps). Type-2 call-out hook 'প্রধান শিক্ষক হলে, অভিভাবক যোগাযোগ নিয়ে এটা মিস করবেন না।'. 17 beats, 6 diagrams (branch, timeline, hub, hub, flow, tree + lists), 75.3 s. Facebook only. Music index 2 (calm lo-fi). Flow 7PMokqMmWrRMudVHEdDn. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 104,
+   "file": "posts/school/2026-12-15-1130-video.mp4",
+   "buffer_post_id": "6b20c39056bbeac7780732d4",
+   "instagram_post_id": null,
+   "hook_type": 3,
+   "style": "promo",
+   "note": "New topic 104: report generation / reports built from separate registers (reports theme last 12-14 09:30 Dhaka, oldest feature overlap, none today; last school was parent communication), one platform, student info + fees + attendance + results in one place, fee/attendance reports, class/subject-wise result analysis, 'সাথে আরও আছে' (fingerprint machine, smart ID card), marksheet 3 steps, PDF/print/share, results reach parents, less manual work, institution types, prices on website. Type-3 mistake hook 'রিপোর্টের জন্য খাতা ঘাঁটা, বেশিরভাগ স্কুল এই ভুলটা করে।'. 18 beats, 6 diagrams (branch, hub, tree, flow, flow, hub + lists), 73.7 s. Facebook only. Music index 0 (corporate tech). Flow L0pmcfNyLQZecJ1U7IHi. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
