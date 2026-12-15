@@ -1,6 +1,6 @@
 // Brand assets for the probashi cartoon channel (owner 2026-12-16): logo, YouTube banner, Facebook cover, thumbnails.
 // Loaded into tools/cartoon/cartoon.html (reuses character()/background() drawing). Each fn returns full-page HTML.
-const BRAND={name:'দূর পরবাসে',en:'Dur Porobashe',tag:'প্রবাসীদের জীবনের গল্প',tag2:'প্রতি সপ্তাহে নতুন কার্টুন গল্প'};
+const BRAND={name:'গল্পের গ্রাম',en:'Golper Gram',tag:'বাংলা কার্টুন গল্প • জীবনের গল্প',series:'দূর পরবাসে'};
 const ST=(o)=>Object.assign({t:1.3,seed:0,blink:0,mouth:0,talking:false,face:'neutral',look:.5,tear:0},o||{});
 const FONT=`<style>@font-face{font-family:HS;src:url(../../assets/HindSiliguri-Bold.ttf);font-weight:700}@font-face{font-family:MS;src:url(../../assets/fonts/Montserrat-VF.ttf);font-weight:100 900}*{margin:0;padding:0}body{overflow:hidden;background:#000}</style>`;
 function emblem(r){ // round emblem: village house at the bottom, plane flying away on a dotted heart path, moon
@@ -33,8 +33,8 @@ function scenePanorama(W,H){ // left: Bangladesh village with mother & sister; r
  ${g(W*.8,H*1.02,H/1150,'rafik',{face:'sad',prop:'phone',outfit:'work',look:-.6},true)}`}
 function titleBlock(x,y,size,sub){return `<g transform="translate(${x} ${y})"><ellipse cx="0" cy="${size*.1}" rx="${size*3.4}" ry="${size*1.1}" fill="rgba(20,12,5,.35)" filter="url(#blur)"/><text text-anchor="middle" font-family="HS" font-weight="700" font-size="${size}" fill="#fff" stroke="#3A2418" stroke-width="${size*.11}" paint-order="stroke" style="paint-order:stroke">${BRAND.name}</text>
  <rect x="${-(sub.length*size*.115+size*.35)/1}" y="${size*.28}" width="${(sub.length*size*.115+size*.35)*2}" height="${size*.62}" rx="${size*.31}" fill="#FFD54A" stroke="#3A2418" stroke-width="${size*.04}"/><text y="${size*.73}" text-anchor="middle" font-family="HS" font-weight="700" font-size="${size*.38}" fill="#3A2418">${sub}</text></g>`}
-function ytBanner(){const W=2560,H=1440;return FONT+`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${scenePanorama(W,H)}<rect x="${(W-1546)/2}" y="${(H-423)/2}" width="1546" height="423" fill="rgba(0,0,0,.0)"/>${titleBlock(W/2,H/2+40,190,BRAND.tag)}</svg>`}
-function fbCover(){const W=1640,H=624;return FONT+`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${scenePanorama(W,H)}${titleBlock(W/2,H*.42,120,BRAND.tag)}</svg>`}
+function ytBanner(){const W=2560,H=1440;return FONT+`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${scenePanorama(W,H)}<rect x="${(W-1546)/2}" y="${(H-423)/2}" width="1546" height="423" fill="rgba(0,0,0,.0)"/>${titleBlock(W/2,H/2+40,190,BRAND.tag)+`<text x="${W/2}" y="${H/2+290}" text-anchor="middle" font-family="HS" font-weight="700" font-size="64" fill="#fff" stroke="#3A2418" stroke-width="10" style="paint-order:stroke">নতুন সিরিজ: দূর পরবাসে ✈ প্রবাসীদের গল্প</text>`}</svg>`}
+function fbCover(){const W=1640,H=624;return FONT+`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${scenePanorama(W,H)}${titleBlock(W/2,H*.42,120,BRAND.tag)+`<text x="${W/2}" y="${H*.42+175}" text-anchor="middle" font-family="HS" font-weight="700" font-size="44" fill="#fff" stroke="#3A2418" stroke-width="8" style="paint-order:stroke">নতুন সিরিজ: দূর পরবাসে ✈</text>`}</svg>`}
 function thumb(o){ // YouTube thumbnail 1280x720
  const W=1280,H=720;const g=(x,y,s,id,st,flip)=>`<g transform="translate(${x} ${y}) scale(${(flip?-1:1)*s} ${s})">${character(id,ST(st))}</g>`;
  return FONT+`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g transform="scale(${W/1080} ${W/1080}) translate(0 ${-(o.bgy||620)})">${background(o.bg||'room',o.tint||'night',2,2)}</g>
