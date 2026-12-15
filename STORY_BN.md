@@ -11,6 +11,16 @@ about 3 minutes, multiple parts, emotional, probashi (Bangladeshi migrant worker
 Owner's choices: several ~3-minute parts per story (3 parts), ONE new story per day, cinematic text + motion visuals
 (no AI images). English promo reels now go to @autosocialmediamarketing (INSTAGRAM_EN.md), never here.
 
+## NEW STYLE (owner 2026-12-15 night) — replaces the narrator-only silhouette style once approved
+Owner: "make real 2D animation like the AFX Bangla cartoon example, multiple voices, voice + scenes must match;
+YOU make the video in code — use ElevenLabs ONLY for voices (no AI images/video/music)". Reply to the owner in Bangla.
+- Engine: tools/cartoon/cartoon.html + render_cartoon.js (code-drawn flat 2D characters: blink, lip-sync from voice
+  loudness, head/arm motion, expressions; code-drawn backgrounds; speaker-name subtitles). Mix: tools/cartoon/mix_cartoon.sh.
+- Episode file: cartoon/s<id>p<n>.json {title, cast{who:{name,voice}}, lines[{id,who,text,gen,dur,env}], shots[{lines,bg,tint,zoom,chars,inset?}]}.
+- One TTS (eleven_v4, generations_count 1) per line with that character's voice; ≤ 21 lines per part.
+- Story 1 plot fix: Rafik gets a short leave after 2 years, marries Sathi at home, returns; Noor is born after he leaves.
+- Preview cartoon/s1p1.json made 2026-12-15 (voice flow rPT9MW4pfFsZRtcuGE8I). Waiting for owner approval.
+
 ## Fixed IDs
 - Buffer organization `6b16364008247dae68857437`; Instagram **mdhasibdeveloper** channel `6b168bdc5ead0a865d42d733`.
   No other channel. Never post promo/ads here.

@@ -30,7 +30,7 @@ while pos<T:
 d=int(.33*sr);wet=np.zeros_like(out)
 for r,g in ((1,.35),(2,.18),(3,.09)):wet[r*d:]+=out[:-r*d]*g
 out+=wet;out/=np.abs(out).max()+1e-9
-env=np.convolve(np.abs(vo),np.ones(int(.3*sr))/int(.3*sr),'same');duck=1-.72*np.clip(env/ (np.percentile(env[env>0],60)+1e-9),0,1)
+k=int(.3*sr);cs=np.cumsum(np.concatenate([[0],np.abs(vo)]));env=np.zeros(n,np.float32);env[k//2:n-k//2]=(cs[k:n+1-(k%2)]-cs[:n-k+1-(k%2)])[:n-k//2*2]/k;duck=1-.72*np.clip(env/ (np.percentile(env[env>0],60)+1e-9),0,1)
 mus=out*(.22*duck)[:,None]
 fade=np.ones(n,np.float32);fi=int(1.5*sr);fo=int(3*sr);fade[:fi]=np.linspace(0,1,fi);fade[-fo:]=np.linspace(1,0,fo)
 mix=(mus+vo[:,None]*.9)*fade[:,None]
