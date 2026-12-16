@@ -19571,6 +19571,490 @@
   "caption": "Most roofing companies make this website mistake. Is yours one of them? 🏠\nAfter a storm, homeowners won't wait on a slow site. We design and build fast websites that make it easy to call or request an inspection.\n\n✅ Fast, mobile-friendly website design\n✅ Tap-to-call button and simple inspection request form\n✅ Photo gallery of your work\n✅ Every request in one dashboard with automatic follow-up\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"ROOF\" to get started.\n🌐 autosocialmediamarketing.com\n\nroofing website design | roofer website | contractor website | web design for small business | web development USA\n\n#RoofingBusiness #RoofingContractor #WebDesign #ContractorMarketing #SmallBusinessWebsite",
   "words": 194,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ROOFERS",
+      "c": "w"
+     },
+     {
+      "t": "ONE WEBSITE",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "after a big storm",
+    "bg": "red",
+    "echo": "STORM",
+    "kicker": "AFTER A STORM",
+    "lines": [
+     {
+      "t": "A LEAK IN",
+      "c": "w",
+      "at": "leak"
+     },
+     {
+      "t": "THE CEILING",
+      "c": "y",
+      "at": "ceiling"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "zap",
+    "icon_at": "storm"
+   },
+   {
+    "type": "phone",
+    "at": "they grab",
+    "bg": "red",
+    "echo": "SEARCH",
+    "screen": "list",
+    "title": "Roofer near me",
+    "rows": [
+     "Roofer A",
+     "Roofer B",
+     "Your site",
+     "Roofer C"
+    ],
+    "lines": [
+     {
+      "t": "THEY SEARCH",
+      "c": "w"
+     },
+     {
+      "t": "A ROOFER",
+      "c": "y",
+      "at": "roofer"
+     }
+    ],
+    "label": "SEARCH",
+    "label_c": "y",
+    "label_at": "search"
+   },
+   {
+    "type": "cards",
+    "at": "but",
+    "echo": "SLOW",
+    "lines": [
+     {
+      "t": "YOUR SITE",
+      "c": "w"
+     },
+     {
+      "t": "LETS THEM",
+      "c": "r",
+      "at": "number"
+     },
+     {
+      "t": "DOWN",
+      "c": "r",
+      "at": "inspection"
+     }
+    ],
+    "items": [
+     {
+      "label": "Slow to load",
+      "icon": "clock",
+      "at": "slow"
+     },
+     {
+      "label": "Number hidden",
+      "icon": "phone",
+      "at": "number"
+     },
+     {
+      "label": "No inspection form",
+      "icon": "x",
+      "at": "inspection"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "so they leave",
+    "bg": "red",
+    "echo": "LOST",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY CALL",
+      "c": "w"
+     },
+     {
+      "t": "THE NEXT ONE",
+      "c": "r",
+      "at": "next"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Finds your site",
+      "icon": "globe",
+      "at": "so"
+     },
+     {
+      "label": "Leaves",
+      "icon": "x",
+      "at": "leave"
+     },
+     {
+      "label": "Calls next roofer",
+      "icon": "phone",
+      "at": "next"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "FIX",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "A WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "THAT BOOKS",
+      "c": "y",
+      "at": "fix"
+     },
+     {
+      "t": "INSPECTIONS",
+      "c": "g",
+      "at": "fix"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "target",
+    "icon_at": "fix"
+   },
+   {
+    "type": "hub",
+    "at": "first we plan",
+    "bg": "teal",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR SERVICES",
+      "c": "y",
+      "at": "services"
+     }
+    ],
+    "center": "Your roofing co",
+    "center_icon": "tool",
+    "nodes": [
+     {
+      "label": "Your services",
+      "icon": "cog",
+      "at": "services"
+     },
+     {
+      "label": "Cities you cover",
+      "icon": "target",
+      "at": "cities"
+     },
+     {
+      "label": "Your website",
+      "icon": "globe",
+      "at": "cover"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next we design",
+    "bg": "blue",
+    "echo": "FAST",
+    "screen": "list",
+    "title": "Your Roofing",
+    "rows": [
+     "Tap to call",
+     "Request inspection",
+     "Our work",
+     "Service areas"
+    ],
+    "lines": [
+     {
+      "t": "CLEAN & FAST",
+      "c": "w",
+      "at": "clean"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "branch",
+    "at": "then we add",
+    "bg": "navy",
+    "echo": "BOOK",
+    "lines": [
+     {
+      "t": "EASY TO",
+      "c": "w"
+     },
+     {
+      "t": "REACH YOU",
+      "c": "y",
+      "at": "inspection"
+     }
+    ],
+    "root": {
+     "label": "Your website",
+     "icon": "globe"
+    },
+    "children": [
+     {
+      "label": "Tap to call",
+      "icon": "phone",
+      "at": "tap"
+     },
+     {
+      "label": "Inspection form",
+      "icon": "mail",
+      "at": "inspection"
+     },
+     {
+      "label": "Work photos",
+      "icon": "image",
+      "at": "photos"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "FOLLOW UP",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "FOLLOW-UP",
+      "c": "g",
+      "at": "follows"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New request",
+      "icon": "mail",
+      "at": "request"
+     },
+     {
+      "label": "One dashboard",
+      "icon": "chart",
+      "at": "dashboard"
+     },
+     {
+      "label": "Auto follow-up",
+      "icon": "zap",
+      "at": "follows"
+     },
+     {
+      "label": "Day or night",
+      "icon": "clock",
+      "at": "night"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "you can update",
+    "echo": "UPDATE",
+    "lines": [
+     {
+      "t": "UPDATE IT",
+      "c": "w"
+     },
+     {
+      "t": "YOURSELF",
+      "c": "y",
+      "at": "yourself"
+     }
+    ],
+    "items": [
+     {
+      "label": "Services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "Photos",
+      "icon": "image",
+      "at": "photos"
+     },
+     {
+      "label": "From your phone",
+      "icon": "phone",
+      "at": "phone"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "need more",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "REELS MADE",
+      "c": "w",
+      "at": "reels"
+     },
+     {
+      "t": "POSTED 24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "pen",
+      "at": "automatically"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "seven"
+     },
+     {
+      "label": "More homeowners",
+      "icon": "users",
+      "at": "homeowners"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready for",
+    "bg": "purple",
+    "echo": "JOBS",
+    "lines": [
+     {
+      "t": "MORE",
+      "c": "w"
+     },
+     {
+      "t": "ROOFING",
+      "c": "y",
+      "at": "roofing"
+     },
+     {
+      "t": "JOBS",
+      "c": "g",
+      "at": "jobs"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "trend",
+    "icon_at": "jobs"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "ROOF",
+      "c": "y",
+      "at": "roof"
+     }
+    ],
+    "word": "ROOF"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
