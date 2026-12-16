@@ -104,7 +104,8 @@
   106,
   107,
   108,
-  109
+  109,
+  110
  ],
  "history": [
   {
@@ -1224,6 +1225,18 @@
    "buffer_post_id": "6b22a313c27ef10def909b2f",
    "instagram_post_id": "",
    "note": "New topic 109: live monitoring dashboard / online-shop owners who don't know how many orders got confirmed (dashboard theme last 12-14 21:00 Dhaka, oldest BA theme overlap besides lead follow-up which the 13:00 real-estate reel covered; none today; last BA was incoming 24h). Excel/CSV or WordPress/Shopify setup, AI calls and confirms orders, says it's AI, Bangla/English, many calls at once, live dashboard (calls in progress, interested, confirmed), lead follow-up, 'সাথে আরও আছে' (payment reminder, appointment, 24h incoming), business types, talk-time pricing. Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, কয়টা অর্ডার কনফার্ম হলো জানেন?' (108 was type 3). 18 beats, 7 diagrams (timeline, branch, flow, hub, flow, tree, hub + phones/cards), 73.2 s. Facebook only. Music index 0 (corporate tech; 108 used 2). Flow bKX4TZFxAVmrfuQIFAUQ. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "23:00",
+   "type": "video",
+   "topic_id": 110,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/auto/2026-12-16-23-video.mp4",
+   "buffer_post_id": "6b22bf17cb9d2637678c1bfa",
+   "instagram_post_id": "",
+   "note": "New topic 110: clinic serial booked in the register but no confirmation to the patient (clinic theme last 12-14 23:00 Dhaka, oldest BA theme overlap, none today; last BA was dashboard). Name only in register, no proof, next-day busy line, patients forget/go elsewhere, then AI receives calls 24h, many at once, says it's AI, Bangla/English, books serial/appointment + SMS confirmation, live dashboard, Excel/CSV setup, 'সাথে আরও আছে' (payment reminder, lead follow-up, order confirmation), business types, talk-time pricing. Type-3 mistake hook 'সিরিয়াল দিয়ে কনফার্মেশন না পাঠানো, এই ভুলেই রোগী হারাচ্ছেন।' (109 was type 2). 19 beats, 6 diagrams (flow, branch, hub, timeline, flow, tree, hub + phones/cards), 75.6 s. Facebook only. Music index 1 (upbeat piano; 109 used 0). Flow 1CWD9viiNQPy6DxHDwxx. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1331,7 +1344,8 @@
   112,
   113,
   114,
-  115
+  115,
+  116
  ],
  "school_history": [
   {
@@ -2443,6 +2457,18 @@
    "buffer_post_id": "6b22a2d3c27ef10def90831a",
    "instagram_post_id": "",
    "note": "New topic 115: administrative pressure & teachers' time / all work still on paper (teacher-time theme last 12-15 15:30 Dhaka, oldest feature overlap, none today; last school was coaching results). Attendance register, fee receipts, marks by hand, file pile, head teacher pressure, then one platform for school/college/madrasa/coaching, student management, fingerprint machine + smart ID card, fee collection (dues at a glance), auto GPA/grade, marksheet 3 steps, reports, parent communication, less manual work / teacher time saved / less admin pressure, 'সাথে আরও আছে' (merit list, class/subject analysis, PDF/print/share), prices on website. Type-3 mistake hook 'সব কাজ কাগজে রাখা, অনেক প্রতিষ্ঠান এই ভুলটা করে।' (114 was type 2). 17 beats, 7 diagrams (timeline, branch, hub, flow, flow, hub, timeline, tree + phones/cards), 69.3 s. Facebook only. Music index 2 (calm lo-fi; 114 used 1). Flow QzcMo9K8pvwyqjnuAu8N. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "23:30",
+   "type": "video",
+   "topic_id": 116,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/school/2026-12-16-2330-video.mp4",
+   "buffer_post_id": "6b22bf174f55aa932b2df655",
+   "instagram_post_id": "",
+   "note": "New topic 116: student management / admission info written again and again (madrasa directors) (student-management theme last 12-15 19:30 Dhaka, oldest feature overlap, none today; last school was admin pressure). Name/address/guardian number in admission register, rewritten in attendance register, fee receipts, exam lists, one mistake everywhere, searching registers, then one platform, student management once, fees + attendance + results in one software, smart ID card + fingerprint machine, reports, parent communication, 'সাথে আরও আছে' (auto GPA/grade, merit list, marksheet 3 steps), less manual work/teacher time/admin pressure, institution types, prices on website. Type-2 call-out hook 'মাদ্রাসা পরিচালক ভাই, ভর্তির তথ্য নিয়ে এটা আপনার জন্য।' (115 was type 3). 18 beats, 6 diagrams (timeline, branch, hub, flow, tree, hub + cards/phones), 79.8 s. Facebook only. Music index 0 (corporate tech; 115 used 2). Flow tVv8K9hXQDL5aXYROoXy. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
