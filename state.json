@@ -102,7 +102,8 @@
   104,
   105,
   106,
-  107
+  107,
+  108
  ],
  "history": [
   {
@@ -1198,6 +1199,18 @@
    "buffer_post_id": "6b226a5378083b44cb2b5667",
    "instagram_post_id": "",
    "note": "New topic 107: setup for WordPress/Shopify shop owners / 'AI calling means complex setup' myth (setup theme last 12-14 15:00 Dhaka, oldest BA theme overlap, none today; last BA was school). Website connect (WordPress/Shopify) or Excel/CSV upload, AI confirms new orders, calls abandoned-cart customers with shop's own discount, says it's AI, Bangla/English, 24h, many calls, live dashboard, 'সাথে আরও আছে' (payment reminder, lead follow-up, appointment, incoming), talk-time pricing. Type-2 call-out hook 'WordPress বা Shopify-তে দোকান চালান? এই ভিডিওটা শুধু আপনার জন্য।' (106 was type 3). 17 beats, 6 diagrams (branch, hub, flow, timeline, hub, tree + cards/phones), 76.7 s. Facebook only. Music index 1 (upbeat piano). Flow COpJLs1frTYjiS0tGFzn. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "19:00",
+   "type": "video",
+   "topic_id": 108,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/auto/2026-12-16-19-video.mp4",
+   "buffer_post_id": "6b228752ef06ad34b8060103",
+   "instagram_post_id": "",
+   "note": "New topic 108: incoming calls 24h / phone off on holidays (Friday, Eid, after 10 pm) (incoming/after-hours theme last 12-14 17:00 Dhaka, oldest BA theme overlap, none today; last BA was setup). Missed calls, customer goes elsewhere, late call-backs, then AI receives incoming calls 24h incl. holidays, says it's AI, Bangla/English, many calls, books appointment, live dashboard, next-day lead follow-up, business types, 'সাথে আরও আছে' (order confirm, payment reminder, Excel/CSV or website setup), talk-time pricing. Type-3 mistake hook 'ছুটির দিনে ফোন বন্ধ রাখা, এই ভুলেই কাস্টমার হারাচ্ছেন।' (107 was type 2). 18 beats, 7 diagrams (timeline, flow, hub, flow, timeline, hub, tree + phones/cards), 74.1 s. Facebook only. Music index 2 (calm lo-fi; 107 used 1). Flow CVl38DhuOArfyJWbnrlA. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1303,7 +1316,8 @@
   110,
   111,
   112,
-  113
+  113,
+  114
  ],
  "school_history": [
   {
@@ -2391,6 +2405,18 @@
    "buffer_post_id": "6b226a542991220855a312d2",
    "instagram_post_id": "",
    "note": "New topic 113: smart ID card + fingerprint attendance machine / hand-written ID cards and roll-call attendance (ID card/fingerprint theme last 12-15 13:30 Dhaka, oldest feature overlap, none today; last school was reports). Institution types, student management info in one place, smart ID card, fingerprint machine, attendance report, parent communication, 'সাথে আরও আছে' (fees, exams/results, auto GPA/grade, merit list, marksheet 3 steps), less manual work, prices on website. Type-3 mistake hook 'হাতে লেখা আইডি কার্ড, অনেক স্কুল এই ভুলটা করে।' (112 was type 2). 17 beats, 6 diagrams (flow, timeline, hub, branch, flow, tree, timeline + cards/phones), 74.8 s. Facebook only. Music index 0 (corporate tech). Flow NHKC7ifvnHwcwz8NJKeo. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "19:30",
+   "type": "video",
+   "topic_id": 114,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/school/2026-12-16-1930-video.mp4",
+   "buffer_post_id": "6b228752e07f82e05c474c81",
+   "instagram_post_id": "",
+   "note": "New topic 114: coaching centre / weekly exam results by hand (coaching-centre theme not posted in 3 days; results-type, last results video 12-15 17:30 Dhaka, 6 videos ago; last school was ID card/fingerprint). Exam & result creation, auto GPA/grade, merit list, class/subject-wise analysis, marksheet 3 steps, PDF/print/share, results reach students/parents, institution types, 'সাথে আরও আছে' (student management, fees, attendance, fingerprint machine, smart ID card, reports), less manual work, prices on website. Type-2 call-out hook 'কোচিং সেন্টার চালান? সাপ্তাহিক পরীক্ষার রেজাল্ট নিয়ে এটা দেখুন।' (113 was type 3). 16 beats, 8 diagrams (timeline, flow, hub, flow, branch, timeline, hub, timeline + phones), 77.5 s. Facebook only. Music index 1 (upbeat piano; 113 used 0). Flow nUJiMQ0RJJUGkkkyiJ88. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
