@@ -100,7 +100,8 @@
   102,
   103,
   104,
-  105
+  105,
+  106
  ],
  "history": [
   {
@@ -1172,6 +1173,18 @@
    "buffer_post_id": "6b2231c97015302f3322f64e",
    "instagram_post_id": "",
    "note": "New topic 105: real estate / flat-plot sellers losing ad enquiries (real-estate theme last 12-14 07:00 Dhaka, oldest BA theme overlap, none today; last BA was abandoned cart). Ad calls (price/location), busy line, no call-back, buyer goes elsewhere, then Excel/CSV or website, AI lead follow-up calls, says it's AI, Bangla/English, books appointment for site visit, incoming 24h, many calls, live dashboard, 'সাথে আরও আছে' (order confirm, payment reminder, business types), talk-time pricing. Type-2 call-out hook 'ফ্ল্যাট বা প্লট বিক্রি করেন? এই ভিডিওটা শুধু আপনার জন্য।' (104 was type 3). 16 beats, 6 diagrams (branch, timeline, flow, timeline, hub, tree + phones), 73.5 s. Facebook only. Music index 2 (calm lo-fi; 104 used 1). Flow yym2l25Dn6bp9ZvZtyyx. Uploaded to Buffer as asset. 09:00/11:00 runs today did not happen (no posts)."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "15:00",
+   "type": "video",
+   "topic_id": 106,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/auto/2026-12-16-15-video.mp4",
+   "buffer_post_id": "6b224e4ca3cd862c893472af",
+   "instagram_post_id": "",
+   "note": "New topic 106: school as business type / all school office calls on one assistant (school theme on BA last 12-10 14:00 Dhaka, the only BA theme not posted within 3 days; last BA was real estate). Admission calls, busy line, after-hours missed calls, fee-date reminders to guardians, then Excel/CSV or website, payment reminder calls, says it's AI, Bangla/English, incoming 24h, many calls, lead follow-up + appointment, live dashboard, 'সাথে আরও আছে' (order confirm, coaching/clinic/restaurant/shop), talk-time pricing. Type-3 mistake hook 'স্কুলের সব ফোন একজনের ভরসায়? অনেক স্কুল এই ভুলটা করে।' (105 was type 2). 16 beats, 6 diagrams (branch, flow, hub, timeline, tree + cards/phones), 76.8 s. Facebook only. Music index 0 (corporate tech). Flow Qk1DPkiXG8Yvg0irhDl5. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1275,7 +1288,8 @@
   108,
   109,
   110,
-  111
+  111,
+  112
  ],
  "school_history": [
   {
@@ -2339,6 +2353,18 @@
    "buffer_post_id": "6b2231c915fab30c3c5f5215",
    "instagram_post_id": "",
    "note": "New topic 111: parent communication / digging through registers to answer parents (fee dues, attendance, result) (parent-communication theme last 12-15 03:30 Dhaka, oldest feature overlap, none today; last school was attendance). One platform, student management with fees + attendance + results in one profile, fingerprint machine, smart ID card, parent communication easy, results reach students/parents, reports, 'সাথে আরও আছে' (auto GPA/grade, merit list, marksheet 3 steps), less manual work, institution types, prices on website. Type-3 mistake hook 'অভিভাবকের প্রশ্নে খাতা ঘাঁটা, বেশিরভাগ স্কুল এই ভুলটা করে।' (110 was type 2). 18 beats, 6 diagrams (branch, hub, hub, flow, timeline, tree + phones/cards), 76.8 s. Facebook only. Music index 1 (upbeat piano; 110 used 0). Flow 82YBEs2sEPNIToEicFqU. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "15:30",
+   "type": "video",
+   "topic_id": 112,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/school/2026-12-16-1530-video.mp4",
+   "buffer_post_id": "6b224e4d1af6095928c3a66b",
+   "instagram_post_id": "",
+   "note": "New topic 112: report generation / office assistant building month-end reports from receipt books and registers (reports theme last 12-15 11:30 Dhaka, oldest feature overlap, none today; last school was parent communication). One platform, institution types, student management + fees + attendance recorded daily, fingerprint machine + smart ID card, reports easy (fee, attendance, class-wise/subject-wise analysis), 'সাথে আরও আছে' (parent communication, auto GPA/grade, merit list, marksheet 3 steps), less manual work, prices on website. Type-2 call-out hook 'স্কুলের অফিস সহকারী ভাই, মাস শেষের রিপোর্ট নিয়ে এটা আপনার জন্য।' (111 was type 3). 16 beats, 6 diagrams (branch, hub, flow, tree, timeline + cards/phones), 76.4 s. Facebook only. Music index 2 (calm lo-fi). Flow vo9LIesZuY67U2aJfEvF. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
