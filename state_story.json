@@ -67,6 +67,17 @@
    "youtube_post": "6b2192a0775bf43bef05f2de",
    "instagram_post": "6b2192a08d03dfd0b223bed3",
    "file": "posts/cartoon/s1p3-cover.mp4"
+  },
+  {
+   "story_id": 2,
+   "part": 1,
+   "track": "business",
+   "posted": "2026-12-16 22:08 Dhaka (shareNow, owner asked: YouTube only)",
+   "youtube_post": "6b22b77c0a4169127f204a4e",
+   "instagram_post": null,
+   "buffer_asset": "6b22b773e17edbf579106c04",
+   "file": "posts/cartoon/s2p1-silent.mp4",
+   "flow_id": "7s5KzRzHseteohacGSId"
   }
  ],
  "tracks": {
@@ -89,9 +100,11 @@
   },
   "business": {
    "slot": "17:00",
-   "story_id": null,
-   "parts_total": 0,
-   "posted": []
+   "story_id": 2,
+   "parts_total": 3,
+   "posted": [
+    1
+   ]
   }
  },
  "review": [
@@ -104,7 +117,7 @@
    "flow_id": "7s5KzRzHseteohacGSId",
    "mixed_node": "RLAEBBRXfyFRY1eYyWpo",
    "composition_generation": "fmdF7nRJCGR7Gu5n8p3v",
-   "status": "sent to owner for review, NOT posted; if approved, post via Buffer upload_asset of a fresh full_res_url"
+   "status": "published on YouTube 2026-12-16 (6b22b77c0a4169127f204a4e); not on Instagram"
   }
  ]
 }
