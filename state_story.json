@@ -93,5 +93,18 @@
    "parts_total": 0,
    "posted": []
   }
- }
+ },
+ "review": [
+  {
+   "date": "2026-12-16",
+   "story_id": 2,
+   "part": 1,
+   "title": "এক কাপ চায়ের স্বপ্ন",
+   "series": "ব্যবসার গল্প",
+   "flow_id": "7s5KzRzHseteohacGSId",
+   "mixed_node": "RLAEBBRXfyFRY1eYyWpo",
+   "composition_generation": "fmdF7nRJCGR7Gu5n8p3v",
+   "status": "sent to owner for review, NOT posted; if approved, post via Buffer upload_asset of a fresh full_res_url"
+  }
+ ]
 }
