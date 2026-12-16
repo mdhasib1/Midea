@@ -99,7 +99,8 @@
   101,
   102,
   103,
-  104
+  104,
+  105
  ],
  "history": [
   {
@@ -1160,6 +1161,17 @@
    "hook_type": 3,
    "style": "promo",
    "note": "New topic 104: abandoned cart / not calling customers who left products in the cart (abandoned-cart theme last 12-14 09:00 Dhaka, oldest BA theme overlap, none today; last BA was talk-time pricing), WordPress/Shopify or Excel/CSV, AI calls cart customers, says it's AI, Bangla/English, shop's own discount, confirms order, 24h, many calls, live dashboard, 'সাথে আরও আছে' (payment reminder, appointment, lead follow-up, incoming), talk-time pricing. Type-3 mistake hook 'কার্টে প্রোডাক্ট রেখে যাওয়া কাস্টমারকে কল না দেওয়া, এই ভুলেই বিক্রি হারাচ্ছেন।' (103 was type 2). 17 beats, 6 diagrams (branch, flow, flow, timeline, hub, tree + phones/cards), 77.6 s. Facebook only. Music index 1 (upbeat piano; 103 used 0). Flow hceVT3aqLI3GxSkvdUbA. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 105,
+   "hook_type": 2,
+   "file": "posts/auto/2026-12-16-13-video.mp4",
+   "buffer_post_id": "6b2231c97015302f3322f64e",
+   "instagram_post_id": "",
+   "note": "New topic 105: real estate / flat-plot sellers losing ad enquiries (real-estate theme last 12-14 07:00 Dhaka, oldest BA theme overlap, none today; last BA was abandoned cart). Ad calls (price/location), busy line, no call-back, buyer goes elsewhere, then Excel/CSV or website, AI lead follow-up calls, says it's AI, Bangla/English, books appointment for site visit, incoming 24h, many calls, live dashboard, 'সাথে আরও আছে' (order confirm, payment reminder, business types), talk-time pricing. Type-2 call-out hook 'ফ্ল্যাট বা প্লট বিক্রি করেন? এই ভিডিওটা শুধু আপনার জন্য।' (104 was type 3). 16 beats, 6 diagrams (branch, timeline, flow, timeline, hub, tree + phones), 73.5 s. Facebook only. Music index 2 (calm lo-fi; 104 used 1). Flow yym2l25Dn6bp9ZvZtyyx. Uploaded to Buffer as asset. 09:00/11:00 runs today did not happen (no posts)."
   }
  ],
  "used_school_topic_ids": [
@@ -1262,7 +1274,8 @@
   107,
   108,
   109,
-  110
+  110,
+  111
  ],
  "school_history": [
   {
@@ -2315,6 +2328,17 @@
    "hook_type": 2,
    "style": "promo",
    "note": "New topic 110: attendance for head teachers / roll-call registers and month-end absence counts (attendance theme last 12-14 23:30 Dhaka, oldest feature not posted today; last school was fees), one platform, student management, attendance in software, fingerprint attendance machine, smart ID card, attendance report (present/absent at a glance), parent communication, 'সাথে আরও আছে' (fees, exams/results, auto GPA, merit list, marksheet 3 steps), less manual work, institution types, prices on website. Type-2 call-out hook 'স্কুলের প্রধান শিক্ষক হলে, হাজিরা নিয়ে এই ভিডিওটা মিস করবেন না।' (109 was type 3). 18 beats, 5 diagrams (timeline, hub, flow, branch, tree + phones/cards/headlines), 76.4 s. Facebook only. Music index 0 (corporate tech; 109 used 2). Flow W9w5YmTNdcKhghXauJ1O. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 111,
+   "hook_type": 3,
+   "file": "posts/school/2026-12-16-1330-video.mp4",
+   "buffer_post_id": "6b2231c915fab30c3c5f5215",
+   "instagram_post_id": "",
+   "note": "New topic 111: parent communication / digging through registers to answer parents (fee dues, attendance, result) (parent-communication theme last 12-15 03:30 Dhaka, oldest feature overlap, none today; last school was attendance). One platform, student management with fees + attendance + results in one profile, fingerprint machine, smart ID card, parent communication easy, results reach students/parents, reports, 'সাথে আরও আছে' (auto GPA/grade, merit list, marksheet 3 steps), less manual work, institution types, prices on website. Type-3 mistake hook 'অভিভাবকের প্রশ্নে খাতা ঘাঁটা, বেশিরভাগ স্কুল এই ভুলটা করে।' (110 was type 2). 18 beats, 6 diagrams (branch, hub, hub, flow, timeline, tree + phones/cards), 76.8 s. Facebook only. Music index 1 (upbeat piano; 110 used 0). Flow 82YBEs2sEPNIToEicFqU. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
