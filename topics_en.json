@@ -18006,7 +18006,7 @@
    },
    {
     "type": "phone",
-    "at": "twenty four",
+    "at": "twenty-four",
     "bg": "navy",
     "echo": "24/7",
     "screen": "calendar",
@@ -21513,6 +21513,536 @@
      }
     ],
     "word": "DESIGN"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "category": "software",
+  "title": "Custom CRM Software for Small Business | Lead Management & Sales Pipeline Web App",
+  "cta": "LEADS",
+  "script": "[confident] Most businesses make this mistake with their leads. [curious] Stay till the end, here's the fix. New inquiries come in from your website, Instagram, email and phone calls. Some go in a notebook. Some sit in your inbox. Some are simply forgotten. Nobody knows who called back. And a hot lead goes cold, then hires someone else. [confident] Here's the fix. A custom CRM web app, built around how you sell. First, every lead from your website, forms and messages lands in one place automatically. Next, each lead moves through your own pipeline, from new, to contacted, to quote, to won. Then, the app reminds your team to follow up, so no one slips through the cracks. Notes, files and calls are saved on every customer's profile. And your dashboard shows the whole pipeline at a glance. [warm] Want more leads coming in? We also build websites and run AI social media management, with new reels posted automatically, twenty-four seven. One team, from idea to launch. [excited] Ready to stop losing leads? Send us a message with the word LEADS, and let's build your software.",
+  "scenes": [],
+  "caption": "Most businesses make this mistake with their leads 📉\nInquiries from your website, Instagram, email and calls end up in notebooks and inboxes. A custom CRM web app keeps every lead in one place.\n\n✅ Every lead from your website, forms and messages in one place automatically\n✅ Your own sales pipeline: new, contacted, quote, won\n✅ Follow-up reminders so no lead slips through\n✅ Notes, files and calls on every customer's profile\n✅ One dashboard for your whole pipeline\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"LEADS\" to get started.\n🌐 autosocialmediamarketing.com\n\ncustom CRM software | lead management software for small business | custom web app development | sales pipeline app | custom business software\n\n#CRM #CustomSoftware #SmallBusiness #LeadManagement #WebAppDevelopment",
+  "words": 181,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "LEADS",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOUR",
+      "c": "y"
+     },
+     {
+      "t": "LEADS",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "hub",
+    "at": "new inquiries",
+    "bg": "teal",
+    "echo": "INBOUND",
+    "lines": [
+     {
+      "t": "LEADS FROM",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "website"
+     }
+    ],
+    "center": "New leads",
+    "center_icon": "users",
+    "nodes": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Email",
+      "icon": "mail",
+      "at": "email"
+     },
+     {
+      "label": "Calls",
+      "icon": "phone",
+      "at": "phone calls"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "some go",
+    "echo": "LOST",
+    "lines": [
+     {
+      "t": "LEADS",
+      "c": "w"
+     },
+     {
+      "t": "SCATTERED",
+      "c": "r",
+      "at": "inbox"
+     }
+    ],
+    "items": [
+     {
+      "label": "Notebook",
+      "icon": "pen",
+      "at": "notebook"
+     },
+     {
+      "label": "Inbox",
+      "icon": "mail",
+      "at": "inbox"
+     },
+     {
+      "label": "Forgotten",
+      "icon": "x",
+      "at": "forgotten"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "nobody knows",
+    "bg": "red",
+    "echo": "WHO?",
+    "screen": "call",
+    "status": "Missed call",
+    "title": "New lead",
+    "lines": [
+     {
+      "t": "WHO CALLED",
+      "c": "w"
+     },
+     {
+      "t": "BACK?",
+      "c": "r",
+      "at": "back"
+     }
+    ],
+    "label": "NO ONE",
+    "label_c": "r",
+    "label_at": "back"
+   },
+   {
+    "type": "headline",
+    "at": "and a hot",
+    "bg": "red",
+    "echo": "COLD",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "HOT LEAD",
+      "c": "w"
+     },
+     {
+      "t": "GOES COLD",
+      "c": "r",
+      "at": "cold"
+     },
+     {
+      "t": "HIRES OTHERS",
+      "c": "y",
+      "at": "else"
+     }
+    ],
+    "top": 640,
+    "size": 130,
+    "icon": "clock",
+    "icon_at": "cold"
+   },
+   {
+    "type": "headline",
+    "at": "here's the fix a",
+    "bg": "blue",
+    "echo": "CRM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "CRM APP",
+      "c": "y",
+      "at": "crm"
+     }
+    ],
+    "top": 660,
+    "size": 160,
+    "icon": "database",
+    "icon_at": "built"
+   },
+   {
+    "type": "flow",
+    "at": "first every",
+    "bg": "purple",
+    "echo": "ONE PLACE",
+    "kicker": "AUTOMATIC",
+    "lines": [
+     {
+      "t": "ALL LEADS",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "one place"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Forms",
+      "icon": "layout",
+      "at": "forms"
+     },
+     {
+      "label": "Messages",
+      "icon": "message",
+      "at": "messages"
+     },
+     {
+      "label": "One CRM",
+      "icon": "database",
+      "at": "one place"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "next each",
+    "bg": "teal",
+    "echo": "PIPELINE",
+    "lines": [
+     {
+      "t": "YOUR OWN",
+      "c": "w"
+     },
+     {
+      "t": "PIPELINE",
+      "c": "y",
+      "at": "pipeline"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New",
+      "icon": "star",
+      "at": "new"
+     },
+     {
+      "label": "Contacted",
+      "icon": "phone",
+      "at": "contacted"
+     },
+     {
+      "label": "Quote",
+      "icon": "pen",
+      "at": "quote"
+     },
+     {
+      "label": "Won",
+      "icon": "check",
+      "at": "won"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then the app",
+    "bg": "navy",
+    "echo": "FOLLOW UP",
+    "screen": "list",
+    "title": "Follow-ups",
+    "rows": [
+     "Call back",
+     "Send quote",
+     "Check in"
+    ],
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "REMINDERS",
+      "c": "y",
+      "at": "reminds"
+     }
+    ],
+    "label": "FOLLOW UP",
+    "label_c": "g",
+    "label_at": "follow up"
+   },
+   {
+    "type": "headline",
+    "at": "so no one",
+    "bg": "blue",
+    "echo": "NO MISS",
+    "lines": [
+     {
+      "t": "NO LEAD",
+      "c": "w"
+     },
+     {
+      "t": "SLIPS",
+      "c": "g",
+      "at": "slips"
+     },
+     {
+      "t": "THROUGH",
+      "c": "y",
+      "at": "cracks"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "shield",
+    "icon_at": "slips"
+   },
+   {
+    "type": "branch",
+    "at": "notes files",
+    "bg": "teal",
+    "echo": "PROFILE",
+    "lines": [
+     {
+      "t": "EVERY",
+      "c": "w"
+     },
+     {
+      "t": "CUSTOMER",
+      "c": "y",
+      "at": "customer"
+     }
+    ],
+    "root": {
+     "label": "Profile",
+     "icon": "users"
+    },
+    "children": [
+     {
+      "label": "Notes",
+      "icon": "pen",
+      "at": "notes"
+     },
+     {
+      "label": "Files",
+      "icon": "layers",
+      "at": "files"
+     },
+     {
+      "label": "Calls",
+      "icon": "phone",
+      "at": "calls"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and your dashboard",
+    "bg": "navy",
+    "echo": "PIPELINE",
+    "screen": "dashboard",
+    "kpis": [
+     "New",
+     "Quoted",
+     "Won"
+    ],
+    "title": "Pipeline",
+    "lines": [
+     {
+      "t": "AT A",
+      "c": "w"
+     },
+     {
+      "t": "GLANCE",
+      "c": "y",
+      "at": "glance"
+     }
+    ],
+    "label": "LIVE",
+    "label_c": "g",
+    "label_at": "pipeline"
+   },
+   {
+    "type": "hub",
+    "at": "want more",
+    "bg": "blue",
+    "echo": "ALL IN ONE",
+    "lines": [
+     {
+      "t": "MORE LEADS?",
+      "c": "w"
+     },
+     {
+      "t": "WE DO IT",
+      "c": "y",
+      "at": "we also"
+     }
+    ],
+    "center": "One team",
+    "center_icon": "rocket",
+    "nodes": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "AI social",
+      "icon": "bot",
+      "at": "social media"
+     },
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto posting",
+      "icon": "calendar",
+      "at": "automatically"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "twenty-four",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "seven"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "LEADS",
+    "lines": [
+     {
+      "t": "STOP LOSING",
+      "c": "w"
+     },
+     {
+      "t": "LEADS",
+      "c": "y",
+      "at": "leads"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "target",
+    "icon_at": "leads"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "LEADS",
+      "c": "y",
+      "at": "word"
+     }
+    ],
+    "word": "LEADS"
    },
    {
     "type": "outro"
