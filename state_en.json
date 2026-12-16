@@ -411,6 +411,17 @@
    "buffer_post_id": "6b21a415653045a6cdc63929",
    "flow_id": "ush69jla9M8KcoX15mTI",
    "channel": "autosocialmediamarketing"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "07:00",
+   "topic_id": 42,
+   "category": "web",
+   "hook_type": 3,
+   "file": "posts/instagram/2026-12-16-07-en42.mp4",
+   "buffer_post_id": "6b21daf212bc60aa18bfbd17",
+   "flow_id": "eR224U0P9CHZCw5eHXd6",
+   "channel": "autosocialmediamarketing"
   }
  ],
  "notices": {}
