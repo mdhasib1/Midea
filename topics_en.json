@@ -20565,6 +20565,456 @@
   "caption": "Most network marketing companies make this one mistake with their members 📊\nNew members get a spreadsheet and a group chat instead of a real back office. We build custom MLM software around your own compensation plan.\n\n✅ Member dashboards on every phone\n✅ Genealogy tree for every level of the downline\n✅ Automatic commission calculation: binary, unilevel, matrix or custom plans\n✅ Reports for you and your leaders any time\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MLM\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | network marketing software | MLM back office | commission software | custom software development USA\n\n#MLMSoftware #NetworkMarketing #DirectSales #CustomSoftware #MLMBusiness",
   "words": 187,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MLM",
+    "icon": "network",
+    "lines": [
+     {
+      "t": "MLM LEADERS",
+      "c": "w"
+     },
+     {
+      "t": "ONE MISTAKE",
+      "c": "y"
+     },
+     {
+      "t": "WITH MEMBERS",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "a new member",
+    "echo": "JOIN",
+    "lines": [
+     {
+      "t": "NEW MEMBER",
+      "c": "w"
+     },
+     {
+      "t": "WANTS TO SEE",
+      "c": "g",
+      "at": "want"
+     }
+    ],
+    "items": [
+     {
+      "label": "Downline",
+      "icon": "network",
+      "at": "downline"
+     },
+     {
+      "label": "Commissions",
+      "icon": "wallet",
+      "at": "commissions"
+     },
+     {
+      "label": "Next steps",
+      "icon": "target",
+      "at": "next"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "but all they",
+    "bg": "red",
+    "echo": "CHAOS",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "SPREADSHEETS",
+      "c": "w"
+     },
+     {
+      "t": "& GROUP CHATS",
+      "c": "r",
+      "at": "group"
+     }
+    ],
+    "top": 560,
+    "size": 130,
+    "pills": [
+     {
+      "t": "Spreadsheet",
+      "icon": "layout",
+      "at": "spreadsheet"
+     },
+     {
+      "t": "Group chat",
+      "icon": "message",
+      "at": "group"
+     },
+     {
+      "t": "Long wait",
+      "icon": "clock",
+      "at": "wait"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "so they lose",
+    "bg": "red",
+    "echo": "TRUST",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Members",
+     "Activity",
+     "Sales"
+    ],
+    "title": "Your Team",
+    "lines": [
+     {
+      "t": "THEY LOSE",
+      "c": "w"
+     },
+     {
+      "t": "TRUST",
+      "c": "r",
+      "at": "trust"
+     }
+    ],
+    "label": "THEY QUIT",
+    "label_c": "r",
+    "label_at": "stop"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "FIX",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "MLM SOFTWARE",
+      "c": "y",
+      "at": "custom"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "software"
+   },
+   {
+    "type": "headline",
+    "at": "around your",
+    "bg": "teal",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR PLAN",
+      "c": "g",
+      "at": "compensation"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "target",
+    "icon_at": "plan"
+   },
+   {
+    "type": "phone",
+    "at": "first",
+    "bg": "blue",
+    "echo": "DASH",
+    "screen": "dashboard",
+    "kpis": [
+     "Downline",
+     "Commissions",
+     "Rank"
+    ],
+    "title": "Member Dashboard",
+    "lines": [
+     {
+      "t": "EVERY MEMBER",
+      "c": "w"
+     },
+     {
+      "t": "ON THEIR PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "CLEAN DASHBOARD",
+    "label_c": "g",
+    "label_at": "dashboard"
+   },
+   {
+    "type": "tree",
+    "at": "next the genealogy",
+    "bg": "navy",
+    "echo": "TREE",
+    "lines": [
+     {
+      "t": "GENEALOGY",
+      "c": "w"
+     },
+     {
+      "t": "TREE",
+      "c": "y",
+      "at": "tree"
+     }
+    ],
+    "root": "You",
+    "at_l2": "shows",
+    "at_l3": "level",
+    "features": [
+     {
+      "label": "Genealogy tree",
+      "icon": "network",
+      "at": "genealogy"
+     },
+     {
+      "label": "Every level",
+      "icon": "layers",
+      "at": "level"
+     },
+     {
+      "label": "Full downline",
+      "icon": "users",
+      "at": "downline"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "then commissions",
+    "bg": "teal",
+    "echo": "PAY",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "COMMISSIONS",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "root": {
+     "label": "Commissions",
+     "icon": "wallet"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "network",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "Your custom plan",
+      "at": "custom"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "after that",
+    "bg": "purple",
+    "echo": "REPORT",
+    "screen": "dashboard",
+    "kpis": [
+     "Team",
+     "Sales",
+     "Payouts"
+    ],
+    "title": "Leader Reports",
+    "lines": [
+     {
+      "t": "REPORTS",
+      "c": "w"
+     },
+     {
+      "t": "ANY TIME",
+      "c": "y",
+      "at": "any"
+     }
+    ],
+    "label": "FOR LEADERS",
+    "label_c": "g",
+    "label_at": "leaders"
+   },
+   {
+    "type": "hub",
+    "at": "your members always",
+    "bg": "navy",
+    "echo": "CLEAR",
+    "lines": [
+     {
+      "t": "EVERYONE",
+      "c": "w"
+     },
+     {
+      "t": "IN THE LOOP",
+      "c": "g",
+      "at": "stand"
+     }
+    ],
+    "center": "Your MLM",
+    "center_icon": "network",
+    "nodes": [
+     {
+      "label": "Members",
+      "icon": "users",
+      "at": "members"
+     },
+     {
+      "label": "Clear status",
+      "icon": "check",
+      "at": "stand"
+     },
+     {
+      "label": "Less busywork",
+      "icon": "clock",
+      "at": "time"
+     },
+     {
+      "label": "Fewer questions",
+      "icon": "message",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "need more",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": {
+     "label": "Your business",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "apps"
+     },
+     {
+      "label": "AI social media",
+      "icon": "bot",
+      "at": "social"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Reels 24/7",
+      "at": "twenty"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to give",
+    "bg": "blue",
+    "echo": "MLM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "REAL BACK",
+      "c": "w"
+     },
+     {
+      "t": "OFFICE",
+      "c": "y",
+      "at": "office"
+     }
+    ],
+    "word": "MLM"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
