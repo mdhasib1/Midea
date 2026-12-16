@@ -444,6 +444,17 @@
    "buffer_post_id": "6b22841b1c9b4bb50e17aadb",
    "flow_id": "sJQoIEIZGlWU7OlT1zGj",
    "channel": "autosocialmediamarketing"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "23:00",
+   "topic_id": 45,
+   "category": "growth",
+   "hook_type": 2,
+   "file": "posts/instagram/2026-12-16-23-en45.mp4",
+   "buffer_post_id": "6b22bc6ffc129efdca4f2105",
+   "flow_id": "3hYCcBI3T5eJPQeRcKy2",
+   "channel": "autosocialmediamarketing"
   }
  ],
  "notices": {}
