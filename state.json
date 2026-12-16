@@ -101,7 +101,8 @@
   103,
   104,
   105,
-  106
+  106,
+  107
  ],
  "history": [
   {
@@ -1185,6 +1186,18 @@
    "buffer_post_id": "6b224e4ca3cd862c893472af",
    "instagram_post_id": "",
    "note": "New topic 106: school as business type / all school office calls on one assistant (school theme on BA last 12-10 14:00 Dhaka, the only BA theme not posted within 3 days; last BA was real estate). Admission calls, busy line, after-hours missed calls, fee-date reminders to guardians, then Excel/CSV or website, payment reminder calls, says it's AI, Bangla/English, incoming 24h, many calls, lead follow-up + appointment, live dashboard, 'সাথে আরও আছে' (order confirm, coaching/clinic/restaurant/shop), talk-time pricing. Type-3 mistake hook 'স্কুলের সব ফোন একজনের ভরসায়? অনেক স্কুল এই ভুলটা করে।' (105 was type 2). 16 beats, 6 diagrams (branch, flow, hub, timeline, tree + cards/phones), 76.8 s. Facebook only. Music index 0 (corporate tech). Flow Qk1DPkiXG8Yvg0irhDl5. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "17:00",
+   "type": "video",
+   "topic_id": 107,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/auto/2026-12-16-17-video.mp4",
+   "buffer_post_id": "6b226a5378083b44cb2b5667",
+   "instagram_post_id": "",
+   "note": "New topic 107: setup for WordPress/Shopify shop owners / 'AI calling means complex setup' myth (setup theme last 12-14 15:00 Dhaka, oldest BA theme overlap, none today; last BA was school). Website connect (WordPress/Shopify) or Excel/CSV upload, AI confirms new orders, calls abandoned-cart customers with shop's own discount, says it's AI, Bangla/English, 24h, many calls, live dashboard, 'সাথে আরও আছে' (payment reminder, lead follow-up, appointment, incoming), talk-time pricing. Type-2 call-out hook 'WordPress বা Shopify-তে দোকান চালান? এই ভিডিওটা শুধু আপনার জন্য।' (106 was type 3). 17 beats, 6 diagrams (branch, hub, flow, timeline, hub, tree + cards/phones), 76.7 s. Facebook only. Music index 1 (upbeat piano). Flow COpJLs1frTYjiS0tGFzn. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1289,7 +1302,8 @@
   109,
   110,
   111,
-  112
+  112,
+  113
  ],
  "school_history": [
   {
@@ -2365,6 +2379,18 @@
    "buffer_post_id": "6b224e4d1af6095928c3a66b",
    "instagram_post_id": "",
    "note": "New topic 112: report generation / office assistant building month-end reports from receipt books and registers (reports theme last 12-15 11:30 Dhaka, oldest feature overlap, none today; last school was parent communication). One platform, institution types, student management + fees + attendance recorded daily, fingerprint machine + smart ID card, reports easy (fee, attendance, class-wise/subject-wise analysis), 'সাথে আরও আছে' (parent communication, auto GPA/grade, merit list, marksheet 3 steps), less manual work, prices on website. Type-2 call-out hook 'স্কুলের অফিস সহকারী ভাই, মাস শেষের রিপোর্ট নিয়ে এটা আপনার জন্য।' (111 was type 3). 16 beats, 6 diagrams (branch, hub, flow, tree, timeline + cards/phones), 76.4 s. Facebook only. Music index 2 (calm lo-fi). Flow vo9LIesZuY67U2aJfEvF. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "17:30",
+   "type": "video",
+   "topic_id": 113,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/school/2026-12-16-1730-video.mp4",
+   "buffer_post_id": "6b226a542991220855a312d2",
+   "instagram_post_id": "",
+   "note": "New topic 113: smart ID card + fingerprint attendance machine / hand-written ID cards and roll-call attendance (ID card/fingerprint theme last 12-15 13:30 Dhaka, oldest feature overlap, none today; last school was reports). Institution types, student management info in one place, smart ID card, fingerprint machine, attendance report, parent communication, 'সাথে আরও আছে' (fees, exams/results, auto GPA/grade, merit list, marksheet 3 steps), less manual work, prices on website. Type-3 mistake hook 'হাতে লেখা আইডি কার্ড, অনেক স্কুল এই ভুলটা করে।' (112 was type 2). 17 beats, 6 diagrams (flow, timeline, hub, branch, flow, tree, timeline + cards/phones), 74.8 s. Facebook only. Music index 0 (corporate tech). Flow NHKC7ifvnHwcwz8NJKeo. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
