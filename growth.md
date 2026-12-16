@@ -155,3 +155,11 @@ Source: Buffer list_posts (Biznessatlas sent 12-14 20:00 → 12-15 19:00, includ
 - Followers (Windsor page_follows): Biznessatlas 60 (12-13) → 59 (12-14) → 60 (12-15); Schoolmanagementbd 23 → 24 → 24.
 - Comments (last 3 days): none. Messenger not checked (#200 as before).
 - Works: setup / "easy to start" angle (topic 92 reach 422) — 21:00 talk-time pricing reel (103) leads with cost then the setup steps. Doesn't: regular school videos stay near zero.
+
+## 2026-12-16 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, sent 12-09 → 12-16, includeMetrics) + Windsor facebook_organic. (No 08:25 check today: the 09:00/11:00 runs did not happen.)
+- **Facebook Biznessatlas** (12-15 final, 8 promo reels): best 15:00 coaching admission calls (99, reach 221), 17:00 restaurant (100, 209), 09:00 telecaller vs AI (97, 185), 21:00 talk-time pricing (103, 184), 19:00 AI transparency (102, 160, 2 reactions). Worst: 11:00 order confirmation (98, reach 0), 13:00 credit sales / dues (101, reach 1), 23:00 abandoned cart (104, reach 36). All 12-16 reels (105-108) still show 0 (Buffer metrics not refreshed since send).
+- **Facebook Schoolmanagementbd** (12-15): reach 1-3 per video (best 21:30 fees 109: 2 reach, 1 reaction); 12-16 not refreshed. No errors since 12-14.
+- Followers (Windsor page_follows): Biznessatlas 59 (12-14) → 60 (12-15) → 60 (12-16); Schoolmanagementbd 24 → 24 → 24.
+- Comments (last 3 days): none. Messenger not checked (#200 as before).
+- Works: BA reels with a clear audience call-out (coaching, restaurant, business owner) reach 160-220; the 21:00 reel is a type-2 call-out to online-shop owners with the live dashboard (dashboard last did 155 on 12-13). Doesn't: 11:00/13:00 reels on 12-15 and regular school videos (reach near zero).
