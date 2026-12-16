@@ -1,117 +1,136 @@
-# ⛔ HOLD for NEW stories (owner, 2026-12-16): scheduled runs must NOT write or post new stories on their own.
-Story 1 (রফিকের ফেরা) was remade in the new cartoon style by hand; parts 2-3 are scheduled in Buffer (see state_story.json).
-A scheduled run: make nothing, spend no ElevenLabs credits, post nothing, stop (no notification) — until the owner
-says automatic new stories may resume and this HOLD is removed. Old silhouette-style drafts must never be published.
+# Instagram @mdhasibdeveloper — Bangla cartoon story job (runbook, rewritten 2026-12-16)
 
-## OWNER RULES — ALWAYS FOLLOW (2026-12-16)
-1. Talk to the owner in Bangla.
-2. Story logic must be realistic and possible: check the timeline (ages, years, who is where), customs (Muslim burial
-   the same day, village life), travel (flight → bus → CNG), work rules (leave after ~2 years, passports, salary). Write a
-   `timeline_note` in every episode file before writing lines. Nothing impossible (e.g. a child born while the father
-   never came home).
-3. Every voice line must have a matching scene: cut shots on the exact phrase (`line` + `at` anchors), show what is said.
-4. Video quality like human-made 2D cartoon: crossfade cuts, slow camera zoom/pan, walking legs, blinks, lip-sync,
-   expressions, props; look at sample frames before the full render; fix anything that does not match.
-5. Multiple voices (one ElevenLabs voice per character); ElevenLabs is used ONLY for voices (no AI images/video/music).
-6. Every part gets an eye-catching vertical cover burned into the first 0.6 s (thumbnail for Shorts/Reels; thumbnailOffset 200)
-   and a 1280x720 thumbnail; eye-catching Bangla title, description, hashtags (see the setup doc).
-7. Post to YouTube (channel 6b217f26b77058c040d5046f, type short, category 1, not for kids) AND Instagram
-   (mdhasibdeveloper 6b168bdc5ead0a865d42d733, reel). Facebook page once connected.
+The 2026-12-16 HOLD is LIFTED (owner, 2026-12-16 19:50 Dhaka: "each day multiple stories, each story one part; when a
+story finishes go to the next; more realistic, more emotional, better animation; also business stories; start now").
 
-# Instagram @mdhasibdeveloper — Bangla probashi story job (runbook)
-
-Owner's instructions (2026-12-15): "stop making promo reels for mdhasibdeveloper. Publish Bangla stories here —
-about 3 minutes, multiple parts, emotional, probashi (Bangladeshi migrant workers), sad, Bangladesh-based."
-Owner's choices: several ~3-minute parts per story (3 parts), ONE new story per day, cinematic text + motion visuals
-(no AI images). English promo reels now go to @autosocialmediamarketing (INSTAGRAM_EN.md), never here.
-
-## NEW STYLE (owner 2026-12-15 night) — replaces the narrator-only silhouette style once approved
-Owner: "make real 2D animation like the AFX Bangla cartoon example, multiple voices, voice + scenes must match;
-YOU make the video in code — use ElevenLabs ONLY for voices (no AI images/video/music)". Reply to the owner in Bangla.
-- Engine: tools/cartoon/cartoon.html + render_cartoon.js (code-drawn flat 2D characters: blink, lip-sync from voice
-  loudness, head/arm motion, expressions; code-drawn backgrounds; speaker-name subtitles). Mix: tools/cartoon/mix_cartoon.sh.
-- Episode file: cartoon/s<id>p<n>.json {title, cast{who:{name,voice}}, lines[{id,who,text,gen,dur,env}], shots[{lines,bg,tint,zoom,chars,inset?}]}.
-- One TTS (eleven_v4, generations_count 1) per line with that character's voice; ≤ 21 lines per part.
-- Story 1 plot fix: Rafik gets a short leave after 2 years, marries Sathi at home, returns; Noor is born after he leaves.
-- Brand (owner 2026-12-16, channel name 'বাংলা মাটির গল্প' (@banglamatirgolpo), probashi series 'দূর পরবাসে'; setup doc https://claude.ai/artifact/5myYveGHrXtcNb5U7qAprc): logo/YouTube banner/Facebook cover/thumbnails via
-  `node tools/cartoon/render_brand.js <outdir> cartoon/thumbs_s<id>.json` (assets/brand/). ALWAYS make a 1280x720 thumbnail per part.
-- Preview cartoon/s1p1.json made 2026-12-15 (voice flow rPT9MW4pfFsZRtcuGE8I). Waiting for owner approval.
+## OWNER RULES — ALWAYS FOLLOW
+1. Talk to the owner in Bangla. Push notifications are one short English line.
+2. Story logic must be realistic and possible: check the timeline (ages, years, who is where), customs (Muslim burial the
+   same day, village life, Eid, wedding customs), travel (flight → bus → CNG), work rules (visa/akama, leave after ~2
+   years, passport kept by company, salary delays), money (realistic taka amounts: loan 50,000-5,00,000 ৳, NGO kisti
+   weekly, rent, a tea cup 10-15 ৳). Write a `timeline_note` in every episode file before writing lines. Nothing
+   impossible (e.g. a child born while the father never came home).
+3. Every voice line must have a matching scene: cut shots on the exact phrase (`line` + `at`), show what is said.
+4. Video quality like human-made 2D cartoon: crossfades, slow camera push/pan, walking legs, blinks, lip-sync, matching
+   expressions (`face`), props, ambient life; LOOK at sample frames before the full render; fix anything that does not match.
+5. Multiple voices (one ElevenLabs voice per character); ElevenLabs is used ONLY for voices — never images, AI video or music.
+6. Every part gets an eye-catching vertical cover burned into the first 0.6 s (`--cover`, thumbnailOffset 200)
+   and a 1280x720 thumbnail; eye-catching Bangla title, caption, hashtags.
+7. Post to Instagram mdhasibdeveloper `6b168bdc5ead0a865d42d733` (reel) AND YouTube `6b217f26b77058c040d5046f`
+   (short, category 1 Film & Animation, not made for kids, public, notifySubscribers false). No other channel. No promo/ads.
+   Never edit or delete posts this run did not create.
+8. Old narrator-only silhouette style (tools/story/*, stories_bn.json) is retired: never render or publish it again.
 
 ## Fixed IDs
-- Buffer organization `6b16364008247dae68857437`; Instagram **mdhasibdeveloper** channel `6b168bdc5ead0a865d42d733`.
-  No other channel. Never post promo/ads here.
-- ElevenLabs Bangla narrator `eM84FpDatw6DWP4RF1iB`, model `eleven_v4`, generations_count 1. Tags allowed in the script:
-  [sad] [softly] [sighs] [emotional] (use 4-8 per part, never more than one per sentence).
-- No music generation: tools/story/mix_story.sh synthesizes a soft sad piano/pad bed itself. Never generate music,
-  images or AI video. Never repeat a generation call to retry. Never post a story part without the voice.
-- Repo raw URL: `https://raw.githubusercontent.com/mdhasib1/Midea/main/<path>`. Timezone Asia/Dhaka (+06:00).
+- Buffer organization `6b16364008247dae68857437`. Timezone Asia/Dhaka (+06:00).
+- ElevenLabs model `eleven_v4`, generations_count 1 per line, never repeat a generation call to retry.
+- Repo raw URL: `https://raw.githubusercontent.com/mdhasib1/Midea/main/<path>` (repo stays public).
+- Voice pool (pick per character by age/gender; keep a character's voice for the whole story):
+  narrator `vK5SRcN4hEqPNzagajAj` · young man `vk91MhJE73Z3oZlv7LCD` · older man / elder brother `pQGRPxzOWSYYd5hldquE` ·
+  stern man / boss / officer `AQwO9VJtoBgYu6lkncCV` · mother / older woman `Dsv7xciwtYFhz0QmcuQl` ·
+  young woman / wife `bryAGjUvyuKznXufUdjk` · girl / child `bAflOx3qWJ0dSskWpOUH` · second narrator (calm male) `eM84FpDatw6DWP4RF1iB`.
+  Two characters in the same scene must not share a voice.
 
-## Files
-- `stories_bn.json` — list of stories `{id, series, title, theme, date_started, parts:[{n, script, scenes, caption, end_line?}]}`.
-- `state_story.json` — `{"history":[{date, slot, story_id, part, file, buffer_post_id, flow_id}], "notices":{}}`.
-- Engine: `tools/story/story.html` + `tools/story/render_story.js`; mix: `tools/story/mix_story.sh`.
-- Output: `posts/story/<YYYY-MM-DD>-s<id>-p<n>.mp4` (silent render), words `posts/story/words/<YYYY-MM-DD>-s<id>-p<n>.json`.
+## Tracks — three stories run in parallel, one part each per day
+| slot (Dhaka) | track | series |
+|---|---|---|
+| 13:00 | `probashi2` | দূর পরবাসে (probashi story B) |
+| 17:00 | `business` | ব্যবসার গল্প (Bangladeshi small-business story) |
+| 21:00 | `probashi1` | দূর পরবাসে (probashi story A) |
+`state_story.json` → `tracks[track] = {story_id, parts_total, posted:[n...]}`. Each run makes the NEXT part of its
+track's story; when all parts are posted, write a NEW story for that track (next free id = 1 + highest id in
+`cartoon/`) and make its part 1. Story 1 (রফিকের ফেরা) is track probashi1; its part 3 is already in Buffer for
+2026-12-17 20:00, so probashi1 starts story 2 on 2026-12-18.
 
-## Schedule
-Three runs per day make one part each: posts at **13:00, 17:00 and 21:00** Dhaka. Each run makes the NEXT unposted part
-of the newest story; if the newest story is complete (all parts in history), write a NEW story (next id) and make its part 1.
-So one full story = one day, and stories carry on part by part even after a skipped run.
+## Steps (one part per run)
+1. `git pull --rebase`. Buffer `get_account` → currentTime. SLOT = the next of 13:00 / 17:00 / 21:00 at least 25 min away.
+   `list_posts` on the Instagram channel with dueAt SLOT-90 min … SLOT+90 min (scheduled/sending/sent): if one exists, stop
+   silently (slot filled). Track = the slot's track.
+2. ElevenLabs `account_get_usage`: credits left = character_limit − character_count. If < 6000: make nothing; push-notify
+   once per day (`notices.low_credits` = date) and stop.
+3. Pick the part (Tracks). If a new story is needed, write ALL its parts now (Story rules), as `cartoon/s<id>p<n>.json`
+   without gen/dur/env, commit + push them, then continue with part 1.
+4. Voices: `creative_create_flow` "Cartoon S<id> P<n> <date>". For every line: `creative_generate_speech` prompt = line
+   `text` (tags kept), voice = cast voice, `eleven_v4`, generations_count 1, same flow_id (send them together). Poll
+   `creative_get_flow_run_status` until done; write each generation id to the line's `gen`. If any line failed: stop,
+   push-notify (never post a part with missing voices).
+5. Timing: `creative_execute_sandbox` flow_id, wait 60, inputs = every line's generation_id with filename `lNN.mp3`
+   (NN = line id, 2 digits), command = full contents of `tools/cartoon/voice_analyze.sh`. Copy its JSON `dur`/`env` into
+   the lines. Keep the sandbox `session_id` (the mix reuses /workspace/v).
+6. Cover + thumbnail: add `cover_s<id>p<n>` (cover:true, 1080x1920) and `thumbnail_s<id>p<n>` entries to
+   `cartoon/thumbs_s<id>.json` (`ep` = the episode file, `series`, big hook text l1-l3 ≤ 14 chars each, emotional face,
+   the strongest scene) and run `node tools/cartoon/render_brand.js posts/cartoon/thumbs cartoon/thumbs_s<id>.json --only-thumbs`.
+   LOOK at both PNGs.
+7. Preview: `node tools/cartoon/render_cartoon.js cartoon/s<id>p<n>.json /tmp/prev --frames <mid-time of every shot> --cover posts/cartoon/thumbs/cover_s<id>p<n>.png`
+   and LOOK at all frames: right place for what is said, right faces, nobody floating/cut, subtitles readable, no
+   "anchor not found" warning. Fix the shots and re-check. Then the full render to
+   `posts/cartoon/s<id>p<n>-silent.mp4` (same command without --frames); END must be ≤ 179.5 s.
+8. Commit + push (pull --rebase first). Wait until the raw URL of the mp4 returns 200.
+9. Mix: `creative_attach_reference_file` url = raw mp4 URL, flow_id → video node. `creative_execute_sandbox` same flow
+   and session_id, wait 60, inputs [video node → `video.mp4`], command = `export STARTS="<id:start ...from render STARTS>"; `
+   + full contents of `tools/cartoon/mix_cartoon.sh`. Poll `creative_get_sandbox_run` until done.
+   Then `creative_generate_in_flow` node_type `composition`, model `eleven_composition`, connect_from [mixed node],
+   prompt "Output this video exactly as it is, with its own audio unchanged.", generations_count 1 → poll
+   `creative_get_generations` → `full_res_url`.
+10. Buffer `upload_asset` url = full_res_url → asset id. Two `create_post` calls, schedulingType `automatic`,
+    mode `customScheduled`, dueAt = SLOT (if SLOT has passed, the next full hour):
+    - Instagram: text = `caption_ig`, assets `[{video:{id, metadata:{title:"<title> | পর্ব <n>", thumbnailOffset:200}}}]`,
+      metadata `{instagram:{type:"reel", shouldShareToFeed:true}}`.
+    - YouTube: text = `caption_yt`, assets `[{video:{id, metadata:{title:<yt_title>, thumbnailOffset:200}}}]`, metadata
+      `{youtube:{type:"short", title:<yt_title>, privacy:"public", category:{categoryId:"1"}, madeForKids:false, notifySubscribers:false}}`.
+11. `state_story.json`: append to `cartoon` {story_id, part, track, slot, file, instagram_post, youtube_post, flow_id}
+    and add n to `tracks[track].posted`; pull --rebase, commit, push.
+12. Push-notify ONLY if something failed, credits are low, or the owner must act.
 
-## Steps
-1. `git pull`. Buffer `get_account` → currentTime. SLOT = the next of 13:00 / 17:00 / 21:00 that is at least 25 minutes
-   away. `list_posts` on the mdhasibdeveloper channel with dueAt SLOT-90 min … SLOT+90 min (scheduled/sending/sent):
-   if one exists, stop (slot filled).
-2. ElevenLabs `account_get_usage`: credits left = character_limit − character_count. If < 4000: do not make a part;
-   push-notify the owner (English, once per day: `state_story.json` notices.low_credits = date) and stop.
-3. Pick the part: newest story in stories_bn.json; next part n = 1 + parts of it already in `history`. If all parts are
-   done, write a new story (rules below), commit it, and use part 1.
-4. Voice: `creative_create_flow` "IG Story <date> S<id> P<n>"; `creative_generate_speech` prompt = part `script`,
-   narrator voice, `eleven_v4`, generations_count 1. Poll `creative_get_flow_run_status` until done. If it fails: stop,
-   push-notify.
-5. Word timings: `creative_transcribe_audio` (model `eleven_scribe_v1`, connect_from = tts node, same flow; 0 credits).
-   Save `transcripts[0].words` as a JSON list of {text,start,end} (keep [tag] items) to the words file. If the transcript
-   words cannot be fetched as a file, write them from the tool output.
-6. Render frames first: `node tools/story/render_story.js stories_bn.json <id> <n> <words> <out.mp4> --frames 1.5,10,40,80,120,<END-2>`
-   and LOOK at them (subtitles readable, no empty scene, title card on the first frame). Watch stderr for
-   "scene key not found" (fix that scene's `at` to a word the transcript really has). Then the full render (prints END;
-   must be ≤ 179.5 s — if longer, shorten the script next time).
-7. Commit + push (pull --rebase first). Wait until the raw URL returns 200.
-8. `creative_attach_reference_file` url=<raw url>, flow_id → video node. `creative_execute_sandbox` flow_id, wait 60,
-   inputs: video node → `video.mp4`, tts generation_id → `voice.mp3`; command = the full contents of
-   `tools/story/mix_story.sh`. Then `creative_generate_in_flow` node_type `composition`, model `eleven_composition`,
-   connect_from [mixed node], prompt "Output this video exactly as it is, with its own audio unchanged.",
-   generations_count 1. Wait (poll `creative_get_generations`) → `full_res_url`.
-9. Buffer `upload_asset` url=<full_res_url> → asset id. `create_post`: channelId mdhasibdeveloper, schedulingType
-   `automatic`, mode `customScheduled`, dueAt = SLOT, text = part `caption`, assets
-   `[{video:{id:<asset id>, metadata:{title:"<title> | পর্ব <n>", thumbnailOffset:2000}}}]`,
-   metadata `{instagram:{type:"reel", shouldShareToFeed:true}}`. If SLOT has passed by then, use the next full hour.
-10. Append to `state_story.json` history; pull --rebase, commit, push.
-11. Push-notify the owner ONLY if something failed or credits are low.
+## Episode file `cartoon/s<id>p<n>.json`
+`{story_id, part, parts_total, series, title, timeline_note, chars?, cast, lines, shots, caption_ig, caption_yt, yt_title, end_line?, end_ask?}`
+- `series`: "দূর পরবাসে" (probashi) or "ব্যবসার গল্প" (business). `title` ≤ 16 chars, same for all parts.
+- `chars` (new characters): `{key:{type:"m"|"f"|"g", skin, hair, shirt, shirt2, low, hairStyle:"young"|"short"|"back"|"bald",
+  mustache?, beard?, age?, glasses?, tupi?(prayer-cap colour), vest?, belly?, cap?, helmet?}`; women `{type:"f", skin, hair,
+  saree, border, blouse, cover:true|false}`; girls `{type:"g", kameez, kameez2, orna, low}`. Built-ins: rafik mother mim
+  sathi jamal foreman manager dalal kid noor w1-w4. Give every main character a distinct look.
+- `cast`: `{key:{name, voice, color?}}` (`narrator` has name "").
+- `lines` (12-20, ≤ 20 because of sandbox inputs): `{id, who, text}`; total 1500-2100 characters ≈ 2-2.7 min.
+  Emotion tags allowed: [sad] [softly] [sighs] [emotional] [crying] [whispers] [happy] (≤ one per sentence).
+  Natural spoken Bangla (চলিত), short sentences, real dialogue (not only narration: ≥ 50 % of lines are characters talking).
+- `shots` (one every 4-9 s, 20-32 per part): `{line, at?, bg, tint, zoom:[a,b], pan?, fx?, sign?, inset?, chars:[{c, x|[x0,x1],
+  y?, s, face, pose?, prop?, outfit?, flip?, mute?, eyes?, look?}]}`.
+  bg: village field village_river room bedroom bedside kitchen airport airport_arr plane plane_seat arrival road camp
+  camp_window site payoffice market wedding hospital graveyard memory_earring shop street office teastall bank factory rooftop.
+  tint: day night dusk hot sepia (sepia = memory/flashback). fx: dust rain petals.
+  face: neutral happy smile sad cry worried tired stern. pose: walk (with x:[x0,x1]) sit lie.
+  prop: phone book spade photo baby plate bricks wipe earring cash cup file box headhold pray; bag/crutch flags.
+  outfit: work groom bride. inset = phone/video-call bubble `{c, face, label?, video?, bg?}`.
+  `sign` = shop signboard text for bg shop. Use graveyard only for a death in the story, never in part 1.
 
-## Story rules (write the whole story — all 3 parts — at once, so it is consistent)
-- Fiction inspired by real probashi life; every caption carries "(গল্পটি কাল্পনিক, কিন্তু অনেক প্রবাসীর বাস্তব জীবনের ছায়া।)".
-  No real people, no real company names, no named real officials, no politics.
-- Emotional and sad, never graphic: no blood/injury detail, no suicide or self-harm (not even mentioned), no abuse
-  scenes, no hate toward any country or nationality. Hardship (debt, unpaid salary, heat, loneliness, missed family
-  moments, illness, a death in the family) is told with dignity. End every story with a warm message to probashis and
-  their families.
-- Rotate: country (Saudi Arabia, UAE/Dubai, Qatar, Oman, Kuwait, Malaysia, Singapore, Italy, Romania, Maldives…),
-  hero (young son, father of three, woman domestic worker, older worker, student, newly married husband), home district
-  (Cumilla, Noakhali, Sylhet, Chattogram, Tangail, Brahmanbaria, Kishoreganj, Chandpur, Faridpur…) and the emotional
-  core (mother, wife, child, sister's wedding, father's illness, return home, first salary, Eid abroad). Never repeat the
-  previous story's country + core.
-- Each part: 1900-2300 characters of simple spoken Bangla (≈ 2-2.5 min of voice), short sentences, one idea per line.
-  Part 1 opens with a call-out hook (≤ 10 words, e.g. "প্রবাসী ভাই, এই গল্পটা শুধু আপনার জন্য।" / "যাদের পরিবারে
-  একজন প্রবাসী আছেন, এটা আপনার জন্য।"), never "স্ক্রল থামান". Parts 2-3 open with a 1-2 sentence recap. Parts 1-2 end on
-  a cliffhanger + "পরের পর্বে…ফলো করে রাখুন"; part 3 ends with the message and "কমেন্টে লিখুন আপনি কোন দেশে আছেন" +
-  follow line.
-- `scenes`: 18-24 per part, first has no `at`; others `at` = 1-3 consecutive words from that part's script where the
-  scene starts (in order), a new scene every 6-10 s. `img` one of: village home lamp airport plane window desert camp room
-  phone hospital grave city road gifts letters eid child. `mood` one of: night dawn dusk desert rain grey warm day sad.
-  Optional `kicker` (≤ 18 chars: place, time jump "৪ বছর পর", or chapter label). Use `grave` only for a death in the
-  story, never in part 1.
-- `caption`: "<title> | পর্ব <n>/৩ 💔", one teaser line, one line about the next part (part 1 posts at 21:00, so
-  "পর্ব ২ আসছে কাল দুপুর ১টায়।"; part 2: "শেষ পর্ব আসছে আজ বিকেল ৫টায়।") or the closing message, the
-  fiction note, "👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন প্রবাসীর গল্প।", "💬 কমেন্টে লিখুন আপনি কোন দেশে আছেন।",
-  then 8 hashtags: #প্রবাসী #প্রবাসীর_গল্প #probashi #bangladesh #banglastory #emotionalstory #<country tag> #প্রবাসী_জীবন.
-- Part 3 may set `end_line` (the big line on the final card, ≤ 40 chars).
+## Story rules (write the whole story — all parts — at once so it is consistent)
+- 3 parts per story (4 allowed for a big story; set parts_total). Fiction inspired by real life; no real people, real
+  company/bank/NGO names, officials or politics; no hate toward any country or nationality.
+- Sad and moving but never graphic: no blood/injury detail, no suicide or self-harm (not even mentioned), no abuse scenes.
+  Hardship is told with dignity; every story ends with hope and a warm message.
+- REALISM: concrete small details make it real — the exact taka amount, the month, the smell of the camp kitchen, a
+  cracked phone screen, the bus from Sayedabad, the dalal's promise, the NGO kisti day, the electricity bill. Characters
+  want something specific, face a real obstacle, make a choice, and pay a price. No magic coincidences.
+- EMOTION: each part has one big emotional moment shown on screen (a phone call, a goodbye at the gate, a letter, a
+  mother waiting at the door, the first sale). Build it with silence-like short lines, close zoom ([1.0,1.12]) and the
+  `cry`/`sad` faces; let the viewer feel it before the narrator explains.
+- Probashi stories: rotate country (Saudi Arabia, UAE, Qatar, Oman, Kuwait, Malaysia, Singapore, Italy, Romania, Maldives,
+  Japan, South Korea), hero (young son, father of three, woman domestic worker, older worker, student, newly married
+  husband, returning worker), home district and emotional core (mother, wife, child, sister's wedding, father's illness,
+  return home, first salary, Eid abroad, debt to the dalal). Two probashi tracks must not run the same country or core.
+- Business stories (ব্যবসার গল্প): Bangladeshi small business struggle → hard lesson → success or honest comeback.
+  Rotate business (tea stall, grocery shop, tailoring, online clothing page, fish/poultry farm, rickshaw garage, home
+  food delivery, mobile repair, nursery, handicrafts), hero (unemployed graduate, widow, returnee probashi, village
+  youth, housewife, old shopkeeper vs. new superstore) and lesson (honesty, customer trust, saving, not taking a loan
+  you can't repay, quality, family support, learning online, starting small). Show real numbers (capital, daily sale,
+  profit) and a real failure before success. No get-rich-quick, no named apps/companies, no financial advice claims.
+- Part 1 opens with a call-out hook (≤ 10 words, e.g. "প্রবাসী ভাই, এই গল্পটা শুধু আপনার জন্য।" / "যারা ব্যবসা শুরু করতে
+  ভয় পান, শুনুন।"), never "স্ক্রল থামান". Later parts open with a 1-2 sentence recap. Non-final parts end on a
+  cliffhanger + "পরের পর্ব কাল <time>… ফলো করে রাখুন"; the last part ends with the message and the comment question.
+- `caption_ig`: hook line with emoji, "<title> | পর্ব <n>/<N>", one teaser line, next-part line (same slot tomorrow) or the
+  closing message, comment question, "(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)",
+  "👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।", then 8 hashtags —
+  probashi: #প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #দূর_পরবাসে #banglacartoon #probashi #emotionalstory #<country>;
+  business: #ব্যবসার_গল্প #বাংলা_কার্টুন #উদ্যোক্তা #smallbusiness #banglacartoon #bangladesh #motivation #successstory.
+- `caption_yt`: same story text + "চ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔" + 7 hashtags ending with #shorts.
+  `yt_title` ≤ 95 chars: "<hook> 😢 | <title> <n> | Bangla Cartoon #shorts".

@@ -32,7 +32,7 @@
   }
  ],
  "notices": {
-  "hold": "2026-12-15 owner: stop posting, remake with multi-voice + 2D animation"
+  "resumed": "2026-12-16 owner: hold lifted; 3 parallel tracks (13:00 probashi2, 17:00 business, 21:00 probashi1), cartoon engine only"
  },
  "youtube": [
   {
@@ -68,5 +68,30 @@
    "instagram_post": "6b2192a08d03dfd0b223bed3",
    "file": "posts/cartoon/s1p3-cover.mp4"
   }
- ]
+ ],
+ "tracks": {
+  "probashi1": {
+   "slot": "21:00",
+   "story_id": 1,
+   "parts_total": 3,
+   "posted": [
+    1,
+    2,
+    3
+   ],
+   "note": "s1p3 already scheduled 2026-12-17 20:00; new story from 2026-12-18"
+  },
+  "probashi2": {
+   "slot": "13:00",
+   "story_id": null,
+   "parts_total": 0,
+   "posted": []
+  },
+  "business": {
+   "slot": "17:00",
+   "story_id": null,
+   "parts_total": 0,
+   "posted": []
+  }
+ }
 }
