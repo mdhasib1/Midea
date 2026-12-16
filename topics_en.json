@@ -21016,5 +21016,507 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 45,
+  "category": "growth",
+  "title": "Interior Design Marketing | AI Social Media Management & Automatic Reels for Interior Designers",
+  "cta": "DESIGN",
+  "script": "[confident] Interior designers, this one's for you. [curious] Stay till the end, here's the fix. Your rooms look amazing in person. But your Instagram hasn't changed in months. No time to film. No time to edit. No time to post. Your next client is scrolling right now. And they hire the designer who shows up in their feed. [confident] Here's how we grow your design business, all in one platform. First, our AI plans content around your projects, your style and your clients' questions. Next, we turn your photos and walkthrough clips into new reels, with voiceover, captions and music. Then, every reel is posted automatically, twenty-four seven, on Instagram, Facebook, TikTok and YouTube. Your dashboard shows followers, engagement and new leads in one place. So when a homeowner finds you, your page looks as beautiful as your rooms. [warm] Need a portfolio website that brings in inquiries? We design and build that as well. One team, from idea to launch. [excited] Ready to fill your feed and your project list? Send us a message with the word DESIGN, and let's grow your design business.",
+  "scenes": [],
+  "caption": "Interior designers, this one's for you 🛋️\nYour rooms look amazing, but your Instagram goes quiet when you're busy. We make new reels around your projects and post them automatically.\n\n✅ AI content plans built around your projects, style and clients' questions\n✅ Reels made from your photos and walkthrough clips with voiceover, captions and music\n✅ Automatic posting 24/7 on Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n✅ Portfolio websites that bring in inquiries\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"DESIGN\" to get started.\n🌐 autosocialmediamarketing.com\n\ninterior design marketing | social media for interior designers | AI social media management | Instagram reels for interior designers | interior designer website\n\n#InteriorDesignMarketing #InteriorDesigner #SocialMediaMarketing #SmallBusinessMarketing #InstagramReels",
+  "words": 180,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "INTERIOR DESIGNERS",
+    "bg": "blue",
+    "echo": "DESIGN",
+    "icon": "layout",
+    "lines": [
+     {
+      "t": "INTERIOR",
+      "c": "w"
+     },
+     {
+      "t": "DESIGNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOU",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "your rooms look",
+    "bg": "teal",
+    "echo": "ROOMS",
+    "lines": [
+     {
+      "t": "AMAZING",
+      "c": "w"
+     },
+     {
+      "t": "ROOMS",
+      "c": "g",
+      "at": "rooms"
+     },
+     {
+      "t": "IN PERSON",
+      "c": "y",
+      "at": "person"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "star",
+    "icon_at": "rooms"
+   },
+   {
+    "type": "phone",
+    "at": "but your instagram",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Studio",
+    "lines": [
+     {
+      "t": "QUIET FOR",
+      "c": "w"
+     },
+     {
+      "t": "MONTHS",
+      "c": "r",
+      "at": "months"
+     }
+    ],
+    "label": "NO POSTS",
+    "label_c": "r",
+    "label_at": "months"
+   },
+   {
+    "type": "cards",
+    "at": "no time to film",
+    "echo": "TIME",
+    "lines": [
+     {
+      "t": "NO TIME",
+      "c": "w"
+     },
+     {
+      "t": "FOR CONTENT",
+      "c": "r",
+      "at": "edit"
+     }
+    ],
+    "items": [
+     {
+      "label": "No filming",
+      "icon": "camera",
+      "at": "film"
+     },
+     {
+      "label": "No editing",
+      "icon": "pen",
+      "at": "edit"
+     },
+     {
+      "label": "No posting",
+      "icon": "x",
+      "at": "post"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "your next client",
+    "bg": "red",
+    "echo": "FEED",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY HIRE",
+      "c": "w",
+      "at": "hire"
+     },
+     {
+      "t": "WHO SHOWS UP",
+      "c": "y",
+      "at": "shows"
+     }
+    ],
+    "top": 660,
+    "size": 140,
+    "icon": "users",
+    "icon_at": "client"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "GROW",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "ALL-IN-ONE",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "layers",
+    "icon_at": "platform"
+   },
+   {
+    "type": "hub",
+    "at": "first our ai",
+    "bg": "teal",
+    "echo": "AI",
+    "lines": [
+     {
+      "t": "AI PLANS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CONTENT",
+      "c": "y",
+      "at": "content"
+     }
+    ],
+    "center": "Your studio",
+    "center_icon": "layout",
+    "nodes": [
+     {
+      "label": "AI plan",
+      "icon": "bot",
+      "at": "ai"
+     },
+     {
+      "label": "Projects",
+      "icon": "briefcase",
+      "at": "projects"
+     },
+     {
+      "label": "Your style",
+      "icon": "star",
+      "at": "style"
+     },
+     {
+      "label": "Questions",
+      "icon": "message",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "next we turn",
+    "bg": "purple",
+    "echo": "REELS",
+    "kicker": "NEW REELS",
+    "lines": [
+     {
+      "t": "PHOTOS TO",
+      "c": "w"
+     },
+     {
+      "t": "REELS",
+      "c": "y",
+      "at": "reels"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Photos",
+      "icon": "camera",
+      "at": "photos"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Captions",
+      "icon": "pen",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every reel",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "AUTO",
+    "label_c": "y",
+    "label_at": "automatically"
+   },
+   {
+    "type": "branch",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "EVERY",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "root": {
+     "label": "Your reel",
+     "icon": "play"
+    },
+    "children": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "YouTube",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "navy",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Dashboard",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "TRACKED",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "headline",
+    "at": "so when a homeowner",
+    "bg": "purple",
+    "echo": "READY",
+    "lines": [
+     {
+      "t": "LOOKS AS",
+      "c": "w",
+      "at": "looks"
+     },
+     {
+      "t": "BEAUTIFUL",
+      "c": "y",
+      "at": "beautiful"
+     },
+     {
+      "t": "AS YOUR ROOMS",
+      "c": "g",
+      "at": "rooms"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "users",
+    "icon_at": "homeowner"
+   },
+   {
+    "type": "timeline",
+    "at": "need a portfolio",
+    "bg": "teal",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "PORTFOLIO",
+      "c": "w"
+     },
+     {
+      "t": "WEBSITE",
+      "c": "y",
+      "at": "website"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Portfolio",
+      "icon": "layout",
+      "at": "portfolio"
+     },
+     {
+      "label": "Inquiries",
+      "icon": "mail",
+      "at": "inquiries"
+     },
+     {
+      "label": "Design",
+      "icon": "pen",
+      "at": "design"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "navy",
+    "echo": "FILL",
+    "lines": [
+     {
+      "t": "FILL YOUR",
+      "c": "w"
+     },
+     {
+      "t": "FEED",
+      "c": "y",
+      "at": "feed"
+     },
+     {
+      "t": "+ PROJECTS",
+      "c": "g",
+      "at": "project"
+     }
+    ],
+    "top": 660,
+    "size": 140,
+    "icon": "briefcase",
+    "icon_at": "project"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "DESIGN",
+      "c": "y",
+      "at": "design"
+     }
+    ],
+    "word": "DESIGN"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
