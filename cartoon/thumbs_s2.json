@@ -1,0 +1,58 @@
+[
+ {
+  "file": "cover_s2p1",
+  "cover": true,
+  "ep": "cartoon/s2p1.json",
+  "bg": "teastall",
+  "tint": "dusk",
+  "l1": "বিএ পাস ছেলে",
+  "l2": "চা বেচবে?",
+  "l3": "মায়ের শেষ সঞ্চয় 😢",
+  "badge": "পর্ব ১",
+  "series": "💼 ব্যবসার গল্প",
+  "chars": [
+   {
+    "c": "amma",
+    "x": 290,
+    "y": 2080,
+    "s": 1.35,
+    "face": "cry"
+   },
+   {
+    "c": "karim",
+    "x": 800,
+    "y": 2140,
+    "s": 1.45,
+    "face": "sad",
+    "flip": true
+   }
+  ]
+ },
+ {
+  "file": "thumbnail_s2p1",
+  "ep": "cartoon/s2p1.json",
+  "bg": "teastall",
+  "tint": "dusk",
+  "l1": "বিএ পাস ছেলে",
+  "l2": "চা বেচবে?",
+  "l3": "মায়ের শেষ সঞ্চয় 😢",
+  "badge": "পর্ব ১",
+  "chars": [
+   {
+    "c": "amma",
+    "x": 820,
+    "y": 860,
+    "s": 0.62,
+    "face": "cry"
+   },
+   {
+    "c": "karim",
+    "x": 1090,
+    "y": 900,
+    "s": 0.72,
+    "face": "sad",
+    "flip": true
+   }
+  ]
+ }
+]

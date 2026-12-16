@@ -1,0 +1,829 @@
+{
+ "story_id": 2,
+ "part": 1,
+ "parts_total": 3,
+ "series": "ব্যবসার গল্প",
+ "title": "এক কাপ চায়ের স্বপ্ন",
+ "timeline_note": "Karim 26, Kishoreganj town, BA pass 2 years ago, 42 job applications. Father Mannan 65 still keeps accounts at a rice mill (small pay). Mother Rahima raised 2 goats for 4 years, sells them at the weekly haat for 27,000 tk; Karim adds 3,000 tk tuition savings = 30,000 tk capital. Bus Dhaka->Kishoreganj ~300 tk. Stall at the bus-stand corner, closed for months. Day 1 sale 340 tk, profit 90 tk. Day 3 evening local man Bablu claims the spot: 5,000 tk/month or leave by Friday. Part 2 (next day): Karim cannot pay; negotiates 2,000 tk/month for 3 months; learns special milk tea, clean glasses, honest weight; bus drivers and students become regulars; a rival stall with cheaper tea opens; father secretly drinks tea there and pays double; month 3 bad flood week, loss. Part 3 (6 months later): daily sale 3,000 tk, second stall with a boy from his village (also unemployed), buys mother two goats back on Eid; message: start small, honesty is the capital.",
+ "outline": {
+  "2": "রাজি করানো ভাড়া, স্পেশাল দুধ চা, নিয়মিত খদ্দের, পাশে সস্তা দোকান, বাবা গোপনে চা খেতে আসেন, বন্যার সপ্তাহে লোকসান (cliffhanger: ধারের টাকা ফেরতের দিন)",
+  "3": "ছয় মাস পর দিনে তিন হাজার টাকা বিক্রি, দ্বিতীয় দোকান, গ্রামের এক বেকার ছেলেকে কাজ, ঈদে মাকে দুটো ছাগল ফিরিয়ে দেয়; বার্তা: ছোট করে শুরু করুন, সততাই আসল পুঁজি"
+ },
+ "chars": {
+  "karim": {
+   "skin": "#B9805A",
+   "hair": "#1d1410",
+   "shirt": "#E8D7B0",
+   "shirt2": "#CDB98E",
+   "low": "#3E4A5C",
+   "type": "m",
+   "hairStyle": "young",
+   "vest": "#5B4636"
+  },
+  "abba": {
+   "skin": "#A87149",
+   "hair": "#E5E7EB",
+   "shirt": "#F2F0E6",
+   "shirt2": "#D9D5C4",
+   "low": "#5B6B5A",
+   "type": "m",
+   "tupi": "#ffffff",
+   "beard": true,
+   "age": true,
+   "glasses": true
+  },
+  "amma": {
+   "skin": "#B97E55",
+   "hair": "#2a201b",
+   "saree": "#D9CBA8",
+   "border": "#7C2D12",
+   "blouse": "#7C2D12",
+   "type": "f",
+   "cover": true,
+   "age": true
+  },
+  "officer": {
+   "skin": "#C68B5E",
+   "hair": "#1d1410",
+   "shirt": "#BFDBFE",
+   "shirt2": "#93C5FD",
+   "low": "#1F2937",
+   "type": "m",
+   "hairStyle": "bald",
+   "glasses": true
+  },
+  "bablu": {
+   "skin": "#9A6545",
+   "hair": "#15100c",
+   "shirt": "#7F1D1D",
+   "shirt2": "#5F1414",
+   "low": "#1F2937",
+   "type": "m",
+   "hairStyle": "back",
+   "mustache": true,
+   "belly": true
+  }
+ },
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "vK5SRcN4hEqPNzagajAj"
+  },
+  "karim": {
+   "name": "করিম",
+   "voice": "vk91MhJE73Z3oZlv7LCD",
+   "color": "#B45309"
+  },
+  "abba": {
+   "name": "আব্বা",
+   "voice": "pQGRPxzOWSYYd5hldquE",
+   "color": "#15803D"
+  },
+  "amma": {
+   "name": "আম্মা",
+   "voice": "Dsv7xciwtYFhz0QmcuQl",
+   "color": "#9D174D"
+  },
+  "officer": {
+   "name": "ইন্টারভিউ বোর্ড",
+   "voice": "eM84FpDatw6DWP4RF1iB",
+   "color": "#1D4ED8"
+  },
+  "bablu": {
+   "name": "বাবলু ভাই",
+   "voice": "AQwO9VJtoBgYu6lkncCV",
+   "color": "#7F1D1D"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[softly] যারা ব্যবসা শুরু করতে ভয় পান, এই গল্পটা আপনার জন্য।",
+   "gen": "1qlUsAnKkPc8oPFVhn22",
+   "dur": 4.48,
+   "env": "00697945559766644262265496320000007755145520530433211000"
+  },
+  {
+   "id": 2,
+   "who": "narrator",
+   "text": "কিশোরগঞ্জের ছেলে করিম। বয়স ছাব্বিশ। বিএ পাস করেছে দুই বছর আগে। এই দুই বছরে চাকরির আবেদন করেছে বিয়াল্লিশটা।",
+   "gen": "DSns4eOOgDnF69VU2TMe",
+   "dur": 9.36,
+   "env": "199967777555505531000000367533145211121000000259929519855545854344211000000059468595386425816684453353442147652221100"
+  },
+  {
+   "id": 3,
+   "who": "officer",
+   "text": "অভিজ্ঞতা কত বছরের? নেই? দুঃখিত, আমরা অভিজ্ঞ লোক খুঁজছি।",
+   "gen": "jTBn7U9P6Lt1jsnbfhBq",
+   "dur": 5.28,
+   "env": "669494697775892100000797210000088614352011144795579759742344331000"
+  },
+  {
+   "id": 4,
+   "who": "karim",
+   "text": "[sighs] স্যার, কেউ কাজ না দিলে অভিজ্ঞতা হবে কীভাবে?",
+   "gen": "TG3WtyStPHs84KW7SZhf",
+   "dur": 4.64,
+   "env": "0122110001299941111000371144734545971125453554176747662110"
+  },
+  {
+   "id": 5,
+   "who": "narrator",
+   "text": "ঢাকা থেকে ফেরার বাসভাড়া দিয়ে পকেটে রইল মাত্র বিশ টাকা। রাতের খাবার না খেয়েই বাড়ি ফিরল করিম।",
+   "gen": "wk8zmgIZ9S85jBX5DmOZ",
+   "dur": 7.2,
+   "env": "268795691789599526855753044535555622301521656331110000000294944769578339743675243432321000"
+  },
+  {
+   "id": 6,
+   "who": "abba",
+   "text": "আবারও হলো না? [sighs] মানুষের ছেলেরা সংসার চালায়, আর আমি পঁয়ষট্টি বছর বয়সেও চালকলে হিসাব লিখি।",
+   "gen": "IZPDWbhulA8Ume6CUbqB",
+   "dur": 7.68,
+   "env": "267988756200000000012110000045766326764363625764100000053069995059261553547947950684664444110100"
+  },
+  {
+   "id": 7,
+   "who": "karim",
+   "text": "আব্বা, আমি চেষ্টা তো করছি…",
+   "gen": "W0pmeU5ZGgvCWuK6AD5l",
+   "dur": 2.32,
+   "env": "55499521022413541438272333110"
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "text": "সেই রাতে করিম ঘুমাতে পারেনি। বাসস্ট্যান্ডের মোড়ে একটা চায়ের দোকান অনেক দিন ধরে বন্ধ পড়ে আছে। মাথায় একটা চিন্তা ঘুরছে।",
+   "gen": "iAD9ZJ7nmK9eBEyld2TX",
+   "dur": 9.2,
+   "env": "6799956963397542673442110000000027964979766884343525786463740137952665562454422214210000000134257624345536312131100"
+  },
+  {
+   "id": 9,
+   "who": "karim",
+   "text": "[softly] আম্মা, আমি একটা চায়ের দোকান দিতে চাই। ত্রিশ হাজার টাকা লাগবে।",
+   "gen": "Ai1VBHvj3bE3RajWAcLy",
+   "dur": 4.64,
+   "env": "1159993111111479423245645542111111000000154266232221111000"
+  },
+  {
+   "id": 10,
+   "who": "amma",
+   "text": "চায়ের দোকান? বিএ পাস ছেলে চা বেচবে? মানুষ কী বলবে বাবা?",
+   "gen": "NrAcwM2Kv4z0rCaatLMn",
+   "dur": 5.12,
+   "env": "2537253553100000236619314650599892371000001343440126299455353100"
+  },
+  {
+   "id": 11,
+   "who": "karim",
+   "text": "মানুষ তো এখনও বলে, আম্মা। বেকার বলে। অন্তত সৎভাবে নিজের পায়ে দাঁড়াব।",
+   "gen": "InVvkgFDZzRXKj8K5iW1",
+   "dur": 6.24,
+   "env": "345322964249959211000363693100000239427842110000024338223812446575634542221100"
+  },
+  {
+   "id": 12,
+   "who": "narrator",
+   "text": "[emotional] পরদিন সকালে আম্মা হাটে গিয়ে তাঁর দুটো ছাগল বিক্রি করলেন। চার বছর নিজের হাতে বড় করা ছাগল। দাম পেলেন সাতাশ হাজার টাকা।",
+   "gen": "lWw4cAIdGcm34fWjHjWE",
+   "dur": 10.08,
+   "env": "006729534468952155473526367401105925435356946242311100000015675445573111499899751634434364111000000495277850014455885440311000"
+  },
+  {
+   "id": 13,
+   "who": "amma",
+   "text": "নে বাবা। [crying] এটাই আমার শেষ সঞ্চয়। তুই হেরে যাস না।",
+   "gen": "fcM9qL95rzL0PoUiwwlC",
+   "dur": 6.08,
+   "env": "4799442432110001320000243220002310045377564436543731531000000995877963242000"
+  },
+  {
+   "id": 14,
+   "who": "narrator",
+   "text": "নিজের টিউশনির তিন হাজার টাকা মিলিয়ে কেনা হলো পুরনো কেটলি, বিশটা কাপ, বিস্কুটের বয়াম আর একটা কাঠের বেঞ্চ। প্রথম দিন বিক্রি হলো মাত্র তিনশো চল্লিশ টাকা। খরচ বাদে লাভ নব্বই টাকা।",
+   "gen": "O0awj2oVBGPR5Bwhy6Fe",
+   "dur": 14.24,
+   "env": "4999268478711698985666665885335645530465514613631002552307994000137244734876430256314334372342320230000000079898879187985343140154231256664321100000127854948335885203663662311000"
+  },
+  {
+   "id": 15,
+   "who": "karim",
+   "text": "[happy] আম্মা, নব্বই টাকা! জীবনের প্রথম নিজের রোজগার।",
+   "gen": "aIE4iMZmHKRaqun3m855",
+   "dur": 4.16,
+   "env": "0164357543646811849545200113214951053799545452321000"
+  },
+  {
+   "id": 16,
+   "who": "narrator",
+   "text": "কিন্তু তৃতীয় দিন সন্ধ্যায় দোকানের সামনে এসে দাঁড়াল এলাকার বাবলু ভাই।",
+   "gen": "qs0QneYd9npun30yTgZt",
+   "dur": 4.96,
+   "env": "49399402791776863567985333747655554555667646415515439345121000"
+  },
+  {
+   "id": 17,
+   "who": "bablu",
+   "text": "এই জায়গা আমার। মাসে পাঁচ হাজার টাকা ভাড়া দিবি, নইলে শুক্রবারের মধ্যে দোকান তুলবি।",
+   "gen": "N8OKQlSKO7g6kZ3HqnxQ",
+   "dur": 5.92,
+   "env": "69699590663100000027656038827645473662110000146732812987744285259762421000"
+  },
+  {
+   "id": 18,
+   "who": "narrator",
+   "text": "[sad] দিনে নব্বই টাকা লাভ করা করিম এখন পাঁচ হাজার টাকা পাবে কোথায়? পরের পর্ব কাল বিকেল পাঁচটায়। ফলো করে রাখুন।",
+   "gen": "kKu0IpQFzyg0zj7fKikY",
+   "dur": 9.28,
+   "env": "00043386541484546650345165310100052722376664536034984423210000000000009993782210002983372735642310000049945532121000"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "street",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": [
+      180,
+      560
+     ],
+     "s": 1.1,
+     "pose": "walk",
+     "face": "tired",
+     "prop": "file",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 540,
+     "s": 1.1,
+     "face": "neutral",
+     "prop": "book",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "at": "এই দুই বছরে",
+   "bg": "street",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": [
+      900,
+      420
+     ],
+     "s": 1.05,
+     "pose": "walk",
+     "face": "worried",
+     "prop": "file",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "bg": "office",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "officer",
+     "x": 330,
+     "s": 1.05,
+     "face": "stern",
+     "prop": "file"
+    },
+    {
+     "c": "karim",
+     "x": 790,
+     "s": 1.05,
+     "face": "worried",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "office",
+   "tint": "day",
+   "zoom": [
+    1.05,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "officer",
+     "x": 260,
+     "s": 1.05,
+     "face": "neutral",
+     "mute": true
+    },
+    {
+     "c": "karim",
+     "x": 720,
+     "s": 1.15,
+     "face": "sad",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "bg": "road",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": []
+  },
+  {
+   "line": 5,
+   "at": "রাতের খাবার",
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": [
+      150,
+      470
+     ],
+     "s": 1.0,
+     "pose": "walk",
+     "face": "tired",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "abba",
+     "x": 300,
+     "s": 1.05,
+     "face": "stern",
+     "pose": "sit"
+    },
+    {
+     "c": "karim",
+     "x": 820,
+     "s": 1.05,
+     "face": "sad",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "at": "আর আমি",
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "abba",
+     "x": 480,
+     "s": 1.25,
+     "face": "sad",
+     "pose": "sit"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 960,
+     "y": 1330,
+     "s": 0.8,
+     "pose": "lie",
+     "blanket": "body",
+     "face": "worried",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "at": "বাসস্ট্যান্ডের মোড়ে",
+   "bg": "teastall",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": []
+  },
+  {
+   "line": 8,
+   "at": "মাথায় একটা",
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.02,
+    1.1
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 540,
+     "s": 1.1,
+     "face": "neutral",
+     "look": 0.8,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "bg": "kitchen",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "amma",
+     "x": 300,
+     "s": 1.0,
+     "face": "neutral",
+     "pose": "sit",
+     "mute": true
+    },
+    {
+     "c": "karim",
+     "x": 820,
+     "s": 1.05,
+     "face": "worried",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "bg": "kitchen",
+   "tint": "night",
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "amma",
+     "x": 420,
+     "s": 1.15,
+     "face": "worried",
+     "pose": "sit"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "bg": "kitchen",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 560,
+     "s": 1.2,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "bg": "market",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "amma",
+     "x": [
+      900,
+      560
+     ],
+     "s": 1.0,
+     "pose": "walk",
+     "face": "sad",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "at": "চার বছর",
+   "bg": "village",
+   "tint": "sepia",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "amma",
+     "x": 480,
+     "s": 1.0,
+     "face": "smile",
+     "prop": "plate",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "at": "দাম পেলেন",
+   "bg": "market",
+   "tint": "day",
+   "zoom": [
+    1.06,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "amma",
+     "x": 400,
+     "s": 1.15,
+     "face": "cry",
+     "prop": "cash",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "bg": "room",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "amma",
+     "x": 330,
+     "s": 1.05,
+     "face": "cry",
+     "prop": "cash"
+    },
+    {
+     "c": "karim",
+     "x": 790,
+     "s": 1.05,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "bg": "market",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": [
+      200,
+      560
+     ],
+     "s": 1.05,
+     "pose": "walk",
+     "face": "smile",
+     "prop": "box",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "প্রথম দিন",
+   "bg": "teastall",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 540,
+     "s": 1.05,
+     "face": "happy",
+     "prop": "cup",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "খরচ বাদে",
+   "bg": "teastall",
+   "tint": "dusk",
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 540,
+     "s": 1.15,
+     "face": "smile",
+     "prop": "cash",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "amma",
+     "x": 320,
+     "s": 1.05,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "karim",
+     "x": 790,
+     "s": 1.05,
+     "face": "happy",
+     "flip": true,
+     "prop": "cash"
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "bg": "teastall",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 720,
+     "s": 1.05,
+     "face": "neutral",
+     "prop": "cup",
+     "flip": true,
+     "mute": true
+    },
+    {
+     "c": "bablu",
+     "x": [
+      -100,
+      300
+     ],
+     "s": 1.1,
+     "pose": "walk",
+     "face": "stern",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "bg": "teastall",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "bablu",
+     "x": 330,
+     "s": 1.15,
+     "face": "stern"
+    },
+    {
+     "c": "karim",
+     "x": 800,
+     "s": 1.05,
+     "face": "worried",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "bg": "teastall",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "karim",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "headhold",
+     "mute": true
+    }
+   ]
+  }
+ ],
+ "end_ask": "কমেন্টে লিখুন: করিম কী করবে?",
+ "caption_ig": "বিএ পাস ছেলে চা বেচবে? মা ছাগল বেচে দিলেন শেষ সঞ্চয় 😢\nএক কাপ চায়ের স্বপ্ন | পর্ব ১/৩\n\nপ্রথম দিনের লাভ নব্বই টাকা… আর তৃতীয় দিনেই এলো পাঁচ হাজার টাকার হুমকি।\n\nপর্ব ২ আসছে কাল বিকেল ৫টায়। ফলো করে রাখুন 🔔\n💬 আপনি হলে করিমের জায়গায় কী করতেন? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।\n\n#ব্যবসার_গল্প #বাংলা_কার্টুন #উদ্যোক্তা #smallbusiness #banglacartoon #bangladesh #motivation #successstory",
+ "caption_yt": "বিএ পাস ছেলে চা বেচবে? মা ছাগল বেচে দিলেন শেষ সঞ্চয় 😢 প্রথম দিনের লাভ নব্বই টাকা… আর তৃতীয় দিনেই এলো পাঁচ হাজার টাকার হুমকি।\n\n💼 ব্যবসার গল্প – এক কাপ চায়ের স্বপ্ন | পর্ব ১/৩\nপর্ব ২ আসছে কাল বিকেল ৫টায়। চ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔\n\n💬 আপনি হলে করিমের জায়গায় কী করতেন? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n\n#বাংলা_কার্টুন #ব্যবসার_গল্প #উদ্যোক্তা #banglacartoon #motivation #emotionalstory #shorts",
+ "yt_title": "বিএ পাস ছেলে চা বেচবে? মা বেচলেন শেষ সঞ্চয় 😢 | এক কাপ চায়ের স্বপ্ন ১ | Bangla Cartoon #shorts",
+ "voice_flow": "7s5KzRzHseteohacGSId"
+}
