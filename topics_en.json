@@ -20056,5 +20056,515 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 43,
+  "category": "video",
+  "title": "Landscaping & Lawn Care Marketing | AI Video Editing & Automatic Instagram Reels",
+  "cta": "YARD",
+  "script": "[confident] Landscaping and lawn care business owners, this one's for you. [curious] Stay till the end, here's the fix. Your best work happens outside, every single day. Fresh cuts, clean edges, whole new yards. But the photos stay on your phone. You're too tired to edit a video at night. And your page goes quiet, right when homeowners are looking for help. [confident] Here's how we change that. First, we learn your services, your area, and the customers you want. Next, our system writes short scripts around what homeowners ask about. Then, it edits videos automatically, with voiceover, motion graphics, captions, and music. Every reel is new, and made for your business. After that, your reels are scheduled and posted twenty-four seven, on Instagram, Facebook, TikTok, and YouTube. [warm] You see followers, engagement, and new leads in one simple dashboard. So you stay on the job, while your page keeps working. Need a new website or a quote request app too? We build that as well. One team, from idea to launch. [excited] Ready for more lawn jobs? Send us a message with the word YARD, and let's grow your business together.",
+  "scenes": [],
+  "caption": "Landscaping & lawn care business owners, this one's for you 🌿\nYour best work happens outside, but the photos stay on your phone. We create, edit and post new reels for your business automatically, so your page keeps working while you're on the job.\n\n✅ Short scripts made around what homeowners ask about\n✅ Automatic video editing with voiceover, captions and music\n✅ Scheduled and posted 24/7 on Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement and leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"YARD\" to get started.\n🌐 autosocialmediamarketing.com\n\nlandscaping marketing | lawn care marketing | AI video editing | Instagram reels for landscapers | social media management USA\n\n#LandscapingBusiness #LawnCare #LandscapingMarketing #InstagramReels #SocialMediaManagement",
+  "words": 187,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "LAWN CARE PROS",
+    "bg": "green",
+    "echo": "LAWN",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "LANDSCAPERS",
+      "c": "w"
+     },
+     {
+      "t": "LAWN CARE",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "your best work",
+    "echo": "WORK",
+    "lines": [
+     {
+      "t": "YOUR BEST",
+      "c": "w"
+     },
+     {
+      "t": "WORK",
+      "c": "g",
+      "at": "outside"
+     }
+    ],
+    "items": [
+     {
+      "label": "Fresh cuts",
+      "icon": "tool",
+      "at": "fresh"
+     },
+     {
+      "label": "Clean edges",
+      "icon": "check",
+      "at": "edges"
+     },
+     {
+      "label": "New yards",
+      "icon": "star",
+      "at": "yards"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "but the photos",
+    "bg": "red",
+    "echo": "STUCK",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "PHOTOS STAY",
+      "c": "w"
+     },
+     {
+      "t": "ON YOUR PHONE",
+      "c": "r",
+      "at": "phone"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "camera",
+    "icon_at": "photos"
+   },
+   {
+    "type": "headline",
+    "at": "you're too tired",
+    "bg": "red",
+    "echo": "TIRED",
+    "lines": [
+     {
+      "t": "TOO TIRED",
+      "c": "w"
+     },
+     {
+      "t": "TO EDIT",
+      "c": "r",
+      "at": "edit"
+     }
+    ],
+    "top": 680,
+    "size": 160,
+    "icon": "clock",
+    "icon_at": "night"
+   },
+   {
+    "type": "phone",
+    "at": "and your page",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Instagram",
+    "lines": [
+     {
+      "t": "PAGE GOES",
+      "c": "w"
+     },
+     {
+      "t": "QUIET",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "label": "NO GROWTH",
+    "label_c": "r",
+    "label_at": "homeowners"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI VIDEO",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "change"
+     },
+     {
+      "t": "FOR YARDS",
+      "c": "g",
+      "at": "that"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "change"
+   },
+   {
+    "type": "flow",
+    "at": "first",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR BUSINESS",
+      "c": "y",
+      "at": "services"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "Your area",
+      "icon": "target",
+      "at": "area"
+     },
+     {
+      "label": "Your customers",
+      "icon": "users",
+      "at": "customers"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next",
+    "bg": "purple",
+    "echo": "SCRIPT",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "SCRIPTS FOR",
+      "c": "w"
+     },
+     {
+      "t": "HOMEOWNERS",
+      "c": "y",
+      "at": "homeowners"
+     }
+    ],
+    "label": "THEIR QUESTIONS",
+    "label_c": "y",
+    "label_at": "ask"
+   },
+   {
+    "type": "hub",
+    "at": "then it edits",
+    "bg": "navy",
+    "echo": "EDIT",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every reel",
+    "bg": "blue",
+    "echo": "NEW",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "EVERY REEL",
+      "c": "w"
+     },
+     {
+      "t": "IS NEW",
+      "c": "y",
+      "at": "new"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "g",
+    "label_at": "business"
+   },
+   {
+    "type": "phone",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "title": "Post Calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "twenty"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "scheduled"
+   },
+   {
+    "type": "headline",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "top": 560,
+    "size": 140,
+    "pills": [
+     {
+      "t": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "t": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "t": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "t": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "you see",
+    "bg": "navy",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "dashboard"
+   },
+   {
+    "type": "headline",
+    "at": "so you stay",
+    "bg": "teal",
+    "echo": "FOCUS",
+    "lines": [
+     {
+      "t": "YOU WORK",
+      "c": "w",
+      "at": "job"
+     },
+     {
+      "t": "PAGE WORKS",
+      "c": "g",
+      "at": "working"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "check",
+    "icon_at": "working"
+   },
+   {
+    "type": "branch",
+    "at": "need a new",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": {
+     "label": "Your business",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Quote app",
+      "icon": "app",
+      "at": "quote"
+     },
+     {
+      "label": "Any software",
+      "icon": "code",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "YARD",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "MORE",
+      "c": "w"
+     },
+     {
+      "t": "LAWN JOBS",
+      "c": "y",
+      "at": "jobs"
+     }
+    ],
+    "word": "YARD"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "category": "mlm",
+  "title": "MLM Member Back Office Software | Dashboards, Genealogy Tree & Automatic Commissions",
+  "cta": "MLM",
+  "script": "[confident] Most network marketing companies make this one mistake with their members. [curious] Stay till the end, here's the fix. A new member joins your team. They want to see their downline, their commissions, and what to do next. But all they get is a spreadsheet, a group chat, and a long wait for answers. So they lose trust, and they stop showing up. [confident] Here's how we fix it. We build custom MLM software around your own compensation plan. First, every member gets a clean dashboard on their phone. Next, the genealogy tree shows every level of their downline. Then, commissions are calculated automatically, for binary, unilevel, matrix, or your own custom plan. After that, reports are ready for you and your leaders, any time you need them. [warm] Your members always know where they stand. And you spend less time answering the same questions. Need more? We also build websites, web apps, and AI social media that posts reels twenty-four seven. One team, from idea to launch. [excited] Ready to give your members a real back office? Send us a message with the word MLM, and let's build it together.",
+  "scenes": [],
+  "caption": "Most network marketing companies make this one mistake with their members 📊\nNew members get a spreadsheet and a group chat instead of a real back office. We build custom MLM software around your own compensation plan.\n\n✅ Member dashboards on every phone\n✅ Genealogy tree for every level of the downline\n✅ Automatic commission calculation: binary, unilevel, matrix or custom plans\n✅ Reports for you and your leaders any time\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"MLM\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | network marketing software | MLM back office | commission software | custom software development USA\n\n#MLMSoftware #NetworkMarketing #DirectSales #CustomSoftware #MLMBusiness",
+  "words": 187,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
