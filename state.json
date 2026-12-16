@@ -103,7 +103,8 @@
   105,
   106,
   107,
-  108
+  108,
+  109
  ],
  "history": [
   {
@@ -1211,6 +1212,18 @@
    "buffer_post_id": "6b228752ef06ad34b8060103",
    "instagram_post_id": "",
    "note": "New topic 108: incoming calls 24h / phone off on holidays (Friday, Eid, after 10 pm) (incoming/after-hours theme last 12-14 17:00 Dhaka, oldest BA theme overlap, none today; last BA was setup). Missed calls, customer goes elsewhere, late call-backs, then AI receives incoming calls 24h incl. holidays, says it's AI, Bangla/English, many calls, books appointment, live dashboard, next-day lead follow-up, business types, 'সাথে আরও আছে' (order confirm, payment reminder, Excel/CSV or website setup), talk-time pricing. Type-3 mistake hook 'ছুটির দিনে ফোন বন্ধ রাখা, এই ভুলেই কাস্টমার হারাচ্ছেন।' (107 was type 2). 18 beats, 7 diagrams (timeline, flow, hub, flow, timeline, hub, tree + phones/cards), 74.1 s. Facebook only. Music index 2 (calm lo-fi; 107 used 1). Flow CVl38DhuOArfyJWbnrlA. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 109,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/auto/2026-12-16-21-video.mp4",
+   "buffer_post_id": "6b22a313c27ef10def909b2f",
+   "instagram_post_id": "",
+   "note": "New topic 109: live monitoring dashboard / online-shop owners who don't know how many orders got confirmed (dashboard theme last 12-14 21:00 Dhaka, oldest BA theme overlap besides lead follow-up which the 13:00 real-estate reel covered; none today; last BA was incoming 24h). Excel/CSV or WordPress/Shopify setup, AI calls and confirms orders, says it's AI, Bangla/English, many calls at once, live dashboard (calls in progress, interested, confirmed), lead follow-up, 'সাথে আরও আছে' (payment reminder, appointment, 24h incoming), business types, talk-time pricing. Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, কয়টা অর্ডার কনফার্ম হলো জানেন?' (108 was type 3). 18 beats, 7 diagrams (timeline, branch, flow, hub, flow, tree, hub + phones/cards), 73.2 s. Facebook only. Music index 0 (corporate tech; 108 used 2). Flow bKX4TZFxAVmrfuQIFAUQ. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1317,7 +1330,8 @@
   111,
   112,
   113,
-  114
+  114,
+  115
  ],
  "school_history": [
   {
@@ -2417,6 +2431,18 @@
    "buffer_post_id": "6b228752e07f82e05c474c81",
    "instagram_post_id": "",
    "note": "New topic 114: coaching centre / weekly exam results by hand (coaching-centre theme not posted in 3 days; results-type, last results video 12-15 17:30 Dhaka, 6 videos ago; last school was ID card/fingerprint). Exam & result creation, auto GPA/grade, merit list, class/subject-wise analysis, marksheet 3 steps, PDF/print/share, results reach students/parents, institution types, 'সাথে আরও আছে' (student management, fees, attendance, fingerprint machine, smart ID card, reports), less manual work, prices on website. Type-2 call-out hook 'কোচিং সেন্টার চালান? সাপ্তাহিক পরীক্ষার রেজাল্ট নিয়ে এটা দেখুন।' (113 was type 3). 16 beats, 8 diagrams (timeline, flow, hub, flow, branch, timeline, hub, timeline + phones), 77.5 s. Facebook only. Music index 1 (upbeat piano; 113 used 0). Flow nUJiMQ0RJJUGkkkyiJ88. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 115,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/school/2026-12-16-2130-video.mp4",
+   "buffer_post_id": "6b22a2d3c27ef10def90831a",
+   "instagram_post_id": "",
+   "note": "New topic 115: administrative pressure & teachers' time / all work still on paper (teacher-time theme last 12-15 15:30 Dhaka, oldest feature overlap, none today; last school was coaching results). Attendance register, fee receipts, marks by hand, file pile, head teacher pressure, then one platform for school/college/madrasa/coaching, student management, fingerprint machine + smart ID card, fee collection (dues at a glance), auto GPA/grade, marksheet 3 steps, reports, parent communication, less manual work / teacher time saved / less admin pressure, 'সাথে আরও আছে' (merit list, class/subject analysis, PDF/print/share), prices on website. Type-3 mistake hook 'সব কাজ কাগজে রাখা, অনেক প্রতিষ্ঠান এই ভুলটা করে।' (114 was type 2). 17 beats, 7 diagrams (timeline, branch, hub, flow, flow, hub, timeline, tree + phones/cards), 69.3 s. Facebook only. Music index 2 (calm lo-fi; 114 used 1). Flow QzcMo9K8pvwyqjnuAu8N. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
