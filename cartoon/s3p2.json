@@ -1,0 +1,778 @@
+{
+ "story_id": 3,
+ "part": 2,
+ "parts_total": 3,
+ "series": "দূর পরবাসে",
+ "title": "খালি চেয়ার",
+ "timeline_note": "Sumon 23 (born 2002), Matlab, Chandpur, HSC pass, motorcycle garage helper 8,000 tk/month. Father Khaleque 58 small farmer (30 decimal land), mother Rokeya 50, sister Ruma 18 (HSC exam 2025). Jan 2025: dalal promises Qatar 'office work at a big market', salary 1,200 riyal, cost 4,20,000 tk = land mortgaged 2,00,000 + NGO loan 1,20,000 (weekly kisti 3,100) + maternal uncle loan 1,00,000. Leaves Feb 2025 (Dhaka airport); Doha: night-shift cleaner at a market, camp room of 8, 12-hour duty. First salary after ~45 days (mid-March 2025): keeps 200 riyal food, sends 900 riyal ~30,000 tk. Jan 2026 (10 months later): proposal for Ruma (19), groom a school teacher, wedding wanted after Eid (~April 2026); company: no leave before 2 years (Feb 2027). P2: leave refused; overtime 16 h; roommate Haroon (50, 12 years in Qatar) lends 2,000 riyal; sends 2,40,000 tk in 2 months; groom side asks nothing; feast for 300 + a gold chain; April 2026 wedding watched by video call on camp rooftop; Ruma leaves something in his room; June 2026 father collapses in field (dizziness, hospital). P3: hospital 40,000 tk, father home after 2 weeks; 8 months saving; Jan 2027 last kisti, land released; Feb 2027 two-month leave; Dhaka -> Sadarghat launch -> Chandpur -> CNG to Matlab; Ruma (from in-laws) gives framed wedding photo with an empty chair holding his photo; Ruma studies in degree college, wants to be a teacher.",
+ "chars": {
+  "sumon": {
+   "type": "m",
+   "skin": "#A8714D",
+   "hair": "#18110c",
+   "shirt": "#0F766E",
+   "shirt2": "#115E59",
+   "low": "#374151",
+   "hairStyle": "young"
+  },
+  "baba": {
+   "type": "m",
+   "skin": "#9C6844",
+   "hair": "#D1D5DB",
+   "shirt": "#F5F5F4",
+   "shirt2": "#D6D3D1",
+   "low": "#166534",
+   "hairStyle": "short",
+   "beard": true,
+   "age": true,
+   "tupi": "#ffffff"
+  },
+  "ma": {
+   "type": "f",
+   "skin": "#B07A52",
+   "hair": "#2a201b",
+   "saree": "#4D7C6F",
+   "border": "#92400E",
+   "blouse": "#92400E",
+   "cover": true,
+   "age": true
+  },
+  "ruma": {
+   "type": "f",
+   "skin": "#BF8862",
+   "hair": "#120c08",
+   "saree": "#DB2777",
+   "border": "#FDE68A",
+   "blouse": "#9D174D",
+   "cover": false
+  },
+  "haroon": {
+   "type": "m",
+   "skin": "#8E5D3E",
+   "hair": "#9CA3AF",
+   "shirt": "#78716C",
+   "shirt2": "#57534E",
+   "low": "#1F2937",
+   "hairStyle": "short",
+   "beard": true,
+   "age": true,
+   "belly": true
+  }
+ },
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "vK5SRcN4hEqPNzagajAj"
+  },
+  "sumon": {
+   "name": "সুমন",
+   "voice": "vk91MhJE73Z3oZlv7LCD",
+   "color": "#0F766E"
+  },
+  "ruma": {
+   "name": "রুমা",
+   "voice": "bryAGjUvyuKznXufUdjk",
+   "color": "#BE185D"
+  },
+  "ma": {
+   "name": "মা",
+   "voice": "Dsv7xciwtYFhz0QmcuQl",
+   "color": "#9D174D"
+  },
+  "foreman": {
+   "name": "সুপারভাইজার",
+   "voice": "AQwO9VJtoBgYu6lkncCV",
+   "color": "#1F2937"
+  },
+  "haroon": {
+   "name": "হারুন ভাই",
+   "voice": "eM84FpDatw6DWP4RF1iB",
+   "color": "#57534E"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[softly] বোনের বিয়েতে থাকবে বলে কথা দিয়েছিল সুমন। কিন্তু কাতারে তার ছুটি নেই দুই বছরের আগে।"
+  },
+  {
+   "id": 2,
+   "who": "sumon",
+   "text": "স্যার, আমার একমাত্র বোনের বিয়ে। পনেরো দিনের ছুটি দিন, টিকিট আমি নিজে কাটব।"
+  },
+  {
+   "id": 3,
+   "who": "foreman",
+   "text": "নিয়ম নিয়মই। দুই বছর না হলে ছুটি নেই। জোর করে গেলে আর ফিরতে হবে না।"
+  },
+  {
+   "id": 4,
+   "who": "narrator",
+   "text": "ছুটি না পেয়ে সুমন ওভারটাইম নিল। দিনে ষোল ঘণ্টা ডিউটি, ঘুম চার ঘণ্টা। বিয়ের খরচ যে জোগাড় করতেই হবে।"
+  },
+  {
+   "id": 5,
+   "who": "haroon",
+   "text": "এভাবে চললে শরীর টিকবে না রে সুমন। এই নে, দুই হাজার রিয়াল। আস্তে আস্তে দিস।"
+  },
+  {
+   "id": 6,
+   "who": "sumon",
+   "text": "হারুন ভাই, এই উপকার আমি কোনোদিন ভুলব না।"
+  },
+  {
+   "id": 7,
+   "who": "haroon",
+   "text": "[sighs] বারো বছর আছি এই দেশে। নিজের ছেলের জন্মের দিনও পাশে ছিলাম না। তোর কষ্ট আমি বুঝি।"
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "text": "দুই মাসে বাড়িতে গেল দুই লাখ চল্লিশ হাজার টাকা। ছেলেপক্ষ কিছুই চায়নি। তবু তিনশো মানুষের খাওয়া, রুমার জন্য একটা সোনার চেইন।"
+  },
+  {
+   "id": 9,
+   "who": "narrator",
+   "text": "বিয়ের দিন। ক্যাম্পের ছাদে দাঁড়িয়ে ফোনের ছোট্ট পর্দায় সুমন দেখল, লাল শাড়িতে তার ছোট্ট বোন।"
+  },
+  {
+   "id": 10,
+   "who": "ruma",
+   "text": "[crying] ভাইয়া, সবাই আছে। শুধু তুমি নাই।"
+  },
+  {
+   "id": 11,
+   "who": "sumon",
+   "text": "আমি তো আছি রে। এই যে, দেখছি তোকে। কাঁদিস না, সাজ নষ্ট হয়ে যাবে।"
+  },
+  {
+   "id": 12,
+   "who": "ruma",
+   "text": "তুমি বলেছিলে, নিজে দাঁড়িয়ে থেকে আমার বিয়ে দেবে।"
+  },
+  {
+   "id": 13,
+   "who": "narrator",
+   "text": "[sad] হঠাৎ নেটওয়ার্ক কেটে গেল। ফোন হাতে সুমন অনেকক্ষণ দাঁড়িয়ে রইল। তারপর ছাদের এক কোণে বসে কাঁদল, যেন কেউ না দেখে।"
+  },
+  {
+   "id": 14,
+   "who": "haroon",
+   "text": "কাঁদ ভাই, আজ কাঁদ। প্রবাসে কান্নাটাও একা একা কাঁদতে হয়।"
+  },
+  {
+   "id": 15,
+   "who": "narrator",
+   "text": "পরদিন ভোরে আবার ডিউটি। কেউ জানল না, আগের রাতে এক ভাই তার বোনকে বিদায় দিয়েছে হাজার মাইল দূর থেকে।"
+  },
+  {
+   "id": 16,
+   "who": "ma",
+   "text": "বাবা, রুমা যাওয়ার আগে তোর ঘরে কী একটা রেখে গেছে। বলেছে, তুই এসে নিজের হাতে খুলবি।"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "দুই মাস পর, মাঝরাতে আবার ফোন বাজল। ওপারে মায়ের কাঁপা গলা।"
+  },
+  {
+   "id": 18,
+   "who": "ma",
+   "text": "[crying] বাবা, তোর আব্বা মাঠে মাথা ঘুরে পড়ে গেছে। ডাক্তার বলছে হাসপাতালে রাখতে হবে।"
+  },
+  {
+   "id": 19,
+   "who": "narrator",
+   "text": "[sad] ছুটি এখনো আট মাস দূরে। ধার বাকি সাড়ে তিন লাখ। সুমন এখন কী করবে? শেষ পর্ব কাল দুপুর একটায়। ফলো করে রাখুন।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.15,
+     "face": "sad",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "at": "কিন্তু কাতারে",
+   "bg": "factory",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "foreman",
+     "x": 320,
+     "s": 1.1,
+     "face": "stern",
+     "mute": true
+    },
+    {
+     "c": "sumon",
+     "x": 790,
+     "s": 1.05,
+     "face": "worried",
+     "outfit": "work",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "bg": "office",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "foreman",
+     "x": 320,
+     "s": 1.1,
+     "face": "neutral",
+     "prop": "file",
+     "mute": true
+    },
+    {
+     "c": "sumon",
+     "x": 790,
+     "s": 1.1,
+     "face": "worried",
+     "outfit": "work",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "bg": "office",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "foreman",
+     "x": 440,
+     "s": 1.25,
+     "face": "stern",
+     "prop": "file"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.05,
+     "face": "tired",
+     "outfit": "work",
+     "prop": "wipe",
+     "mute": true
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "line": 4,
+   "at": "ঘুম চার",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 960,
+     "s": 0.8,
+     "face": "tired",
+     "y": 1330,
+     "pose": "lie",
+     "blanket": "body",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "haroon",
+     "x": 320,
+     "s": 1.1,
+     "face": "sad",
+     "prop": "cash"
+    },
+    {
+     "c": "sumon",
+     "x": 790,
+     "s": 1.05,
+     "face": "tired",
+     "outfit": "work",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "cry",
+     "outfit": "work",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chars": [
+    {
+     "c": "haroon",
+     "x": 540,
+     "s": 1.2,
+     "face": "sad",
+     "prop": "photo"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "ma",
+     "x": 360,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "baba",
+     "x": 660,
+     "s": 1.0,
+     "face": "smile",
+     "prop": "cash",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "at": "তবু তিনশো",
+   "bg": "wedding",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [],
+   "fx": "petals"
+  },
+  {
+   "line": 9,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.15,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "at": "লাল শাড়িতে",
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "ruma",
+    "face": "smile",
+    "outfit": "bride",
+    "bg": "wedding",
+    "video": true,
+    "label": "রুমা"
+   }
+  },
+  {
+   "line": 10,
+   "bg": "wedding",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "ruma",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "outfit": "bride"
+    }
+   ],
+   "fx": "petals"
+  },
+  {
+   "line": 11,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.25,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "ruma",
+    "face": "cry",
+    "outfit": "bride",
+    "bg": "wedding",
+    "video": true,
+    "label": "রুমা"
+   }
+  },
+  {
+   "line": 12,
+   "bg": "wedding",
+   "tint": "day",
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "ruma",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry",
+     "outfit": "bride"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "sad",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "at": "তারপর ছাদের",
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 600,
+     "s": 1.05,
+     "face": "cry",
+     "pose": "sit",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "haroon",
+     "x": 330,
+     "s": 1.1,
+     "face": "sad"
+    },
+    {
+     "c": "sumon",
+     "x": 780,
+     "s": 1.0,
+     "face": "cry",
+     "pose": "sit",
+     "outfit": "work",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "bg": "site",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": [
+      300,
+      620
+     ],
+     "s": 1.05,
+     "face": "tired",
+     "pose": "walk",
+     "outfit": "work",
+     "prop": "wipe",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "bg": "bedroom",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "ma",
+     "x": 540,
+     "s": 1.05,
+     "face": "smile",
+     "prop": "box"
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "at": "বলেছে, তুই",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.02,
+    1.1
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "ma",
+    "face": "smile",
+    "video": true,
+    "label": "মা"
+   }
+  },
+  {
+   "line": 17,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 960,
+     "s": 0.8,
+     "face": "neutral",
+     "y": 1330,
+     "pose": "lie",
+     "blanket": "body",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "ma",
+    "face": "cry",
+    "label": "মা"
+   }
+  },
+  {
+   "line": 18,
+   "at": "ডাক্তার বলছে",
+   "bg": "hospital",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "baba",
+     "x": 960,
+     "s": 0.8,
+     "face": "tired",
+     "y": 1330,
+     "pose": "lie",
+     "blanket": "body",
+     "mute": true
+    },
+    {
+     "c": "ma",
+     "x": 300,
+     "s": 1.0,
+     "face": "cry",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 19,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "outfit": "work",
+     "prop": "headhold",
+     "mute": true
+    }
+   ]
+  }
+ ],
+ "caption_ig": "বোনের বিয়ে… আর ভাই দেখল ফোনের ছোট্ট পর্দায় 💔\nখালি চেয়ার | পর্ব ২/৩\n\nক্যাম্পের ছাদে এক ভাই, লাল শাড়িতে এক বোন, মাঝখানে হাজার মাইল।\n\nশেষ পর্ব আসছে কাল দুপুর ১টায়। ফলো করে রাখুন 🔔\n💬 কোন প্রিয় মানুষের বিশেষ দিনে আপনি পাশে থাকতে পারেননি? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #দূর_পরবাসে #banglacartoon #probashi #emotionalstory #qatar",
+ "caption_yt": "বোনের বিয়ে… আর ভাই দেখল ফোনের ছোট্ট পর্দায় 💔 ক্যাম্পের ছাদে এক ভাই, লাল শাড়িতে এক বোন, মাঝখানে হাজার মাইল।\n\n🌏 দূর পরবাসে – খালি চেয়ার | পর্ব ২/৩\nশেষ পর্ব আসছে কাল দুপুর ১টায়। ফলো করে রাখুন 🔔\nচ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔\n\n💬 কোন প্রিয় মানুষের বিশেষ দিনে আপনি পাশে থাকতে পারেননি? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n\n#বাংলা_কার্টুন #প্রবাসীর_গল্প #প্রবাসী #banglacartoon #probashi #emotionalstory #shorts",
+ "yt_title": "বোনের বিয়ে দেখলো ফোনের পর্দায় 💔 | খালি চেয়ার ২ | Bangla Cartoon #shorts"
+}

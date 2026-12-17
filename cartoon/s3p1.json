@@ -1,0 +1,908 @@
+{
+ "story_id": 3,
+ "part": 1,
+ "parts_total": 3,
+ "series": "দূর পরবাসে",
+ "title": "খালি চেয়ার",
+ "timeline_note": "Sumon 23 (born 2002), Matlab, Chandpur, HSC pass, motorcycle garage helper 8,000 tk/month. Father Khaleque 58 small farmer (30 decimal land), mother Rokeya 50, sister Ruma 18 (HSC exam 2025). Jan 2025: dalal promises Qatar 'office work at a big market', salary 1,200 riyal, cost 4,20,000 tk = land mortgaged 2,00,000 + NGO loan 1,20,000 (weekly kisti 3,100) + maternal uncle loan 1,00,000. Leaves Feb 2025 (Dhaka airport); Doha: night-shift cleaner at a market, camp room of 8, 12-hour duty. First salary after ~45 days (mid-March 2025): keeps 200 riyal food, sends 900 riyal ~30,000 tk. Jan 2026 (10 months later): proposal for Ruma (19), groom a school teacher, wedding wanted after Eid (~April 2026); company: no leave before 2 years (Feb 2027). P2: leave refused; overtime 16 h; roommate Haroon (50, 12 years in Qatar) lends 2,000 riyal; sends 2,40,000 tk in 2 months; groom side asks nothing; feast for 300 + a gold chain; April 2026 wedding watched by video call on camp rooftop; Ruma leaves something in his room; June 2026 father collapses in field (dizziness, hospital). P3: hospital 40,000 tk, father home after 2 weeks; 8 months saving; Jan 2027 last kisti, land released; Feb 2027 two-month leave; Dhaka -> Sadarghat launch -> Chandpur -> CNG to Matlab; Ruma (from in-laws) gives framed wedding photo with an empty chair holding his photo; Ruma studies in degree college, wants to be a teacher.",
+ "chars": {
+  "sumon": {
+   "type": "m",
+   "skin": "#A8714D",
+   "hair": "#18110c",
+   "shirt": "#0F766E",
+   "shirt2": "#115E59",
+   "low": "#374151",
+   "hairStyle": "young"
+  },
+  "baba": {
+   "type": "m",
+   "skin": "#9C6844",
+   "hair": "#D1D5DB",
+   "shirt": "#F5F5F4",
+   "shirt2": "#D6D3D1",
+   "low": "#166534",
+   "hairStyle": "short",
+   "beard": true,
+   "age": true,
+   "tupi": "#ffffff"
+  },
+  "ma": {
+   "type": "f",
+   "skin": "#B07A52",
+   "hair": "#2a201b",
+   "saree": "#4D7C6F",
+   "border": "#92400E",
+   "blouse": "#92400E",
+   "cover": true,
+   "age": true
+  },
+  "ruma": {
+   "type": "f",
+   "skin": "#BF8862",
+   "hair": "#120c08",
+   "saree": "#DB2777",
+   "border": "#FDE68A",
+   "blouse": "#9D174D",
+   "cover": false
+  },
+  "haroon": {
+   "type": "m",
+   "skin": "#8E5D3E",
+   "hair": "#9CA3AF",
+   "shirt": "#78716C",
+   "shirt2": "#57534E",
+   "low": "#1F2937",
+   "hairStyle": "short",
+   "beard": true,
+   "age": true,
+   "belly": true
+  }
+ },
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "vK5SRcN4hEqPNzagajAj"
+  },
+  "sumon": {
+   "name": "সুমন",
+   "voice": "vk91MhJE73Z3oZlv7LCD",
+   "color": "#0F766E"
+  },
+  "ruma": {
+   "name": "রুমা",
+   "voice": "bryAGjUvyuKznXufUdjk",
+   "color": "#BE185D"
+  },
+  "ma": {
+   "name": "মা",
+   "voice": "Dsv7xciwtYFhz0QmcuQl",
+   "color": "#9D174D"
+  },
+  "baba": {
+   "name": "বাবা",
+   "voice": "pQGRPxzOWSYYd5hldquE",
+   "color": "#15803D"
+  },
+  "dalal": {
+   "name": "দালাল",
+   "voice": "eM84FpDatw6DWP4RF1iB",
+   "color": "#7C2D12"
+  },
+  "foreman": {
+   "name": "সুপারভাইজার",
+   "voice": "AQwO9VJtoBgYu6lkncCV",
+   "color": "#1F2937"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[sad] প্রবাসী ভাই, এই গল্পটা আপনার জন্য। চাঁদপুরের মতলবের এক গ্রাম। মেঘনার পাড়ে বাবা, মা আর ছোট বোন রুমাকে নিয়ে সুমনের সংসার।"
+  },
+  {
+   "id": 2,
+   "who": "narrator",
+   "text": "সুমনের বয়স তেইশ। এইচএসসি পাস। বাজারের মোটরসাইকেল গ্যারেজে কাজ করে মাসে আট হাজার টাকা পায়। বাবার শরীর আর আগের মতো চলে না।"
+  },
+  {
+   "id": 3,
+   "who": "ruma",
+   "text": "ভাইয়া, ফরম পূরণের টাকা কাল জমা দিতে হবে। আমি কিন্তু পরীক্ষা দেবই।"
+  },
+  {
+   "id": 4,
+   "who": "sumon",
+   "text": "দিবি তো। তুই শুধু পড়, টাকার চিন্তা আমার।"
+  },
+  {
+   "id": 5,
+   "who": "dalal",
+   "text": "সুমন, কাতারে বড় মার্কেটে অফিসের কাজ। বেতন বারোশো রিয়াল। খরচ চার লাখ বিশ হাজার। দুই বছরেই সব উঠে যাবে।"
+  },
+  {
+   "id": 6,
+   "who": "baba",
+   "text": "[sighs] এত টাকা? আমার তো আছে শুধু ওই তিরিশ শতক জমি।"
+  },
+  {
+   "id": 7,
+   "who": "narrator",
+   "text": "সেই জমি বন্ধক রেখে এলো দুই লাখ। এনজিও থেকে ঋণ এক লাখ বিশ হাজার, সপ্তাহে কিস্তি তিন হাজার একশো। বাকি এক লাখ ধার দিলেন মামা।"
+  },
+  {
+   "id": 8,
+   "who": "ruma",
+   "text": "[softly] ভাইয়া, পড়াশোনা শেষ করে চাকরি পেলে তোমার সব ধার আমি শোধ করব।"
+  },
+  {
+   "id": 9,
+   "who": "sumon",
+   "text": "পাগলি। ধার আমি শোধ করব। তোর বিয়ে আমি নিজে দাঁড়িয়ে থেকে দেব, দেখিস।"
+  },
+  {
+   "id": 10,
+   "who": "narrator",
+   "text": "[sad] ফেব্রুয়ারির এক ভোরে এয়ারপোর্টের গেটে মা আঁচল দিয়ে মুখ ঢাকলেন। বাবা শুধু একটা কথা বললেন।"
+  },
+  {
+   "id": 11,
+   "who": "baba",
+   "text": "নামাজটা ছাড়িস না বাবা। আর মন খারাপ হলে ফোন দিস।"
+  },
+  {
+   "id": 12,
+   "who": "narrator",
+   "text": "দোহায় নেমে সুমন জানল, অফিসের কাজ নয়। রাতের শিফটে মার্কেটের মেঝে আর বাথরুম পরিষ্কার। ক্যাম্পের এক ঘরে আটজন মানুষ।"
+  },
+  {
+   "id": 13,
+   "who": "foreman",
+   "text": "বারো ঘণ্টা ডিউটি। দেরি করলে বেতন কাটা যাবে। বুঝেছ?"
+  },
+  {
+   "id": 14,
+   "who": "narrator",
+   "text": "দেড় মাস পর প্রথম বেতন। খাবারের দুইশো রিয়াল রেখে বাকি নয়শো পাঠাল বাড়িতে। প্রায় ত্রিশ হাজার টাকা। সেই রাতে ভিডিও কল।"
+  },
+  {
+   "id": 15,
+   "who": "ma",
+   "text": "বাবা, তোর হাত এমন ফাটা কেন? কী কাজ করিস তুই?"
+  },
+  {
+   "id": 16,
+   "who": "sumon",
+   "text": "[softly] কিছু না মা, এখানকার বাতাস খুব শুকনা। তুমি ভাত খেয়েছ?"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "[emotional] ফোন রেখে সুমন ফাটা হাত দুটো অনেকক্ষণ দেখল। তবু বুকটা ভরে গেল। বাড়ির কিস্তি এবার চলবে। তারপর দশ মাস পর, এক রাতে মায়ের ফোন।"
+  },
+  {
+   "id": 18,
+   "who": "ma",
+   "text": "রুমার জন্য ভালো সম্বন্ধ এসেছে বাবা। ছেলে স্কুলের শিক্ষক। ওরা ঈদের পরেই বিয়ে চায়।"
+  },
+  {
+   "id": 19,
+   "who": "narrator",
+   "text": "[sad] কিন্তু কোম্পানির নিয়ম, দুই বছরের আগে ছুটি নেই। বোনকে দেওয়া কথা কি সুমন রাখতে পারবে? পরের পর্ব কাল দুপুর একটায়। ফলো করে রাখুন।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "village_river",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": []
+  },
+  {
+   "line": 1,
+   "at": "মেঘনার পাড়ে",
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "baba",
+     "x": 230,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "ma",
+     "x": 420,
+     "s": 0.98,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "ruma",
+     "x": 640,
+     "s": 0.95,
+     "face": "happy",
+     "mute": true
+    },
+    {
+     "c": "sumon",
+     "x": 860,
+     "s": 1.05,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "bg": "street",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.1,
+     "face": "tired",
+     "outfit": "work",
+     "prop": "wipe",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "at": "বাবার শরীর",
+   "bg": "field",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "chars": [
+    {
+     "c": "baba",
+     "x": [
+      260,
+      520
+     ],
+     "s": 1.0,
+     "face": "tired",
+     "pose": "walk",
+     "prop": "spade",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "ruma",
+     "x": 300,
+     "s": 1.0,
+     "face": "worried",
+     "prop": "book"
+    },
+    {
+     "c": "sumon",
+     "x": 800,
+     "s": 1.05,
+     "face": "tired",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "smile",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "bg": "teastall",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "dalal",
+     "x": 300,
+     "s": 1.1,
+     "face": "smile",
+     "prop": "file"
+    },
+    {
+     "c": "sumon",
+     "x": 790,
+     "s": 1.05,
+     "face": "worried",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "at": "খরচ চার লাখ",
+   "bg": "teastall",
+   "tint": "day",
+   "zoom": [
+    1.06,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "dalal",
+     "x": 460,
+     "s": 1.25,
+     "face": "smile",
+     "prop": "file"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "baba",
+     "x": 340,
+     "s": 1.05,
+     "face": "worried",
+     "pose": "sit"
+    },
+    {
+     "c": "sumon",
+     "x": 800,
+     "s": 1.05,
+     "face": "sad",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "field",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "baba",
+     "x": 480,
+     "s": 1.05,
+     "face": "sad",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "at": "এনজিও থেকে",
+   "bg": "bank",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "baba",
+     "x": 360,
+     "s": 1.0,
+     "face": "worried",
+     "prop": "file",
+     "mute": true
+    },
+    {
+     "c": "sumon",
+     "x": 760,
+     "s": 1.0,
+     "face": "worried",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "at": "বাকি এক লাখ",
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.15,
+     "face": "neutral",
+     "prop": "cash",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "ruma",
+     "x": 340,
+     "s": 1.05,
+     "face": "sad"
+    },
+    {
+     "c": "sumon",
+     "x": 790,
+     "s": 1.05,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.06,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "smile",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "bg": "airport",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "ma",
+     "x": 260,
+     "s": 1.0,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "baba",
+     "x": 470,
+     "s": 1.0,
+     "face": "sad",
+     "mute": true
+    },
+    {
+     "c": "sumon",
+     "x": [
+      760,
+      860
+     ],
+     "s": 1.05,
+     "face": "sad",
+     "flip": true,
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "at": "মুখ ঢাকলেন",
+   "bg": "airport",
+   "tint": "day",
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "ma",
+     "x": 480,
+     "s": 1.25,
+     "face": "cry",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "bg": "airport",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "baba",
+     "x": 360,
+     "s": 1.15,
+     "face": "sad"
+    },
+    {
+     "c": "sumon",
+     "x": 780,
+     "s": 1.1,
+     "face": "cry",
+     "flip": true,
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "bg": "plane_seat",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "at": "রাতের শিফটে",
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.05,
+     "face": "tired",
+     "outfit": "work",
+     "prop": "wipe",
+     "mute": true
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "line": 12,
+   "at": "ক্যাম্পের এক",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "w1",
+     "x": 230,
+     "s": 0.95,
+     "face": "tired",
+     "pose": "sit",
+     "mute": true
+    },
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.0,
+     "face": "sad",
+     "pose": "sit",
+     "outfit": "work",
+     "mute": true
+    },
+    {
+     "c": "w2",
+     "x": 850,
+     "s": 0.95,
+     "face": "tired",
+     "pose": "sit",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "bg": "factory",
+   "tint": "day",
+   "zoom": [
+    1.02,
+    1.1
+   ],
+   "chars": [
+    {
+     "c": "foreman",
+     "x": 330,
+     "s": 1.15,
+     "face": "stern",
+     "prop": "file"
+    },
+    {
+     "c": "sumon",
+     "x": 800,
+     "s": 1.05,
+     "face": "worried",
+     "flip": true,
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "bg": "payoffice",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.1,
+     "face": "happy",
+     "outfit": "work",
+     "prop": "cash",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "সেই রাতে",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "ma",
+    "face": "happy",
+    "video": true,
+    "label": "মা"
+   }
+  },
+  {
+   "line": 15,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "ma",
+    "face": "worried",
+    "video": true,
+    "label": "মা"
+   }
+  },
+  {
+   "line": 16,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.25,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "ma",
+    "face": "sad",
+    "video": true,
+    "label": "মা"
+   }
+  },
+  {
+   "line": 17,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "at": "তারপর দশ",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.02,
+    1.08
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 560,
+     "s": 1.2,
+     "face": "happy",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "ma",
+    "face": "happy",
+    "video": true,
+    "label": "মা"
+   }
+  },
+  {
+   "line": 19,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "chars": [
+    {
+     "c": "sumon",
+     "x": 540,
+     "s": 1.2,
+     "face": "sad",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 19,
+   "at": "বোনকে দেওয়া",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "ruma",
+     "x": 540,
+     "s": 1.15,
+     "face": "sad",
+     "mute": true
+    }
+   ]
+  }
+ ],
+ "caption_ig": "ভাই কথা দিয়েছিল, বোনের বিয়ে নিজে দাঁড়িয়ে দেবে… তারপর কাতারের ক্যাম্প 😢\nখালি চেয়ার | পর্ব ১/৩\n\nপ্রথম বেতনের রাতে মা জিজ্ঞেস করলেন, তোর হাত এমন ফাটা কেন?\n\nপর্ব ২ আসছে কাল দুপুর ১টায়। ফলো করে রাখুন 🔔\n💬 আপনি প্রথম বেতন পেয়ে বাড়িতে কী বলেছিলেন? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #দূর_পরবাসে #banglacartoon #probashi #emotionalstory #qatar",
+ "caption_yt": "ভাই কথা দিয়েছিল, বোনের বিয়ে নিজে দাঁড়িয়ে দেবে… তারপর কাতারের ক্যাম্প 😢 প্রথম বেতনের রাতে মা জিজ্ঞেস করলেন, তোর হাত এমন ফাটা কেন?\n\n🌏 দূর পরবাসে – খালি চেয়ার | পর্ব ১/৩\nপর্ব ২ আসছে কাল দুপুর ১টায়। ফলো করে রাখুন 🔔\nচ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔\n\n💬 আপনি প্রথম বেতন পেয়ে বাড়িতে কী বলেছিলেন? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n\n#বাংলা_কার্টুন #প্রবাসীর_গল্প #প্রবাসী #banglacartoon #probashi #emotionalstory #shorts",
+ "yt_title": "বোনের বিয়ে দেবে কথা দিয়ে কাতারে 😢 | খালি চেয়ার ১ | Bangla Cartoon #shorts"
+}
