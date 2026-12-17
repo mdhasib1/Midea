@@ -1,0 +1,977 @@
+[
+  {
+    "text": "[confident]",
+    "start": 0,
+    "end": 0.067
+  },
+  {
+    "text": "Florists",
+    "start": 0.08,
+    "end": 0.56
+  },
+  {
+    "text": "and",
+    "start": 0.6,
+    "end": 0.64
+  },
+  {
+    "text": "flower",
+    "start": 0.72,
+    "end": 0.96
+  },
+  {
+    "text": "shop",
+    "start": 1.04,
+    "end": 1.28
+  },
+  {
+    "text": "owners,",
+    "start": 1.48,
+    "end": 1.92
+  },
+  {
+    "text": "this",
+    "start": 2,
+    "end": 2.16
+  },
+  {
+    "text": "one's",
+    "start": 2.24,
+    "end": 2.4
+  },
+  {
+    "text": "for",
+    "start": 2.48,
+    "end": 2.64
+  },
+  {
+    "text": "you.",
+    "start": 2.76,
+    "end": 2.96
+  },
+  {
+    "text": "[curious]",
+    "start": 3.28,
+    "end": 3.34
+  },
+  {
+    "text": "Stay",
+    "start": 3.36,
+    "end": 3.52
+  },
+  {
+    "text": "till",
+    "start": 3.6,
+    "end": 3.68
+  },
+  {
+    "text": "the",
+    "start": 3.76,
+    "end": 3.84
+  },
+  {
+    "text": "end,",
+    "start": 3.92,
+    "end": 4.4
+  },
+  {
+    "text": "here's",
+    "start": 4.48,
+    "end": 4.64
+  },
+  {
+    "text": "the",
+    "start": 4.68,
+    "end": 4.72
+  },
+  {
+    "text": "fix.",
+    "start": 4.8,
+    "end": 5.52
+  },
+  {
+    "text": "Your",
+    "start": 5.84,
+    "end": 6.08
+  },
+  {
+    "text": "arrangements",
+    "start": 6.2,
+    "end": 6.8
+  },
+  {
+    "text": "are",
+    "start": 6.88,
+    "end": 6.96
+  },
+  {
+    "text": "stunning.",
+    "start": 7.2,
+    "end": 7.96
+  },
+  {
+    "text": "But",
+    "start": 8.16,
+    "end": 8.32
+  },
+  {
+    "text": "your",
+    "start": 8.4,
+    "end": 8.48
+  },
+  {
+    "text": "Instagram",
+    "start": 8.72,
+    "end": 8.96
+  },
+  {
+    "text": "goes",
+    "start": 9.04,
+    "end": 9.28
+  },
+  {
+    "text": "quiet",
+    "start": 9.36,
+    "end": 9.76
+  },
+  {
+    "text": "the",
+    "start": 9.84,
+    "end": 9.92
+  },
+  {
+    "text": "moment",
+    "start": 10,
+    "end": 10.32
+  },
+  {
+    "text": "orders",
+    "start": 10.48,
+    "end": 10.64
+  },
+  {
+    "text": "pile",
+    "start": 10.72,
+    "end": 10.96
+  },
+  {
+    "text": "up.",
+    "start": 11.04,
+    "end": 11.52
+  },
+  {
+    "text": "No",
+    "start": 11.6,
+    "end": 11.68
+  },
+  {
+    "text": "time",
+    "start": 11.76,
+    "end": 11.92
+  },
+  {
+    "text": "to",
+    "start": 12,
+    "end": 12.08
+  },
+  {
+    "text": "film.",
+    "start": 12.16,
+    "end": 12.8
+  },
+  {
+    "text": "No",
+    "start": 12.84,
+    "end": 12.88
+  },
+  {
+    "text": "time",
+    "start": 12.96,
+    "end": 13.12
+  },
+  {
+    "text": "to",
+    "start": 13.2,
+    "end": 13.36
+  },
+  {
+    "text": "edit.",
+    "start": 13.44,
+    "end": 14.08
+  },
+  {
+    "text": "No",
+    "start": 14.12,
+    "end": 14.16
+  },
+  {
+    "text": "time",
+    "start": 14.24,
+    "end": 14.4
+  },
+  {
+    "text": "to",
+    "start": 14.48,
+    "end": 14.56
+  },
+  {
+    "text": "post.",
+    "start": 14.8,
+    "end": 15.44
+  },
+  {
+    "text": "Your",
+    "start": 15.52,
+    "end": 15.6
+  },
+  {
+    "text": "next",
+    "start": 15.72,
+    "end": 15.84
+  },
+  {
+    "text": "customer",
+    "start": 15.92,
+    "end": 16.32
+  },
+  {
+    "text": "is",
+    "start": 16.4,
+    "end": 16.48
+  },
+  {
+    "text": "scrolling",
+    "start": 16.64,
+    "end": 17.04
+  },
+  {
+    "text": "right",
+    "start": 17.12,
+    "end": 17.36
+  },
+  {
+    "text": "now.",
+    "start": 17.68,
+    "end": 18.053
+  },
+  {
+    "text": "And",
+    "start": 18.107,
+    "end": 18.16
+  },
+  {
+    "text": "they",
+    "start": 18.24,
+    "end": 18.32
+  },
+  {
+    "text": "order",
+    "start": 18.4,
+    "end": 18.64
+  },
+  {
+    "text": "from",
+    "start": 18.72,
+    "end": 18.8
+  },
+  {
+    "text": "the",
+    "start": 18.853,
+    "end": 18.907
+  },
+  {
+    "text": "shop",
+    "start": 18.96,
+    "end": 19.2
+  },
+  {
+    "text": "that",
+    "start": 19.28,
+    "end": 19.36
+  },
+  {
+    "text": "shows",
+    "start": 19.48,
+    "end": 19.6
+  },
+  {
+    "text": "up",
+    "start": 19.68,
+    "end": 19.76
+  },
+  {
+    "text": "in",
+    "start": 19.84,
+    "end": 19.92
+  },
+  {
+    "text": "their",
+    "start": 20,
+    "end": 20.24
+  },
+  {
+    "text": "feed.",
+    "start": 20.4,
+    "end": 20.96
+  },
+  {
+    "text": "[confident]",
+    "start": 20.983,
+    "end": 21.074
+  },
+  {
+    "text": "Here's",
+    "start": 21.097,
+    "end": 21.2
+  },
+  {
+    "text": "how",
+    "start": 21.32,
+    "end": 21.44
+  },
+  {
+    "text": "we",
+    "start": 21.52,
+    "end": 21.68
+  },
+  {
+    "text": "grow",
+    "start": 21.8,
+    "end": 21.92
+  },
+  {
+    "text": "your",
+    "start": 22,
+    "end": 22.08
+  },
+  {
+    "text": "flower",
+    "start": 22.2,
+    "end": 22.32
+  },
+  {
+    "text": "business,",
+    "start": 22.4,
+    "end": 23.04
+  },
+  {
+    "text": "all",
+    "start": 23.12,
+    "end": 23.28
+  },
+  {
+    "text": "in",
+    "start": 23.36,
+    "end": 23.6
+  },
+  {
+    "text": "one",
+    "start": 23.72,
+    "end": 23.84
+  },
+  {
+    "text": "platform.",
+    "start": 24.12,
+    "end": 24.8
+  },
+  {
+    "text": "First,",
+    "start": 25,
+    "end": 25.44
+  },
+  {
+    "text": "our",
+    "start": 25.52,
+    "end": 25.68
+  },
+  {
+    "text": "AI",
+    "start": 25.76,
+    "end": 26.08
+  },
+  {
+    "text": "plans",
+    "start": 26.24,
+    "end": 26.4
+  },
+  {
+    "text": "content",
+    "start": 26.48,
+    "end": 26.88
+  },
+  {
+    "text": "around",
+    "start": 27.04,
+    "end": 27.2
+  },
+  {
+    "text": "your",
+    "start": 27.28,
+    "end": 27.36
+  },
+  {
+    "text": "bouquets,",
+    "start": 27.4,
+    "end": 28.08
+  },
+  {
+    "text": "your",
+    "start": 28.2,
+    "end": 28.32
+  },
+  {
+    "text": "seasons",
+    "start": 28.52,
+    "end": 28.88
+  },
+  {
+    "text": "and",
+    "start": 28.96,
+    "end": 29.2
+  },
+  {
+    "text": "your",
+    "start": 29.28,
+    "end": 29.36
+  },
+  {
+    "text": "customers'",
+    "start": 29.56,
+    "end": 29.84
+  },
+  {
+    "text": "questions.",
+    "start": 30.12,
+    "end": 30.72
+  },
+  {
+    "text": "Next,",
+    "start": 30.8,
+    "end": 31.28
+  },
+  {
+    "text": "we",
+    "start": 31.36,
+    "end": 31.52
+  },
+  {
+    "text": "turn",
+    "start": 31.64,
+    "end": 31.76
+  },
+  {
+    "text": "your",
+    "start": 31.88,
+    "end": 32
+  },
+  {
+    "text": "photos",
+    "start": 32.16,
+    "end": 32.32
+  },
+  {
+    "text": "and",
+    "start": 32.4,
+    "end": 32.48
+  },
+  {
+    "text": "quick",
+    "start": 32.56,
+    "end": 32.72
+  },
+  {
+    "text": "clips",
+    "start": 32.76,
+    "end": 33.04
+  },
+  {
+    "text": "into",
+    "start": 33.16,
+    "end": 33.28
+  },
+  {
+    "text": "new",
+    "start": 33.36,
+    "end": 33.6
+  },
+  {
+    "text": "reels,",
+    "start": 33.68,
+    "end": 34.16
+  },
+  {
+    "text": "with",
+    "start": 34.24,
+    "end": 34.32
+  },
+  {
+    "text": "voiceover,",
+    "start": 34.4,
+    "end": 35.12
+  },
+  {
+    "text": "captions",
+    "start": 35.24,
+    "end": 35.68
+  },
+  {
+    "text": "and",
+    "start": 35.76,
+    "end": 35.92
+  },
+  {
+    "text": "music.",
+    "start": 36,
+    "end": 36.72
+  },
+  {
+    "text": "Then,",
+    "start": 36.8,
+    "end": 37.28
+  },
+  {
+    "text": "every",
+    "start": 37.36,
+    "end": 37.6
+  },
+  {
+    "text": "reel",
+    "start": 37.68,
+    "end": 37.84
+  },
+  {
+    "text": "is",
+    "start": 37.92,
+    "end": 38.08
+  },
+  {
+    "text": "posted",
+    "start": 38.28,
+    "end": 38.48
+  },
+  {
+    "text": "automatically,",
+    "start": 38.56,
+    "end": 39.36
+  },
+  {
+    "text": "twenty-four",
+    "start": 39.48,
+    "end": 39.84
+  },
+  {
+    "text": "seven,",
+    "start": 39.92,
+    "end": 40.24
+  },
+  {
+    "text": "on",
+    "start": 40.32,
+    "end": 40.48
+  },
+  {
+    "text": "Instagram,",
+    "start": 40.76,
+    "end": 41.2
+  },
+  {
+    "text": "Facebook,",
+    "start": 41.44,
+    "end": 41.84
+  },
+  {
+    "text": "TikTok",
+    "start": 41.92,
+    "end": 42.32
+  },
+  {
+    "text": "and",
+    "start": 42.48,
+    "end": 42.72
+  },
+  {
+    "text": "YouTube.",
+    "start": 42.8,
+    "end": 43.52
+  },
+  {
+    "text": "Your",
+    "start": 43.6,
+    "end": 43.68
+  },
+  {
+    "text": "dashboard",
+    "start": 43.76,
+    "end": 44.16
+  },
+  {
+    "text": "shows",
+    "start": 44.24,
+    "end": 44.48
+  },
+  {
+    "text": "followers,",
+    "start": 44.76,
+    "end": 45.12
+  },
+  {
+    "text": "engagement",
+    "start": 45.24,
+    "end": 45.76
+  },
+  {
+    "text": "and",
+    "start": 45.92,
+    "end": 46.08
+  },
+  {
+    "text": "new",
+    "start": 46.16,
+    "end": 46.32
+  },
+  {
+    "text": "leads",
+    "start": 46.4,
+    "end": 46.72
+  },
+  {
+    "text": "in",
+    "start": 46.8,
+    "end": 46.96
+  },
+  {
+    "text": "one",
+    "start": 47.04,
+    "end": 47.2
+  },
+  {
+    "text": "place.",
+    "start": 47.28,
+    "end": 47.92
+  },
+  {
+    "text": "So",
+    "start": 47.96,
+    "end": 48
+  },
+  {
+    "text": "when",
+    "start": 48.08,
+    "end": 48.16
+  },
+  {
+    "text": "someone",
+    "start": 48.28,
+    "end": 48.4
+  },
+  {
+    "text": "needs",
+    "start": 48.48,
+    "end": 48.64
+  },
+  {
+    "text": "flowers",
+    "start": 48.84,
+    "end": 49.04
+  },
+  {
+    "text": "for",
+    "start": 49.08,
+    "end": 49.12
+  },
+  {
+    "text": "a",
+    "start": 49.2,
+    "end": 49.28
+  },
+  {
+    "text": "birthday",
+    "start": 49.56,
+    "end": 49.84
+  },
+  {
+    "text": "or",
+    "start": 49.92,
+    "end": 50
+  },
+  {
+    "text": "a",
+    "start": 50.027,
+    "end": 50.053
+  },
+  {
+    "text": "wedding,",
+    "start": 50.08,
+    "end": 50.72
+  },
+  {
+    "text": "your",
+    "start": 50.8,
+    "end": 50.96
+  },
+  {
+    "text": "shop",
+    "start": 51.04,
+    "end": 51.28
+  },
+  {
+    "text": "is",
+    "start": 51.36,
+    "end": 51.44
+  },
+  {
+    "text": "the",
+    "start": 51.48,
+    "end": 51.52
+  },
+  {
+    "text": "one",
+    "start": 51.6,
+    "end": 51.68
+  },
+  {
+    "text": "they",
+    "start": 51.76,
+    "end": 51.84
+  },
+  {
+    "text": "remember.",
+    "start": 52.08,
+    "end": 52.52
+  },
+  {
+    "text": "[warm]",
+    "start": 52.72,
+    "end": 52.78
+  },
+  {
+    "text": "Need",
+    "start": 52.8,
+    "end": 52.88
+  },
+  {
+    "text": "a",
+    "start": 52.96,
+    "end": 53.12
+  },
+  {
+    "text": "website",
+    "start": 53.28,
+    "end": 53.44
+  },
+  {
+    "text": "where",
+    "start": 53.52,
+    "end": 53.6
+  },
+  {
+    "text": "customers",
+    "start": 53.8,
+    "end": 54
+  },
+  {
+    "text": "can",
+    "start": 54.08,
+    "end": 54.16
+  },
+  {
+    "text": "browse",
+    "start": 54.24,
+    "end": 54.48
+  },
+  {
+    "text": "and",
+    "start": 54.52,
+    "end": 54.56
+  },
+  {
+    "text": "order?",
+    "start": 54.64,
+    "end": 55.2
+  },
+  {
+    "text": "We",
+    "start": 55.28,
+    "end": 55.36
+  },
+  {
+    "text": "design",
+    "start": 55.56,
+    "end": 55.76
+  },
+  {
+    "text": "and",
+    "start": 55.84,
+    "end": 55.92
+  },
+  {
+    "text": "build",
+    "start": 56,
+    "end": 56.08
+  },
+  {
+    "text": "that",
+    "start": 56.16,
+    "end": 56.32
+  },
+  {
+    "text": "as",
+    "start": 56.4,
+    "end": 56.48
+  },
+  {
+    "text": "well.",
+    "start": 56.6,
+    "end": 57.04
+  },
+  {
+    "text": "One",
+    "start": 57.12,
+    "end": 57.28
+  },
+  {
+    "text": "team,",
+    "start": 57.36,
+    "end": 57.84
+  },
+  {
+    "text": "from",
+    "start": 57.92,
+    "end": 58
+  },
+  {
+    "text": "idea",
+    "start": 58.32,
+    "end": 58.64
+  },
+  {
+    "text": "to",
+    "start": 58.68,
+    "end": 58.72
+  },
+  {
+    "text": "launch.",
+    "start": 58.8,
+    "end": 59.44
+  },
+  {
+    "text": "[excited]",
+    "start": 59.453,
+    "end": 59.507
+  },
+  {
+    "text": "Ready",
+    "start": 59.52,
+    "end": 59.68
+  },
+  {
+    "text": "to",
+    "start": 59.76,
+    "end": 59.84
+  },
+  {
+    "text": "fill",
+    "start": 59.92,
+    "end": 60
+  },
+  {
+    "text": "your",
+    "start": 60.08,
+    "end": 60.24
+  },
+  {
+    "text": "feed",
+    "start": 60.36,
+    "end": 60.48
+  },
+  {
+    "text": "and",
+    "start": 60.56,
+    "end": 60.8
+  },
+  {
+    "text": "your",
+    "start": 60.84,
+    "end": 60.88
+  },
+  {
+    "text": "order",
+    "start": 60.96,
+    "end": 61.12
+  },
+  {
+    "text": "book?",
+    "start": 61.2,
+    "end": 61.68
+  },
+  {
+    "text": "Send",
+    "start": 61.76,
+    "end": 61.84
+  },
+  {
+    "text": "us",
+    "start": 61.92,
+    "end": 62
+  },
+  {
+    "text": "a",
+    "start": 62.08,
+    "end": 62.12
+  },
+  {
+    "text": "message",
+    "start": 62.16,
+    "end": 62.48
+  },
+  {
+    "text": "with",
+    "start": 62.52,
+    "end": 62.56
+  },
+  {
+    "text": "the",
+    "start": 62.64,
+    "end": 62.72
+  },
+  {
+    "text": "word",
+    "start": 62.84,
+    "end": 62.96
+  },
+  {
+    "text": "BLOOM,",
+    "start": 63.04,
+    "end": 63.6
+  },
+  {
+    "text": "and",
+    "start": 63.68,
+    "end": 63.76
+  },
+  {
+    "text": "let's",
+    "start": 63.8,
+    "end": 64
+  },
+  {
+    "text": "grow",
+    "start": 64.12,
+    "end": 64.24
+  },
+  {
+    "text": "your",
+    "start": 64.32,
+    "end": 64.4
+  },
+  {
+    "text": "flower",
+    "start": 64.52,
+    "end": 64.64
+  },
+  {
+    "text": "shop.",
+    "start": 64.72,
+    "end": 65.28
+  }
+]
