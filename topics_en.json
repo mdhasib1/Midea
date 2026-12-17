@@ -22565,5 +22565,502 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 48,
+  "category": "web",
+  "title": "Dental Office Website Design | Fast Dentist Websites That Bring In New Patients",
+  "cta": "SMILE",
+  "script": "[confident] Most dental offices make this one mistake with their website. [curious] Stay till the end, here's the fix. A new family moves to town and needs a dentist. They search on their phone at night. They find your website. But it's hard to read on a phone, the services are buried, and there's no easy way to book a visit. So they close the tab, and book with the next office. [confident] Here's how we fix it. First, we plan your website around your services, your team, and the patients you want. Next, we design a fast, clean site that looks great on every phone. Then, we add a tap-to-call button, a simple appointment request form, and a page for every service. After that, every new request lands in one dashboard, and automation follows up, day or night. [warm] You can update your hours and services yourself, right from your phone. Need more? We also create reels automatically and post them twenty-four seven, so more families find you. One team, from idea to launch. [excited] Ready for a website that brings in new patients? Send us a message with the word SMILE, and let's build your website together.",
+  "scenes": [],
+  "caption": "Most dental offices make this website mistake. Is yours one of them? 🦷\nNew patients search on their phones and won't wait on a confusing site. We design and build fast dental websites that make it easy to call or request an appointment.\n\n✅ Fast, mobile-friendly dental website design\n✅ Tap-to-call button and simple appointment request form\n✅ A clear page for every service\n✅ Every request in one dashboard with automatic follow-up\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SMILE\" to get started.\n🌐 autosocialmediamarketing.com\n\ndental website design | dentist website | dental practice marketing | web design for small business | web development USA\n\n#DentalWebsite #DentalMarketing #DentistMarketing #WebDesign #SmallBusinessWebsite",
+  "words": 194,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "DENTISTS",
+      "c": "w"
+     },
+     {
+      "t": "ONE WEBSITE",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "a new family",
+    "bg": "red",
+    "echo": "NEW TOWN",
+    "kicker": "NEW IN TOWN",
+    "lines": [
+     {
+      "t": "NEEDS A",
+      "c": "w",
+      "at": "needs"
+     },
+     {
+      "t": "DENTIST",
+      "c": "y",
+      "at": "dentist"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "users",
+    "icon_at": "family"
+   },
+   {
+    "type": "phone",
+    "at": "they search",
+    "bg": "red",
+    "echo": "SEARCH",
+    "screen": "list",
+    "title": "Dentist near me",
+    "rows": [
+     "Dental office A",
+     "Your website",
+     "Dental office B",
+     "Dental office C"
+    ],
+    "lines": [
+     {
+      "t": "ON A PHONE",
+      "c": "w",
+      "at": "phone"
+     },
+     {
+      "t": "AT NIGHT",
+      "c": "y",
+      "at": "night"
+     }
+    ],
+    "label": "SEARCH",
+    "label_c": "y",
+    "label_at": "website"
+   },
+   {
+    "type": "cards",
+    "at": "but",
+    "echo": "HARD",
+    "lines": [
+     {
+      "t": "YOUR SITE",
+      "c": "w"
+     },
+     {
+      "t": "LETS THEM",
+      "c": "r",
+      "at": "buried"
+     },
+     {
+      "t": "DOWN",
+      "c": "r",
+      "at": "book"
+     }
+    ],
+    "items": [
+     {
+      "label": "Hard to read",
+      "icon": "phone",
+      "at": "read"
+     },
+     {
+      "label": "Services buried",
+      "icon": "layers",
+      "at": "buried"
+     },
+     {
+      "label": "No way to book",
+      "icon": "x",
+      "at": "book"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "so they close",
+    "bg": "red",
+    "echo": "LOST",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY BOOK",
+      "c": "w"
+     },
+     {
+      "t": "THE NEXT ONE",
+      "c": "r",
+      "at": "next"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Finds your site",
+      "icon": "globe",
+      "at": "so"
+     },
+     {
+      "label": "Closes the tab",
+      "icon": "x",
+      "at": "tab"
+     },
+     {
+      "label": "Books next office",
+      "icon": "calendar",
+      "at": "next"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "FIX",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "A WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "THAT BOOKS",
+      "c": "y",
+      "at": "fix"
+     },
+     {
+      "t": "PATIENTS",
+      "c": "g",
+      "at": "fix"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "target",
+    "icon_at": "fix"
+   },
+   {
+    "type": "hub",
+    "at": "first we plan",
+    "bg": "teal",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR OFFICE",
+      "c": "y",
+      "at": "services"
+     }
+    ],
+    "center": "Your dental office",
+    "center_icon": "briefcase",
+    "nodes": [
+     {
+      "label": "Your services",
+      "icon": "cog",
+      "at": "services"
+     },
+     {
+      "label": "Your team",
+      "icon": "users",
+      "at": "team"
+     },
+     {
+      "label": "Your patients",
+      "icon": "target",
+      "at": "patients"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next we design",
+    "bg": "blue",
+    "echo": "FAST",
+    "screen": "list",
+    "title": "Your Dental",
+    "rows": [
+     "Tap to call",
+     "Request appointment",
+     "Our services",
+     "Meet the team"
+    ],
+    "lines": [
+     {
+      "t": "CLEAN & FAST",
+      "c": "w",
+      "at": "clean"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "branch",
+    "at": "then we add",
+    "bg": "navy",
+    "echo": "BOOK",
+    "lines": [
+     {
+      "t": "EASY TO",
+      "c": "w"
+     },
+     {
+      "t": "BOOK YOU",
+      "c": "y",
+      "at": "appointment"
+     }
+    ],
+    "root": {
+     "label": "Your website",
+     "icon": "globe"
+    },
+    "children": [
+     {
+      "label": "Tap to call",
+      "icon": "phone",
+      "at": "tap"
+     },
+     {
+      "label": "Appointment form",
+      "icon": "calendar",
+      "at": "appointment"
+     },
+     {
+      "label": "Service pages",
+      "icon": "layout",
+      "at": "service"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "FOLLOW UP",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "FOLLOW-UP",
+      "c": "g",
+      "at": "follows"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New request",
+      "icon": "mail",
+      "at": "request"
+     },
+     {
+      "label": "One dashboard",
+      "icon": "chart",
+      "at": "dashboard"
+     },
+     {
+      "label": "Auto follow-up",
+      "icon": "zap",
+      "at": "follows"
+     },
+     {
+      "label": "Day or night",
+      "icon": "clock",
+      "at": "night"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "you can update",
+    "echo": "UPDATE",
+    "lines": [
+     {
+      "t": "UPDATE IT",
+      "c": "w"
+     },
+     {
+      "t": "YOURSELF",
+      "c": "y",
+      "at": "yourself"
+     }
+    ],
+    "items": [
+     {
+      "label": "Hours",
+      "icon": "clock",
+      "at": "hours"
+     },
+     {
+      "label": "Services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "From your phone",
+      "icon": "phone",
+      "at": "phone"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "need more",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "REELS MADE",
+      "c": "w",
+      "at": "reels"
+     },
+     {
+      "t": "POSTED 24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "pen",
+      "at": "automatically"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "seven"
+     },
+     {
+      "label": "More families",
+      "icon": "users",
+      "at": "families"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready for",
+    "bg": "purple",
+    "echo": "PATIENTS",
+    "lines": [
+     {
+      "t": "MORE",
+      "c": "w"
+     },
+     {
+      "t": "NEW",
+      "c": "y",
+      "at": "new"
+     },
+     {
+      "t": "PATIENTS",
+      "c": "g",
+      "at": "patients"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "trend",
+    "icon_at": "patients"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "SMILE",
+      "c": "y",
+      "at": "smile"
+     }
+    ],
+    "word": "SMILE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
