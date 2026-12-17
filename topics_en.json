@@ -24465,5 +24465,527 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 52,
+  "category": "software",
+  "title": "Custom Client Portal Software | Secure Customer Portal Web App for Service Businesses",
+  "cta": "PORTAL",
+  "script": "[confident] Most service businesses make this mistake with client updates. [curious] Stay till the end, here's the fix. Your clients text you. They email you. They call to ask, what's the status? Files get lost in long email threads. Invoices sit in someone's inbox. Your team spends hours answering the same questions. And clients feel left in the dark. [confident] Here's the fix. A custom client portal, built around how you work. First, every client gets a secure login to their own space. Next, they see project status, files and messages in one place. Then, the portal sends updates automatically, so clients know what happens next. Your team uploads a file once, and the right client sees it. And your dashboard shows every project, every client and every task at a glance. [warm] Need more clients coming in? We also design websites and run AI social media management, with new reels posted automatically, twenty-four seven. One team, from idea to launch. [excited] Ready to stop answering the same questions? Send us a message with the word PORTAL, and let's build your software.",
+  "scenes": [],
+  "caption": "Most service businesses make this mistake with client updates 📩\nClients text, email and call just to ask \"what's the status?\" A custom client portal puts every update, file and message in one place.\n\n✅ A secure login for every client, with their own space\n✅ Project status, files and messages in one place\n✅ Automatic updates so clients know what happens next\n✅ Upload a file once and the right client sees it\n✅ One dashboard for every project, client and task\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"PORTAL\" to get started.\n🌐 autosocialmediamarketing.com\n\nclient portal software | custom customer portal | custom web app development | client management software for small business | custom business software\n\n#ClientPortal #CustomSoftware #SmallBusiness #WebAppDevelopment #BusinessAutomation",
+  "words": 177,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "CLIENTS",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH CLIENT",
+      "c": "y"
+     },
+     {
+      "t": "UPDATES",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "hub",
+    "at": "your clients text",
+    "bg": "teal",
+    "echo": "STATUS?",
+    "lines": [
+     {
+      "t": "CLIENTS",
+      "c": "w"
+     },
+     {
+      "t": "KEEP ASKING",
+      "c": "y",
+      "at": "status"
+     }
+    ],
+    "center": "Your team",
+    "center_icon": "users",
+    "nodes": [
+     {
+      "label": "Texts",
+      "icon": "message",
+      "at": "text"
+     },
+     {
+      "label": "Emails",
+      "icon": "mail",
+      "at": "email you"
+     },
+     {
+      "label": "Calls",
+      "icon": "phone",
+      "at": "call"
+     },
+     {
+      "label": "Status?",
+      "icon": "search",
+      "at": "status"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "files get lost",
+    "bg": "red",
+    "echo": "LOST",
+    "screen": "list",
+    "title": "Inbox",
+    "rows": [
+     "Re: Fwd: files",
+     "Invoice?",
+     "Any update?"
+    ],
+    "lines": [
+     {
+      "t": "LOST IN",
+      "c": "w"
+     },
+     {
+      "t": "EMAIL",
+      "c": "r",
+      "at": "threads"
+     }
+    ],
+    "label": "LOST",
+    "label_c": "r",
+    "label_at": "invoices"
+   },
+   {
+    "type": "cards",
+    "at": "your team spends",
+    "echo": "HOURS",
+    "lines": [
+     {
+      "t": "SAME",
+      "c": "w"
+     },
+     {
+      "t": "QUESTIONS",
+      "c": "r",
+      "at": "questions"
+     }
+    ],
+    "items": [
+     {
+      "label": "Status calls",
+      "icon": "phone",
+      "at": "hours"
+     },
+     {
+      "label": "Resent files",
+      "icon": "layers",
+      "at": "answering"
+     },
+     {
+      "label": "Lost time",
+      "icon": "clock",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "and clients feel",
+    "bg": "red",
+    "echo": "DARK",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "LEFT IN",
+      "c": "w"
+     },
+     {
+      "t": "THE DARK",
+      "c": "r",
+      "at": "dark"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "x",
+    "icon_at": "dark"
+   },
+   {
+    "type": "headline",
+    "at": "here's the fix a",
+    "bg": "blue",
+    "echo": "PORTAL",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CLIENT",
+      "c": "w"
+     },
+     {
+      "t": "PORTAL",
+      "c": "y",
+      "at": "portal"
+     }
+    ],
+    "top": 660,
+    "size": 160,
+    "icon": "layout",
+    "icon_at": "built"
+   },
+   {
+    "type": "flow",
+    "at": "first every client",
+    "bg": "purple",
+    "echo": "SECURE",
+    "kicker": "SECURE",
+    "lines": [
+     {
+      "t": "ONE LOGIN",
+      "c": "w"
+     },
+     {
+      "t": "PER CLIENT",
+      "c": "y",
+      "at": "login"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Client",
+      "icon": "users",
+      "at": "client"
+     },
+     {
+      "label": "Secure login",
+      "icon": "lock",
+      "at": "secure"
+     },
+     {
+      "label": "Own space",
+      "icon": "layout",
+      "at": "own space"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "next they see",
+    "bg": "teal",
+    "echo": "ONE PLACE",
+    "lines": [
+     {
+      "t": "ALL IN",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLACE",
+      "c": "y",
+      "at": "one place"
+     }
+    ],
+    "center": "Portal",
+    "center_icon": "layout",
+    "nodes": [
+     {
+      "label": "Status",
+      "icon": "chart",
+      "at": "status"
+     },
+     {
+      "label": "Files",
+      "icon": "layers",
+      "at": "files"
+     },
+     {
+      "label": "Messages",
+      "icon": "message",
+      "at": "messages"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then the portal",
+    "bg": "navy",
+    "echo": "UPDATES",
+    "screen": "list",
+    "title": "Updates",
+    "rows": [
+     "Design approved",
+     "Files uploaded",
+     "Next: review"
+    ],
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "UPDATES",
+      "c": "y",
+      "at": "updates"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "automatically"
+   },
+   {
+    "type": "headline",
+    "at": "so clients know",
+    "bg": "blue",
+    "echo": "NEXT",
+    "lines": [
+     {
+      "t": "CLIENTS KNOW",
+      "c": "w"
+     },
+     {
+      "t": "WHAT'S NEXT",
+      "c": "g",
+      "at": "next"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "check",
+    "icon_at": "next"
+   },
+   {
+    "type": "timeline",
+    "at": "your team uploads",
+    "bg": "teal",
+    "echo": "ONCE",
+    "lines": [
+     {
+      "t": "UPLOAD",
+      "c": "w"
+     },
+     {
+      "t": "ONCE",
+      "c": "y",
+      "at": "once"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Upload",
+      "icon": "cloud",
+      "at": "uploads"
+     },
+     {
+      "label": "Once",
+      "icon": "check",
+      "at": "once"
+     },
+     {
+      "label": "Right client",
+      "icon": "users",
+      "at": "right client"
+     },
+     {
+      "label": "Sees it",
+      "icon": "search",
+      "at": "sees it"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and your dashboard",
+    "bg": "navy",
+    "echo": "OVERVIEW",
+    "screen": "dashboard",
+    "kpis": [
+     "Projects",
+     "Clients",
+     "Tasks"
+    ],
+    "title": "Overview",
+    "lines": [
+     {
+      "t": "AT A",
+      "c": "w"
+     },
+     {
+      "t": "GLANCE",
+      "c": "y",
+      "at": "glance"
+     }
+    ],
+    "label": "LIVE",
+    "label_c": "g",
+    "label_at": "project"
+   },
+   {
+    "type": "hub",
+    "at": "need more clients",
+    "bg": "blue",
+    "echo": "ALL IN ONE",
+    "lines": [
+     {
+      "t": "MORE CLIENTS?",
+      "c": "w"
+     },
+     {
+      "t": "WE DO IT",
+      "c": "y",
+      "at": "we also"
+     }
+    ],
+    "center": "One team",
+    "center_icon": "rocket",
+    "nodes": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "AI social",
+      "icon": "bot",
+      "at": "social media"
+     },
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto posting",
+      "icon": "calendar",
+      "at": "automatically"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "twenty-four",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "seven"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "PORTAL",
+    "lines": [
+     {
+      "t": "NO MORE",
+      "c": "w"
+     },
+     {
+      "t": "SAME",
+      "c": "y",
+      "at": "same"
+     },
+     {
+      "t": "QUESTIONS",
+      "c": "g",
+      "at": "questions"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "target",
+    "icon_at": "questions"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "PORTAL",
+      "c": "y",
+      "at": "word"
+     }
+    ],
+    "word": "PORTAL"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
