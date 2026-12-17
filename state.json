@@ -106,7 +106,8 @@
   108,
   109,
   110,
-  111
+  111,
+  112
  ],
  "history": [
   {
@@ -1250,6 +1251,18 @@
    "buffer_post_id": "6b234b7b4de1011d29f002a0",
    "instagram_post_id": "",
    "note": "New topic 111: Bangla + English calls / online-shop customers who ask 'Can you speak in English?' (bilingual theme last 12-14 13:00 Dhaka real estate, oldest BA theme overlap, none today; last BA was clinic). Confirmation call stuck on language, order pending, then AI speaks Bangla and English, says it's AI, order confirmation, payment reminders, lead follow-up, many calls 24h, incoming calls, Excel/CSV or WordPress/Shopify setup, live dashboard, business types, talk-time pricing. Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, ইংরেজিতে কথা বলা কাস্টমার নিয়ে এটা আপনার জন্য।' (110 was type 3). 16 beats, 6 diagrams (flow, branch, hub, timeline, flow, hub + phones/cards), 74.1 s. Facebook only. Music index 2 (calm lo-fi; 110 used 1). Flow rSvxJQeC2XCzvrm8MY5R. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "11:00",
+   "type": "video",
+   "topic_id": 112,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/auto/2026-12-17-11-video.mp4",
+   "buffer_post_id": "6b23673cf2e4ce8c6e5dda6e",
+   "instagram_post_id": "",
+   "note": "New topic 112: all calls on one person / busy line, calls stop on leave (telecaller-type theme last 12-15 09:00 Dhaka, oldest BA theme overlap; order confirmation touched by 111 today so avoided; last BA was bilingual). One person handles order confirm/payment/customer calls, busy line, leave = calls stop, many customers never called, then AI handles many calls 24h, says it's AI, Bangla/English, order confirm, payment reminder, appointment, lead follow-up, incoming calls, Excel/CSV or WordPress/Shopify setup, live dashboard, business types, talk-time pricing. Type-3 mistake hook 'সব কল একজন মানুষের ভরসায় রাখা, এই ভুলেই কাস্টমার হারাচ্ছেন।' (111 was type 2). 15 beats, 5 diagrams (branch, flow, timeline, hub, flow, hub + phones), 74.8 s. Facebook only. Music index 0 (corporate tech; 111 used 2). Flow hL9kcInsg1hVt5xnEtiE. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1359,7 +1372,8 @@
   114,
   115,
   116,
-  117
+  117,
+  118
  ],
  "school_history": [
   {
@@ -2505,6 +2519,18 @@
    "buffer_post_id": "6b234b7bf2e4ce8c6e553a36",
    "instagram_post_id": "",
    "note": "New topic 117: fee collection / month-end dues list written by hand (fees theme last 12-15 21:30 Dhaka, oldest feature overlap; owner's lifetime-free offer at 10:00 is a different theme; last school was student management). Receipt books matched one by one, hand-written dues list, one missed receipt = wrong list, parent says 'I paid', registers again, then one platform for school/college/madrasa/coaching, student management, fee collection with student info, paid/dues at a glance, fee reports, parent communication, 'সাথে আরও আছে' (attendance + fingerprint machine, smart ID card, results/GPA, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'বকেয়া ফি-এর তালিকা হাতে বানানো, এই ভুলটা অনেক স্কুল করে।' (116 was type 2). 17 beats, 6 diagrams (timeline, branch, hub, flow, timeline, tree + phones/cards), 73.4 s. Facebook only. Music index 1 (upbeat piano; 116 used 0). Flow vr0WfUbWN9ExyskHUMff. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "11:30",
+   "type": "video",
+   "topic_id": 118,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/school/2026-12-17-1130-video.mp4",
+   "buffer_post_id": "6b23673c9e2b71323a1592d7",
+   "instagram_post_id": "",
+   "note": "New topic 118: attendance for coaching centres / roll call per batch, separate registers, month-end absence count (attendance theme last 12-15 23:30 Dhaka, oldest feature overlap, none today; last school was fees). Parent asks, no answer, class time lost, then one platform, attendance in software with student info, fingerprint attendance machine (no roll call), smart ID card, attendance reports, parent communication, 'সাথে আরও আছে' (fee collection, results, auto GPA, merit list, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-2 call-out hook 'কোচিং সেন্টার চালান? প্রতিদিনের হাজিরা নিয়ে এটা আপনার জন্য।' (117 was type 3). 17 beats, 5 diagrams (timeline, hub, flow, tree + phones/cards), 71.0 s. Facebook only. Music index 2 (calm lo-fi; 117 used 1). Flow CA852INAFpDN4gFkpxh7. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
