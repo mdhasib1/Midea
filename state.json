@@ -108,7 +108,8 @@
   110,
   111,
   112,
-  113
+  113,
+  114
  ],
  "history": [
   {
@@ -1276,6 +1277,18 @@
    "buffer_post_id": "6b2383037f34d5a51fdef7b4",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:00 slot). New topic 113: payment reminders / coaching-centre monthly fee dues calls (payment-reminder theme last 12-15 13:00 Dhaka, oldest BA theme overlap, none since; last BA was telecaller/busy line). Due list, calling parents one by one, no answer/busy, forgetting to call back, admission calls missed, then Excel/CSV upload, AI calls and reminds about payment, says it's AI, Bangla/English, many calls 24h, incoming calls, lead follow-up, appointment, live dashboard, business types, talk-time pricing. Type-2 call-out hook 'কোচিং সেন্টার চালান? মাসের বেতনের তাগাদা নিয়ে এটা আপনার জন্য।' (112 was type 3). 16 beats, 6 diagrams (timeline, branch, flow, timeline, hub, hub + phones), 69.6 s. Facebook only. Music index 1 (upbeat piano; 112 used 0). Flow mswQILvyfy28QcuZSExU. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 114,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/auto/2026-12-17-21-video.mp4",
+   "buffer_post_id": "6b23f4c973c6a9a12688775e",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:00 slot). New topic 114: lead follow-up / customer & lead list left unused in Excel (all BA themes used within 3 days; lead follow-up last as real-estate angle 12-16 13:00 Dhaka, generic list angle new). Type-3 mistake hook 'কাস্টমারের লিস্ট ফেলে রাখা, এই ভুলেই বিক্রি হারাচ্ছেন।' (113 was type 2). 16 beats, diagrams timeline, branch, flow, timeline, hub, hub + phones. 73.5 s. Facebook only. Music index 1 (upbeat piano, history-count formula). Flow pUuWhp5yC9ehU3BuDz39. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1387,7 +1400,8 @@
   116,
   117,
   118,
-  119
+  119,
+  120
  ],
  "school_history": [
   {
@@ -2557,6 +2571,18 @@
    "buffer_post_id": "6b2383039e2b71323a1e4e74",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:30 slot). New topic 119: class-wise and subject-wise result analysis / stopping at GPA (analysis theme last 12-14 15:30 Dhaka, oldest feature overlap; results-type allowed: last results video 114, 4 non-results since; last school was attendance). Marks/grade/merit list by hand, no time to see weak classes/subjects, then one platform, exams & results in software, auto GPA/grade, merit list, class/subject-wise analysis, marksheet 3 steps, PDF/print/share, results reach students/parents, 'সাথে আরও আছে' (fees, attendance, fingerprint machine, smart ID card, reports), less manual work/teacher time, prices on website. Type-3 mistake hook 'শুধু GPA দেখে থেমে যাওয়া, অনেক স্কুল এই ভুলটা করে।' (118 was type 2). 17 beats, 7 diagrams (timeline, branch, hub, flow, tree, flow, hub + cards/phone), 74.0 s. Facebook only. Music index 0 (corporate tech; 118 used 2). Flow kdNHQy0ochwM6qHbmiXN. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 120,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/school/2026-12-17-2130-video.mp4",
+   "buffer_post_id": "6b23f4d1d61e4070028e7fb5",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:30 slot). New topic 120: report generation / committee meeting questions (fees collected, dues, attendance, results) answered by hand the night before (every feature used within 3 days; report last 12-16 15:30 Dhaka as month-end office-assistant angle; not results, fees or attendance which ran today). Type-2 call-out 'প্রধান শিক্ষক ভাই, কমিটির মিটিংয়ের আগে এটা দেখুন।' (119 was type 3). 17 beats, diagrams branch, timeline, hub, flow, tree, hub + phones/cards. 74.2 s. Facebook only. Music index 2 (calm lo-fi). Flow Wo7jdWDCjH3ehPdvWUA4. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
