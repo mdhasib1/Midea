@@ -22048,5 +22048,522 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 47,
+  "category": "automation",
+  "title": "Auto Repair Shop Marketing | AI Social Media Management & Automatic Reels for Mechanic Shops",
+  "cta": "GARAGE",
+  "script": "[confident] Auto repair shop owners, this one's for you. [curious] Stay till the end, here's the fix. You fix cars all day. Then you lock up, and your Instagram stays quiet. But drivers search online before they pick a shop. And they trust the shop that shows its work and explains things clearly. [confident] Here's how we fix it with AI social media management. First, we learn your shop, your services and the drivers you want to reach. Next, our AI writes the scripts and edits new reels for you automatically. Quick car care tips, repair explainers and answers to the questions your customers ask. Every reel is made around your customers' needs. Then your posts go out automatically, twenty-four seven, on Instagram, Facebook, TikTok and YouTube. And a simple dashboard tracks your followers, engagement and new leads in one place. You fix the cars. Your social media keeps working. [warm] We also build websites, custom web apps, MLM software and any custom software you need. One team, from idea to launch. [excited] Ready to grow your shop? Send us a message with the word GARAGE, and let's get your social media working.",
+  "scenes": [],
+  "caption": "Auto repair shop owners, this one's for you 🔧\nToo busy fixing cars to post? AI social media management makes and posts your reels for you.\n\n✅ New reels made around your services and your customers' questions\n✅ AI writes the scripts and edits the videos automatically\n✅ Automatic posting 24/7 on Instagram, Facebook, TikTok & YouTube\n✅ One dashboard for followers, engagement and new leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GARAGE\" to get started.\n🌐 autosocialmediamarketing.com\n\nauto repair shop marketing | mechanic shop social media | automotive marketing | AI social media management | social media automation\n\n#AutoRepairShop #AutomotiveMarketing #MechanicLife #SocialMediaMarketing #SmallBusinessOwner",
+  "words": 188,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "SHOP OWNERS",
+    "bg": "blue",
+    "echo": "GARAGE",
+    "icon": "tool",
+    "lines": [
+     {
+      "t": "AUTO REPAIR",
+      "c": "w"
+     },
+     {
+      "t": "SHOP",
+      "c": "y"
+     },
+     {
+      "t": "OWNERS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "you fix cars",
+    "echo": "ALL DAY",
+    "lines": [
+     {
+      "t": "FIXING CARS",
+      "c": "w"
+     },
+     {
+      "t": "ALL DAY",
+      "c": "y",
+      "at": "day"
+     }
+    ],
+    "items": [
+     {
+      "label": "Repairs",
+      "icon": "tool",
+      "at": "cars"
+     },
+     {
+      "label": "Lock up late",
+      "icon": "clock",
+      "at": "lock"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and your instagram",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Reach",
+     "Leads"
+    ],
+    "title": "Instagram",
+    "lines": [
+     {
+      "t": "FEED",
+      "c": "w"
+     },
+     {
+      "t": "QUIET",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "label": "QUIET",
+    "label_c": "r",
+    "label_at": "quiet"
+   },
+   {
+    "type": "headline",
+    "at": "but drivers",
+    "bg": "red",
+    "echo": "SEARCH",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "DRIVERS",
+      "c": "w"
+     },
+     {
+      "t": "SEARCH",
+      "c": "y",
+      "at": "online"
+     },
+     {
+      "t": "FIRST",
+      "c": "r",
+      "at": "shop"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "search",
+    "icon_at": "online"
+   },
+   {
+    "type": "headline",
+    "at": "and they trust",
+    "bg": "red",
+    "echo": "TRUST",
+    "lines": [
+     {
+      "t": "THEY TRUST",
+      "c": "w"
+     },
+     {
+      "t": "SHOPS THAT",
+      "c": "y",
+      "at": "shows"
+     },
+     {
+      "t": "SHOW UP",
+      "c": "r",
+      "at": "clearly"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "star",
+    "icon_at": "clearly"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     },
+     {
+      "t": "MANAGEMENT",
+      "c": "g",
+      "at": "management"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "bot",
+    "icon_at": "management"
+   },
+   {
+    "type": "hub",
+    "at": "first we",
+    "bg": "teal",
+    "echo": "LEARN",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR SHOP",
+      "c": "y",
+      "at": "shop"
+     }
+    ],
+    "center": "Your shop",
+    "center_icon": "briefcase",
+    "nodes": [
+     {
+      "label": "Services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "Drivers",
+      "icon": "users",
+      "at": "drivers"
+     },
+     {
+      "label": "Goals",
+      "icon": "target",
+      "at": "reach"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next our",
+    "bg": "navy",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AI EDITS",
+      "c": "w"
+     },
+     {
+      "t": "NEW REELS",
+      "c": "y",
+      "at": "reels"
+     }
+    ],
+    "label": "AUTO",
+    "label_c": "g",
+    "label_at": "automatically"
+   },
+   {
+    "type": "branch",
+    "at": "quick car",
+    "bg": "purple",
+    "echo": "REELS",
+    "lines": [
+     {
+      "t": "REEL",
+      "c": "w"
+     },
+     {
+      "t": "IDEAS",
+      "c": "y",
+      "at": "explainers"
+     }
+    ],
+    "root": {
+     "label": "New reels",
+     "icon": "play"
+    },
+    "children": [
+     {
+      "label": "Car care tips",
+      "icon": "bulb",
+      "at": "care"
+     },
+     {
+      "label": "Explainers",
+      "icon": "star",
+      "at": "explainers"
+     },
+     {
+      "label": "Answers",
+      "icon": "message",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "every reel",
+    "bg": "teal",
+    "echo": "NEEDS",
+    "lines": [
+     {
+      "t": "MADE FOR",
+      "c": "w"
+     },
+     {
+      "t": "YOUR",
+      "c": "y",
+      "at": "customers"
+     },
+     {
+      "t": "CUSTOMERS",
+      "c": "g",
+      "at": "needs"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "users",
+    "icon_at": "needs"
+   },
+   {
+    "type": "flow",
+    "at": "then your posts",
+    "bg": "blue",
+    "echo": "24/7",
+    "kicker": "AUTO POSTING",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "twenty-four"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "automatically"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and a simple",
+    "bg": "teal",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Dashboard",
+    "lines": [
+     {
+      "t": "TRACK",
+      "c": "w"
+     },
+     {
+      "t": "EVERYTHING",
+      "c": "y",
+      "at": "engagement"
+     }
+    ],
+    "label": "ONE PLACE",
+    "label_c": "g",
+    "label_at": "one place"
+   },
+   {
+    "type": "headline",
+    "at": "you fix the",
+    "bg": "navy",
+    "echo": "WORKING",
+    "lines": [
+     {
+      "t": "YOU FIX",
+      "c": "w"
+     },
+     {
+      "t": "IT WORKS",
+      "c": "g",
+      "at": "working"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "check",
+    "icon_at": "working"
+   },
+   {
+    "type": "tree",
+    "at": "we also",
+    "bg": "navy",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE ALSO",
+      "c": "w"
+     },
+     {
+      "t": "BUILD",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": "One team",
+    "at_l2": "websites",
+    "at_l3": "mlm",
+    "features": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web apps",
+      "icon": "app",
+      "at": "web apps"
+     },
+     {
+      "label": "MLM",
+      "icon": "network",
+      "at": "mlm"
+     },
+     {
+      "label": "Custom",
+      "icon": "code",
+      "at": "any custom"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "GROW",
+      "c": "w"
+     },
+     {
+      "t": "YOUR",
+      "c": "y",
+      "at": "your"
+     },
+     {
+      "t": "SHOP",
+      "c": "g",
+      "at": "shop"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "trend",
+    "icon_at": "shop"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "GARAGE",
+      "c": "y",
+      "at": "garage"
+     }
+    ],
+    "word": "GARAGE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
