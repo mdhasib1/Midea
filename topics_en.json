@@ -23968,5 +23968,502 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 51,
+  "category": "growth",
+  "title": "Florist Marketing | AI Social Media Management & Automatic Reels for Flower Shops",
+  "cta": "BLOOM",
+  "script": "[confident] Florists and flower shop owners, this one's for you. [curious] Stay till the end, here's the fix. Your arrangements are stunning. But your Instagram goes quiet the moment orders pile up. No time to film. No time to edit. No time to post. Your next customer is scrolling right now. And they order from the shop that shows up in their feed. [confident] Here's how we grow your flower business, all in one platform. First, our AI plans content around your bouquets, your seasons and your customers' questions. Next, we turn your photos and quick clips into new reels, with voiceover, captions and music. Then, every reel is posted automatically, twenty-four seven, on Instagram, Facebook, TikTok and YouTube. Your dashboard shows followers, engagement and new leads in one place. So when someone needs flowers for a birthday or a wedding, your shop is the one they remember. [warm] Need a website where customers can browse and order? We design and build that as well. One team, from idea to launch. [excited] Ready to fill your feed and your order book? Send us a message with the word BLOOM, and let's grow your flower shop.",
+  "scenes": [],
+  "caption": "Florists and flower shop owners, this one's for you 💐\nYour arrangements are stunning, but your Instagram goes quiet when orders pile up. We make new reels around your shop and post them automatically.\n\n✅ AI content plans built around your bouquets, seasons and customers' questions\n✅ Reels made from your photos and clips with voiceover, captions and music\n✅ Automatic posting 24/7 on Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n✅ Websites where customers can browse and order\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"BLOOM\" to get started.\n🌐 autosocialmediamarketing.com\n\nflorist marketing | social media for florists | AI social media management | Instagram reels for flower shops | florist website design\n\n#FloristMarketing #FlowerShop #SocialMediaMarketing #SmallBusinessMarketing #InstagramReels",
+  "words": 190,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "FLORISTS",
+    "bg": "blue",
+    "echo": "BLOOM",
+    "icon": "star",
+    "lines": [
+     {
+      "t": "FLOWER SHOP",
+      "c": "w"
+     },
+     {
+      "t": "OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOU",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "your arrangements",
+    "bg": "teal",
+    "echo": "FLOWERS",
+    "lines": [
+     {
+      "t": "STUNNING",
+      "c": "w",
+      "at": "stunning"
+     },
+     {
+      "t": "BOUQUETS",
+      "c": "g"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "star",
+    "icon_at": "stunning"
+   },
+   {
+    "type": "phone",
+    "at": "but your instagram",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Shop",
+    "lines": [
+     {
+      "t": "FEED GOES",
+      "c": "w"
+     },
+     {
+      "t": "QUIET",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "label": "NO POSTS",
+    "label_c": "r",
+    "label_at": "orders"
+   },
+   {
+    "type": "cards",
+    "at": "no time to film",
+    "echo": "TIME",
+    "lines": [
+     {
+      "t": "NO TIME",
+      "c": "w"
+     },
+     {
+      "t": "FOR CONTENT",
+      "c": "r",
+      "at": "edit"
+     }
+    ],
+    "items": [
+     {
+      "label": "No filming",
+      "icon": "camera",
+      "at": "film"
+     },
+     {
+      "label": "No editing",
+      "icon": "pen",
+      "at": "edit"
+     },
+     {
+      "label": "No posting",
+      "icon": "x",
+      "at": "post"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "your next customer",
+    "bg": "red",
+    "echo": "FEED",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY ORDER",
+      "c": "w",
+      "at": "order"
+     },
+     {
+      "t": "WHO SHOWS UP",
+      "c": "y",
+      "at": "shows"
+     }
+    ],
+    "top": 660,
+    "size": 140,
+    "icon": "cart",
+    "icon_at": "customer"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "GROW",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "ALL-IN-ONE",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "platform"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "layers",
+    "icon_at": "platform"
+   },
+   {
+    "type": "hub",
+    "at": "first our ai",
+    "bg": "teal",
+    "echo": "AI",
+    "lines": [
+     {
+      "t": "AI PLANS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CONTENT",
+      "c": "y",
+      "at": "content"
+     }
+    ],
+    "center": "Your shop",
+    "center_icon": "cart",
+    "nodes": [
+     {
+      "label": "AI plan",
+      "icon": "bot",
+      "at": "ai"
+     },
+     {
+      "label": "Bouquets",
+      "icon": "star",
+      "at": "bouquets"
+     },
+     {
+      "label": "Seasons",
+      "icon": "calendar",
+      "at": "seasons"
+     },
+     {
+      "label": "Questions",
+      "icon": "message",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "next we turn",
+    "bg": "purple",
+    "echo": "REELS",
+    "kicker": "NEW REELS",
+    "lines": [
+     {
+      "t": "PHOTOS TO",
+      "c": "w"
+     },
+     {
+      "t": "REELS",
+      "c": "y",
+      "at": "reels"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Photos",
+      "icon": "camera",
+      "at": "photos"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Captions",
+      "icon": "pen",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every reel",
+    "bg": "teal",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "AUTO",
+    "label_c": "y",
+    "label_at": "automatically"
+   },
+   {
+    "type": "branch",
+    "at": "on instagram",
+    "bg": "blue",
+    "echo": "POST",
+    "lines": [
+     {
+      "t": "EVERY",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "root": {
+     "label": "Your reel",
+     "icon": "play"
+    },
+    "children": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     }
+    ],
+    "leaf_of": 1,
+    "leaves": [
+     {
+      "label": "YouTube",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your dashboard",
+    "bg": "navy",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Dashboard",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "TRACKED",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "headline",
+    "at": "so when someone",
+    "bg": "purple",
+    "echo": "REMEMBER",
+    "lines": [
+     {
+      "t": "BIRTHDAYS",
+      "c": "w",
+      "at": "birthday"
+     },
+     {
+      "t": "WEDDINGS",
+      "c": "y",
+      "at": "wedding"
+     },
+     {
+      "t": "THEY PICK YOU",
+      "c": "g",
+      "at": "remember"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "users",
+    "icon_at": "someone"
+   },
+   {
+    "type": "timeline",
+    "at": "need a website",
+    "bg": "teal",
+    "echo": "WEB",
+    "lines": [
+     {
+      "t": "ORDER-READY",
+      "c": "w"
+     },
+     {
+      "t": "WEBSITE",
+      "c": "y",
+      "at": "website"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Browse",
+      "icon": "search",
+      "at": "browse"
+     },
+     {
+      "label": "Order",
+      "icon": "cart",
+      "at": "order"
+     },
+     {
+      "label": "Design",
+      "icon": "pen",
+      "at": "design"
+     },
+     {
+      "label": "Build",
+      "icon": "code",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "navy",
+    "echo": "FILL",
+    "lines": [
+     {
+      "t": "FILL YOUR",
+      "c": "w"
+     },
+     {
+      "t": "FEED",
+      "c": "y",
+      "at": "feed"
+     },
+     {
+      "t": "+ ORDERS",
+      "c": "g",
+      "at": "book"
+     }
+    ],
+    "top": 660,
+    "size": 140,
+    "icon": "cart",
+    "icon_at": "book"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "BLOOM",
+      "c": "y",
+      "at": "bloom"
+     }
+    ],
+    "word": "BLOOM"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
