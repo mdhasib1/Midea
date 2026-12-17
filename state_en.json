@@ -520,6 +520,17 @@
       "file": "posts/instagram/2026-12-17-23-en51.mp4",
       "buffer_post_id": "6b240e5bfc674e16fb8b1f44",
       "flow_id": "SffqHbq6dvd23qXVqZH0"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "03:00",
+      "topic_id": 52,
+      "category": "software",
+      "hook_type": 3,
+      "file": "posts/instagram/2026-12-18-03-en52.mp4",
+      "buffer_post_id": "6b2446a227adaf6de52aa644",
+      "flow_id": "HLRyFbhdcdJTF4LoLA3m",
+      "channel": "autosocialmediamarketing"
     }
   ],
   "notices": {}
