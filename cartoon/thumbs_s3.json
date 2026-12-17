@@ -1,0 +1,60 @@
+[
+ {
+  "file": "cover_s3p1",
+  "cover": true,
+  "ep": "cartoon/s3p1.json",
+  "bg": "airport",
+  "tint": "dusk",
+  "l1": "বোনকে কথা",
+  "l2": "দিয়েছিল ভাই",
+  "l3": "তারপর কাতার 😢",
+  "badge": "পর্ব ১",
+  "series": "🌏 দূর পরবাসে",
+  "chars": [
+   {
+    "c": "ruma",
+    "x": 290,
+    "y": 2080,
+    "s": 1.35,
+    "face": "cry"
+   },
+   {
+    "c": "sumon",
+    "x": 800,
+    "y": 2140,
+    "s": 1.45,
+    "face": "sad",
+    "flip": true,
+    "bag": true
+   }
+  ]
+ },
+ {
+  "file": "thumbnail_s3p1",
+  "ep": "cartoon/s3p1.json",
+  "bg": "airport",
+  "tint": "dusk",
+  "l1": "বোনকে কথা",
+  "l2": "দিয়েছিল ভাই",
+  "l3": "তারপর কাতার 😢",
+  "badge": "পর্ব ১",
+  "chars": [
+   {
+    "c": "ruma",
+    "x": 820,
+    "y": 860,
+    "s": 0.62,
+    "face": "cry"
+   },
+   {
+    "c": "sumon",
+    "x": 1090,
+    "y": 900,
+    "s": 0.72,
+    "face": "sad",
+    "flip": true,
+    "bag": true
+   }
+  ]
+ }
+]
