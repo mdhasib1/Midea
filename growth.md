@@ -163,3 +163,11 @@ Source: Buffer list_posts (both pages, sent 12-09 → 12-16, includeMetrics) + W
 - Followers (Windsor page_follows): Biznessatlas 59 (12-14) → 60 (12-15) → 60 (12-16); Schoolmanagementbd 24 → 24 → 24.
 - Comments (last 3 days): none. Messenger not checked (#200 as before).
 - Works: BA reels with a clear audience call-out (coaching, restaurant, business owner) reach 160-220; the 21:00 reel is a type-2 call-out to online-shop owners with the live dashboard (dashboard last did 155 on 12-13). Doesn't: 11:00/13:00 reels on 12-15 and regular school videos (reach near zero).
+
+## 2026-12-17 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-14 → 12-17, includeMetrics) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (12-16, 6 promo reels 13:00-23:00): best 21:00 live dashboard for online shops (109, reach 219, 1 reaction), 17:00 WordPress/Shopify setup (107, reach 194, 1 reaction), 15:00 school office calls (106, reach 173), 13:00 real-estate enquiries (105, reach 100, 1 comment). Worst: 23:00 clinic SMS confirmation (110, reach 4 — may still grow), 19:00 holidays/phone off (108, reach 7).
+- **Facebook Schoolmanagementbd** (12-16): reach 0-4 per video (17:30 ID card 4, 19:30 coaching results 4, 21:30 admin pressure 1 with 1 reaction). Owner's lifetime-free offer reel scheduled 12-17 10:00.
+- Followers (Windsor page_follows): Biznessatlas 60 (12-15) → 60 (12-16) → 60 (12-17); Schoolmanagementbd 24 → 24 → 24.
+- Comments (Windsor, last 3 days): none returned. No error posts since 12-14.
+- Works: online-shop call-outs (dashboard 219, setup 194) and 15:00-21:00 slots; 09:00 reel today is a type-2 call-out to online-shop owners (Bangla + English calls). Doesn't: 19:00/23:00 reels on 12-16 and regular school videos (still near zero).

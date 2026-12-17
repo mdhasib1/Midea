@@ -105,7 +105,8 @@
   107,
   108,
   109,
-  110
+  110,
+  111
  ],
  "history": [
   {
@@ -1237,6 +1238,18 @@
    "buffer_post_id": "6b22bf17cb9d2637678c1bfa",
    "instagram_post_id": "",
    "note": "New topic 110: clinic serial booked in the register but no confirmation to the patient (clinic theme last 12-14 23:00 Dhaka, oldest BA theme overlap, none today; last BA was dashboard). Name only in register, no proof, next-day busy line, patients forget/go elsewhere, then AI receives calls 24h, many at once, says it's AI, Bangla/English, books serial/appointment + SMS confirmation, live dashboard, Excel/CSV setup, 'সাথে আরও আছে' (payment reminder, lead follow-up, order confirmation), business types, talk-time pricing. Type-3 mistake hook 'সিরিয়াল দিয়ে কনফার্মেশন না পাঠানো, এই ভুলেই রোগী হারাচ্ছেন।' (109 was type 2). 19 beats, 6 diagrams (flow, branch, hub, timeline, flow, tree, hub + phones/cards), 75.6 s. Facebook only. Music index 1 (upbeat piano; 109 used 0). Flow 1CWD9viiNQPy6DxHDwxx. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "09:00",
+   "type": "video",
+   "topic_id": 111,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/auto/2026-12-17-09-video.mp4",
+   "buffer_post_id": "6b234b7b4de1011d29f002a0",
+   "instagram_post_id": "",
+   "note": "New topic 111: Bangla + English calls / online-shop customers who ask 'Can you speak in English?' (bilingual theme last 12-14 13:00 Dhaka real estate, oldest BA theme overlap, none today; last BA was clinic). Confirmation call stuck on language, order pending, then AI speaks Bangla and English, says it's AI, order confirmation, payment reminders, lead follow-up, many calls 24h, incoming calls, Excel/CSV or WordPress/Shopify setup, live dashboard, business types, talk-time pricing. Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, ইংরেজিতে কথা বলা কাস্টমার নিয়ে এটা আপনার জন্য।' (110 was type 3). 16 beats, 6 diagrams (flow, branch, hub, timeline, flow, hub + phones/cards), 74.1 s. Facebook only. Music index 2 (calm lo-fi; 110 used 1). Flow rSvxJQeC2XCzvrm8MY5R. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1345,7 +1358,8 @@
   113,
   114,
   115,
-  116
+  116,
+  117
  ],
  "school_history": [
   {
@@ -2479,6 +2493,18 @@
    "buffer_post_id": "6b22d197d90576e0312c60ed",
    "instagram_post_id": "",
    "note": "Owner's own 82 s 'আজীবন ফ্রি' offer video (register by 31 Dec 2026, offer 16-31 Dec, SMS and AI add-ons extra), owner asked 16 Dec ~midnight to make it ready as an ad; scheduled as FB reel 17 Dec 10:00 at owner's choice. Lifetime-free offer theme: keep other school posts on other themes that day."
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "09:30",
+   "type": "video",
+   "topic_id": 117,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/school/2026-12-17-0930-video.mp4",
+   "buffer_post_id": "6b234b7bf2e4ce8c6e553a36",
+   "instagram_post_id": "",
+   "note": "New topic 117: fee collection / month-end dues list written by hand (fees theme last 12-15 21:30 Dhaka, oldest feature overlap; owner's lifetime-free offer at 10:00 is a different theme; last school was student management). Receipt books matched one by one, hand-written dues list, one missed receipt = wrong list, parent says 'I paid', registers again, then one platform for school/college/madrasa/coaching, student management, fee collection with student info, paid/dues at a glance, fee reports, parent communication, 'সাথে আরও আছে' (attendance + fingerprint machine, smart ID card, results/GPA, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'বকেয়া ফি-এর তালিকা হাতে বানানো, এই ভুলটা অনেক স্কুল করে।' (116 was type 2). 17 beats, 6 diagrams (timeline, branch, hub, flow, timeline, tree + phones/cards), 73.4 s. Facebook only. Music index 1 (upbeat piano; 116 used 0). Flow vr0WfUbWN9ExyskHUMff. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
