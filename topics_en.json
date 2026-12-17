@@ -23062,5 +23062,911 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 49,
+  "category": "video",
+  "title": "Barbershop Marketing | AI Video Editing & Automatic Instagram Reels for Barbers",
+  "cta": "FADE",
+  "script": "[confident] Barbershop owners, this one's for you. [curious] Stay till the end, here's the fix. Every day, your chairs turn out great work. Sharp fades, clean lineups, fresh beard trims. But you're cutting hair from open to close. There's no time to film, edit, and post. So your Instagram goes quiet, while new clients scroll right past. [confident] Here's how we change that. First, we learn your shop, your styles, and the clients you want. Next, our system writes short scripts around what your clients ask about. Then, it edits videos automatically, with voiceover, motion graphics, captions, and music. Every reel is new, and made around your shop. After that, your reels are scheduled and posted twenty-four seven, on Instagram, Facebook, TikTok, and YouTube. [warm] You see followers, engagement, and new leads in one simple dashboard. So you keep cutting, while your page keeps working. Need a booking website or a custom app too? We build that as well. One team, from idea to launch. [excited] Ready for fuller chairs? Send us a message with the word FADE, and let's grow your shop together.",
+  "scenes": [],
+  "caption": "Barbershop owners, this one's for you 💈\nYour chairs turn out great work every day, but there's no time to film, edit and post. We create, edit and post new reels for your shop automatically, so your page keeps working while you keep cutting.\n\n✅ Short scripts made around what your clients ask about\n✅ Automatic video editing with voiceover, captions and music\n✅ Scheduled and posted 24/7 on Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement and leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"FADE\" to get started.\n🌐 autosocialmediamarketing.com\n\nbarbershop marketing | barber Instagram reels | AI video editing | social media for barbers | social media management USA\n\n#BarbershopMarketing #BarberLife #BarberShop #InstagramReels #SocialMediaManagement",
+  "words": 179,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "BARBERSHOP OWNERS",
+    "bg": "blue",
+    "echo": "BARBER",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "BARBERS",
+      "c": "w"
+     },
+     {
+      "t": "SHOP OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "every day",
+    "echo": "WORK",
+    "lines": [
+     {
+      "t": "GREAT WORK",
+      "c": "w"
+     },
+     {
+      "t": "EVERY DAY",
+      "c": "g",
+      "at": "work"
+     }
+    ],
+    "items": [
+     {
+      "label": "Sharp fades",
+      "icon": "star",
+      "at": "fades"
+     },
+     {
+      "label": "Clean lineups",
+      "icon": "check",
+      "at": "lineups"
+     },
+     {
+      "label": "Beard trims",
+      "icon": "tool",
+      "at": "beard"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "but you're cutting",
+    "bg": "red",
+    "echo": "BUSY",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "OPEN",
+      "c": "w"
+     },
+     {
+      "t": "TO CLOSE",
+      "c": "r",
+      "at": "close"
+     }
+    ],
+    "top": 680,
+    "size": 160,
+    "icon": "clock",
+    "icon_at": "open"
+   },
+   {
+    "type": "headline",
+    "at": "there's no time",
+    "bg": "red",
+    "echo": "NO TIME",
+    "lines": [
+     {
+      "t": "NO TIME",
+      "c": "w"
+     },
+     {
+      "t": "TO FILM",
+      "c": "r",
+      "at": "film"
+     },
+     {
+      "t": "OR EDIT",
+      "c": "r",
+      "at": "edit"
+     }
+    ],
+    "top": 620,
+    "size": 140,
+    "icon": "camera",
+    "icon_at": "film"
+   },
+   {
+    "type": "phone",
+    "at": "so your instagram",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Instagram",
+    "lines": [
+     {
+      "t": "PAGE GOES",
+      "c": "w"
+     },
+     {
+      "t": "QUIET",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "label": "NO GROWTH",
+    "label_c": "r",
+    "label_at": "scroll"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI VIDEO",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "change"
+     },
+     {
+      "t": "FOR BARBERS",
+      "c": "g",
+      "at": "that"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "change"
+   },
+   {
+    "type": "flow",
+    "at": "first",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR SHOP",
+      "c": "y",
+      "at": "shop"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your shop",
+      "icon": "briefcase",
+      "at": "shop"
+     },
+     {
+      "label": "Your styles",
+      "icon": "star",
+      "at": "styles"
+     },
+     {
+      "label": "Your clients",
+      "icon": "users",
+      "at": "clients"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next",
+    "bg": "purple",
+    "echo": "SCRIPT",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "SCRIPTS FOR",
+      "c": "w"
+     },
+     {
+      "t": "YOUR CLIENTS",
+      "c": "y",
+      "at": "clients"
+     }
+    ],
+    "label": "THEIR QUESTIONS",
+    "label_c": "y",
+    "label_at": "ask"
+   },
+   {
+    "type": "hub",
+    "at": "then it edits",
+    "bg": "navy",
+    "echo": "EDIT",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every reel",
+    "bg": "blue",
+    "echo": "NEW",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "EVERY REEL",
+      "c": "w"
+     },
+     {
+      "t": "IS NEW",
+      "c": "y",
+      "at": "new"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "g",
+    "label_at": "shop"
+   },
+   {
+    "type": "timeline",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "twenty"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "you see",
+    "bg": "navy",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "dashboard"
+   },
+   {
+    "type": "headline",
+    "at": "so you keep",
+    "bg": "teal",
+    "echo": "FOCUS",
+    "lines": [
+     {
+      "t": "YOU CUT",
+      "c": "w",
+      "at": "cutting"
+     },
+     {
+      "t": "PAGE WORKS",
+      "c": "g",
+      "at": "working"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "check",
+    "icon_at": "working"
+   },
+   {
+    "type": "branch",
+    "at": "need a booking",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": {
+     "label": "Your shop",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Booking site",
+      "icon": "globe",
+      "at": "booking"
+     },
+     {
+      "label": "Custom app",
+      "icon": "app",
+      "at": "app"
+     },
+     {
+      "label": "Any software",
+      "icon": "code",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "FADE",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "FULLER",
+      "c": "w"
+     },
+     {
+      "t": "CHAIRS",
+      "c": "y",
+      "at": "chairs"
+     }
+    ],
+    "word": "FADE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "category": "mlm",
+  "title": "MLM Genealogy Tree Software | Live Downline View & Member Dashboards for Network Marketing",
+  "cta": "TREE",
+  "script": "[confident] This one mistake keeps your network marketing leaders in the dark. [curious] Stay till the end, here's the fix. Your team is growing. New members join every week. But your leaders can't see who joined under them. They message you for updates, and you dig through files to answer. Mistakes slip in, and trust slips away. [confident] Here's how we fix it with custom MLM software. First, we learn your company, your plan, and how your team works. Next, we build a live genealogy tree, so every leader sees their whole downline. Then, commissions are calculated automatically, for binary, unilevel, matrix, or your own custom plan. Every member gets a clean dashboard, with their team, their commissions, and their reports. And you get one simple admin panel to manage it all. Need a website, a member app, or social media that posts automatically, twenty-four seven? We build that too. One team, from idea to launch. [excited] Ready to give your leaders a clear view? Send us a message with the word TREE, and let's build your software together.",
+  "scenes": [],
+  "caption": "This one mistake keeps your network marketing leaders in the dark 🌳\nWhen leaders can't see their own team, they message you for every update. We build custom MLM software so every leader, member and admin sees what they need, live.\n\n✅ Live genealogy tree for every leader's downline\n✅ Automatic commission calculation for binary, unilevel, matrix or custom plans\n✅ Member dashboards with team, commissions and reports\n✅ One admin panel to manage it all\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"TREE\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software development | network marketing software | genealogy tree software | MLM commission software | custom software USA\n\n#MLMSoftware #NetworkMarketing #DirectSales #CustomSoftware #NetworkMarketingBusiness",
+  "words": 175,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "MLM LEADERS",
+      "c": "w"
+     },
+     {
+      "t": "IN THE DARK",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "your team is",
+    "bg": "teal",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "TEAM IS",
+      "c": "w"
+     },
+     {
+      "t": "GROWING",
+      "c": "g",
+      "at": "growing"
+     }
+    ],
+    "top": 680,
+    "size": 160,
+    "icon": "users",
+    "icon_at": "members"
+   },
+   {
+    "type": "headline",
+    "at": "but your leaders",
+    "bg": "red",
+    "echo": "BLIND",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "LEADERS",
+      "c": "w"
+     },
+     {
+      "t": "CAN'T SEE",
+      "c": "r",
+      "at": "see"
+     }
+    ],
+    "top": 680,
+    "size": 160,
+    "icon": "search",
+    "icon_at": "joined"
+   },
+   {
+    "type": "phone",
+    "at": "they message",
+    "bg": "red",
+    "echo": "FILES",
+    "screen": "list",
+    "title": "Messages",
+    "rows": [
+     "Who joined?",
+     "Any update?",
+     "My team?",
+     "Where's my report?"
+    ],
+    "lines": [
+     {
+      "t": "ENDLESS",
+      "c": "w"
+     },
+     {
+      "t": "QUESTIONS",
+      "c": "r",
+      "at": "updates"
+     }
+    ],
+    "label": "DIGGING",
+    "label_c": "r",
+    "label_at": "files"
+   },
+   {
+    "type": "headline",
+    "at": "mistakes slip",
+    "bg": "red",
+    "echo": "TRUST",
+    "lines": [
+     {
+      "t": "MISTAKES IN",
+      "c": "w"
+     },
+     {
+      "t": "TRUST OUT",
+      "c": "r",
+      "at": "trust"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "x",
+    "icon_at": "mistakes"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "MLM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM MLM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "software"
+   },
+   {
+    "type": "flow",
+    "at": "first",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR PLAN",
+      "c": "y",
+      "at": "plan"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your company",
+      "icon": "briefcase",
+      "at": "company"
+     },
+     {
+      "label": "Your plan",
+      "icon": "layers",
+      "at": "plan"
+     },
+     {
+      "label": "Your team",
+      "icon": "users",
+      "at": "team"
+     }
+    ]
+   },
+   {
+    "type": "tree",
+    "at": "next",
+    "bg": "navy",
+    "echo": "TREE",
+    "lines": [
+     {
+      "t": "LIVE",
+      "c": "w"
+     },
+     {
+      "t": "GENEALOGY",
+      "c": "y",
+      "at": "genealogy"
+     }
+    ],
+    "root": "You",
+    "at_l2": "every leader",
+    "at_l3": "downline",
+    "features": [
+     {
+      "label": "Live tree",
+      "icon": "network",
+      "at": "tree"
+     },
+     {
+      "label": "Whole downline",
+      "icon": "users",
+      "at": "downline"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "then commissions",
+    "bg": "purple",
+    "echo": "PAY",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "COMMISSIONS",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "root": {
+     "label": "Your plan",
+     "icon": "wallet"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "network",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Custom plan",
+      "at": "custom"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "every member",
+    "bg": "blue",
+    "echo": "DASH",
+    "lines": [
+     {
+      "t": "MEMBER",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "center": "Member",
+    "center_icon": "users",
+    "nodes": [
+     {
+      "label": "Team",
+      "icon": "network",
+      "at": "team"
+     },
+     {
+      "label": "Commissions",
+      "icon": "wallet",
+      "at": "commissions"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "reports"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and you get",
+    "bg": "navy",
+    "echo": "ADMIN",
+    "screen": "dashboard",
+    "kpis": [
+     "Members",
+     "Commissions",
+     "Reports"
+    ],
+    "title": "Admin Panel",
+    "lines": [
+     {
+      "t": "ONE ADMIN",
+      "c": "w"
+     },
+     {
+      "t": "PANEL",
+      "c": "y",
+      "at": "panel"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "manage"
+   },
+   {
+    "type": "timeline",
+    "at": "need a website",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Member app",
+      "icon": "app",
+      "at": "member"
+     },
+     {
+      "label": "Auto posting",
+      "icon": "calendar",
+      "at": "social"
+     },
+     {
+      "label": "24/7",
+      "icon": "clock",
+      "at": "twenty"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to give",
+    "bg": "blue",
+    "echo": "TREE",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "A CLEAR",
+      "c": "w"
+     },
+     {
+      "t": "VIEW",
+      "c": "y",
+      "at": "view"
+     }
+    ],
+    "word": "TREE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
