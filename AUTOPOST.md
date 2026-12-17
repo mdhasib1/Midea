@@ -7,6 +7,14 @@ The scheduled task runs every 2 hours at :25 from 08:25 to 22:25 (Asia/Dhaka) â€
 - **Job B, School Management BD**: one short VIDEO (Bangla voiceover) at HH:30 of that same hour (09:30 ... 23:30).
   Post to the Facebook page **Schoolmanagementbd** AND to Instagram **mdhasibdeveloper**, same content, same time.
 
+> **TWO VIDEOS PER DAY PER PAGE (owner, 2026-12-17: "from now school management bd and biznessatlas upload 2 video
+> each day") â€” overrides the every-2-hours rule below.** Only the 12:25 run (A-slot 13:00, B-slot 13:30) and the
+> 20:25 run (A-slot 21:00, B-slot 21:30) make videos: Job A = 1 BiznessAtlas video, Job B = 1 School Management BD
+> video. Every other run (08:25, 10:25, 14:25, 16:25, 18:25, 22:25) makes NO post: skip Job A and Job B, spend no
+> ElevenLabs credits, and only do "Comments and inbox" (and growth monitoring at 08:25 / 20:25 as before).
+> So each page gets exactly 2 videos a day (13:00 + 21:00 BiznessAtlas, 13:30 + 21:30 School). Never post a third one
+> on the same page the same day; if a video slot failed, do not make it up at another run.
+
 > **INSTAGRAM CHANGE (owner, 2026-12-12; updated 2026-12-15):** Instagram is handled by SEPARATE scheduled tasks
 > ("mdhasibdeveloper" = Bangla probashi stories, STORY_BN.md; "autosocialmediamarketing" = English promo, INSTAGRAM_EN.md). This hourly job posts to
 > the two FACEBOOK pages ONLY. Do NOT post anything to Instagram here (skip every "AND Instagram" / "create_post TWICE"
@@ -58,7 +66,8 @@ If one job fails, still do the other one. Never stop the whole run because one j
 
 ## 0. Start
 1. `git pull` first (other runs push to this repo).
-2. Buffer `get_account` for currentTime. A-slot = next full hour; B-slot = A-slot + 30 min. If A-slot is before 09:00 or after 23:00, stop.
+2. Buffer `get_account` for currentTime. A-slot = next full hour; B-slot = A-slot + 30 min. If A-slot is not 13:00 or
+   21:00 (2 videos/day rule, owner 2026-12-17), skip Jobs A and B and go straight to "Comments and inbox".
 3. `account_get_usage` (ElevenLabs). Credits left = character_limit - character_count.
 
 ## 1. Duplicate check (do this BEFORE choosing any topic; applies to both jobs)
