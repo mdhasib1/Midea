@@ -78,6 +78,18 @@
    "buffer_asset": "6b22b773e17edbf579106c04",
    "file": "posts/cartoon/s2p1-silent.mp4",
    "flow_id": "7s5KzRzHseteohacGSId"
+  },
+  {
+   "story_id": 3,
+   "part": 1,
+   "track": "probashi2",
+   "slot": "2026-12-17 13:00",
+   "file": "posts/cartoon/s3p1-silent.mp4",
+   "instagram_post": "6b237ea87f34d5a51fddb4ec",
+   "youtube_post": null,
+   "buffer_asset": "6b237e9e7b9b6b6731b7724f",
+   "flow_id": "DjG477kdsaSzvgCVKZYE",
+   "note": "YouTube skipped: scheduled-task prompt allows only the Instagram channel"
   }
  ],
  "tracks": {
@@ -94,9 +106,11 @@
   },
   "probashi2": {
    "slot": "13:00",
-   "story_id": null,
-   "parts_total": 0,
-   "posted": []
+   "story_id": 3,
+   "parts_total": 3,
+   "posted": [
+    1
+   ]
   },
   "business": {
    "slot": "17:00",
