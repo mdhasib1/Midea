@@ -27420,5 +27420,482 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 58,
+  "category": "software",
+  "title": "Custom Inventory Management Software | Stock Tracking App for Online & Retail Stores",
+  "cta": "STOCK",
+  "script": "[confident] Most online stores make this mistake with inventory. [curious] Stay till the end, here's the fix. You track stock in a spreadsheet. Someone forgets to update it. A customer buys something you don't have. Now you're writing sorry emails and sending refunds. Your shelves, your website and your warehouse all tell a different story. [confident] Here's the fix. Custom inventory software, built around how your business works. First, every sale updates your stock automatically, online and in store. Next, you get an alert before a product runs low, so you can reorder on time. Then, orders, suppliers and products live in one clean dashboard. Your team scans an item once, and every channel sees the change. And simple reports show what sells, what sits, and what to reorder next. [warm] Need more customers too? We also design websites and run AI social media management, with new reels made around your products and posted automatically, twenty-four seven. One team, from idea to launch. [excited] Ready to stop guessing what's on the shelf? Send us a message with the word STOCK, and let's build your software.",
+  "scenes": [],
+  "caption": "Most online stores make this mistake with inventory 📦\nA spreadsheet nobody updates means selling items you don't have, sorry emails and refunds. Custom inventory software keeps every channel in sync.\n\n✅ Every sale updates your stock automatically, online and in store\n✅ Low-stock alerts so you reorder on time\n✅ Orders, suppliers and products in one clean dashboard\n✅ Scan an item once and every channel sees the change\n✅ Simple reports on what sells and what to reorder\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"STOCK\" to get started.\n🌐 autosocialmediamarketing.com\n\ninventory management software | custom inventory system for small business | stock management app | custom software development | ecommerce inventory software\n\n#InventoryManagement #CustomSoftware #SmallBusiness #Ecommerce #BusinessAutomation",
+  "words": 180,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "STOCK",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOUR",
+      "c": "y"
+     },
+     {
+      "t": "INVENTORY",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "you track stock",
+    "bg": "red",
+    "echo": "SHEET",
+    "screen": "list",
+    "title": "Stock.xlsx",
+    "rows": [
+     "Blue mug: 4?",
+     "Tee M: 0?",
+     "Updated: ??"
+    ],
+    "lines": [
+     {
+      "t": "SPREADSHEET",
+      "c": "w"
+     },
+     {
+      "t": "STOCK",
+      "c": "r",
+      "at": "stock"
+     }
+    ],
+    "label": "OUTDATED",
+    "label_c": "r",
+    "label_at": "forgets"
+   },
+   {
+    "type": "flow",
+    "at": "a customer buys",
+    "bg": "red",
+    "echo": "REFUND",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "SOLD OUT",
+      "c": "w"
+     },
+     {
+      "t": "ITEM SOLD",
+      "c": "r",
+      "at": "don't"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Customer buys",
+      "icon": "cart",
+      "at": "buys"
+     },
+     {
+      "label": "Not in stock",
+      "icon": "x",
+      "at": "don't have"
+     },
+     {
+      "label": "Sorry email",
+      "icon": "mail",
+      "at": "sorry"
+     },
+     {
+      "label": "Refund",
+      "icon": "wallet",
+      "at": "refunds"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "your shelves",
+    "echo": "MISMATCH",
+    "lines": [
+     {
+      "t": "DIFFERENT",
+      "c": "w"
+     },
+     {
+      "t": "NUMBERS",
+      "c": "r",
+      "at": "story"
+     }
+    ],
+    "items": [
+     {
+      "label": "Shelves",
+      "icon": "layers",
+      "at": "shelves"
+     },
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Warehouse",
+      "icon": "database",
+      "at": "warehouse"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's the fix custom",
+    "bg": "blue",
+    "echo": "INVENTORY",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w"
+     },
+     {
+      "t": "INVENTORY",
+      "c": "y",
+      "at": "inventory"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "g",
+      "at": "software"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "code",
+    "icon_at": "built"
+   },
+   {
+    "type": "hub",
+    "at": "first every sale",
+    "bg": "teal",
+    "echo": "SYNC",
+    "lines": [
+     {
+      "t": "EVERY SALE",
+      "c": "w"
+     },
+     {
+      "t": "UPDATES",
+      "c": "y",
+      "at": "updates"
+     }
+    ],
+    "center": "Stock",
+    "center_icon": "database",
+    "nodes": [
+     {
+      "label": "Online",
+      "icon": "globe",
+      "at": "online"
+     },
+     {
+      "label": "In store",
+      "icon": "cart",
+      "at": "in store"
+     },
+     {
+      "label": "Auto update",
+      "icon": "zap",
+      "at": "automatically"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next you get",
+    "bg": "navy",
+    "echo": "ALERT",
+    "screen": "list",
+    "title": "Alerts",
+    "rows": [
+     "Low: Blue mug",
+     "Low: Tee M",
+     "Reorder now"
+    ],
+    "lines": [
+     {
+      "t": "LOW STOCK",
+      "c": "w"
+     },
+     {
+      "t": "ALERTS",
+      "c": "y",
+      "at": "alert"
+     }
+    ],
+    "label": "ON TIME",
+    "label_c": "g",
+    "label_at": "reorder"
+   },
+   {
+    "type": "tree",
+    "at": "then orders",
+    "bg": "purple",
+    "echo": "ONE PLACE",
+    "lines": [
+     {
+      "t": "ONE CLEAN",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "root": "Dashboard",
+    "at_l2": "suppliers",
+    "at_l3": "products",
+    "features": [
+     {
+      "label": "Orders",
+      "icon": "cart",
+      "at": "orders"
+     },
+     {
+      "label": "Suppliers",
+      "icon": "users",
+      "at": "suppliers"
+     },
+     {
+      "label": "Products",
+      "icon": "layers",
+      "at": "products"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "your team scans",
+    "bg": "teal",
+    "echo": "SCAN",
+    "lines": [
+     {
+      "t": "SCAN",
+      "c": "w"
+     },
+     {
+      "t": "ONCE",
+      "c": "y",
+      "at": "once"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Scan item",
+      "icon": "search",
+      "at": "scans"
+     },
+     {
+      "label": "Once",
+      "icon": "check",
+      "at": "once"
+     },
+     {
+      "label": "Every channel",
+      "icon": "share",
+      "at": "every channel"
+     },
+     {
+      "label": "Updated",
+      "icon": "zap",
+      "at": "change"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and simple reports",
+    "bg": "navy",
+    "echo": "REPORTS",
+    "screen": "dashboard",
+    "title": "Reports",
+    "kpis": [
+     "Sells",
+     "Sits",
+     "Reorder"
+    ],
+    "lines": [
+     {
+      "t": "KNOW WHAT",
+      "c": "w"
+     },
+     {
+      "t": "SELLS",
+      "c": "g",
+      "at": "sells"
+     }
+    ],
+    "label": "REPORTS",
+    "label_c": "y",
+    "label_at": "reorder next"
+   },
+   {
+    "type": "branch",
+    "at": "need more customers",
+    "bg": "blue",
+    "echo": "ALL IN ONE",
+    "lines": [
+     {
+      "t": "MORE",
+      "c": "w"
+     },
+     {
+      "t": "CUSTOMERS?",
+      "c": "y",
+      "at": "customers"
+     }
+    ],
+    "root": {
+     "label": "One team",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Websites",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "AI social",
+      "icon": "bot",
+      "at": "social media"
+     },
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "posted automatically",
+    "bg": "teal",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "seven"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "SHELF",
+    "lines": [
+     {
+      "t": "NO MORE",
+      "c": "w"
+     },
+     {
+      "t": "GUESSING",
+      "c": "y",
+      "at": "guessing"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "target",
+    "icon_at": "shelf"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "STOCK",
+      "c": "y",
+      "at": "word"
+     }
+    ],
+    "word": "STOCK"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
