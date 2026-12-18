@@ -188,3 +188,12 @@ Source: Buffer list_posts (both pages, sent 12-16 → 12-18 08:30, includeMetric
 - Comments (Windsor, last 3 days): none returned. Messenger not checked (#200 as before).
 - No post this run (2 videos/day rule: only 13:00/21:00 slots).
 - Works: online-shop owner call-outs (09:00 English-calls 214, dashboard 222, setup 195). Doesn't: coaching/fee and single-phone-line angles on BA (reach 1), regular school videos (still under 10). Prefer an online-shop call-out for today's 13:00 BA reel if the duplicate check allows.
+
+## 2026-12-18 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, sent 12-11 → 12-18 20:45, includeMetrics) + Windsor facebook_organic.
+- **Facebook Biznessatlas**: 12-17 21:00 unused customer list (114) reach 7 / 8 impressions, 1 reaction. Today's 13:00 order-confirmation reel (115) still shows 0 (Buffer metrics not refreshed since send). 7-day best/worst unchanged from the morning block (online-shop call-outs ~200+ reach; coaching fees and one-person phone line reach 1).
+- **Facebook Schoolmanagementbd**: 12-17 21:30 committee report (120) reach 2; today's 13:30 parent communication (121) not refreshed yet. No errors.
+- Followers (Windsor page_follows): Biznessatlas 61 (12-16) → 61 (12-17) → 59 (12-18); Schoolmanagementbd 24 → 23 → 23.
+- Comments (Windsor, last 3 days): none returned. Messenger not checked (#200 as before).
+- This run: 21:00 BA #116 (talk-time pricing, type-3 mistake hook) + 21:30 School #122 (smart ID card + fingerprint machine, new-year angle, type-2 call-out).
+- Works: online-shop owner call-outs. Doesn't: regular school videos (still under 10 reach); BA lost 2 followers today (small, watch).
