@@ -179,3 +179,12 @@ Source: Buffer list_posts (both pages, sent 12-16 08:00 → 12-17 20:45, include
 - Followers (Windsor page_follows): Biznessatlas 60 (12-15) → 61 (12-16) → 61 (12-17); Schoolmanagementbd 24 → 24 → 24.
 - Comments (Windsor, last 3 days): none returned. Messenger not checked (#200 as before).
 - Works: online-shop / setup angles; tonight's 21:00 reel is a mistake hook about unused customer lists (Excel/CSV, WordPress/Shopify setup) aimed at shop owners. Doesn't: regular school videos (still near zero).
+
+## 2026-12-18 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, sent 12-16 → 12-18 08:30, includeMetrics, refreshed 12-17 23:38 Dhaka) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (12-17): best 09:00 online-shop owners / English-speaking customers (reach 214), then 21:00 unused customer list (114, reach 7, 1 reaction — only ~2.5 h old at refresh); worst 13:00 coaching fee reminders (113, reach 1), 11:00 one-person phone line (reach 1). 12-16 final: 21:00 dashboard 222, 17:00 setup 195, 15:00 school calls 175, 13:00 real estate 100 + 1 comment, 23:00 clinic 11, 19:00 holidays 7.
+- **Facebook Schoolmanagementbd** (12-17): reach 2-8 per video (09:30 dues list 8, 11:30 coaching attendance 6, owner's free-offer reel 10:00 reach 5 / 41 impressions, 13:30 GPA analysis 4, 21:30 committee report 2). No errors.
+- Followers (Windsor page_follows): Biznessatlas 61 (12-16) → 61 (12-17) → 61 (12-18); Schoolmanagementbd 24 → 23 → 24.
+- Comments (Windsor, last 3 days): none returned. Messenger not checked (#200 as before).
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: online-shop owner call-outs (09:00 English-calls 214, dashboard 222, setup 195). Doesn't: coaching/fee and single-phone-line angles on BA (reach 1), regular school videos (still under 10). Prefer an online-shop call-out for today's 13:00 BA reel if the duplicate check allows.
