@@ -103,19 +103,31 @@
    "buffer_asset": "6b24cde26101bd9cd014f705",
    "flow_id": "YDrA1oeAQqXH1Ksliw8q",
    "note": "YouTube skipped: task allows only the Instagram channel. Line 9 dropped: its voice generation was blocked in this run."
+  },
+  {
+   "story_id": 4,
+   "part": 1,
+   "track": "probashi1",
+   "slot": "2026-12-18 21:00",
+   "file": "posts/cartoon/s4p1-silent.mp4",
+   "instagram_post": "6b253f56faa313b240f1676d",
+   "youtube_post": null,
+   "buffer_asset": "6b253f4de2fe7efc0ea2d52c",
+   "flow_id": "uAXvOhuI0KnB41ZgFHO2",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB for all lines (task rule): Aziz tells it in first person."
   }
  ],
  "tracks": {
   "probashi1": {
    "slot": "21:00",
-   "story_id": 1,
+   "story_id": 4,
    "parts_total": 3,
    "posted": [
-    1,
-    2,
-    3
+    1
    ],
-   "note": "s1p3 already scheduled 2026-12-17 20:00; new story from 2026-12-18"
+   "title": "মিতুর আব্বা",
+   "country": "Malaysia",
+   "core": "daughter / father's promise, return home"
   },
   "probashi2": {
    "slot": "13:00",
