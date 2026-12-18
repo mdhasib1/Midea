@@ -26963,5 +26963,462 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 57,
+  "category": "growth",
+  "title": "Gym Marketing | AI Social Media Management & Automatic Reels for Gyms and Fitness Studios",
+  "cta": "GYM",
+  "script": "[confident] Gym and fitness studio owners, this one's for you. [curious] Stay till the end, here's the fix. You run classes, train clients, and close the doors late. Then social media sits there, empty for weeks. New people in your town scroll past, and they never see your gym. Your best coaching stays hidden. [confident] Here's how we fix that. We use AI to manage your social media from one platform. First, we learn your gym, your classes, and what your members really want. Next, the system creates new reels around those needs, with scripts, voiceover, captions, and music. Then, every reel is edited automatically and posted for you, twenty-four seven, on Instagram, Facebook, TikTok, and YouTube. [warm] You open one dashboard and see your followers, your engagement, and your new leads. Your page grows, more local people find you, and your business grows with it. Need a new website or a booking app too? We build that as well. One team, from idea to launch. [excited] Ready to fill your feed while you coach? Send us a message with the word GYM, and let's grow your gym together.",
+  "scenes": [],
+  "caption": "Gym owner with an empty Instagram feed? 🏋️\nYou coach all day, so social media gets skipped. We use AI to create new reels around your gym and your members' needs, edit them automatically and post them for you 24/7.\n\n✅ New reels with scripts, voiceover, captions and music\n✅ Automatic video editing\n✅ Automatic posting to Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GYM\" to get started.\n🌐 autosocialmediamarketing.com\n\ngym marketing | fitness studio marketing | AI social media management | social media automation | personal trainer marketing\n\n#GymMarketing #FitnessBusiness #GymOwner #SocialMediaMarketing #SmallBusinessMarketing",
+  "words": 189,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "GYM OWNERS",
+    "bg": "red",
+    "echo": "GYM",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "GYM OWNERS",
+      "c": "w"
+     },
+     {
+      "t": "THIS IS YOU",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "timeline",
+    "at": "you run",
+    "bg": "red",
+    "echo": "BUSY",
+    "lines": [
+     {
+      "t": "YOUR DAY",
+      "c": "w"
+     },
+     {
+      "t": "IS FULL",
+      "c": "r",
+      "at": "late"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Classes",
+      "icon": "calendar",
+      "at": "classes"
+     },
+     {
+      "label": "Clients",
+      "icon": "users",
+      "at": "clients"
+     },
+     {
+      "label": "Close late",
+      "icon": "clock",
+      "at": "late"
+     },
+     {
+      "label": "No posts",
+      "icon": "x",
+      "at": "social"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then social",
+    "bg": "red",
+    "echo": "EMPTY",
+    "screen": "dashboard",
+    "kpis": [
+     "Posts",
+     "Reach",
+     "Leads"
+    ],
+    "title": "Your Page",
+    "lines": [
+     {
+      "t": "EMPTY",
+      "c": "w"
+     },
+     {
+      "t": "FOR WEEKS",
+      "c": "r",
+      "at": "weeks"
+     }
+    ],
+    "label": "NO POSTS",
+    "label_c": "r",
+    "label_at": "empty",
+    "flat": true
+   },
+   {
+    "type": "headline",
+    "at": "new people",
+    "bg": "red",
+    "echo": "SCROLL",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY SCROLL",
+      "c": "w"
+     },
+     {
+      "t": "RIGHT PAST",
+      "c": "r",
+      "at": "past"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "x",
+    "icon_at": "never"
+   },
+   {
+    "type": "headline",
+    "at": "your best",
+    "bg": "red",
+    "echo": "HIDDEN",
+    "lines": [
+     {
+      "t": "BEST COACHING",
+      "c": "w"
+     },
+     {
+      "t": "HIDDEN",
+      "c": "r",
+      "at": "hidden"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "lock",
+    "icon_at": "hidden"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     }
+    ],
+    "top": 660,
+    "size": 160,
+    "icon": "bot",
+    "icon_at": "ai",
+    "pills": [
+     {
+      "t": "One platform",
+      "icon": "layers",
+      "at": "platform"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "first",
+    "bg": "teal",
+    "echo": "LEARN",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR GYM",
+      "c": "y",
+      "at": "gym"
+     }
+    ],
+    "center": "Your gym",
+    "center_icon": "target",
+    "nodes": [
+     {
+      "label": "Classes",
+      "icon": "calendar",
+      "at": "classes"
+     },
+     {
+      "label": "Members",
+      "icon": "users",
+      "at": "members"
+     },
+     {
+      "label": "What they want",
+      "icon": "bulb",
+      "at": "want"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "next",
+    "echo": "CREATE",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "MADE FOR YOU",
+      "c": "y",
+      "at": "needs"
+     }
+    ],
+    "items": [
+     {
+      "label": "Scripts",
+      "icon": "pen",
+      "at": "scripts"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every",
+    "bg": "navy",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edited"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "automatically"
+   },
+   {
+    "type": "flow",
+    "at": "posted for",
+    "bg": "blue",
+    "echo": "24/7",
+    "kicker": "POSTED 24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "play",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "you open",
+    "bg": "teal",
+    "echo": "DASH",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "NEW LEADS",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "branch",
+    "at": "your page",
+    "bg": "green",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "YOUR GYM",
+      "c": "w"
+     },
+     {
+      "t": "GROWS",
+      "c": "g",
+      "at": "grows"
+     }
+    ],
+    "root": {
+     "label": "Your page",
+     "icon": "trend"
+    },
+    "children": [
+     {
+      "label": "Page grows",
+      "icon": "chart",
+      "at": "grows"
+     },
+     {
+      "label": "Locals find you",
+      "icon": "search",
+      "at": "find"
+     },
+     {
+      "label": "Business grows",
+      "icon": "rocket",
+      "at": "business"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "need a new",
+    "bg": "purple",
+    "echo": "WEB",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "WEBSITE &",
+      "c": "w"
+     },
+     {
+      "t": "BOOKING APP",
+      "c": "y",
+      "at": "booking"
+     }
+    ],
+    "label": "WE BUILD",
+    "label_c": "y",
+    "label_at": "build",
+    "title": "Class Bookings",
+    "live": "BOOK ONLINE"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "GYM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "GYM",
+      "c": "y",
+      "at": "word gym"
+     }
+    ],
+    "word": "GYM"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
