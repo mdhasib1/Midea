@@ -1,0 +1,843 @@
+{
+ "story_id": 4,
+ "part": 2,
+ "parts_total": 3,
+ "series": "দূর পরবাসে",
+ "title": "মিতুর আব্বা",
+ "timeline_note": "Aziz born 1981, Bajitpur area, Kishoreganj (haor). Day labourer 400 tk/day. Wife Shefali (b.1987), daughter Mitu (b.2010, class 3 in 2019), son Rafi (b.2015). Aziz's mother (dadi) lives with them. Oct-Nov 2019: dalal offers Malaysia construction, 1,500 ringgit/month, cost 3,80,000 tk = NGO loan 1,50,000 (weekly kisti) + Shefali's earrings sold 70,000 + maternal uncle 1,60,000. Leaves Nov 2019 by bus to Dhaka. KL: container hostel (12 men, one stove), 12-h site work; first salary ~27,000 tk sent. Mar 2020 lockdown: site closed 3 months, no pay; roommate Selim shares rice; Shefali sells the goat for kisti. Site reopens mid-2020; debts slowly paid. Dec 2022: company withholds 4 months salary, passports with company. P2: early 2023 labour office complaint (2 months) -> passport back, half of arrears, legal transfer to new company. Aug 2024: Aziz's mother dies at home after Fajr; burial same day after Asr; he watches on video call (no ticket money, <1 year in new job). Mitu 14 (class 9) promises good result. 2025 overtime, NGO loan and uncle repaid by end of 2025. Feb 2026 SSC exams, he calls before each. May 2026 result day: he is on the 20th floor, no network, 32 missed calls. P3: GPA 5; promise of 'being there on result day' broken; Sep 2026 decides to return for good with 3,00,000 tk savings. Dec 2026: KL -> Dhaka -> bus from Mohakhali to Kishoreganj -> CNG to village; Mitu (16, now in college, HSC 1st year) waits at the gate with a new drawing; Feb 2027 opens grocery shop, daily sale 7,000-8,000 tk; Mitu writes the accounts after college.",
+ "chars": {
+  "aziz": {
+   "type": "m",
+   "skin": "#9A6543",
+   "hair": "#1a1410",
+   "shirt": "#B45309",
+   "shirt2": "#92400E",
+   "low": "#374151",
+   "hairStyle": "short",
+   "mustache": true
+  },
+  "shefali": {
+   "type": "f",
+   "skin": "#B07A52",
+   "hair": "#1c140f",
+   "saree": "#7C3AED",
+   "border": "#FDE68A",
+   "blouse": "#5B21B6",
+   "cover": true
+  },
+  "mitu": {
+   "type": "g",
+   "skin": "#C08A62",
+   "hair": "#120c08",
+   "kameez": "#F59E0B",
+   "kameez2": "#B45309",
+   "orna": "#FDE68A",
+   "low": "#7C2D12"
+  },
+  "dadi": {
+   "type": "f",
+   "skin": "#A9774F",
+   "hair": "#E5E7EB",
+   "saree": "#F5F5F4",
+   "border": "#6B7280",
+   "blouse": "#D6D3D1",
+   "cover": true,
+   "age": true
+  },
+  "selim": {
+   "type": "m",
+   "skin": "#8E5D3E",
+   "hair": "#1f1a16",
+   "shirt": "#2563EB",
+   "shirt2": "#1D4ED8",
+   "low": "#1F2937",
+   "hairStyle": "short",
+   "beard": true
+  }
+ },
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "eM84FpDatw6DWP4RF1iB"
+  },
+  "aziz": {
+   "name": "আজিজ",
+   "voice": "eM84FpDatw6DWP4RF1iB",
+   "color": "#B45309"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[softly] মালয়েশিয়ায় চার মাসের বেতন আটকে গেল, পাসপোর্ট কোম্পানির কাছে। আর ফোনে মেয়ে জিজ্ঞেস করছে, আব্বা, তুমি কবে আসবা?"
+  },
+  {
+   "id": 2,
+   "who": "aziz",
+   "text": "আসব মা, খুব তাড়াতাড়ি আসব। তুই ঠিকমতো পড়িস তো?"
+  },
+  {
+   "id": 3,
+   "who": "narrator",
+   "text": "সেলিম ভাইকে নিয়ে লেবার অফিসে গেলাম। দুই মাস দৌড়াদৌড়ি। শেষে পাসপোর্ট ফেরত পেলাম, বকেয়া বেতনের অর্ধেক। নতুন কোম্পানিতে বৈধভাবে কাজ শুরু।"
+  },
+  {
+   "id": 4,
+   "who": "aziz",
+   "text": "সেলিম ভাই, আপনি না থাকলে আমি এই দেশে হারিয়ে যেতাম।"
+  },
+  {
+   "id": 5,
+   "who": "narrator",
+   "text": "দুই হাজার চব্বিশের আগস্ট। এক দুপুরে সাইটে ফোন বাজল। শেফালির গলা কাঁপছিল।"
+  },
+  {
+   "id": 6,
+   "who": "narrator",
+   "text": "[sad] শেফালি বলল, আম্মা আর নাই। ফজরের নামাজ পড়ে বিছানায় শুয়েছিলেন, আর ওঠেননি।"
+  },
+  {
+   "id": 7,
+   "who": "aziz",
+   "text": "[crying] শেফালি, আমি আসতেছি। আম্মারে আমি শেষবার দেখব।"
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "text": "কিন্তু টিকিটের টাকা নাই, নতুন কোম্পানিতে এক বছরও হয়নি। আর গ্রামে দাফন হয় সেদিনই, আসরের পরে।"
+  },
+  {
+   "id": 9,
+   "who": "narrator",
+   "text": "ভিডিও কলে দেখলাম, সাদা কাফনে আম্মাকে নিয়ে যাচ্ছে। আমি বিল্ডিংয়ের সিঁড়িতে বসে, হাতে হেলমেট।"
+  },
+  {
+   "id": 10,
+   "who": "aziz",
+   "text": "[whispers] আম্মা, মাফ কইরা দিও। তোমার ছেলেটা কাছে থাকতে পারল না।"
+  },
+  {
+   "id": 11,
+   "who": "narrator",
+   "text": "সেই রাতে মিতু ফোন দিল। ও তখন চৌদ্দ, ক্লাস নাইনে।"
+  },
+  {
+   "id": 12,
+   "who": "narrator",
+   "text": "মিতু বলল, আব্বা, দাদি বলত তুমি আমাদের জন্য বিদেশে কষ্ট করো। আমি দাদির কথা রাখব। ভালো রেজাল্ট করব।"
+  },
+  {
+   "id": 13,
+   "who": "aziz",
+   "text": "[emotional] তুই আমার মা, মিতু। তুই-ই এখন আমার সাহস।"
+  },
+  {
+   "id": 14,
+   "who": "narrator",
+   "text": "এরপর দিনে চৌদ্দ ঘণ্টা কাজ। এনজিওর শেষ কিস্তি দিলাম, মামার টাকাও। দুই হাজার ছাব্বিশের ফেব্রুয়ারিতে মিতুর এসএসসি শুরু। প্রতিটা পরীক্ষার আগে ভোরে ফোন দিতাম।"
+  },
+  {
+   "id": 15,
+   "who": "aziz",
+   "text": "মা, মাথা ঠান্ডা রাখিস। আল্লাহর নাম নিয়ে লিখবি। আমি এখান থেকে দোয়া করতেছি।"
+  },
+  {
+   "id": 16,
+   "who": "narrator",
+   "text": "তারপর মে মাস। রেজাল্টের দিন। আমি তখন বিশ তলার ওপরে কাজ করছি। নেটওয়ার্ক নাই।"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "[sad] নিচে নেমে দেখি, বত্রিশটা মিসড কল। সবই বাড়ি থেকে। হাত কাঁপছিল। শেষ পর্ব কাল রাত নয়টায়। ফলো করে রাখুন।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.15,
+     "face": "sad",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "at": "আর ফোনে",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.2,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "mitu",
+    "face": "sad",
+    "label": "মিতু"
+   }
+  },
+  {
+   "line": 2,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.2,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "mitu",
+    "face": "sad",
+    "label": "মিতু"
+   }
+  },
+  {
+   "line": 3,
+   "bg": "street",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "selim",
+     "x": [
+      260,
+      480
+     ],
+     "s": 1.0,
+     "face": "neutral",
+     "pose": "walk",
+     "mute": true
+    },
+    {
+     "c": "aziz",
+     "x": [
+      420,
+      680
+     ],
+     "s": 1.0,
+     "face": "worried",
+     "pose": "walk",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "at": "দুই মাস",
+   "bg": "office",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 380,
+     "s": 1.05,
+     "face": "worried",
+     "prop": "file",
+     "mute": true
+    },
+    {
+     "c": "selim",
+     "x": 740,
+     "s": 1.0,
+     "face": "neutral",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "at": "শেষে পাসপোর্ট",
+   "bg": "office",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.2,
+     "face": "smile",
+     "prop": "book",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 340,
+     "s": 1.1,
+     "face": "cry"
+    },
+    {
+     "c": "selim",
+     "x": 760,
+     "s": 1.05,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": [
+      320,
+      560
+     ],
+     "s": 1.05,
+     "face": "tired",
+     "pose": "walk",
+     "outfit": "work",
+     "prop": "bricks",
+     "mute": true
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "line": 5,
+   "at": "শেফালির গলা",
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.15,
+     "face": "worried",
+     "outfit": "work",
+     "prop": "phone",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "shefali",
+    "face": "cry",
+    "label": "শেফালি"
+   }
+  },
+  {
+   "line": 6,
+   "bg": "bedside",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "dadi",
+     "x": 960,
+     "s": 0.8,
+     "face": "neutral",
+     "y": 1330,
+     "pose": "lie",
+     "blanket": "body",
+     "eyes": "closed",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "at": "আর ওঠেননি",
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry",
+     "outfit": "work",
+     "prop": "phone",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry",
+     "outfit": "work",
+     "prop": "phone"
+    }
+   ],
+   "inset": {
+    "c": "shefali",
+    "face": "cry",
+    "label": "শেফালি"
+   }
+  },
+  {
+   "line": 8,
+   "bg": "office",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "foreman",
+     "x": 320,
+     "s": 1.1,
+     "face": "stern",
+     "mute": true
+    },
+    {
+     "c": "aziz",
+     "x": 780,
+     "s": 1.05,
+     "face": "sad",
+     "flip": true,
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "at": "আর গ্রামে",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "shefali",
+     "x": 380,
+     "s": 1.0,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "mitu",
+     "x": 640,
+     "s": 0.9,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "bg": "graveyard",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chars": []
+  },
+  {
+   "line": 9,
+   "at": "আমি বিল্ডিংয়ের",
+   "bg": "site",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.1,
+     "face": "cry",
+     "pose": "sit",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "shefali",
+    "face": "cry",
+    "video": true,
+    "bg": "graveyard",
+    "label": "ভিডিও কল"
+   }
+  },
+  {
+   "line": 10,
+   "bg": "site",
+   "tint": "dusk",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.25,
+     "face": "cry",
+     "pose": "sit",
+     "outfit": "work",
+     "prop": "headhold"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 960,
+     "s": 0.8,
+     "face": "sad",
+     "y": 1330,
+     "pose": "lie",
+     "blanket": "body",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "at": "ও তখন",
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 540,
+     "s": 1.0,
+     "face": "sad",
+     "prop": "phone",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 540,
+     "s": 1.15,
+     "face": "sad",
+     "prop": "phone",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "at": "আমি দাদির",
+   "bg": "room",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 540,
+     "s": 1.0,
+     "face": "neutral",
+     "prop": "book",
+     "pose": "sit",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.25,
+     "face": "cry",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "mitu",
+    "face": "smile",
+    "label": "মিতু"
+   }
+  },
+  {
+   "line": 14,
+   "bg": "site",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": [
+      300,
+      620
+     ],
+     "s": 1.05,
+     "face": "tired",
+     "pose": "walk",
+     "outfit": "work",
+     "prop": "bricks",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "এনজিওর শেষ",
+   "bg": "bank",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "shefali",
+     "x": 540,
+     "s": 1.0,
+     "face": "smile",
+     "prop": "cash",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "দুই হাজার ছাব্বিশের",
+   "bg": "room",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 540,
+     "s": 1.0,
+     "face": "worried",
+     "prop": "book",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "bg": "camp_window",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.2,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "mitu",
+    "face": "worried",
+    "label": "মিতু"
+   }
+  },
+  {
+   "line": 16,
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.0,
+     "face": "tired",
+     "outfit": "work",
+     "prop": "wipe",
+     "mute": true
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "line": 16,
+   "at": "নেটওয়ার্ক নাই",
+   "bg": "rooftop",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.1,
+     "face": "neutral",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "bg": "site",
+   "tint": "dusk",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.25,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "at": "শেষ পর্ব",
+   "bg": "site",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.1,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  }
+ ],
+ "caption_ig": "মায়ের জানাজা দেখল ফোনের পর্দায়… আর রেজাল্টের দিন বত্রিশটা মিসড কল 💔\nমিতুর আব্বা | পর্ব ২/৩\n\nপ্রবাসে সবচেয়ে ভারী জিনিস ইট না, না-ফেরার কষ্ট।\n\nশেষ পর্ব কাল রাত ৯টায়। ফলো করে রাখুন 🔔\n💬 প্রবাসে থাকতে কোন খবরটা আপনাকে সবচেয়ে বেশি ভেঙেছে? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #দূর_পরবাসে #banglacartoon #probashi #emotionalstory #malaysia",
+ "caption_yt": "মায়ের জানাজা দেখল ফোনের পর্দায়… আর রেজাল্টের দিন বত্রিশটা মিসড কল 💔\nমিতুর আব্বা | পর্ব ২/৩\n\nপ্রবাসে সবচেয়ে ভারী জিনিস ইট না, না-ফেরার কষ্ট।\n\nশেষ পর্ব কাল রাত ৯টায়। ফলো করে রাখুন 🔔\n💬 প্রবাসে থাকতে কোন খবরটা আপনাকে সবচেয়ে বেশি ভেঙেছে? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\nচ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #banglacartoon #probashi #malaysia #shorts",
+ "yt_title": "মায়ের জানাজা দেখল ভিডিও কলে 😢 | মিতুর আব্বা 2 | Bangla Cartoon #shorts",
+ "note": "Single voice (eM84FpDatw6DWP4RF1iB) by scheduled-task rule: Aziz narrates in first person; others' words are reported."
+}

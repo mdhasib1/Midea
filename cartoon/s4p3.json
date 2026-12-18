@@ -1,0 +1,853 @@
+{
+ "story_id": 4,
+ "part": 3,
+ "parts_total": 3,
+ "series": "দূর পরবাসে",
+ "title": "মিতুর আব্বা",
+ "timeline_note": "Aziz born 1981, Bajitpur area, Kishoreganj (haor). Day labourer 400 tk/day. Wife Shefali (b.1987), daughter Mitu (b.2010, class 3 in 2019), son Rafi (b.2015). Aziz's mother (dadi) lives with them. Oct-Nov 2019: dalal offers Malaysia construction, 1,500 ringgit/month, cost 3,80,000 tk = NGO loan 1,50,000 (weekly kisti) + Shefali's earrings sold 70,000 + maternal uncle 1,60,000. Leaves Nov 2019 by bus to Dhaka. KL: container hostel (12 men, one stove), 12-h site work; first salary ~27,000 tk sent. Mar 2020 lockdown: site closed 3 months, no pay; roommate Selim shares rice; Shefali sells the goat for kisti. Site reopens mid-2020; debts slowly paid. Dec 2022: company withholds 4 months salary, passports with company. P2: early 2023 labour office complaint (2 months) -> passport back, half of arrears, legal transfer to new company. Aug 2024: Aziz's mother dies at home after Fajr; burial same day after Asr; he watches on video call (no ticket money, <1 year in new job). Mitu 14 (class 9) promises good result. 2025 overtime, NGO loan and uncle repaid by end of 2025. Feb 2026 SSC exams, he calls before each. May 2026 result day: he is on the 20th floor, no network, 32 missed calls. P3: GPA 5; promise of 'being there on result day' broken; Sep 2026 decides to return for good with 3,00,000 tk savings. Dec 2026: KL -> Dhaka -> bus from Mohakhali to Kishoreganj -> CNG to village; Mitu (16, now in college, HSC 1st year) waits at the gate with a new drawing; Feb 2027 opens grocery shop, daily sale 7,000-8,000 tk; Mitu writes the accounts after college.",
+ "chars": {
+  "aziz": {
+   "type": "m",
+   "skin": "#9A6543",
+   "hair": "#1a1410",
+   "shirt": "#B45309",
+   "shirt2": "#92400E",
+   "low": "#374151",
+   "hairStyle": "short",
+   "mustache": true
+  },
+  "shefali": {
+   "type": "f",
+   "skin": "#B07A52",
+   "hair": "#1c140f",
+   "saree": "#7C3AED",
+   "border": "#FDE68A",
+   "blouse": "#5B21B6",
+   "cover": true
+  },
+  "mitu": {
+   "type": "g",
+   "skin": "#C08A62",
+   "hair": "#120c08",
+   "kameez": "#F59E0B",
+   "kameez2": "#B45309",
+   "orna": "#FDE68A",
+   "low": "#7C2D12"
+  },
+  "dadi": {
+   "type": "f",
+   "skin": "#A9774F",
+   "hair": "#E5E7EB",
+   "saree": "#F5F5F4",
+   "border": "#6B7280",
+   "blouse": "#D6D3D1",
+   "cover": true,
+   "age": true
+  },
+  "selim": {
+   "type": "m",
+   "skin": "#8E5D3E",
+   "hair": "#1f1a16",
+   "shirt": "#2563EB",
+   "shirt2": "#1D4ED8",
+   "low": "#1F2937",
+   "hairStyle": "short",
+   "beard": true
+  }
+ },
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "eM84FpDatw6DWP4RF1iB"
+  },
+  "aziz": {
+   "name": "আজিজ",
+   "voice": "eM84FpDatw6DWP4RF1iB",
+   "color": "#B45309"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[softly] মেয়েকে কথা দিয়েছিলাম, রেজাল্টের দিন পাশে থাকব। অথচ সেদিন বিশ তলা থেকে নেমে দেখি, বত্রিশটা মিসড কল।"
+  },
+  {
+   "id": 2,
+   "who": "aziz",
+   "text": "শেফালি, কী হইছে? মিতু ঠিক আছে তো?"
+  },
+  {
+   "id": 3,
+   "who": "narrator",
+   "text": "ওপাশে শেফালি কাঁদছিল। তারপর মিতু ফোনটা কেড়ে নিল।"
+  },
+  {
+   "id": 4,
+   "who": "narrator",
+   "text": "[happy] মিতু চিৎকার করে বলল, আব্বা, জিপিএ ফাইভ পাইছি! স্কুলে আমার নাম ডাকছে!"
+  },
+  {
+   "id": 5,
+   "who": "aziz",
+   "text": "[crying] আলহামদুলিল্লাহ! মা রে, আমি তো কথা রাখতে পারলাম না। তোর পাশে থাকার কথা ছিল।"
+  },
+  {
+   "id": 6,
+   "who": "narrator",
+   "text": "সেদিন সাইটের সবাইকে মিষ্টি খাওয়ালাম। কিন্তু রাতে কন্টেইনারের অন্ধকারে মিতুর আঁকা সেই পুরনো ছবিটা বের করলাম।"
+  },
+  {
+   "id": 7,
+   "who": "narrator",
+   "text": "সাত বছর। মেয়েটা বড় হয়ে গেছে ফোনের পর্দায়। ছেলেটা ফোনে আব্বা ডাকতে লজ্জা পায়। আমি ঠিক করলাম, এবার ফিরব।"
+  },
+  {
+   "id": 8,
+   "who": "aziz",
+   "text": "সেলিম ভাই, দেনা সব শোধ। জমানো তিন লাখ টাকা আছে। গ্রামে একটা মুদি দোকান দেব। আর না।"
+  },
+  {
+   "id": 9,
+   "who": "narrator",
+   "text": "ডিসেম্বরে কুয়ালালামপুর থেকে ঢাকা। মহাখালী থেকে কিশোরগঞ্জের বাস। তারপর সিএনজিতে গ্রামের কাঁচা রাস্তা।"
+  },
+  {
+   "id": 10,
+   "who": "narrator",
+   "text": "বাড়ির গেটে মিতু দাঁড়িয়ে। ষোলো বছরের মেয়ে, হাতে একটা কাগজ। পাশে রাফি, আর শেফালি আঁচলে মুখ ঢেকে।"
+  },
+  {
+   "id": 11,
+   "who": "aziz",
+   "text": "[emotional] মিতু… আমার মা।"
+  },
+  {
+   "id": 12,
+   "who": "narrator",
+   "text": "মিতু কাগজটা খুলে দেখাল। নতুন একটা ছবি। এবার আকাশে কোনো বিমান নেই। উঠানে আমরা চারজন, হাত ধরে।"
+  },
+  {
+   "id": 13,
+   "who": "narrator",
+   "text": "মিতু বলল, আব্বা, রেজাল্টের দিন না হোক, আজ তো তুমি আছ। এবার আর কোথাও যাইও না।"
+  },
+  {
+   "id": 14,
+   "who": "aziz",
+   "text": "[crying] আর যাব না মা। এখন থেকে প্রতিটা দিন তোদের পাশে।"
+  },
+  {
+   "id": 15,
+   "who": "narrator",
+   "text": "দুই মাস পর বাজারে ছোট্ট একটা মুদি দোকান খুললাম। দিনে বিক্রি সাত-আট হাজার টাকা। বিকেলে কলেজ থেকে ফিরে মিতু হিসাবের খাতা লেখে।"
+  },
+  {
+   "id": 16,
+   "who": "narrator",
+   "text": "[softly] প্রবাসী ভাই, আপনার ঘামেই চলে একটা সংসার, একটা স্বপ্ন। কিন্তু মনে রাখবেন, ঘরের মানুষগুলো টাকার চেয়েও বেশি চায় আপনাকে।"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "কমেন্টে লিখুন, আপনি কত বছর বাড়ি যাননি? আর কার জন্য সবচেয়ে বেশি মন কাঁদে?"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 380,
+     "s": 1.05,
+     "face": "cry",
+     "bag": true,
+     "mute": true
+    },
+    {
+     "c": "mitu",
+     "x": 700,
+     "s": 0.85,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "at": "অথচ সেদিন",
+   "bg": "site",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.2,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "bg": "site",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.25,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "shefali",
+    "face": "cry",
+    "label": "শেফালি"
+   }
+  },
+  {
+   "line": 3,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "shefali",
+     "x": 380,
+     "s": 1.0,
+     "face": "cry",
+     "prop": "phone",
+     "mute": true
+    },
+    {
+     "c": "mitu",
+     "x": 680,
+     "s": 0.9,
+     "face": "happy",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 540,
+     "s": 1.15,
+     "face": "happy",
+     "prop": "phone",
+     "mute": true
+    }
+   ],
+   "fx": "petals"
+  },
+  {
+   "line": 4,
+   "at": "স্কুলে আমার",
+   "bg": "site",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.2,
+     "face": "happy",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "mitu",
+    "face": "happy",
+    "video": true,
+    "label": "মিতু"
+   }
+  },
+  {
+   "line": 5,
+   "bg": "site",
+   "tint": "dusk",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.25,
+     "face": "cry",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ],
+   "inset": {
+    "c": "mitu",
+    "face": "smile",
+    "video": true,
+    "label": "মিতু"
+   }
+  },
+  {
+   "line": 6,
+   "bg": "camp",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 340,
+     "s": 1.05,
+     "face": "smile",
+     "prop": "box",
+     "outfit": "work",
+     "mute": true
+    },
+    {
+     "c": "selim",
+     "x": 740,
+     "s": 1.0,
+     "face": "happy",
+     "flip": true,
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "at": "কিন্তু রাতে",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 560,
+     "s": 1.2,
+     "face": "sad",
+     "prop": "photo",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "village",
+   "tint": "sepia",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 540,
+     "s": 0.85,
+     "face": "sad",
+     "prop": "photo",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "at": "ছেলেটা ফোনে",
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.2,
+     "face": "sad",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "at": "আমি ঠিক",
+   "bg": "camp_window",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.15,
+     "face": "smile",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "bg": "camp",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 340,
+     "s": 1.1,
+     "face": "smile"
+    },
+    {
+     "c": "selim",
+     "x": 760,
+     "s": 1.05,
+     "face": "sad",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "bg": "airport_arr",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": [
+      280,
+      620
+     ],
+     "s": 1.05,
+     "face": "smile",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "at": "মহাখালী",
+   "bg": "street",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": [
+      300,
+      600
+     ],
+     "s": 1.05,
+     "face": "smile",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "at": "তারপর সিএনজিতে",
+   "bg": "road",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": [
+      300,
+      640
+     ],
+     "s": 1.05,
+     "face": "happy",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "prop": "photo",
+     "mute": true
+    },
+    {
+     "c": "kid",
+     "x": 520,
+     "s": 0.75,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "shefali",
+     "x": 780,
+     "s": 1.0,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry",
+     "bag": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 540,
+     "s": 1.15,
+     "face": "cry",
+     "prop": "photo",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "at": "উঠানে আমরা",
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "shefali",
+     "x": 480,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "mitu",
+     "x": 660,
+     "s": 0.9,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "kid",
+     "x": 820,
+     "s": 0.72,
+     "face": "happy",
+     "mute": true
+    }
+   ],
+   "fx": "petals"
+  },
+  {
+   "line": 13,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "mitu",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "at": "এবার আর",
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 400,
+     "s": 1.1,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "mitu",
+     "x": 700,
+     "s": 0.9,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 400,
+     "s": 1.15,
+     "face": "cry"
+    },
+    {
+     "c": "mitu",
+     "x": 700,
+     "s": 0.92,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "bg": "shop",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.05,
+     "face": "smile",
+     "prop": "cash",
+     "mute": true
+    }
+   ],
+   "sign": "আজিজ স্টোর"
+  },
+  {
+   "line": 15,
+   "at": "বিকেলে",
+   "bg": "shop",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 380,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "mitu",
+     "x": 680,
+     "s": 0.9,
+     "face": "smile",
+     "flip": true,
+     "prop": "book",
+     "mute": true
+    }
+   ],
+   "sign": "আজিজ স্টোর"
+  },
+  {
+   "line": 16,
+   "bg": "village_river",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 540,
+     "s": 1.1,
+     "face": "smile",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "at": "কিন্তু মনে",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 300,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "shefali",
+     "x": 480,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "mitu",
+     "x": 660,
+     "s": 0.9,
+     "face": "happy",
+     "mute": true
+    },
+    {
+     "c": "kid",
+     "x": 820,
+     "s": 0.72,
+     "face": "happy",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "bg": "village_river",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chars": [
+    {
+     "c": "aziz",
+     "x": 420,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "mitu",
+     "x": 680,
+     "s": 0.9,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  }
+ ],
+ "caption_ig": "সাত বছর পর বাবা ফিরল… গেটে দাঁড়িয়ে মেয়ে ❤️\nমিতুর আব্বা | পর্ব ৩/৩ (শেষ)\n\nরেজাল্টের দিন পাশে থাকতে পারেনি আব্বা। কিন্তু মিতু রেখেছিল নতুন একটা ছবি।\n\nঘরের মানুষগুলো টাকার চেয়েও বেশি চায় আপনাকে।\n💬 আপনি কত বছর বাড়ি যাননি? কার জন্য সবচেয়ে বেশি মন কাঁদে? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #দূর_পরবাসে #banglacartoon #probashi #emotionalstory #malaysia",
+ "caption_yt": "সাত বছর পর বাবা ফিরল… গেটে দাঁড়িয়ে মেয়ে ❤️\nমিতুর আব্বা | পর্ব ৩/৩ (শেষ)\n\nরেজাল্টের দিন পাশে থাকতে পারেনি আব্বা। কিন্তু মিতু রেখেছিল নতুন একটা ছবি।\n\nঘরের মানুষগুলো টাকার চেয়েও বেশি চায় আপনাকে।\n💬 আপনি কত বছর বাড়ি যাননি? কার জন্য সবচেয়ে বেশি মন কাঁদে? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\nচ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #banglacartoon #probashi #malaysia #shorts",
+ "yt_title": "সাত বছর পর বাড়ি ফিরল বাবা 😢 | মিতুর আব্বা 3 | Bangla Cartoon #shorts",
+ "note": "Single voice (eM84FpDatw6DWP4RF1iB) by scheduled-task rule: Aziz narrates in first person; others' words are reported."
+}
