@@ -25521,5 +25521,503 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 54,
+  "category": "web",
+  "title": "Auto Repair Shop Website Design | Fast Mechanic Websites That Bring In More Repair Jobs",
+  "cta": "GARAGE",
+  "script": "[confident] Most auto repair shops make this one mistake with their website. [curious] Stay till the end, here's the fix. A driver's check engine light comes on during the morning commute. They pull over and search on their phone. They find your shop. But your site is slow, your services are hard to find, and there's no simple way to ask for a quote. So they call the next shop instead. [confident] Here's how we fix it. First, we plan your website around your services, your team, and the drivers you want. Next, we design a fast, clean site that looks great on every phone. Then, we add a tap-to-call button, a quick quote request form, and a page for every service. After that, every new request lands in one dashboard, and automation follows up, day or night. [warm] You can update your hours and services yourself, right from your phone. Need more? We also create reels automatically and post them twenty-four seven, so more local drivers find you. One team, from idea to launch. [excited] Ready for a website that fills your service bays? Send us a message with the word GARAGE, and let's build your website together.",
+  "scenes": [],
+  "caption": "Most auto repair shops make this website mistake. Is yours one of them? 🔧\nDrivers search on their phones when the check engine light comes on, and they won't wait on a slow site. We design and build fast auto repair websites that make it easy to call or request a quote.\n\n✅ Fast, mobile-friendly auto repair website design\n✅ Tap-to-call button and quick quote request form\n✅ A clear page for every service\n✅ Every request in one dashboard with automatic follow-up\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GARAGE\" to get started.\n🌐 autosocialmediamarketing.com\n\nauto repair website design | mechanic website | auto shop marketing | web design for small business | web development USA\n\n#AutoRepair #AutoShopMarketing #MechanicShop #WebDesign #SmallBusinessWebsite",
+  "words": 194,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "AUTO SHOPS",
+      "c": "w"
+     },
+     {
+      "t": "ONE WEBSITE",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "a driver's",
+    "bg": "red",
+    "echo": "ENGINE",
+    "kicker": "CHECK ENGINE",
+    "lines": [
+     {
+      "t": "LIGHT IS",
+      "c": "w",
+      "at": "light"
+     },
+     {
+      "t": "ON",
+      "c": "y",
+      "at": "comes"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "zap",
+    "icon_at": "light"
+   },
+   {
+    "type": "phone",
+    "at": "they pull",
+    "bg": "red",
+    "echo": "SEARCH",
+    "screen": "list",
+    "title": "Auto repair near me",
+    "rows": [
+     "Repair shop A",
+     "Your shop",
+     "Repair shop B",
+     "Repair shop C"
+    ],
+    "lines": [
+     {
+      "t": "SEARCHING",
+      "c": "w",
+      "at": "search"
+     },
+     {
+      "t": "ON A PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "SEARCH",
+    "label_c": "y",
+    "label_at": "shop"
+   },
+   {
+    "type": "cards",
+    "at": "but",
+    "echo": "SLOW",
+    "lines": [
+     {
+      "t": "YOUR SITE",
+      "c": "w"
+     },
+     {
+      "t": "LETS THEM",
+      "c": "r",
+      "at": "services"
+     },
+     {
+      "t": "DOWN",
+      "c": "r",
+      "at": "quote"
+     }
+    ],
+    "items": [
+     {
+      "label": "Slow site",
+      "icon": "clock",
+      "at": "slow"
+     },
+     {
+      "label": "Services hidden",
+      "icon": "layers",
+      "at": "services"
+     },
+     {
+      "label": "No quote form",
+      "icon": "x",
+      "at": "quote"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "so they call",
+    "bg": "red",
+    "echo": "LOST",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY CALL",
+      "c": "w"
+     },
+     {
+      "t": "THE NEXT SHOP",
+      "c": "r",
+      "at": "next"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Finds your site",
+      "icon": "globe",
+      "at": "so"
+     },
+     {
+      "label": "Gives up",
+      "icon": "x",
+      "at": "call"
+     },
+     {
+      "label": "Calls next shop",
+      "icon": "phone",
+      "at": "next"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "FIX",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "A WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "THAT BOOKS",
+      "c": "y",
+      "at": "fix"
+     },
+     {
+      "t": "REPAIRS",
+      "c": "g",
+      "at": "fix"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "target",
+    "icon_at": "fix"
+   },
+   {
+    "type": "hub",
+    "at": "first we plan",
+    "bg": "teal",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR SHOP",
+      "c": "y",
+      "at": "services"
+     }
+    ],
+    "center": "Your repair shop",
+    "center_icon": "tool",
+    "nodes": [
+     {
+      "label": "Your services",
+      "icon": "cog",
+      "at": "services"
+     },
+     {
+      "label": "Your team",
+      "icon": "users",
+      "at": "team"
+     },
+     {
+      "label": "Your drivers",
+      "icon": "target",
+      "at": "drivers"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next we design",
+    "bg": "blue",
+    "echo": "FAST",
+    "screen": "list",
+    "title": "Your Auto Shop",
+    "rows": [
+     "Tap to call",
+     "Request a quote",
+     "Our services",
+     "Meet the team"
+    ],
+    "lines": [
+     {
+      "t": "CLEAN & FAST",
+      "c": "w",
+      "at": "clean"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "branch",
+    "at": "then we add",
+    "bg": "navy",
+    "echo": "QUOTE",
+    "lines": [
+     {
+      "t": "EASY TO",
+      "c": "w"
+     },
+     {
+      "t": "BOOK YOU",
+      "c": "y",
+      "at": "quote"
+     }
+    ],
+    "root": {
+     "label": "Your website",
+     "icon": "globe"
+    },
+    "children": [
+     {
+      "label": "Tap to call",
+      "icon": "phone",
+      "at": "tap"
+     },
+     {
+      "label": "Quote form",
+      "icon": "mail",
+      "at": "quote"
+     },
+     {
+      "label": "Service pages",
+      "icon": "layout",
+      "at": "service"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "FOLLOW UP",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "FOLLOW-UP",
+      "c": "g",
+      "at": "follows"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New request",
+      "icon": "mail",
+      "at": "request"
+     },
+     {
+      "label": "One dashboard",
+      "icon": "chart",
+      "at": "dashboard"
+     },
+     {
+      "label": "Auto follow-up",
+      "icon": "zap",
+      "at": "follows"
+     },
+     {
+      "label": "Day or night",
+      "icon": "clock",
+      "at": "night"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "you can update",
+    "echo": "UPDATE",
+    "lines": [
+     {
+      "t": "UPDATE IT",
+      "c": "w"
+     },
+     {
+      "t": "YOURSELF",
+      "c": "y",
+      "at": "yourself"
+     }
+    ],
+    "items": [
+     {
+      "label": "Hours",
+      "icon": "clock",
+      "at": "hours"
+     },
+     {
+      "label": "Services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "From your phone",
+      "icon": "phone",
+      "at": "phone"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "need more",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "REELS MADE",
+      "c": "w",
+      "at": "reels"
+     },
+     {
+      "t": "POSTED 24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "pen",
+      "at": "automatically"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "seven"
+     },
+     {
+      "label": "More drivers",
+      "icon": "users",
+      "at": "drivers"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready for",
+    "bg": "purple",
+    "echo": "BAYS",
+    "lines": [
+     {
+      "t": "FILL YOUR",
+      "c": "w",
+      "at": "fills"
+     },
+     {
+      "t": "SERVICE",
+      "c": "y",
+      "at": "service"
+     },
+     {
+      "t": "BAYS",
+      "c": "g",
+      "at": "bays"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "trend",
+    "icon_at": "bays"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "GARAGE",
+      "c": "y",
+      "at": "garage"
+     }
+    ],
+    "word": "GARAGE"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
