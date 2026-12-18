@@ -26508,6 +26508,460 @@
   "caption": "Still running MLM commissions on spreadsheets? 📊\nOne small error and a leader gets paid wrong. We build custom MLM software around your exact compensation plan, so payouts are calculated automatically.\n\n✅ Binary, unilevel, matrix or custom plans\n✅ Genealogy tree that updates automatically\n✅ Member dashboards with team, sales and earnings reports\n✅ Websites, back offices and mobile apps from one team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"PAYOUT\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | MLM commission software | network marketing software | binary MLM software | custom software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #CustomSoftware #MLM",
   "words": 184,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "MLM PAYOUTS",
+      "c": "w"
+     },
+     {
+      "t": "DONE WRONG",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "they run",
+    "bg": "red",
+    "echo": "EXCEL",
+    "screen": "list",
+    "title": "Payouts.xlsx",
+    "rows": [
+     "Copy numbers",
+     "Check downline",
+     "Fix totals",
+     "Hope it works"
+    ],
+    "lines": [
+     {
+      "t": "SPREADSHEET",
+      "c": "w"
+     },
+     {
+      "t": "PAYOUTS",
+      "c": "r",
+      "at": "spreadsheets"
+     }
+    ],
+    "label": "BY HAND",
+    "label_c": "r",
+    "label_at": "hand",
+    "flat": true
+   },
+   {
+    "type": "headline",
+    "at": "checks every",
+    "bg": "red",
+    "echo": "HOPE",
+    "lines": [
+     {
+      "t": "AND HOPE",
+      "c": "w"
+     },
+     {
+      "t": "NOTHING BREAKS",
+      "c": "r",
+      "at": "breaks"
+     }
+    ],
+    "top": 680,
+    "size": 130,
+    "icon": "x",
+    "icon_at": "hopes"
+   },
+   {
+    "type": "headline",
+    "at": "one small error",
+    "bg": "red",
+    "echo": "ERROR",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "PAID",
+      "c": "w"
+     },
+     {
+      "t": "WRONG",
+      "c": "r",
+      "at": "wrong"
+     }
+    ],
+    "top": 680,
+    "size": 170,
+    "icon": "x",
+    "icon_at": "error"
+   },
+   {
+    "type": "headline",
+    "at": "trust drops",
+    "bg": "red",
+    "echo": "TRUST",
+    "lines": [
+     {
+      "t": "TRUST DROPS",
+      "c": "w"
+     },
+     {
+      "t": "PEOPLE LEAVE",
+      "c": "r",
+      "at": "leave"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "users",
+    "icon_at": "people"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "MLM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM MLM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "software"
+   },
+   {
+    "type": "branch",
+    "at": "binary",
+    "bg": "purple",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "ANY",
+      "c": "w"
+     },
+     {
+      "t": "PLAN",
+      "c": "y",
+      "at": "plan"
+     }
+    ],
+    "root": {
+     "label": "Your plan",
+     "icon": "wallet"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "network",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Custom plan",
+      "at": "custom"
+     }
+    ]
+   },
+   {
+    "type": "tree",
+    "at": "first",
+    "bg": "navy",
+    "echo": "TREE",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "GENEALOGY",
+      "c": "y",
+      "at": "genealogy"
+     }
+    ],
+    "root": "You",
+    "at_l2": "joins",
+    "at_l3": "tree",
+    "features": [
+     {
+      "label": "New member",
+      "icon": "users",
+      "at": "member"
+     },
+     {
+      "label": "Live tree",
+      "icon": "network",
+      "at": "automatically"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "next",
+    "bg": "teal",
+    "echo": "PAY",
+    "kicker": "AUTOMATIC",
+    "lines": [
+     {
+      "t": "COMMISSIONS",
+      "c": "w"
+     },
+     {
+      "t": "EVERY LEVEL",
+      "c": "y",
+      "at": "level"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Sales in",
+      "icon": "cart",
+      "at": "system"
+     },
+     {
+      "label": "Every level",
+      "icon": "layers",
+      "at": "level"
+     },
+     {
+      "label": "Same every time",
+      "icon": "check",
+      "at": "same"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "then each",
+    "bg": "blue",
+    "echo": "DASH",
+    "lines": [
+     {
+      "t": "MEMBER",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "center": "Member",
+    "center_icon": "users",
+    "nodes": [
+     {
+      "label": "Team",
+      "icon": "network",
+      "at": "team"
+     },
+     {
+      "label": "Sales",
+      "icon": "cart",
+      "at": "sales"
+     },
+     {
+      "label": "Earnings report",
+      "icon": "chart",
+      "at": "earnings"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "your admin",
+    "bg": "navy",
+    "echo": "ADMIN",
+    "screen": "dashboard",
+    "kpis": [
+     "Members",
+     "Commissions",
+     "Reports"
+    ],
+    "title": "Admin Panel",
+    "lines": [
+     {
+      "t": "CLEAR",
+      "c": "w"
+     },
+     {
+      "t": "REPORTS",
+      "c": "y",
+      "at": "reports"
+     }
+    ],
+    "label": "ONE PLACE",
+    "label_c": "g",
+    "label_at": "place"
+   },
+   {
+    "type": "headline",
+    "at": "without the late",
+    "bg": "teal",
+    "echo": "SLEEP",
+    "lines": [
+     {
+      "t": "NO MORE",
+      "c": "w"
+     },
+     {
+      "t": "LATE NIGHTS",
+      "c": "g",
+      "at": "nights"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "clock",
+    "icon_at": "nights"
+   },
+   {
+    "type": "timeline",
+    "at": "need a website",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Back office",
+      "icon": "layout",
+      "at": "back"
+     },
+     {
+      "label": "Mobile app",
+      "icon": "app",
+      "at": "mobile"
+     },
+     {
+      "label": "Launch",
+      "icon": "rocket",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and we can",
+    "bg": "blue",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "g",
+    "label_at": "seven"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "PAYOUT",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "PAYOUT",
+      "c": "y",
+      "at": "payout"
+     }
+    ],
+    "word": "PAYOUT"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
