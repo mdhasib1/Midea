@@ -110,7 +110,8 @@
   112,
   113,
   114,
-  115
+  115,
+  116
  ],
  "history": [
   {
@@ -1302,6 +1303,18 @@
    "buffer_post_id": "6b24d4c793eccca857b989b6",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:00 slot). New topic 115: order confirmation / online-shop owners with no time to call every order (order-confirmation theme last dedicated 12-15 11:00 Dhaka, outside 3 days; last BA was lead follow-up). Pending list, no answer/call later, late calls change minds, unconfirmed parcels come back, then Excel/CSV or WordPress/Shopify, AI calls and confirms orders, says it's AI, Bangla/English, many calls 24h, abandoned cart with shop's own discount, live dashboard, 'সাথে আরও আছে' (payment reminder, lead follow-up, incoming calls), talk-time pricing. Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, অর্ডার কনফার্মেশন নিয়ে এই ভিডিওটা শুধু আপনার জন্য।' (114 was type 3). 16 beats, diagrams branch, timeline, flow, timeline, flow, hub + phones. 72.5 s. Facebook only. Music index 2 (calm lo-fi). Flow 0MGMGpqmTXFmUrEQ99Mw. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 116,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/auto/2026-12-18-21-video.mp4",
+   "buffer_post_id": "6b2545af2d2ff8a2651281c9",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:00 slot). New topic 116: talk-time pricing / not calling customers for fear of cost (pricing theme last 12-15 21:00 Dhaka = exactly 3 days, every other BA theme within 3 days; order confirmation ran today 13:00 so avoided). Myth 'calls = extra staff', lost confirmations/dues/price-askers, then talk-time pricing, minute packages (no prices), Excel/CSV or WordPress/Shopify setup, says it's AI, Bangla/English, order confirm, payment reminder, appointment, lead follow-up, 24h many calls, live dashboard, business types. Type-3 mistake hook 'খরচের ভয়ে কাস্টমারকে কল না দেওয়া, এই ভুলেই বিক্রি হারাচ্ছেন।' (115 was type 2). 16 beats, diagrams branch, timeline, flow, hub, timeline, tree + cards/phones. 74.1 s. Facebook only. Music index 0 (corporate tech). Flow Fl2mVdeU0PHkvPEo7IsE. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1415,7 +1428,8 @@
   118,
   119,
   120,
-  121
+  121,
+  122
  ],
  "school_history": [
   {
@@ -2609,6 +2623,18 @@
    "buffer_post_id": "6b24d4c753ff05cb2908a9c3",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:30 slot). New topic 121: parent communication / parents hear only on result day (parent-communication theme last 12-16 13:30 Dhaka, oldest feature overlap; last school was reports). Parents don't know dues/attendance/progress, wait at school, registers searched, trust drops, then one platform for school/college/madrasa/coaching, student management with fees + attendance + results, fingerprint machine + smart ID card, parent communication easy, results reach students/parents, reports, 'সাথে আরও আছে' (auto GPA/grade, merit list, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'অভিভাবকের সাথে যোগাযোগ শুধু রেজাল্টের দিনে, এই ভুলটা অনেক স্কুল করে।' (120 was type 2). 17 beats, diagrams branch, timeline, hub, tree, flow, hub, timeline + cards/phones. 77.6 s. Facebook only. Music index 0 (corporate tech). Flow tHxTffJCSOIe5Vv63Ack. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 122,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/school/2026-12-18-2130-video.mp4",
+   "buffer_post_id": "6b2545af75873f59cbfb20b4",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:30 slot). New topic 122: smart ID card + fingerprint attendance machine / new-year admissions, ID cards rewritten by hand (every feature within 3 days; ID card oldest at 12-16 17:30 Dhaka, new new-year angle; not results (only 2 non-results since 119); last school was parent communication). Type-2 call-out 'স্কুলের প্রধান শিক্ষক হলে, নতুন বছরের আইডি কার্ড নিয়ে এটা মিস করবেন না।' (121 was type 3). 18 beats, diagrams timeline, branch, hub, tree, flow, hub, timeline + phones/cards. 75.8 s. Facebook only. Music index 1 (upbeat piano). Flow a2fkhTFPOfOouhsTXXCb. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
