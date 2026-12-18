@@ -56,5 +56,57 @@
     "bag": true
    }
   ]
+ },
+ {
+  "file": "cover_s3p2",
+  "cover": true,
+  "series": "🌏 দূর পরবাসে",
+  "ep": "cartoon/s3p2.json",
+  "bg": "rooftop",
+  "tint": "night",
+  "l1": "বোনের বিয়ে",
+  "l2": "ভাই দেখল",
+  "l3": "ফোনের পর্দায় 💔",
+  "badge": "পর্ব ২",
+  "chars": [
+   {
+    "c": "sumon",
+    "x": 560,
+    "y": 2120,
+    "s": 1.5,
+    "face": "cry",
+    "prop": "phone",
+    "outfit": "work"
+   }
+  ],
+  "inset": {
+   "c": "ruma",
+   "face": "cry",
+   "outfit": "bride",
+   "bg": "wedding",
+   "video": true,
+   "label": "রুমা"
+  }
+ },
+ {
+  "file": "thumbnail_s3p2",
+  "ep": "cartoon/s3p2.json",
+  "bg": "rooftop",
+  "tint": "night",
+  "l1": "বোনের বিয়ে",
+  "l2": "ভাই দেখল",
+  "l3": "ফোনের পর্দায় 💔",
+  "badge": "পর্ব ২",
+  "chars": [
+   {
+    "c": "sumon",
+    "x": 960,
+    "y": 880,
+    "s": 0.72,
+    "face": "cry",
+    "prop": "phone",
+    "outfit": "work"
+   }
+  ]
  }
 ]
