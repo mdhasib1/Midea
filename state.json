@@ -109,7 +109,8 @@
   111,
   112,
   113,
-  114
+  114,
+  115
  ],
  "history": [
   {
@@ -1289,6 +1290,18 @@
    "buffer_post_id": "6b23f4c973c6a9a12688775e",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:00 slot). New topic 114: lead follow-up / customer & lead list left unused in Excel (all BA themes used within 3 days; lead follow-up last as real-estate angle 12-16 13:00 Dhaka, generic list angle new). Type-3 mistake hook 'কাস্টমারের লিস্ট ফেলে রাখা, এই ভুলেই বিক্রি হারাচ্ছেন।' (113 was type 2). 16 beats, diagrams timeline, branch, flow, timeline, hub, hub + phones. 73.5 s. Facebook only. Music index 1 (upbeat piano, history-count formula). Flow pUuWhp5yC9ehU3BuDz39. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 115,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/auto/2026-12-18-13-video.mp4",
+   "buffer_post_id": "6b24d4c793eccca857b989b6",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:00 slot). New topic 115: order confirmation / online-shop owners with no time to call every order (order-confirmation theme last dedicated 12-15 11:00 Dhaka, outside 3 days; last BA was lead follow-up). Pending list, no answer/call later, late calls change minds, unconfirmed parcels come back, then Excel/CSV or WordPress/Shopify, AI calls and confirms orders, says it's AI, Bangla/English, many calls 24h, abandoned cart with shop's own discount, live dashboard, 'সাথে আরও আছে' (payment reminder, lead follow-up, incoming calls), talk-time pricing. Type-2 call-out hook 'অনলাইন শপের মালিক ভাই, অর্ডার কনফার্মেশন নিয়ে এই ভিডিওটা শুধু আপনার জন্য।' (114 was type 3). 16 beats, diagrams branch, timeline, flow, timeline, flow, hub + phones. 72.5 s. Facebook only. Music index 2 (calm lo-fi). Flow 0MGMGpqmTXFmUrEQ99Mw. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1401,7 +1414,8 @@
   117,
   118,
   119,
-  120
+  120,
+  121
  ],
  "school_history": [
   {
@@ -2583,6 +2597,18 @@
    "buffer_post_id": "6b23f4d1d61e4070028e7fb5",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:30 slot). New topic 120: report generation / committee meeting questions (fees collected, dues, attendance, results) answered by hand the night before (every feature used within 3 days; report last 12-16 15:30 Dhaka as month-end office-assistant angle; not results, fees or attendance which ran today). Type-2 call-out 'প্রধান শিক্ষক ভাই, কমিটির মিটিংয়ের আগে এটা দেখুন।' (119 was type 3). 17 beats, diagrams branch, timeline, hub, flow, tree, hub + phones/cards. 74.2 s. Facebook only. Music index 2 (calm lo-fi). Flow Wo7jdWDCjH3ehPdvWUA4. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 121,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/school/2026-12-18-1330-video.mp4",
+   "buffer_post_id": "6b24d4c753ff05cb2908a9c3",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:30 slot). New topic 121: parent communication / parents hear only on result day (parent-communication theme last 12-16 13:30 Dhaka, oldest feature overlap; last school was reports). Parents don't know dues/attendance/progress, wait at school, registers searched, trust drops, then one platform for school/college/madrasa/coaching, student management with fees + attendance + results, fingerprint machine + smart ID card, parent communication easy, results reach students/parents, reports, 'সাথে আরও আছে' (auto GPA/grade, merit list, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'অভিভাবকের সাথে যোগাযোগ শুধু রেজাল্টের দিনে, এই ভুলটা অনেক স্কুল করে।' (120 was type 2). 17 beats, diagrams branch, timeline, hub, tree, flow, hub, timeline + cards/phones. 77.6 s. Facebook only. Music index 0 (corporate tech). Flow tHxTffJCSOIe5Vv63Ack. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
