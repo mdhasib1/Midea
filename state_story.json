@@ -91,6 +91,18 @@
    "buffer_asset": "6b237e9e7b9b6b6731b7724f",
    "flow_id": "DjG477kdsaSzvgCVKZYE",
    "note": "YouTube skipped: scheduled-task prompt allows only the Instagram channel"
+  },
+  {
+   "story_id": 3,
+   "part": 2,
+   "track": "probashi2",
+   "slot": "2026-12-18 13:00",
+   "file": "posts/cartoon/s3p2-silent.mp4",
+   "instagram_post": "6b24cdf04242b7afb62f0387",
+   "youtube_post": null,
+   "buffer_asset": "6b24cde26101bd9cd014f705",
+   "flow_id": "YDrA1oeAQqXH1Ksliw8q",
+   "note": "YouTube skipped: task allows only the Instagram channel. Line 9 dropped: its voice generation was blocked in this run."
   }
  ],
  "tracks": {
@@ -110,7 +122,8 @@
    "story_id": 3,
    "parts_total": 3,
    "posted": [
-    1
+    1,
+    2
    ]
   },
   "business": {
