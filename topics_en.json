@@ -26018,5 +26018,496 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 55,
+  "category": "video",
+  "title": "Bakery & Cafe Marketing | AI Video Editing & Automatic Instagram Reels for Coffee Shops",
+  "cta": "FRESH",
+  "script": "[confident] Bakery and cafe owners, this one's for you. [curious] Stay till the end, here's the fix. Every morning, your kitchen makes something beautiful. Fresh bread, warm pastries, and perfect coffee. But you're baking before sunrise and serving until close. There's no time to film, edit, and post. So your Instagram goes quiet, while hungry locals scroll right past. [confident] Here's how we change that. First, we learn your menu, your style, and the customers you want. Next, our system writes short scripts around what your customers ask about. Then, it edits videos automatically, with voiceover, motion graphics, captions, and music. Every reel is new, and made around your cafe. After that, your reels are scheduled and posted twenty-four seven, on Instagram, Facebook, TikTok, and YouTube. [warm] You see followers, engagement, and new leads in one simple dashboard. So you keep baking, while your page keeps working. Need an ordering website or a custom app too? We build that as well. One team, from idea to launch. [excited] Ready for a busier counter? Send us a message with the word FRESH, and let's grow your cafe together.",
+  "scenes": [],
+  "caption": "Bakery and cafe owners, this one's for you ☕\nYour kitchen makes something beautiful every morning, but there's no time to film, edit and post. We create, edit and post new reels for your cafe automatically, so your page keeps working while you keep baking.\n\n✅ Short scripts made around what your customers ask about\n✅ Automatic video editing with voiceover, captions and music\n✅ Scheduled and posted 24/7 on Instagram, Facebook, TikTok & YouTube\n✅ Followers, engagement and leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"FRESH\" to get started.\n🌐 autosocialmediamarketing.com\n\nbakery marketing | cafe Instagram reels | coffee shop social media | AI video editing | social media management USA\n\n#BakeryMarketing #CoffeeShop #CafeLife #InstagramReels #SocialMediaManagement",
+  "words": 182,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "BAKERY & CAFE OWNERS",
+    "bg": "blue",
+    "echo": "CAFE",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "BAKERY",
+      "c": "w"
+     },
+     {
+      "t": "CAFE OWNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOURS",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "every morning",
+    "echo": "FRESH",
+    "lines": [
+     {
+      "t": "MADE FRESH",
+      "c": "w"
+     },
+     {
+      "t": "EVERY MORNING",
+      "c": "g",
+      "at": "beautiful"
+     }
+    ],
+    "items": [
+     {
+      "label": "Fresh bread",
+      "icon": "star",
+      "at": "bread"
+     },
+     {
+      "label": "Warm pastries",
+      "icon": "check",
+      "at": "pastries"
+     },
+     {
+      "label": "Perfect coffee",
+      "icon": "zap",
+      "at": "coffee"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "but you're baking",
+    "bg": "red",
+    "echo": "BUSY",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "SUNRISE",
+      "c": "w"
+     },
+     {
+      "t": "TO CLOSE",
+      "c": "r",
+      "at": "close"
+     }
+    ],
+    "top": 680,
+    "size": 160,
+    "icon": "clock",
+    "icon_at": "sunrise"
+   },
+   {
+    "type": "headline",
+    "at": "there's no time",
+    "bg": "red",
+    "echo": "NO TIME",
+    "lines": [
+     {
+      "t": "NO TIME",
+      "c": "w"
+     },
+     {
+      "t": "TO FILM",
+      "c": "r",
+      "at": "film"
+     },
+     {
+      "t": "OR EDIT",
+      "c": "r",
+      "at": "edit"
+     }
+    ],
+    "top": 620,
+    "size": 140,
+    "icon": "camera",
+    "icon_at": "film"
+   },
+   {
+    "type": "phone",
+    "at": "so your instagram",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Your Instagram",
+    "lines": [
+     {
+      "t": "PAGE GOES",
+      "c": "w"
+     },
+     {
+      "t": "QUIET",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "label": "NO GROWTH",
+    "label_c": "r",
+    "label_at": "scroll"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI VIDEO",
+      "c": "w"
+     },
+     {
+      "t": "SYSTEM",
+      "c": "y",
+      "at": "change"
+     },
+     {
+      "t": "FOR CAFES",
+      "c": "g",
+      "at": "that"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "bot",
+    "icon_at": "change"
+   },
+   {
+    "type": "flow",
+    "at": "first",
+    "bg": "teal",
+    "echo": "LEARN",
+    "kicker": "STEP ONE",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR MENU",
+      "c": "y",
+      "at": "menu"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your menu",
+      "icon": "briefcase",
+      "at": "menu"
+     },
+     {
+      "label": "Your style",
+      "icon": "star",
+      "at": "style"
+     },
+     {
+      "label": "Your customers",
+      "icon": "users",
+      "at": "customers"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next",
+    "bg": "purple",
+    "echo": "SCRIPT",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "SCRIPTS FOR",
+      "c": "w"
+     },
+     {
+      "t": "CUSTOMERS",
+      "c": "y",
+      "at": "customers"
+     }
+    ],
+    "label": "THEIR QUESTIONS",
+    "label_c": "y",
+    "label_at": "ask"
+   },
+   {
+    "type": "hub",
+    "at": "then it edits",
+    "bg": "navy",
+    "echo": "EDIT",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "automatically"
+     }
+    ],
+    "center": "New reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Motion graphics",
+      "icon": "layers",
+      "at": "motion"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every reel",
+    "bg": "blue",
+    "echo": "NEW",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "EVERY REEL",
+      "c": "w"
+     },
+     {
+      "t": "IS NEW",
+      "c": "y",
+      "at": "new"
+     }
+    ],
+    "label": "MADE FOR YOU",
+    "label_c": "g",
+    "label_at": "cafe"
+   },
+   {
+    "type": "timeline",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "twenty"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "users",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "you see",
+    "bg": "navy",
+    "echo": "GROW",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth Dashboard",
+    "lines": [
+     {
+      "t": "TRACK IT ALL",
+      "c": "w"
+     },
+     {
+      "t": "ONE PLATFORM",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "ALL IN ONE",
+    "label_c": "g",
+    "label_at": "dashboard"
+   },
+   {
+    "type": "headline",
+    "at": "so you keep",
+    "bg": "teal",
+    "echo": "FOCUS",
+    "lines": [
+     {
+      "t": "YOU BAKE",
+      "c": "w",
+      "at": "baking"
+     },
+     {
+      "t": "PAGE WORKS",
+      "c": "g",
+      "at": "working"
+     }
+    ],
+    "top": 700,
+    "size": 160,
+    "icon": "check",
+    "icon_at": "working"
+   },
+   {
+    "type": "branch",
+    "at": "need an ordering",
+    "bg": "purple",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "root": {
+     "label": "Your cafe",
+     "icon": "rocket"
+    },
+    "children": [
+     {
+      "label": "Ordering site",
+      "icon": "globe",
+      "at": "ordering"
+     },
+     {
+      "label": "Custom app",
+      "icon": "app",
+      "at": "app"
+     },
+     {
+      "label": "Any software",
+      "icon": "code",
+      "at": "build"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready for",
+    "bg": "blue",
+    "echo": "FRESH",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "BUSIER",
+      "c": "w"
+     },
+     {
+      "t": "COUNTER",
+      "c": "y",
+      "at": "counter"
+     }
+    ],
+    "word": "FRESH"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "category": "mlm",
+  "title": "MLM Commission Software | Automatic Payouts for Binary, Unilevel & Matrix Plans",
+  "cta": "PAYOUT",
+  "script": "[confident] Most MLM companies make this one mistake with their commissions. [curious] Stay till the end, here's the fix. They run payouts on spreadsheets. Every week, someone copies numbers by hand, checks every downline, and hopes nothing breaks. One small error, and a leader gets paid wrong. Trust drops fast, and good people leave. [confident] Here's how we fix that. We build custom MLM software around your exact plan. Binary, unilevel, matrix, or your own custom plan. First, every new member joins the genealogy tree automatically. Next, the system calculates commissions for every level, the same way every time. Then, each member sees their own dashboard, with their team, their sales, and their earnings report. [warm] Your admin team gets clear reports in one place, without the late nights. Need a website, a member back office, or a mobile app too? We build that as well. And we can run your social media with AI, so new reels go out twenty-four seven. One team, from idea to launch. [excited] Ready to stop the spreadsheet stress? Send us a message with the word PAYOUT, and let's build your system together.",
+  "scenes": [],
+  "caption": "Still running MLM commissions on spreadsheets? 📊\nOne small error and a leader gets paid wrong. We build custom MLM software around your exact compensation plan, so payouts are calculated automatically.\n\n✅ Binary, unilevel, matrix or custom plans\n✅ Genealogy tree that updates automatically\n✅ Member dashboards with team, sales and earnings reports\n✅ Websites, back offices and mobile apps from one team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"PAYOUT\" to get started.\n🌐 autosocialmediamarketing.com\n\nMLM software | MLM commission software | network marketing software | binary MLM software | custom software development\n\n#MLMSoftware #NetworkMarketing #DirectSales #CustomSoftware #MLM",
+  "words": 184,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
