@@ -1,10 +1,104 @@
 [
- {"file": "cover_s4p1", "cover": true, "ep": "cartoon/s4p1.json", "series": "🌏 দূর পরবাসে", "bg": "village", "tint": "dusk",
-  "l1": "মেয়েকে কথা", "l2": "দিয়ে গেল বাবা", "l3": "তারপর লকডাউন 💔", "badge": "পর্ব ১",
-  "chars": [{"c": "mitu", "x": 300, "y": 2060, "s": 1.25, "face": "cry", "prop": "photo"},
-            {"c": "aziz", "x": 790, "y": 2140, "s": 1.45, "face": "sad", "flip": true, "bag": true}]},
- {"file": "thumbnail_s4p1", "ep": "cartoon/s4p1.json", "bg": "village", "tint": "dusk",
-  "l1": "মেয়েকে কথা", "l2": "দিয়ে গেল বাবা", "l3": "তারপর লকডাউন 💔", "badge": "পর্ব ১",
-  "chars": [{"c": "mitu", "x": 830, "y": 860, "s": 0.58, "face": "cry", "prop": "photo"},
-            {"c": "aziz", "x": 1090, "y": 900, "s": 0.72, "face": "sad", "flip": true, "bag": true}]}
+ {
+  "file": "cover_s4p1",
+  "cover": true,
+  "ep": "cartoon/s4p1.json",
+  "series": "🌏 দূর পরবাসে",
+  "bg": "village",
+  "tint": "dusk",
+  "l1": "মেয়েকে কথা",
+  "l2": "দিয়ে গেল বাবা",
+  "l3": "তারপর লকডাউন 💔",
+  "badge": "পর্ব ১",
+  "chars": [
+   {
+    "c": "mitu",
+    "x": 300,
+    "y": 2060,
+    "s": 1.25,
+    "face": "cry",
+    "prop": "photo"
+   },
+   {
+    "c": "aziz",
+    "x": 790,
+    "y": 2140,
+    "s": 1.45,
+    "face": "sad",
+    "flip": true,
+    "bag": true
+   }
+  ]
+ },
+ {
+  "file": "thumbnail_s4p1",
+  "ep": "cartoon/s4p1.json",
+  "bg": "village",
+  "tint": "dusk",
+  "l1": "মেয়েকে কথা",
+  "l2": "দিয়ে গেল বাবা",
+  "l3": "তারপর লকডাউন 💔",
+  "badge": "পর্ব ১",
+  "chars": [
+   {
+    "c": "mitu",
+    "x": 830,
+    "y": 860,
+    "s": 0.58,
+    "face": "cry",
+    "prop": "photo"
+   },
+   {
+    "c": "aziz",
+    "x": 1090,
+    "y": 900,
+    "s": 0.72,
+    "face": "sad",
+    "flip": true,
+    "bag": true
+   }
+  ]
+ },
+ {
+  "file": "cover_s4p2",
+  "cover": true,
+  "ep": "cartoon/s4p2.json",
+  "series": "🌏 দূর পরবাসে",
+  "bg": "site",
+  "tint": "dusk",
+  "l1": "মায়ের জানাজা",
+  "l2": "দেখল ফোনে",
+  "l3": "৩২টা মিসড কল 💔",
+  "badge": "পর্ব ২",
+  "chars": [
+   {
+    "c": "aziz",
+    "x": 540,
+    "y": 2120,
+    "s": 1.5,
+    "face": "cry",
+    "prop": "phone"
+   }
+  ]
+ },
+ {
+  "file": "thumbnail_s4p2",
+  "ep": "cartoon/s4p2.json",
+  "bg": "site",
+  "tint": "dusk",
+  "l1": "মায়ের জানাজা",
+  "l2": "দেখল ফোনে",
+  "l3": "৩২টা মিসড কল 💔",
+  "badge": "পর্ব ২",
+  "chars": [
+   {
+    "c": "aziz",
+    "x": 960,
+    "y": 900,
+    "s": 0.75,
+    "face": "cry",
+    "prop": "phone"
+   }
+  ]
+ }
 ]
