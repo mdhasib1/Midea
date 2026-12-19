@@ -108,5 +108,63 @@
     "outfit": "work"
    }
   ]
+ },
+ {
+  "file": "cover_s3p3",
+  "cover": true,
+  "series": "🌏 দূর পরবাসে",
+  "ep": "cartoon/s3p3.json",
+  "bg": "room",
+  "tint": "day",
+  "l1": "বিয়ের ছবিতে",
+  "l2": "একটা খালি",
+  "l3": "চেয়ার 😭",
+  "badge": "শেষ পর্ব",
+  "chars": [
+   {
+    "c": "ruma",
+    "x": 300,
+    "y": 2080,
+    "s": 1.35,
+    "face": "cry"
+   },
+   {
+    "c": "sumon",
+    "x": 790,
+    "y": 2140,
+    "s": 1.45,
+    "face": "cry",
+    "prop": "photo",
+    "flip": true
+   }
+  ]
+ },
+ {
+  "file": "thumbnail_s3p3",
+  "ep": "cartoon/s3p3.json",
+  "bg": "room",
+  "tint": "day",
+  "l1": "বিয়ের ছবিতে",
+  "l2": "একটা খালি",
+  "l3": "চেয়ার 😭",
+  "badge": "শেষ পর্ব",
+  "chars": [
+   {
+    "c": "ruma",
+    "x": 820,
+    "y": 860,
+    "s": 0.62,
+    "face": "cry"
+   },
+   {
+    "c": "sumon",
+    "x": 1090,
+    "y": 900,
+    "s": 0.72,
+    "face": "cry",
+    "prop": "photo",
+    "flip": true
+   }
+  ]
  }
 ]
