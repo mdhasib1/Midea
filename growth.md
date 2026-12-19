@@ -206,3 +206,11 @@ Source: Buffer list_posts (both pages, sent 12-12 → 12-19 08:30, includeMetric
 - Comments (Windsor, last 3 days): none returned. Messenger not checked (#200 as before). No new error posts since 12-14.
 - No post this run (2 videos/day rule: only 13:00/21:00 slots).
 - Works: online-shop owner call-outs (type 2) keep reaching 100-250. Doesn't: mistake-hook reels on BA mostly under 10; regular school videos under 12. Prefer an online-shop call-out (not order confirmation, used 12-18) for today's 13:00 BA reel if the duplicate check allows.
+
+## 2026-12-19 20:25 check (Dhaka)
+- **Facebook Biznessatlas** (last 24 h): 12-18 21:00 talk-time pricing mistake hook (116) reach 8, 1 reaction; 12-19 13:00 restaurant call-out (117) reach 0 so far. 7-day best: 12-14 09:00 setup myth (424), 12-13 09:00 online-shop call-out (253), 12-16 21:00 dashboard online-shop call-out (223), 12-15 09:00 coaching class-time calls (223), 12-17 09:00 bilingual online-shop call-out (214). Worst: 12-17 11:00 one-person calls (1), 12-17 13:00 coaching dues (1), 12-19 13:00 restaurant (0 so far).
+- **Facebook Schoolmanagementbd** (last 24 h): 12-18 21:30 ID card (122) reach 1; 12-19 13:30 marksheet (123) reach 0 so far. 7-day best: owner's free-offer posts 12-13 (125, 27), 12-17 09:30 dues list (11). Regular school reels stay under 12.
+- Followers (Windsor page_follows): Biznessatlas 61 → 60 → 60; Schoolmanagementbd 23 → 29 → 30.
+- Comments (last 3 days): none. Messenger: still #200 (pages_messaging).
+- Works: BA reels that open with "অনলাইন শপের মালিক ভাই" / online-shop angle (110-224 reach). Doesn't: BA reels since 12-17 11:00 except 12-18 13:00 online-shop (110) are all under 10 reach; restaurant/coaching/pricing angles are not getting distribution now.
+- This run: BA 21:00 #118 abandoned cart (online-shop angle), School 21:30 #124 college principal / teachers' time.
