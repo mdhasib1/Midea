@@ -127,6 +127,18 @@
    "buffer_asset": "6b261cae443dbef9c09aa24b",
    "flow_id": "GvsGvnUWKw3KnGLoT6nH",
    "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB (task rule): dialogue retold by narrator, Haroon line direct. Story 3 complete."
+  },
+  {
+   "story_id": 4,
+   "part": 2,
+   "track": "probashi1",
+   "slot": "2026-12-19 21:00",
+   "file": "posts/cartoon/s4p2-silent.mp4",
+   "instagram_post": "6b268cc84100e28c116117ff",
+   "youtube_post": null,
+   "buffer_asset": "6b268cc1c4a862433b97b9e3",
+   "flow_id": "7NYrRTFE3gcHYseh5N6L",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Rooftop shot swapped to site (rooftop bg is always night)."
   }
  ],
  "tracks": {
@@ -135,7 +147,8 @@
    "story_id": 4,
    "parts_total": 3,
    "posted": [
-    1
+    1,
+    2
    ],
    "title": "মিতুর আব্বা",
    "country": "Malaysia",
