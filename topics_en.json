@@ -29871,5 +29871,474 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 63,
+  "category": "growth",
+  "title": "Landscaping & Lawn Care Marketing | AI Social Media Management & Automatic Reels for Landscapers",
+  "cta": "LAWN",
+  "script": "[confident] Landscapers and lawn care pros, this one's for you. [curious] Stay till the end, here's the fix. You mow, plant, and haul from sunrise until late. Then your Instagram sits there, empty for months. Homeowners in your area scroll past, and they never see your work. Your best yards stay hidden. [confident] Here's how we fix that. We use AI to manage your social media from one platform. First, we learn your business, your services, and what your customers really want. Next, the system creates new reels around those needs, with scripts, voiceover, captions, and music. Then, every reel is edited automatically and posted for you, twenty-four seven, on Instagram, Facebook, TikTok, and YouTube. [warm] You open one dashboard and see your followers, your engagement, and your new leads. Your page grows, more homeowners find you, and your business grows with it. Need a new website or a quote request app too? We build that as well. One team, from idea to launch. [excited] Ready to show your work while you're out on the job? Send us a message with the word LAWN, and let's grow your business together.",
+  "scenes": [],
+  "caption": "Landscaper with an empty Instagram feed? 🌿\nYou're out on the job all day, so social media gets skipped. We use AI to create new reels around your business and your customers' needs, edit them automatically and post them for you 24/7.\n\n✅ New reels with scripts, voiceover, captions and music\n✅ Automatic video editing\n✅ Automatic posting to Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"LAWN\" to get started.\n🌐 autosocialmediamarketing.com\n\nlandscaping marketing | lawn care marketing | AI social media management | social media automation | landscaping business growth\n\n#LandscapingBusiness #LawnCare #LandscapingMarketing #SocialMediaMarketing #SmallBusinessMarketing",
+  "words": 185,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "LAWN CARE PROS",
+    "bg": "red",
+    "echo": "LAWN",
+    "icon": "users",
+    "lines": [
+     {
+      "t": "LANDSCAPERS",
+      "c": "w"
+     },
+     {
+      "t": "THIS IS YOU",
+      "c": "y"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "timeline",
+    "at": "you mow",
+    "bg": "red",
+    "echo": "BUSY",
+    "lines": [
+     {
+      "t": "YOUR DAY",
+      "c": "w"
+     },
+     {
+      "t": "IS FULL",
+      "c": "r",
+      "at": "late"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Mow",
+      "icon": "tool",
+      "at": "mow"
+     },
+     {
+      "label": "Plant",
+      "icon": "star",
+      "at": "plant"
+     },
+     {
+      "label": "Haul",
+      "icon": "briefcase",
+      "at": "haul"
+     },
+     {
+      "label": "No posts",
+      "icon": "x",
+      "at": "instagram"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then your",
+    "bg": "red",
+    "echo": "EMPTY",
+    "screen": "dashboard",
+    "kpis": [
+     "Posts",
+     "Reach",
+     "Leads"
+    ],
+    "title": "Your Page",
+    "lines": [
+     {
+      "t": "EMPTY",
+      "c": "w"
+     },
+     {
+      "t": "FOR MONTHS",
+      "c": "r",
+      "at": "months"
+     }
+    ],
+    "label": "NO POSTS",
+    "label_c": "r",
+    "label_at": "empty",
+    "flat": true
+   },
+   {
+    "type": "headline",
+    "at": "homeowners",
+    "bg": "red",
+    "echo": "SCROLL",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY SCROLL",
+      "c": "w"
+     },
+     {
+      "t": "RIGHT PAST",
+      "c": "r",
+      "at": "past"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "x",
+    "icon_at": "never"
+   },
+   {
+    "type": "headline",
+    "at": "your best",
+    "bg": "red",
+    "echo": "HIDDEN",
+    "lines": [
+     {
+      "t": "BEST YARDS",
+      "c": "w"
+     },
+     {
+      "t": "HIDDEN",
+      "c": "r",
+      "at": "hidden"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "lock",
+    "icon_at": "hidden"
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     }
+    ],
+    "top": 660,
+    "size": 160,
+    "icon": "bot",
+    "icon_at": "ai",
+    "pills": [
+     {
+      "t": "One platform",
+      "icon": "layers",
+      "at": "platform"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "first",
+    "bg": "teal",
+    "echo": "LEARN",
+    "lines": [
+     {
+      "t": "WE LEARN",
+      "c": "w"
+     },
+     {
+      "t": "YOUR BUSINESS",
+      "c": "y",
+      "at": "business"
+     }
+    ],
+    "center": "Your business",
+    "center_icon": "target",
+    "nodes": [
+     {
+      "label": "Services",
+      "icon": "tool",
+      "at": "services"
+     },
+     {
+      "label": "Customers",
+      "icon": "users",
+      "at": "customers"
+     },
+     {
+      "label": "What they want",
+      "icon": "bulb",
+      "at": "want"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "next",
+    "echo": "CREATE",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "MADE FOR YOU",
+      "c": "y",
+      "at": "needs"
+     }
+    ],
+    "items": [
+     {
+      "label": "Scripts",
+      "icon": "pen",
+      "at": "scripts"
+     },
+     {
+      "label": "Voiceover",
+      "icon": "mic",
+      "at": "voiceover"
+     },
+     {
+      "label": "Captions",
+      "icon": "message",
+      "at": "captions"
+     },
+     {
+      "label": "Music",
+      "icon": "music",
+      "at": "music"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "then every",
+    "bg": "navy",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "EDITING",
+      "c": "y",
+      "at": "edited"
+     }
+    ],
+    "label": "AUTOMATIC",
+    "label_c": "g",
+    "label_at": "automatically"
+   },
+   {
+    "type": "flow",
+    "at": "posted for",
+    "bg": "blue",
+    "echo": "24/7",
+    "kicker": "POSTED 24/7",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "play",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "you open",
+    "bg": "teal",
+    "echo": "DASH",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Growth",
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "NEW LEADS",
+    "label_c": "g",
+    "label_at": "leads"
+   },
+   {
+    "type": "branch",
+    "at": "your page",
+    "bg": "green",
+    "echo": "GROW",
+    "lines": [
+     {
+      "t": "YOUR BUSINESS",
+      "c": "w"
+     },
+     {
+      "t": "GROWS",
+      "c": "g",
+      "at": "grows"
+     }
+    ],
+    "root": {
+     "label": "Your page",
+     "icon": "trend"
+    },
+    "children": [
+     {
+      "label": "Page grows",
+      "icon": "chart",
+      "at": "grows"
+     },
+     {
+      "label": "Homeowners find you",
+      "icon": "search",
+      "at": "find"
+     },
+     {
+      "label": "Business grows",
+      "icon": "rocket",
+      "at": "business"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "need a new",
+    "bg": "purple",
+    "echo": "WEB",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "WEBSITE &",
+      "c": "w"
+     },
+     {
+      "t": "QUOTE APP",
+      "c": "y",
+      "at": "quote"
+     }
+    ],
+    "label": "WE BUILD",
+    "label_c": "y",
+    "label_at": "build",
+    "title": "Quote Requests",
+    "live": "GET A QUOTE"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "LAWN",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "LAWN",
+      "c": "y",
+      "at": "word lawn"
+     }
+    ],
+    "word": "LAWN"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "category": "software",
+  "title": "Custom Employee Scheduling Software | Shift Planning & Time Tracking App for Small Business",
+  "cta": "SHIFT",
+  "script": "[confident] Most service businesses make this mistake with their staff schedule. [curious] Stay till the end, here's the fix. Shifts live in group texts, paper sheets, and three different apps. Someone misses a shift, and nobody knows until the customer calls. Hours are typed by hand, and payroll takes a whole day. [confident] Here's how we fix that. We build custom scheduling and time tracking software, made around your business. First, we learn how your team works, your shifts, and your rules. Next, we design one simple web app your managers and staff really use. Managers build the schedule in minutes and send it to every phone. Staff clock in and out from their phone, and swap shifts with one tap. Every hour is tracked automatically and ready for payroll. [warm] You open one dashboard and see who is working, who is late, and where you need help. It works on phones, tablets, and computers, and it can connect with the tools you already use. One team, from idea to launch. [excited] Ready to stop chasing shifts? Send us a message with the word SHIFT, and let's build your app together.",
+  "scenes": [],
+  "caption": "Still running your staff schedule in group texts? 📅\nShifts get missed and payroll takes all day. We build custom scheduling and time tracking software around how your team really works.\n\n✅ Build and send the schedule to every phone\n✅ Clock in, clock out and shift swaps from the phone\n✅ Hours tracked automatically for payroll\n✅ One dashboard for who is working and who is late\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SHIFT\" to get started.\n🌐 autosocialmediamarketing.com\n\nemployee scheduling software | custom time tracking app | shift scheduling app for small business | custom software development | workforce management software\n\n#EmployeeScheduling #CustomSoftware #SmallBusinessOwner #WebAppDevelopment #BusinessAutomation",
+  "words": 186,
+  "brand": "en",
+  "hook_type": 3
  }
 ]
