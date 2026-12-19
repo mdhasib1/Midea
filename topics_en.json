@@ -29382,5 +29382,494 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 62,
+  "category": "mlm",
+  "title": "Custom MLM Software | Built Around Your Compensation Plan for New MLM Companies",
+  "cta": "PLAN",
+  "script": "[confident] Most new MLM companies make this mistake before launch. [curious] Stay till the end, here's the fix. They buy ready-made software, then bend their plan to fit it. The bonus you designed? Cut. The rank rules? Changed. Your leaders notice, and the plan you promised starts to feel different. [confident] Here's the better way. We build custom MLM software around your plan, not the other way around. First, we map your compensation plan, step by step. Binary, unilevel, matrix, or something totally your own. Next, we build the genealogy tree, so every new member lands in the right place automatically. Then, the system calculates commissions for every level, exactly the way you designed them. Each member gets a dashboard with their team, their sales, and their reports. And your admin panel shows everything in one place. Need a company website, a member back office, or a mobile app? We build that too. Plus, AI social media that posts new reels twenty-four seven. One team, from idea to launch. [excited] Ready to launch your plan the way you designed it? Send us a message with the word PLAN, and let's build it together.",
+  "scenes": [],
+  "caption": "Bending your MLM plan to fit ready-made software? ⚠️\nThat's how bonuses get cut and rank rules change before you even launch. We build custom MLM software around your exact compensation plan.\n\n✅ Binary, unilevel, matrix or your own custom plan\n✅ Genealogy tree that places every new member automatically\n✅ Commissions calculated for every level, your way\n✅ Member dashboards, admin reports, website and mobile app from one team\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"PLAN\" to get started.\n🌐 autosocialmediamarketing.com\n\ncustom MLM software | MLM software development | network marketing software | compensation plan software | MLM startup\n\n#MLMSoftware #NetworkMarketing #DirectSelling #CustomSoftware #MLMBusiness",
+  "words": 189,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "NEW MLM",
+      "c": "w"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "phone",
+    "at": "they buy",
+    "bg": "red",
+    "echo": "BOXED",
+    "screen": "list",
+    "title": "Ready-made MLM",
+    "rows": [
+     "Fixed plan",
+     "No custom bonus",
+     "Rank rules locked",
+     "Bend to fit"
+    ],
+    "lines": [
+     {
+      "t": "READY-MADE",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "r",
+      "at": "software"
+     }
+    ],
+    "label": "ONE SIZE",
+    "label_c": "r",
+    "label_at": "bend",
+    "flat": true
+   },
+   {
+    "type": "cards",
+    "at": "the bonus",
+    "echo": "CUT",
+    "lines": [
+     {
+      "t": "WHAT YOU",
+      "c": "w"
+     },
+     {
+      "t": "LOSE",
+      "c": "r",
+      "at": "cut"
+     }
+    ],
+    "items": [
+     {
+      "label": "Bonus: cut",
+      "icon": "x",
+      "at": "cut"
+     },
+     {
+      "label": "Rank rules: changed",
+      "icon": "x",
+      "at": "changed"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "your leaders",
+    "bg": "red",
+    "echo": "TRUST",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "LEADERS",
+      "c": "w"
+     },
+     {
+      "t": "NOTICE",
+      "c": "r",
+      "at": "notice"
+     }
+    ],
+    "top": 680,
+    "size": 160,
+    "icon": "users",
+    "icon_at": "leaders"
+   },
+   {
+    "type": "headline",
+    "at": "here's the better",
+    "bg": "blue",
+    "echo": "MLM",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM MLM",
+      "c": "w"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "y",
+      "at": "software"
+     }
+    ],
+    "top": 660,
+    "size": 150,
+    "icon": "code",
+    "icon_at": "software"
+   },
+   {
+    "type": "headline",
+    "at": "not the other",
+    "bg": "teal",
+    "echo": "YOURS",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR PLAN",
+      "c": "g",
+      "at": "around"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "target",
+    "icon_at": "around"
+   },
+   {
+    "type": "flow",
+    "at": "first",
+    "bg": "navy",
+    "echo": "MAP",
+    "kicker": "STEP BY STEP",
+    "lines": [
+     {
+      "t": "MAP YOUR",
+      "c": "w"
+     },
+     {
+      "t": "PLAN",
+      "c": "y",
+      "at": "plan"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Your plan",
+      "icon": "wallet",
+      "at": "compensation"
+     },
+     {
+      "label": "Step by step",
+      "icon": "layers",
+      "at": "step"
+     },
+     {
+      "label": "Mapped",
+      "icon": "check",
+      "at": "binary"
+     }
+    ]
+   },
+   {
+    "type": "branch",
+    "at": "binary",
+    "bg": "purple",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "ANY",
+      "c": "w"
+     },
+     {
+      "t": "PLAN",
+      "c": "y",
+      "at": "matrix"
+     }
+    ],
+    "root": {
+     "label": "Your plan",
+     "icon": "wallet"
+    },
+    "children": [
+     {
+      "label": "Binary",
+      "icon": "network",
+      "at": "binary"
+     },
+     {
+      "label": "Unilevel",
+      "icon": "layers",
+      "at": "unilevel"
+     },
+     {
+      "label": "Matrix",
+      "icon": "database",
+      "at": "matrix"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Your own",
+      "at": "own"
+     }
+    ]
+   },
+   {
+    "type": "tree",
+    "at": "next",
+    "bg": "navy",
+    "echo": "TREE",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "GENEALOGY",
+      "c": "y",
+      "at": "genealogy"
+     }
+    ],
+    "root": "You",
+    "at_l2": "member",
+    "at_l3": "place",
+    "features": [
+     {
+      "label": "New member",
+      "icon": "users",
+      "at": "member"
+     },
+     {
+      "label": "Right place",
+      "icon": "check",
+      "at": "automatically"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "then the system",
+    "bg": "teal",
+    "echo": "PAY",
+    "lines": [
+     {
+      "t": "COMMISSIONS",
+      "c": "w"
+     },
+     {
+      "t": "YOUR WAY",
+      "c": "y",
+      "at": "designed"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Sales",
+      "icon": "cart",
+      "at": "calculates"
+     },
+     {
+      "label": "Every level",
+      "icon": "layers",
+      "at": "level"
+     },
+     {
+      "label": "Your rules",
+      "icon": "target",
+      "at": "exactly"
+     },
+     {
+      "label": "Paid right",
+      "icon": "check",
+      "at": "designed"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "each member",
+    "bg": "blue",
+    "echo": "DASH",
+    "lines": [
+     {
+      "t": "MEMBER",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "center": "Member",
+    "center_icon": "users",
+    "nodes": [
+     {
+      "label": "Team",
+      "icon": "network",
+      "at": "team"
+     },
+     {
+      "label": "Sales",
+      "icon": "cart",
+      "at": "sales"
+     },
+     {
+      "label": "Reports",
+      "icon": "chart",
+      "at": "reports"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and your admin",
+    "bg": "navy",
+    "echo": "ADMIN",
+    "screen": "dashboard",
+    "kpis": [
+     "Members",
+     "Commissions",
+     "Reports"
+    ],
+    "title": "Admin Panel",
+    "lines": [
+     {
+      "t": "ADMIN",
+      "c": "w"
+     },
+     {
+      "t": "PANEL",
+      "c": "y",
+      "at": "panel"
+     }
+    ],
+    "label": "ONE PLACE",
+    "label_c": "g",
+    "label_at": "place"
+   },
+   {
+    "type": "cards",
+    "at": "need a company",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "WE BUILD",
+      "c": "w"
+     },
+     {
+      "t": "THAT TOO",
+      "c": "y",
+      "at": "build"
+     }
+    ],
+    "items": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "website"
+     },
+     {
+      "label": "Back office",
+      "icon": "layout",
+      "at": "back"
+     },
+     {
+      "label": "Mobile app",
+      "icon": "app",
+      "at": "mobile"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "plus",
+    "bg": "blue",
+    "echo": "REELS",
+    "screen": "reels",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "g",
+    "label_at": "seven"
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO LAUNCH",
+      "c": "y",
+      "at": "idea"
+     }
+    ],
+    "top": 700,
+    "size": 140,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "phone",
+    "at": "ready to",
+    "bg": "blue",
+    "echo": "PLAN",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "PLAN",
+      "c": "y",
+      "at": "word"
+     }
+    ],
+    "word": "PLAN"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
