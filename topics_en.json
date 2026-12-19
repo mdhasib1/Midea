@@ -28436,5 +28436,509 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 60,
+  "category": "web",
+  "title": "Hair Salon Website Design | Fast Salon Websites With Online Booking That Fill Your Chairs",
+  "cta": "SALON",
+  "script": "[confident] Most hair salons make this one mistake with their website. [curious] Stay till the end, here's the fix. A client wants a fresh cut before the weekend. It's late at night, so they search on their phone. They find your salon. But your site is slow, your services are hard to find, and there's no way to book online. So they book with the salon down the street. [confident] Here's how we fix it. First, we plan your website around your services, your stylists, and the clients you want. Next, we design a fast, beautiful site that looks great on every phone. Then, we add online booking, a tap-to-call button, and a gallery of your best work. After that, every new booking lands in one dashboard, and automation sends reminders, day or night. [warm] You can update your hours and services yourself, right from your phone. Need more? We also create reels automatically and post them twenty-four seven, so more local clients find you. One team, from idea to launch. [excited] Ready for a website that fills your chairs? Send us a message with the word SALON, and let's build your website together.",
+  "scenes": [],
+  "caption": "Most hair salons make this website mistake. Is yours one of them? 💇\nClients search on their phones late at night, and they won't wait on a slow site. We design and build fast salon websites that make it easy to book online.\n\n✅ Fast, mobile-friendly salon website design\n✅ Online booking and a tap-to-call button\n✅ A gallery of your best work\n✅ Every booking in one dashboard with automatic reminders\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SALON\" to get started.\n🌐 autosocialmediamarketing.com\n\nsalon website design | hair salon booking website | salon marketing | web design for small business | web development USA\n\n#SalonOwner #HairSalon #SalonMarketing #WebDesign #SmallBusinessWebsite",
+  "words": 189,
+  "brand": "en",
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "MISTAKE",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "HAIR SALONS",
+      "c": "w"
+     },
+     {
+      "t": "ONE WEBSITE",
+      "c": "y"
+     },
+     {
+      "t": "MISTAKE",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "headline",
+    "at": "a client",
+    "bg": "red",
+    "echo": "CUT",
+    "kicker": "FRESH CUT",
+    "lines": [
+     {
+      "t": "BEFORE THE",
+      "c": "w",
+      "at": "before"
+     },
+     {
+      "t": "WEEKEND",
+      "c": "y",
+      "at": "weekend"
+     }
+    ],
+    "top": 680,
+    "size": 150,
+    "icon": "calendar",
+    "icon_at": "weekend"
+   },
+   {
+    "type": "phone",
+    "at": "it's late",
+    "bg": "red",
+    "echo": "SEARCH",
+    "screen": "list",
+    "title": "Hair salon near me",
+    "rows": [
+     "Salon A",
+     "Your salon",
+     "Salon B",
+     "Salon C"
+    ],
+    "lines": [
+     {
+      "t": "LATE NIGHT",
+      "c": "w",
+      "at": "late"
+     },
+     {
+      "t": "ON A PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "SEARCH",
+    "label_c": "y",
+    "label_at": "salon"
+   },
+   {
+    "type": "cards",
+    "at": "but",
+    "echo": "SLOW",
+    "lines": [
+     {
+      "t": "YOUR SITE",
+      "c": "w"
+     },
+     {
+      "t": "LETS THEM",
+      "c": "r",
+      "at": "services"
+     },
+     {
+      "t": "DOWN",
+      "c": "r",
+      "at": "book"
+     }
+    ],
+    "items": [
+     {
+      "label": "Slow site",
+      "icon": "clock",
+      "at": "slow"
+     },
+     {
+      "label": "Services hidden",
+      "icon": "layers",
+      "at": "services"
+     },
+     {
+      "label": "No online booking",
+      "icon": "x",
+      "at": "book"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "so they book",
+    "bg": "red",
+    "echo": "LOST",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "THEY BOOK",
+      "c": "w"
+     },
+     {
+      "t": "SOMEWHERE ELSE",
+      "c": "r",
+      "at": "street"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Finds your site",
+      "icon": "globe",
+      "at": "so"
+     },
+     {
+      "label": "Gives up",
+      "icon": "x",
+      "at": "book"
+     },
+     {
+      "label": "Books elsewhere",
+      "icon": "calendar",
+      "at": "street"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "here's how",
+    "bg": "blue",
+    "echo": "FIX",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "A WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "THAT BOOKS",
+      "c": "y",
+      "at": "fix"
+     },
+     {
+      "t": "CLIENTS",
+      "c": "g",
+      "at": "fix"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "target",
+    "icon_at": "fix"
+   },
+   {
+    "type": "hub",
+    "at": "first we plan",
+    "bg": "teal",
+    "echo": "PLAN",
+    "lines": [
+     {
+      "t": "BUILT AROUND",
+      "c": "w"
+     },
+     {
+      "t": "YOUR SALON",
+      "c": "y",
+      "at": "services"
+     }
+    ],
+    "center": "Your salon",
+    "center_icon": "star",
+    "nodes": [
+     {
+      "label": "Your services",
+      "icon": "cog",
+      "at": "services"
+     },
+     {
+      "label": "Your stylists",
+      "icon": "users",
+      "at": "stylists"
+     },
+     {
+      "label": "Your clients",
+      "icon": "target",
+      "at": "clients"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "next we design",
+    "bg": "blue",
+    "echo": "FAST",
+    "screen": "list",
+    "title": "Your Salon",
+    "rows": [
+     "Book online",
+     "Tap to call",
+     "Our services",
+     "Gallery"
+    ],
+    "lines": [
+     {
+      "t": "BEAUTIFUL",
+      "c": "w",
+      "at": "beautiful"
+     },
+     {
+      "t": "ON EVERY PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "label": "MOBILE",
+    "label_c": "g",
+    "label_at": "phone"
+   },
+   {
+    "type": "branch",
+    "at": "then we add",
+    "bg": "navy",
+    "echo": "BOOK",
+    "lines": [
+     {
+      "t": "EASY TO",
+      "c": "w"
+     },
+     {
+      "t": "BOOK YOU",
+      "c": "y",
+      "at": "booking"
+     }
+    ],
+    "root": {
+     "label": "Your website",
+     "icon": "globe"
+    },
+    "children": [
+     {
+      "label": "Online booking",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "Tap to call",
+      "icon": "phone",
+      "at": "tap"
+     },
+     {
+      "label": "Work gallery",
+      "icon": "image",
+      "at": "gallery"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "after that",
+    "bg": "teal",
+    "echo": "REMIND",
+    "lines": [
+     {
+      "t": "AUTO",
+      "c": "w"
+     },
+     {
+      "t": "REMINDERS",
+      "c": "g",
+      "at": "reminders"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New booking",
+      "icon": "calendar",
+      "at": "booking"
+     },
+     {
+      "label": "One dashboard",
+      "icon": "chart",
+      "at": "dashboard"
+     },
+     {
+      "label": "Auto reminders",
+      "icon": "zap",
+      "at": "reminders"
+     },
+     {
+      "label": "Day or night",
+      "icon": "clock",
+      "at": "night"
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "at": "you can update",
+    "echo": "UPDATE",
+    "lines": [
+     {
+      "t": "UPDATE IT",
+      "c": "w"
+     },
+     {
+      "t": "YOURSELF",
+      "c": "y",
+      "at": "yourself"
+     }
+    ],
+    "items": [
+     {
+      "label": "Hours",
+      "icon": "clock",
+      "at": "hours"
+     },
+     {
+      "label": "Services",
+      "icon": "layers",
+      "at": "services"
+     },
+     {
+      "label": "From your phone",
+      "icon": "phone",
+      "at": "phone"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "at": "need more",
+    "bg": "navy",
+    "echo": "24/7",
+    "lines": [
+     {
+      "t": "REELS MADE",
+      "c": "w",
+      "at": "reels"
+     },
+     {
+      "t": "POSTED 24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "steps": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Auto edit",
+      "icon": "pen",
+      "at": "automatically"
+     },
+     {
+      "label": "Posted 24/7",
+      "icon": "clock",
+      "at": "seven"
+     },
+     {
+      "label": "More clients",
+      "icon": "users",
+      "at": "clients"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "LAUNCH",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready for",
+    "bg": "purple",
+    "echo": "CHAIRS",
+    "lines": [
+     {
+      "t": "FILL YOUR",
+      "c": "w"
+     },
+     {
+      "t": "CHAIRS",
+      "c": "y",
+      "at": "chairs"
+     }
+    ],
+    "top": 680,
+    "size": 170,
+    "icon": "trend",
+    "icon_at": "chairs"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "SALON",
+      "c": "y",
+      "at": "salon"
+     }
+    ],
+    "word": "SALON"
+   },
+   {
+    "type": "outro"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "category": "video",
+  "title": "Med Spa Marketing | AI Video Editing & Automatic Instagram Reels Posted 24/7",
+  "cta": "GLOW",
+  "script": "[confident] Med spa owners, this one's for you. [curious] Stay till the end, here's the fix. You do amazing work for your clients every single day. But filming, editing, and posting reels takes hours you don't have. So your Instagram goes quiet, and new clients never see you. Sound familiar? [confident] Here's how we fix it. First, we learn your treatments, your team, and the clients you want to reach. Next, our AI writes scripts and creates new reels made around your clients' needs, with voiceover, motion graphics, captions, and music. Then, every video is edited automatically, so it looks clean, sharp, and professional. After that, your reels are scheduled and posted twenty-four seven on Instagram, Facebook, TikTok, and YouTube. [warm] And you can watch followers, engagement, and new leads grow in one simple dashboard. Need a website or custom software too? We build that as well. One team, from idea to launch, all in one platform. [excited] Ready to stay visible without filming every day? Send us a message with the word GLOW, and let's grow your med spa together.",
+  "scenes": [],
+  "caption": "Med spa owners, is your Instagram going quiet? ✨\nFilming and editing reels takes hours. We create new reels around your clients' needs, edit them automatically, and post them 24/7.\n\n✅ AI scripts, voiceover, motion graphics, captions and music\n✅ Automatic video editing\n✅ Automatic posting 24/7 on Instagram, Facebook, TikTok and YouTube\n✅ Followers, engagement and leads in one dashboard\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"GLOW\" to get started.\n🌐 autosocialmediamarketing.com\n\nmed spa marketing | AI video editing | social media automation | AI social media management | Instagram reels for med spas\n\n#MedSpa #MedSpaMarketing #AestheticsBusiness #SocialMediaMarketing #ReelsMarketing",
+  "words": 176,
+  "brand": "en",
+  "hook_type": 2
  }
 ]
