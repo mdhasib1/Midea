@@ -597,6 +597,17 @@
    "buffer_post_id": "6b25974a1b94594abeb0c5d6",
    "flow_id": "7JfY39b8uCH42Hs0vN10",
    "channel": "autosocialmediamarketing"
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "07:00",
+   "topic_id": 59,
+   "category": "automation",
+   "hook_type": 2,
+   "file": "posts/instagram/2026-12-19-07-en59.mp4",
+   "buffer_post_id": "6b25cfde6bf2cf66f5e36028",
+   "flow_id": "fnrKKZERLwXz68k4D7zn",
+   "channel": "autosocialmediamarketing"
   }
  ],
  "notices": {}
