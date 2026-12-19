@@ -27897,5 +27897,544 @@
     "type": "outro"
    }
   ]
+ },
+ {
+  "id": 59,
+  "category": "automation",
+  "title": "Wedding Planner Marketing | AI Social Media Management & Automatic Reels for Wedding Planners",
+  "cta": "WEDDING",
+  "script": "[confident] Wedding planners, this one's for you. [curious] Stay till the end, here's the fix. You plan every detail for your couples. You juggle vendors, venues and calls all week. And your Instagram? It goes quiet between weddings. No new reels. No behind the scenes clips. No posts when engaged couples are scrolling. So couples book the planner they see every day. [confident] Here's the fix. AI social media management that runs automatically. First, send us your event photos and a few notes. Next, our AI writes the script, adds a voiceover, motion graphics, captions and music. Then, a new reel is made around your style and your couples' questions. Every reel is scheduled and posted automatically, twenty-four seven, on Instagram, Facebook, TikTok and YouTube. And your dashboard tracks followers, engagement and leads in one place. You stay focused on planning beautiful days. [warm] Need a website too? We also build fast wedding websites and custom web apps. One team, from idea to launch. [excited] Ready to be the planner couples see every day? Send us a message with the word WEDDING, and let's grow your business.",
+  "scenes": [],
+  "caption": "Wedding planners, this one's for you 💍\nYou plan every detail for your couples, so your Instagram goes quiet between weddings. AI social media management keeps it posting automatically.\n\n✅ Send your event photos and a few notes\n✅ AI writes the script, voiceover, motion graphics, captions and music\n✅ New reels made around your style and your couples' questions\n✅ Posted automatically 24/7 on Instagram, Facebook, TikTok and YouTube\n✅ One dashboard for followers, engagement and leads\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"WEDDING\" to get started.\n🌐 autosocialmediamarketing.com\n\nwedding planner marketing | social media management for wedding planners | wedding business Instagram | AI social media management | wedding planner website design\n\n#WeddingPlanner #WeddingBusiness #SocialMediaMarketing #EventPlanner #MarketingAutomation",
+  "words": 182,
+  "brand": "en",
+  "hook_type": 2,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "WEDDING PLANNERS",
+    "bg": "blue",
+    "echo": "WEDDINGS",
+    "icon": "calendar",
+    "lines": [
+     {
+      "t": "WEDDING",
+      "c": "w"
+     },
+     {
+      "t": "PLANNERS",
+      "c": "y"
+     },
+     {
+      "t": "THIS IS YOU",
+      "c": "g"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "hub",
+    "at": "you plan every",
+    "bg": "teal",
+    "echo": "BUSY",
+    "lines": [
+     {
+      "t": "ALWAYS",
+      "c": "w"
+     },
+     {
+      "t": "BUSY",
+      "c": "y",
+      "at": "week"
+     }
+    ],
+    "center": "You",
+    "center_icon": "users",
+    "nodes": [
+     {
+      "label": "Couples",
+      "icon": "users",
+      "at": "couples"
+     },
+     {
+      "label": "Vendors",
+      "icon": "briefcase",
+      "at": "vendors"
+     },
+     {
+      "label": "Venues",
+      "icon": "globe",
+      "at": "venues"
+     },
+     {
+      "label": "Calls",
+      "icon": "phone",
+      "at": "calls"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and your instagram",
+    "bg": "red",
+    "echo": "QUIET",
+    "screen": "dashboard",
+    "flat": true,
+    "kpis": [
+     "Posts",
+     "Reach",
+     "Leads"
+    ],
+    "title": "Instagram",
+    "lines": [
+     {
+      "t": "GOES",
+      "c": "w"
+     },
+     {
+      "t": "QUIET",
+      "c": "r",
+      "at": "quiet"
+     }
+    ],
+    "label": "SILENT",
+    "label_c": "r",
+    "label_at": "weddings"
+   },
+   {
+    "type": "cards",
+    "at": "no new reels",
+    "echo": "MISSING",
+    "lines": [
+     {
+      "t": "NOTHING",
+      "c": "w"
+     },
+     {
+      "t": "POSTED",
+      "c": "r",
+      "at": "posts"
+     }
+    ],
+    "items": [
+     {
+      "label": "New reels",
+      "icon": "play",
+      "at": "reels"
+     },
+     {
+      "label": "Behind the scenes",
+      "icon": "camera",
+      "at": "behind"
+     },
+     {
+      "label": "Posts",
+      "icon": "image",
+      "at": "posts"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "so couples",
+    "bg": "red",
+    "echo": "COUPLES",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "COUPLES BOOK",
+      "c": "w"
+     },
+     {
+      "t": "WHO THEY SEE",
+      "c": "r",
+      "at": "see"
+     }
+    ],
+    "top": 660,
+    "size": 140,
+    "icon": "x",
+    "icon_at": "every"
+   },
+   {
+    "type": "headline",
+    "at": "here's the fix ai",
+    "bg": "blue",
+    "echo": "AI",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "AI SOCIAL",
+      "c": "w"
+     },
+     {
+      "t": "MEDIA",
+      "c": "y",
+      "at": "media"
+     },
+     {
+      "t": "AUTOMATIC",
+      "c": "g",
+      "at": "automatically"
+     }
+    ],
+    "top": 640,
+    "size": 140,
+    "icon": "bot",
+    "icon_at": "management"
+   },
+   {
+    "type": "flow",
+    "at": "first send",
+    "bg": "purple",
+    "echo": "START",
+    "kicker": "STEP 1",
+    "lines": [
+     {
+      "t": "SEND YOUR",
+      "c": "w"
+     },
+     {
+      "t": "PHOTOS",
+      "c": "y",
+      "at": "photos"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Photos",
+      "icon": "camera",
+      "at": "photos"
+     },
+     {
+      "label": "Notes",
+      "icon": "pen",
+      "at": "notes"
+     },
+     {
+      "label": "We start",
+      "icon": "rocket",
+      "at": "next"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "our ai writes",
+    "bg": "navy",
+    "echo": "EDIT",
+    "screen": "editor",
+    "lines": [
+     {
+      "t": "AI MAKES",
+      "c": "w"
+     },
+     {
+      "t": "THE REEL",
+      "c": "y",
+      "at": "voiceover"
+     }
+    ],
+    "label": "AUTO EDIT",
+    "label_c": "g",
+    "label_at": "motion"
+   },
+   {
+    "type": "branch",
+    "at": "then a new reel",
+    "bg": "teal",
+    "echo": "NEW",
+    "lines": [
+     {
+      "t": "NEW REELS",
+      "c": "w"
+     },
+     {
+      "t": "FOR YOU",
+      "c": "y",
+      "at": "style"
+     }
+    ],
+    "root": {
+     "label": "New reel",
+     "icon": "play"
+    },
+    "children": [
+     {
+      "label": "Your style",
+      "icon": "star",
+      "at": "style"
+     },
+     {
+      "label": "Couple questions",
+      "icon": "message",
+      "at": "questions"
+     },
+     {
+      "label": "Your events",
+      "icon": "calendar",
+      "at": "questions"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "every reel",
+    "bg": "blue",
+    "echo": "24/7",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "POSTED",
+      "c": "w"
+     },
+     {
+      "t": "24/7",
+      "c": "y",
+      "at": "seven"
+     }
+    ],
+    "label": "24/7",
+    "label_c": "y",
+    "label_at": "seven"
+   },
+   {
+    "type": "hub",
+    "at": "on instagram",
+    "bg": "navy",
+    "echo": "EVERYWHERE",
+    "lines": [
+     {
+      "t": "EVERY",
+      "c": "w"
+     },
+     {
+      "t": "PLATFORM",
+      "c": "y",
+      "at": "instagram"
+     }
+    ],
+    "center": "Your reel",
+    "center_icon": "play",
+    "nodes": [
+     {
+      "label": "Instagram",
+      "icon": "camera",
+      "at": "instagram"
+     },
+     {
+      "label": "Facebook",
+      "icon": "share",
+      "at": "facebook"
+     },
+     {
+      "label": "TikTok",
+      "icon": "music",
+      "at": "tiktok"
+     },
+     {
+      "label": "YouTube",
+      "icon": "play",
+      "at": "youtube"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "and your dashboard",
+    "bg": "teal",
+    "echo": "TRACK",
+    "screen": "dashboard",
+    "kpis": [
+     "Followers",
+     "Engagement",
+     "Leads"
+    ],
+    "title": "Dashboard",
+    "lines": [
+     {
+      "t": "TRACK",
+      "c": "w"
+     },
+     {
+      "t": "EVERYTHING",
+      "c": "y",
+      "at": "leads"
+     }
+    ],
+    "label": "LIVE",
+    "label_c": "g",
+    "label_at": "one place"
+   },
+   {
+    "type": "timeline",
+    "at": "you stay focused",
+    "bg": "purple",
+    "echo": "FOCUS",
+    "lines": [
+     {
+      "t": "YOU FOCUS",
+      "c": "w"
+     },
+     {
+      "t": "ON PLANNING",
+      "c": "g",
+      "at": "planning"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Photos",
+      "icon": "camera",
+      "at": "stay"
+     },
+     {
+      "label": "Reel",
+      "icon": "play",
+      "at": "focused"
+     },
+     {
+      "label": "Inquiry",
+      "icon": "message",
+      "at": "planning"
+     },
+     {
+      "label": "Big day",
+      "icon": "check",
+      "at": "days"
+     }
+    ]
+   },
+   {
+    "type": "hub",
+    "at": "need a website",
+    "bg": "blue",
+    "echo": "ALL IN ONE",
+    "lines": [
+     {
+      "t": "WEBSITE",
+      "c": "w"
+     },
+     {
+      "t": "TOO?",
+      "c": "y",
+      "at": "too"
+     }
+    ],
+    "center": "One team",
+    "center_icon": "rocket",
+    "nodes": [
+     {
+      "label": "Website",
+      "icon": "globe",
+      "at": "websites"
+     },
+     {
+      "label": "Web apps",
+      "icon": "code",
+      "at": "web apps"
+     },
+     {
+      "label": "AI social",
+      "icon": "bot",
+      "at": "one team"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "navy",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "SEEN",
+    "lines": [
+     {
+      "t": "BE THE ONE",
+      "c": "w"
+     },
+     {
+      "t": "THEY SEE",
+      "c": "y",
+      "at": "see"
+     },
+     {
+      "t": "EVERY DAY",
+      "c": "g",
+      "at": "day"
+     }
+    ],
+    "top": 640,
+    "size": 130,
+    "icon": "target",
+    "icon_at": "day"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "WEDDING",
+      "c": "y",
+      "at": "word"
+     }
+    ],
+    "word": "WEDDING"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
