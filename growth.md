@@ -197,3 +197,12 @@ Source: Buffer list_posts (both pages, sent 12-11 → 12-18 20:45, includeMetric
 - Comments (Windsor, last 3 days): none returned. Messenger not checked (#200 as before).
 - This run: 21:00 BA #116 (talk-time pricing, type-3 mistake hook) + 21:30 School #122 (smart ID card + fingerprint machine, new-year angle, type-2 call-out).
 - Works: online-shop owner call-outs. Doesn't: regular school videos (still under 10 reach); BA lost 2 followers today (small, watch).
+
+## 2026-12-19 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, sent 12-12 → 12-19 08:30, includeMetrics, refreshed 12-18 22:38 Dhaka) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (12-18): 13:00 order confirmation for online-shop owners (115) reach 110 / 113 impressions, 1 reaction, 1 share; 21:00 talk-time pricing mistake hook (116) reach 8, 1 reaction (~1.5 h old at refresh). 7-day best: 12-14 15:00 setup (424), 12-13 09:00 online-shop owners (253), 12-16 21:00 dashboard (223). Worst: 12-15 11:00 order cancellations mistake hook (1), 12-14 23:00 clinic serial (0), 12-14 11:00 payment reminders (0, Buffer error that day).
+- **Facebook Schoolmanagementbd** (12-18): 13:30 parent communication (121) reach 5; 21:30 smart ID card + fingerprint (122) reach 1 (fresh). 7-day best: owner's free-offer posts 12-13 (125, 27), 12-17 09:30 dues list (11). Worst: madrasa marks, class/subject analysis (1), 12-14 notice diary (0, Buffer error).
+- Followers (Windsor page_follows): Biznessatlas 61 (12-17) → 60 (12-18) → 61 (12-19); Schoolmanagementbd 23 → 28 → 23 (Windsor numbers jump; treat as ~23-28).
+- Comments (Windsor, last 3 days): none returned. Messenger not checked (#200 as before). No new error posts since 12-14.
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: online-shop owner call-outs (type 2) keep reaching 100-250. Doesn't: mistake-hook reels on BA mostly under 10; regular school videos under 12. Prefer an online-shop call-out (not order confirmation, used 12-18) for today's 13:00 BA reel if the duplicate check allows.
