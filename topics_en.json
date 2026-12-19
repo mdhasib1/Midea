@@ -30339,6 +30339,444 @@
   "caption": "Still running your staff schedule in group texts? 📅\nShifts get missed and payroll takes all day. We build custom scheduling and time tracking software around how your team really works.\n\n✅ Build and send the schedule to every phone\n✅ Clock in, clock out and shift swaps from the phone\n✅ Hours tracked automatically for payroll\n✅ One dashboard for who is working and who is late\n\nFor small businesses, coaches & brands in the USA 🇺🇸 and Canada 🇨🇦.\n👉 DM \"SHIFT\" to get started.\n🌐 autosocialmediamarketing.com\n\nemployee scheduling software | custom time tracking app | shift scheduling app for small business | custom software development | workforce management software\n\n#EmployeeScheduling #CustomSoftware #SmallBusinessOwner #WebAppDevelopment #BusinessAutomation",
   "words": 186,
   "brand": "en",
-  "hook_type": 3
+  "hook_type": 3,
+  "beats": [
+   {
+    "type": "hook",
+    "kicker": "THIS MISTAKE",
+    "bg": "red",
+    "echo": "SHIFTS",
+    "icon": "x",
+    "lines": [
+     {
+      "t": "ONE MISTAKE",
+      "c": "w"
+     },
+     {
+      "t": "WITH YOUR",
+      "c": "y"
+     },
+     {
+      "t": "STAFF PLAN",
+      "c": "r"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "stay till",
+    "bg": "navy",
+    "echo": "FIX",
+    "lines": [
+     {
+      "t": "STAY TILL",
+      "c": "w"
+     },
+     {
+      "t": "THE END",
+      "c": "y",
+      "at": "end"
+     }
+    ],
+    "top": 700,
+    "size": 170,
+    "icon": "bulb",
+    "icon_at": "fix"
+   },
+   {
+    "type": "cards",
+    "at": "shifts live",
+    "echo": "CHAOS",
+    "lines": [
+     {
+      "t": "SHIFTS",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "r",
+      "at": "group"
+     }
+    ],
+    "items": [
+     {
+      "label": "Group texts",
+      "icon": "message",
+      "at": "group"
+     },
+     {
+      "label": "Paper sheets",
+      "icon": "layers",
+      "at": "paper"
+     },
+     {
+      "label": "Three apps",
+      "icon": "app",
+      "at": "three"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "someone misses",
+    "bg": "red",
+    "echo": "MISSED",
+    "kicker": "THE PROBLEM",
+    "lines": [
+     {
+      "t": "MISSED",
+      "c": "w"
+     },
+     {
+      "t": "SHIFT",
+      "c": "r",
+      "at": "shift"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Shift missed",
+      "icon": "x",
+      "at": "misses"
+     },
+     {
+      "label": "Nobody knows",
+      "icon": "search",
+      "at": "nobody"
+     },
+     {
+      "label": "Customer calls",
+      "icon": "phone",
+      "at": "customer"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "hours are typed",
+    "bg": "red",
+    "echo": "PAYROLL",
+    "screen": "list",
+    "title": "Hours.xlsx",
+    "rows": [
+     "Mon: 8? 9?",
+     "Tue: ??",
+     "Total: ??"
+    ],
+    "lines": [
+     {
+      "t": "PAYROLL",
+      "c": "w"
+     },
+     {
+      "t": "ALL DAY",
+      "c": "r",
+      "at": "whole"
+     }
+    ],
+    "label": "BY HAND",
+    "label_c": "r",
+    "label_at": "hand"
+   },
+   {
+    "type": "headline",
+    "at": "here's how we fix",
+    "bg": "blue",
+    "echo": "SCHEDULE",
+    "kicker": "THE FIX",
+    "lines": [
+     {
+      "t": "CUSTOM",
+      "c": "w",
+      "at": "custom"
+     },
+     {
+      "t": "SCHEDULING",
+      "c": "y",
+      "at": "scheduling"
+     },
+     {
+      "t": "SOFTWARE",
+      "c": "g",
+      "at": "software"
+     }
+    ],
+    "top": 640,
+    "size": 130,
+    "icon": "code",
+    "icon_at": "made"
+   },
+   {
+    "type": "timeline",
+    "at": "first we learn",
+    "bg": "teal",
+    "echo": "BUILD",
+    "lines": [
+     {
+      "t": "BUILT FOR",
+      "c": "w"
+     },
+     {
+      "t": "YOUR TEAM",
+      "c": "y",
+      "at": "team"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Learn team",
+      "icon": "users",
+      "at": "learn"
+     },
+     {
+      "label": "Your rules",
+      "icon": "shield",
+      "at": "rules"
+     },
+     {
+      "label": "Design app",
+      "icon": "layout",
+      "at": "design"
+     },
+     {
+      "label": "Staff use it",
+      "icon": "check",
+      "at": "really use"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "managers build",
+    "bg": "navy",
+    "echo": "SEND",
+    "screen": "calendar",
+    "lines": [
+     {
+      "t": "SCHEDULE IN",
+      "c": "w"
+     },
+     {
+      "t": "MINUTES",
+      "c": "y",
+      "at": "minutes"
+     }
+    ],
+    "label": "EVERY PHONE",
+    "label_c": "g",
+    "label_at": "every phone"
+   },
+   {
+    "type": "hub",
+    "at": "staff clock",
+    "bg": "teal",
+    "echo": "TAP",
+    "lines": [
+     {
+      "t": "ONE TAP",
+      "c": "w"
+     },
+     {
+      "t": "FROM PHONE",
+      "c": "y",
+      "at": "phone"
+     }
+    ],
+    "center": "Staff app",
+    "center_icon": "phone",
+    "nodes": [
+     {
+      "label": "Clock in",
+      "icon": "clock",
+      "at": "clock in"
+     },
+     {
+      "label": "Clock out",
+      "icon": "check",
+      "at": "out"
+     },
+     {
+      "label": "Swap shifts",
+      "icon": "share",
+      "at": "swap"
+     }
+    ]
+   },
+   {
+    "type": "flow",
+    "at": "every hour",
+    "bg": "blue",
+    "echo": "HOURS",
+    "lines": [
+     {
+      "t": "HOURS",
+      "c": "w"
+     },
+     {
+      "t": "TRACKED",
+      "c": "g",
+      "at": "tracked"
+     }
+    ],
+    "steps": [
+     {
+      "label": "Clock in",
+      "icon": "clock",
+      "at": "every hour"
+     },
+     {
+      "label": "Auto tracked",
+      "icon": "zap",
+      "at": "automatically"
+     },
+     {
+      "label": "Payroll ready",
+      "icon": "wallet",
+      "at": "payroll"
+     }
+    ]
+   },
+   {
+    "type": "phone",
+    "at": "you open one",
+    "bg": "navy",
+    "echo": "LIVE",
+    "screen": "dashboard",
+    "title": "Today",
+    "kpis": [
+     "Working",
+     "Late",
+     "Need help"
+    ],
+    "lines": [
+     {
+      "t": "ONE",
+      "c": "w"
+     },
+     {
+      "t": "DASHBOARD",
+      "c": "y",
+      "at": "dashboard"
+     }
+    ],
+    "label": "WHO'S LATE",
+    "label_c": "y",
+    "label_at": "late"
+   },
+   {
+    "type": "branch",
+    "at": "it works on",
+    "bg": "purple",
+    "echo": "ANYWHERE",
+    "lines": [
+     {
+      "t": "WORKS",
+      "c": "w"
+     },
+     {
+      "t": "EVERYWHERE",
+      "c": "y",
+      "at": "tablets"
+     }
+    ],
+    "root": {
+     "label": "Your app",
+     "icon": "app"
+    },
+    "children": [
+     {
+      "label": "Phones",
+      "icon": "phone",
+      "at": "phones"
+     },
+     {
+      "label": "Tablets",
+      "icon": "layout",
+      "at": "tablets"
+     },
+     {
+      "label": "Computers",
+      "icon": "code",
+      "at": "computers"
+     }
+    ],
+    "leaf_of": 2,
+    "leaves": [
+     {
+      "label": "Your tools",
+      "at": "tools"
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "at": "one team",
+    "bg": "blue",
+    "echo": "TEAM",
+    "lines": [
+     {
+      "t": "ONE TEAM",
+      "c": "w"
+     },
+     {
+      "t": "IDEA TO",
+      "c": "y",
+      "at": "idea"
+     },
+     {
+      "t": "LAUNCH",
+      "c": "g",
+      "at": "launch"
+     }
+    ],
+    "top": 640,
+    "size": 150,
+    "icon": "rocket",
+    "icon_at": "launch"
+   },
+   {
+    "type": "headline",
+    "at": "ready to",
+    "bg": "purple",
+    "echo": "SHIFT",
+    "lines": [
+     {
+      "t": "STOP CHASING",
+      "c": "w"
+     },
+     {
+      "t": "SHIFTS",
+      "c": "y",
+      "at": "shifts"
+     }
+    ],
+    "top": 680,
+    "size": 140,
+    "icon": "target",
+    "icon_at": "shifts"
+   },
+   {
+    "type": "phone",
+    "at": "send us",
+    "bg": "blue",
+    "echo": "DM",
+    "screen": "dm",
+    "lines": [
+     {
+      "t": "DM US",
+      "c": "w"
+     },
+     {
+      "t": "SHIFT",
+      "c": "y",
+      "at": "word"
+     }
+    ],
+    "word": "SHIFT"
+   },
+   {
+    "type": "outro"
+   }
+  ]
  }
 ]
