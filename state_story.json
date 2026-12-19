@@ -115,6 +115,18 @@
    "buffer_asset": "6b253f4de2fe7efc0ea2d52c",
    "flow_id": "uAXvOhuI0KnB41ZgFHO2",
    "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB for all lines (task rule): Aziz tells it in first person."
+  },
+  {
+   "story_id": 3,
+   "part": 3,
+   "track": "probashi2",
+   "slot": "2026-12-19 13:00",
+   "file": "posts/cartoon/s3p3-silent.mp4",
+   "instagram_post": "6b261cb887352906be028090",
+   "youtube_post": null,
+   "buffer_asset": "6b261cae443dbef9c09aa24b",
+   "flow_id": "GvsGvnUWKw3KnGLoT6nH",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB (task rule): dialogue retold by narrator, Haroon line direct. Story 3 complete."
   }
  ],
  "tracks": {
@@ -135,7 +147,8 @@
    "parts_total": 3,
    "posted": [
     1,
-    2
+    2,
+    3
    ]
   },
   "business": {
