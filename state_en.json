@@ -695,6 +695,17 @@
       "file": "posts/instagram/2026-12-20-15-en2.mp4",
       "buffer_post_id": "6b279209cdca2b4c2a6ea285",
       "flow_id": "WdXiM1cyYaLqJGoxHVT8"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "19:00",
+      "topic_id": 4,
+      "category": "mlm",
+      "hook_type": 3,
+      "file": "posts/instagram/2026-12-20-19-en4.mp4",
+      "buffer_post_id": "6b27c9d7c7a6e541bd34ff18",
+      "flow_id": "HCWnvMbQpDFCxnznvqPA",
+      "channel": "autosocialmediamarketing"
     }
   ],
   "notices": {}
