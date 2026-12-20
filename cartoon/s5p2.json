@@ -160,7 +160,6 @@
      "x": 540,
      "s": 1.05,
      "face": "sad",
-     "pose": "sit",
      "prop": "plate",
      "mute": true
     }
@@ -606,7 +605,6 @@
      "x": 540,
      "s": 1.2,
      "face": "cry",
-     "pose": "sit",
      "prop": "plate",
      "mute": true
     }

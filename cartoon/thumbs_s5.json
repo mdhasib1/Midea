@@ -1,0 +1,10 @@
+[
+ {"file": "cover_s5p1", "cover": true, "ep": "cartoon/s5p1.json", "series": "🌏 দূর পরবাসে", "bg": "village", "tint": "dusk",
+  "l1": "প্রবাসে প্রথম ঈদ", "l2": "মা বসে আছে", "l3": "সেমাই ঢেকে 💔", "badge": "পর্ব ১",
+  "chars": [{"c": "josna", "x": 320, "y": 2060, "s": 1.3, "face": "cry", "pose": "sit", "prop": "plate"},
+            {"c": "kamrul", "x": 790, "y": 2140, "s": 1.45, "face": "sad", "flip": true, "prop": "phone", "outfit": "work"}]},
+ {"file": "thumbnail_s5p1", "ep": "cartoon/s5p1.json", "bg": "village", "tint": "dusk",
+  "l1": "প্রবাসে প্রথম ঈদ", "l2": "মা বসে আছে", "l3": "সেমাই ঢেকে 💔", "badge": "পর্ব ১",
+  "chars": [{"c": "josna", "x": 830, "y": 860, "s": 0.6, "face": "cry", "pose": "sit", "prop": "plate"},
+            {"c": "kamrul", "x": 1090, "y": 900, "s": 0.72, "face": "sad", "flip": true, "prop": "phone", "outfit": "work"}]}
+]
