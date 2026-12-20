@@ -151,6 +151,18 @@
    "buffer_asset": "6b276f1e4068b6b35bd38235",
    "flow_id": "IfwHqM29i3QlnV5MgVFm",
    "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB: Kamrul tells it in first person. Story 5 all parts written (cartoon/gen_s5.py)."
+  },
+  {
+   "story_id": 4,
+   "part": 3,
+   "track": "probashi1",
+   "slot": "2026-12-20 21:00",
+   "file": "posts/cartoon/s4p3-silent.mp4",
+   "instagram_post": "6b27e131544619e16011aaea",
+   "youtube_post": null,
+   "buffer_asset": "6b27e12a4dca0cf1604101c0",
+   "flow_id": "aO1EF4lhwK14326LwpMU",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 4 complete; probashi1 needs a new story next (id 6)."
   }
  ],
  "tracks": {
@@ -160,7 +172,8 @@
    "parts_total": 3,
    "posted": [
     1,
-    2
+    2,
+    3
    ],
    "title": "মিতুর আব্বা",
    "country": "Malaysia",
