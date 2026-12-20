@@ -8,7 +8,8 @@
   14,
   17,
   21,
-  27
+  27,
+  120
  ],
  "used_video_topic_ids": [
   3,
@@ -1354,6 +1355,18 @@
    "buffer_post_id": "6b2777f6c7a6e541bd169d6b",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:00 slot). New topic 119: clinic / morning serial-call rush, one receptionist one phone, busy line, patients go to another clinic, no one at night/holidays (clinic theme last 12-16 23:00 Dhaka, outside 3 days; last BA was abandoned cart). AI receives calls 24h, many at once, says it's AI, Bangla/English, books serial/appointment + SMS confirmation, live monitoring dashboard, Excel/CSV follow-up, 'সাথে আরও আছে' (payment reminder, order confirmation), talk-time pricing. Type-2 call-out hook 'ক্লিনিক চালান? রোগীর সিরিয়াল নিয়ে এই ভিডিওটা আপনার জন্য।' (118 was type 3). 18 beats, diagrams timeline, branch, timeline, flow, hub, flow, hub + phones. 76.9 s. Facebook only. Music index 0 (corporate tech). Flow Y9UL8kTkIgVooqk2UjCP. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "21:00",
+   "type": "image",
+   "topic_id": 120,
+   "hook_type": 3,
+   "style": "image-fallback",
+   "file": "posts/auto/2026-12-20-21-image.png",
+   "buffer_post_id": "6b27ecc2c7a6e541bd428c44",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:00 slot). New topic 120: payment reminder / late dues follow-up calls (payment-reminder theme last 12-17 13:00 coaching angle, outside 3 days; last BA was clinic). Type-3 mistake hook 'বকেয়ার তাগাদা দিতে দেরি করা, এই ভুলেই টাকা আটকে থাকছে।' (119 was type 2). Promo video fully made (voice 69.8 s, 17 beats, render 74.0 s, mixed in sandbox with music index 1, posts/auto/2026-12-20-21-video.mp4 silent render) but the ElevenLabs composition step (generation LOEgDoXZe6aYbsF2u25e, flow dulQa20MxRVodpCi4wZs) stayed 'generating' 30+ min, so per A3 step 6 an IMAGE post went out instead, scheduled 21:15 (15 min late). Facebook only."
   }
  ],
  "used_school_topic_ids": [
@@ -1471,7 +1484,8 @@
   122,
   123,
   124,
-  125
+  125,
+  126
  ],
  "school_history": [
   {
@@ -2713,6 +2727,18 @@
    "buffer_post_id": "6b2777f6ba690c34a1265f5e",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:30 slot). New topic 125: fee collection / fees, student info and attendance in three registers, dues known late, parents told late (fees theme last 12-17 09:30 Dhaka, outside 3 days; not results (123 was marksheet); last school was admin pressure). One platform, student management, fee collection with the profile, dues at a glance, parent communication, fee reports, 'সাথে আরও আছে' (attendance + fingerprint machine, smart ID card, results, auto GPA, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'বেশিরভাগ স্কুল ফি আদায়ে এই ভুলটা করে।' (124 was type 2). 18 beats, diagrams branch, timeline, hub, flow, flow, timeline, tree + phones/cards. 76.3 s. Facebook only. Music index 1 (upbeat piano). Flow 8On83Gck0BFUT8JrzajC. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 126,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/school/2026-12-20-2130-video.mp4",
+   "buffer_post_id": "6b27e8dc67ef00e858522e21",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:30 slot). New topic 126: attendance / madrasa daily roll call, month-end absence count (attendance theme last 12-17 11:30 coaching angle, outside 3 days; not results (123 last results); last school was fees). Roll call eats class time, absent days need whole month's register, parents' questions answered late, then one platform for school/college/madrasa/coaching, fingerprint attendance machine (no roll call), smart ID card, attendance in student management profile, at a glance, attendance reports, parent communication, 'সাথে আরও আছে' (fees, results, auto GPA, merit list, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-2 call-out 'মাদ্রাসা পরিচালক ভাই, প্রতিদিনের হাজিরা নিয়ে এটা আপনার জন্য।' (125 was type 3). 18 beats, diagrams timeline, branch, hub, flow, flow, timeline, tree + phones/cards. 78.4 s. Facebook only. Music index 2 (calm lo-fi). Flow gWtUrGrg1xq5jOUAJBZK. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
