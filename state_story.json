@@ -139,6 +139,18 @@
    "buffer_asset": "6b268cc1c4a862433b97b9e3",
    "flow_id": "7NYrRTFE3gcHYseh5N6L",
    "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Rooftop shot swapped to site (rooftop bg is always night)."
+  },
+  {
+   "story_id": 5,
+   "part": 1,
+   "track": "probashi2",
+   "slot": "2026-12-20 13:00",
+   "file": "posts/cartoon/s5p1-silent.mp4",
+   "instagram_post": "6b276f2a544619e160e7801a",
+   "youtube_post": null,
+   "buffer_asset": "6b276f1e4068b6b35bd38235",
+   "flow_id": "IfwHqM29i3QlnV5MgVFm",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB: Kamrul tells it in first person. Story 5 all parts written (cartoon/gen_s5.py)."
   }
  ],
  "tracks": {
@@ -156,13 +168,14 @@
   },
   "probashi2": {
    "slot": "13:00",
-   "story_id": 3,
+   "story_id": 5,
    "parts_total": 3,
    "posted": [
-    1,
-    2,
-    3
-   ]
+    1
+   ],
+   "title": "মায়ের সেমাই",
+   "country": "Saudi Arabia",
+   "core": "mother + Eid abroad, return home"
   },
   "business": {
    "slot": "17:00",
