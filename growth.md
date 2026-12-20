@@ -223,3 +223,11 @@ Source: Buffer list_posts (both pages, sent 12-13 → 12-20 08:30, includeMetric
 - Comments (last 3 days): none. Messenger: still #200 (pages_messaging). Errors: only the old 12-14 pair.
 - No post this run (2 videos/day rule: only 13:00/21:00 slots).
 - Works: type-2 owner call-outs at 13:00 on BA (restaurant 205, order confirmation 110). Doesn't: BA type-3 mistake hooks at 21:00 (pricing 10, customer list 9) and regular school reels (under 12). Prefer a type-2 call-out of a business type for today's 13:00 BA reel.
+
+## 2026-12-20 20:25 check (Dhaka)
+Source: Buffer list_posts (both pages, sent 12-13 → 12-20 20:30, includeMetrics; Buffer metrics not refreshed since morning) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 12-19 21:00 abandoned-cart mistake hook (118) reach 0 / 2 impressions; 12-20 13:00 clinic call-out (119) reach 0 so far (metrics stale). 7-day best unchanged: setup myth (424), online-shop call-out (253), dashboard (223), bilingual online-shop (214), restaurant call-out (205).
+- **Facebook Schoolmanagementbd** (last 24 h): 12-19 21:30 college principal (124) reach 0; 12-20 13:30 fees mistake hook (125) reach 0 so far. Regular school reels stay 4-12.
+- Comments (last 3 days): none. Messenger not checked (#200 as before).
+- Works / doesn't: same as morning — BA type-2 business call-outs at 13:00 get 100-250; type-3 mistake hooks at 21:00 stay under 10.
+- This run: BA 21:00 #120 payment-reminder mistake hook (type 3, alternation rule), School 21:30 #126 madrasa attendance call-out (type 2).
