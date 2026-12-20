@@ -100,5 +100,65 @@
     "prop": "phone"
    }
   ]
+ },
+ {
+  "file": "cover_s4p3",
+  "cover": true,
+  "series": "🌏 দূর পরবাসে",
+  "ep": "cartoon/s4p3.json",
+  "bg": "village",
+  "tint": "dusk",
+  "l1": "সাত বছর পর",
+  "l2": "বাবা ফিরল ঘরে",
+  "l3": "মিতুর নতুন ছবি 🥹",
+  "badge": "শেষ পর্ব",
+  "chars": [
+   {
+    "c": "mitu",
+    "x": 330,
+    "y": 2060,
+    "s": 1.25,
+    "face": "cry",
+    "prop": "photo"
+   },
+   {
+    "c": "aziz",
+    "x": 780,
+    "y": 2140,
+    "s": 1.45,
+    "face": "cry",
+    "flip": true,
+    "bag": true
+   }
+  ]
+ },
+ {
+  "file": "thumbnail_s4p3",
+  "ep": "cartoon/s4p3.json",
+  "bg": "village",
+  "tint": "dusk",
+  "l1": "সাত বছর পর",
+  "l2": "বাবা ফিরল ঘরে",
+  "l3": "মিতুর নতুন ছবি 🥹",
+  "badge": "শেষ পর্ব",
+  "chars": [
+   {
+    "c": "mitu",
+    "x": 830,
+    "y": 860,
+    "s": 0.58,
+    "face": "cry",
+    "prop": "photo"
+   },
+   {
+    "c": "aziz",
+    "x": 1090,
+    "y": 900,
+    "s": 0.72,
+    "face": "cry",
+    "flip": true,
+    "bag": true
+   }
+  ]
  }
 ]
