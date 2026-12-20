@@ -1,0 +1,893 @@
+{
+ "story_id": 5,
+ "part": 3,
+ "parts_total": 3,
+ "series": "দূর পরবাসে",
+ "title": "মায়ের সেমাই",
+ "timeline_note": "Kamrul born 1999, Ullapara, Sirajganj. Father died 2015 (Kamrul 16). Mother Josna (b.1975) raised him stitching kantha. Kamrul works in a handloom factory, 9,000 tk/month. Jan 2023 marries Nupur (b.2002). Mar 2023 dalal offers Saudi Arabia 'cleaning company', 1,500 riyal/month; cost 5,00,000 tk = mother's 20 decimal land sold 2,50,000 + NGO loan 1,50,000 (weekly kisti) + father-in-law 1,00,000. Leaves early May 2023 (less than 4 months after the wedding); mother gives a small kantha she stitched. Riyadh: real salary 1,000 riyal, cleaning at a construction camp, room of 10, akama delayed 3 months. Roommate Mokbul chacha (55, 15 years in Saudi). Eid ul-Adha late June 2023 (~6 weeks after arrival, no salary yet): video call, mother keeps a covered plate of semai and has not eaten; she promises to keep semai every Eid until he returns. Dec 2023: mother falls in the yard (dizziness). P2: Sirajganj sadar hospital, high blood pressure, 10 days, 35,000 tk; salary 2 months late; Mokbul lends 1,000 riyal saved for his daughter's wedding. Leave refused (no leave before 2 years, passport with company). Night overtime, Fridays learns driving from Mokbul; 2024 Saudi licence, company pickup driver, 1,800 riyal. Eid ul-Adha June 2024: cooks semai in camp kitchen, mother holds a spoon to the phone screen. Early 2025 last NGO kisti, father-in-law and Mokbul repaid, gold nose pin for Mokbul's daughter's wedding. May 2025 two years done: 2-month leave, flight the day before Eid ul-Adha (early June 2025); tells only Nupur. Night before flight Nupur calls, voice shaking. P3: mother has fever and says she will not make semai this year (it always goes cold). Riyadh -> Dhaka -> bus to Sirajganj -> CNG to Ullapara, arrives late on Eid eve; mother on the verandah with a hurricane lamp and the covered plate anyway (4 Eids missed). Eid morning prayer; mother in the new saree. Decides not to go back: 2,20,000 tk savings buys a used CNG auto-rickshaw (2,10,000); earns 1,000-1,200 tk/day; mother waits on the verandah only a few hours now.",
+ "chars": {
+  "kamrul": {
+   "type": "m",
+   "skin": "#A0694A",
+   "hair": "#16110d",
+   "shirt": "#0F766E",
+   "shirt2": "#115E59",
+   "low": "#334155",
+   "hairStyle": "young"
+  },
+  "josna": {
+   "type": "f",
+   "skin": "#A36F4A",
+   "hair": "#D1D5DB",
+   "saree": "#FEF3C7",
+   "border": "#15803D",
+   "blouse": "#E7E5E4",
+   "cover": true,
+   "age": true
+  },
+  "nupur": {
+   "type": "f",
+   "skin": "#B9825A",
+   "hair": "#1a120c",
+   "saree": "#DB2777",
+   "border": "#FDE68A",
+   "blouse": "#9D174D",
+   "cover": true
+  },
+  "mokbul": {
+   "type": "m",
+   "skin": "#8A5A3B",
+   "hair": "#9CA3AF",
+   "shirt": "#E5E7EB",
+   "shirt2": "#CBD5E1",
+   "low": "#475569",
+   "hairStyle": "short",
+   "beard": true,
+   "age": true,
+   "tupi": "#F8FAFC"
+  }
+ },
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "eM84FpDatw6DWP4RF1iB"
+  },
+  "kamrul": {
+   "name": "কামরুল",
+   "voice": "eM84FpDatw6DWP4RF1iB",
+   "color": "#0F766E"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[softly] আগের পর্বে, দুই বছর পর ছুটি পেলাম। আম্মাকে চমকে দেব বলে কিছু জানাইনি। কিন্তু ফ্লাইটের আগের রাতে নূপুরের ফোন এল।"
+  },
+  {
+   "id": 2,
+   "who": "narrator",
+   "text": "নূপুর বলল, আম্মার আবার জ্বর। আর আম্মা বলছেন, এবার আর সেমাই রাঁধবেন না। প্রতি ঈদে রাখেন, প্রতিবার ঠান্ডা হয়ে যায়।"
+  },
+  {
+   "id": 3,
+   "who": "kamrul",
+   "text": "[crying] নূপুর, আম্মারে বলো রাঁধতে হবে না। এবার আমি নিজে রেঁধে খাওয়াব।"
+  },
+  {
+   "id": 4,
+   "who": "narrator",
+   "text": "রিয়াদ থেকে ঢাকা। বিমানে সারা পথ ঘুম আসেনি। ব্যাগে আম্মার জন্য একটা নতুন শাড়ি, আর সেই পুরনো কাঁথাটা।"
+  },
+  {
+   "id": 5,
+   "who": "narrator",
+   "text": "ঢাকা থেকে বাসে সিরাজগঞ্জ, তারপর সিএনজিতে উল্লাপাড়া। ঈদের আগের রাত। উঠানে উঠানে কোরবানির গরু, বাচ্চাদের হইচই।"
+  },
+  {
+   "id": 6,
+   "who": "narrator",
+   "text": "বাড়িতে ঢুকে দেখি, বারান্দায় হারিকেন জ্বলছে। আম্মা একা বসে আছেন। সামনে সেই থালা, ঢাকনা দেওয়া।"
+  },
+  {
+   "id": 7,
+   "who": "kamrul",
+   "text": "[emotional] আম্মা… ও আম্মা।"
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "text": "আম্মা প্রথমে চিনতে পারলেন না। তারপর উঠে এসে দুই হাতে আমার মুখটা ধরলেন। কিছু বললেন না। শুধু কাঁদলেন।"
+  },
+  {
+   "id": 9,
+   "who": "narrator",
+   "text": "নূপুর পেছন থেকে বলল, আম্মা বলেছিলেন রাঁধবেন না। অথচ বিকেল থেকে চুলার পাশে বসে ছিলেন।"
+  },
+  {
+   "id": 10,
+   "who": "kamrul",
+   "text": "[crying] আম্মা, এবার সেমাই ঠান্ডা হয় নাই। দেখো, আমি আসছি।"
+  },
+  {
+   "id": 11,
+   "who": "narrator",
+   "text": "সেই রাতে বারান্দায় বসে আম্মার হাতে সেমাই খেলাম। দুই বছরের চারটা ঈদের সেমাই, এক রাতে।"
+  },
+  {
+   "id": 12,
+   "who": "narrator",
+   "text": "ঈদের সকালে নামাজ থেকে ফিরে দেখি, আম্মা নতুন শাড়িটা পরে উঠানে দাঁড়িয়ে হাসছেন। দুই বছরে এই প্রথম।"
+  },
+  {
+   "id": 13,
+   "who": "narrator",
+   "text": "ছুটি শেষ হওয়ার আগে ঠিক করলাম, আর ফিরব না। জমানো টাকায় একটা পুরনো সিএনজি কিনলাম, দুই লাখ দশ হাজার টাকা। সৌদিতে শেখা ড্রাইভিং এখন আমার রুটি-রুজি।"
+  },
+  {
+   "id": 14,
+   "who": "narrator",
+   "text": "দিনে হাজার-বারোশো টাকা আয়। খুব বেশি না। কিন্তু প্রতি সন্ধ্যায় বাড়ি ফিরে দেখি, আম্মা বারান্দায় বসে আছেন। এবার অপেক্ষাটা মাত্র কয়েক ঘণ্টার।"
+  },
+  {
+   "id": 15,
+   "who": "kamrul",
+   "text": "[happy] আম্মা, আজ কী রাঁধছ? সেমাই নাকি?"
+  },
+  {
+   "id": 16,
+   "who": "narrator",
+   "text": "আম্মা হাসেন। বলেন, সেমাই তো ঈদের জিনিস। এখন তো তুই আছিস, রোজই ঈদ।"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "[softly] প্রবাসী ভাই, আজ কাজ শেষে একবার মাকে ফোন দিন। হয়তো তিনিও কোথাও একটা থালা ঢেকে বসে আছেন, আপনার জন্য।"
+  },
+  {
+   "id": 18,
+   "who": "narrator",
+   "text": "কমেন্টে লিখুন, শেষ কবে মায়ের হাতের সেমাই খেয়েছেন? আর প্রবাসে কোন ঈদটা সবচেয়ে কষ্টের ছিল?"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "office",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 540,
+     "s": 1.15,
+     "face": "happy",
+     "prop": "file",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "at": "কিন্তু ফ্লাইটের",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 560,
+     "s": 1.2,
+     "face": "worried",
+     "prop": "phone",
+     "bag": true,
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "nupur",
+    "face": "cry",
+    "label": "নূপুর"
+   }
+  },
+  {
+   "line": 2,
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.0,
+     "face": "tired",
+     "pose": "lie",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "at": "প্রতি ঈদে",
+   "bg": "kitchen",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "pose": "sit",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 560,
+     "s": 1.25,
+     "face": "cry",
+     "prop": "phone",
+     "bag": true
+    }
+   ],
+   "inset": {
+    "c": "nupur",
+    "face": "sad",
+    "label": "নূপুর"
+   }
+  },
+  {
+   "line": 4,
+   "bg": "plane_seat",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "at": "ব্যাগে আম্মার",
+   "bg": "plane_seat",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 540,
+     "s": 1.2,
+     "face": "smile",
+     "prop": "box",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "bg": "airport_arr",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": [
+      300,
+      640
+     ],
+     "s": 1.05,
+     "face": "happy",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "at": "তারপর সিএনজিতে",
+   "bg": "road",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": [
+      280,
+      600
+     ],
+     "s": 1.05,
+     "face": "smile",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "at": "উঠানে উঠানে",
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kid",
+     "x": 380,
+     "s": 0.62,
+     "face": "happy",
+     "mute": true
+    },
+    {
+     "c": "w1",
+     "x": 700,
+     "s": 0.95,
+     "face": "happy",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.05,
+     "face": "sad",
+     "pose": "sit",
+     "prop": "plate",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "at": "সামনে সেই",
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.25,
+     "face": "sad",
+     "pose": "sit",
+     "prop": "plate",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 380,
+     "s": 1.15,
+     "face": "cry",
+     "bag": true
+    },
+    {
+     "c": "josna",
+     "x": 720,
+     "s": 1.05,
+     "face": "worried",
+     "pose": "sit",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.2,
+     "face": "worried",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "at": "তারপর উঠে",
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 440,
+     "s": 1.15,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "josna",
+     "x": 640,
+     "s": 1.1,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nupur",
+     "x": 380,
+     "s": 1.0,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "kamrul",
+     "x": 620,
+     "s": 1.05,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    },
+    {
+     "c": "josna",
+     "x": 820,
+     "s": 1.0,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "at": "অথচ বিকেল",
+   "bg": "kitchen",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "pose": "sit",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 380,
+     "s": 1.2,
+     "face": "cry"
+    },
+    {
+     "c": "josna",
+     "x": 720,
+     "s": 1.1,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 380,
+     "s": 1.05,
+     "face": "smile",
+     "pose": "sit",
+     "prop": "plate",
+     "mute": true
+    },
+    {
+     "c": "kamrul",
+     "x": 720,
+     "s": 1.05,
+     "face": "happy",
+     "pose": "sit",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "at": "দুই বছরের",
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "pose": "sit",
+     "prop": "plate",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": [
+      300,
+      560
+     ],
+     "s": 1.05,
+     "face": "happy",
+     "pose": "walk",
+     "prop": "pray",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "at": "আম্মা নতুন",
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.15,
+     "face": "happy",
+     "mute": true
+    }
+   ],
+   "fx": "petals"
+  },
+  {
+   "line": 13,
+   "at": "জমানো টাকায়",
+   "bg": "market",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 540,
+     "s": 1.15,
+     "face": "happy",
+     "prop": "cash",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "at": "সৌদিতে শেখা",
+   "bg": "road",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": [
+      300,
+      640
+     ],
+     "s": 1.1,
+     "face": "smile",
+     "pose": "walk",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "bg": "street",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 540,
+     "s": 1.1,
+     "face": "tired",
+     "prop": "cash",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "কিন্তু প্রতি",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.1,
+     "face": "smile",
+     "pose": "sit",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 380,
+     "s": 1.1,
+     "face": "happy"
+    },
+    {
+     "c": "josna",
+     "x": 720,
+     "s": 1.05,
+     "face": "smile",
+     "pose": "sit",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.2,
+     "face": "happy",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "at": "এখন তো",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 380,
+     "s": 1.05,
+     "face": "happy",
+     "mute": true
+    },
+    {
+     "c": "josna",
+     "x": 620,
+     "s": 1.0,
+     "face": "happy",
+     "flip": true,
+     "mute": true
+    },
+    {
+     "c": "nupur",
+     "x": 840,
+     "s": 1.0,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "w2",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "at": "হয়তো তিনিও",
+   "bg": "village",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "josna",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "pose": "sit",
+     "prop": "plate",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "kamrul",
+     "x": 400,
+     "s": 1.05,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "josna",
+     "x": 700,
+     "s": 1.0,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  }
+ ],
+ "caption_ig": "দুই বছর পর ঈদের আগের রাতে বাড়ি ফিরল ছেলে… বারান্দায় মা, সামনে ঢাকা দেওয়া থালা ❤️\nমায়ের সেমাই | পর্ব ৩/৩ (শেষ)\n\nচারটা ঈদের সেমাই, এক রাতে।\n\nপ্রবাসী ভাই, আজ কাজ শেষে একবার মাকে ফোন দিন।\n💬 শেষ কবে মায়ের হাতের সেমাই খেয়েছেন? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #দূর_পরবাসে #banglacartoon #probashi #emotionalstory #saudiarabia",
+ "caption_yt": "দুই বছর পর ঈদের আগের রাতে বাড়ি ফিরল ছেলে… বারান্দায় মা, সামনে ঢাকা দেওয়া থালা ❤️\nমায়ের সেমাই | পর্ব ৩/৩ (শেষ)\n\nচারটা ঈদের সেমাই, এক রাতে।\n\nপ্রবাসী ভাই, আজ কাজ শেষে একবার মাকে ফোন দিন।\n💬 শেষ কবে মায়ের হাতের সেমাই খেয়েছেন? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\nচ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #banglacartoon #probashi #saudiarabia #shorts",
+ "yt_title": "দুই বছর পর ঈদে মায়ের কাছে ফিরল ছেলে 😢 | মায়ের সেমাই 3 | Bangla Cartoon #shorts",
+ "note": "Single voice (eM84FpDatw6DWP4RF1iB) by scheduled-task rule: Kamrul narrates in first person; others' words are reported."
+}
