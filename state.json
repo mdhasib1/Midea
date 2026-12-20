@@ -113,7 +113,8 @@
   115,
   116,
   117,
-  118
+  118,
+  119
  ],
  "history": [
   {
@@ -1341,6 +1342,18 @@
    "buffer_post_id": "6b2696d3bd21f8f7dd23deed",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:00 slot). New topic 118: abandoned cart / not calling customers who left items in the cart (cart theme last 12-15 23:00 Dhaka, outside 3 days; last BA was restaurant). WordPress/Shopify or Excel/CSV, AI calls cart customers, says it's AI, Bangla/English, shop's own discount, order confirm, 24h many calls, live dashboard, 'সাথে আরও আছে' (payment reminder, lead follow-up, incoming calls), talk-time pricing. Type-3 mistake hook 'কার্টে ফেলে রাখা অর্ডারে কল না দেওয়া, এই ভুলেই বিক্রি হারাচ্ছেন।' (117 was type 2). 17 beats, diagrams flow, branch, timeline, flow, hub, timeline, hub + phones. 73.5 s. Facebook only. Music index 0 (corporate tech). Flow 42TwPsMnr9WBSFg2WlXd. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 119,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/auto/2026-12-20-13-video.mp4",
+   "buffer_post_id": "6b2777f6c7a6e541bd169d6b",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:00 slot). New topic 119: clinic / morning serial-call rush, one receptionist one phone, busy line, patients go to another clinic, no one at night/holidays (clinic theme last 12-16 23:00 Dhaka, outside 3 days; last BA was abandoned cart). AI receives calls 24h, many at once, says it's AI, Bangla/English, books serial/appointment + SMS confirmation, live monitoring dashboard, Excel/CSV follow-up, 'সাথে আরও আছে' (payment reminder, order confirmation), talk-time pricing. Type-2 call-out hook 'ক্লিনিক চালান? রোগীর সিরিয়াল নিয়ে এই ভিডিওটা আপনার জন্য।' (118 was type 3). 18 beats, diagrams timeline, branch, timeline, flow, hub, flow, hub + phones. 76.9 s. Facebook only. Music index 0 (corporate tech). Flow Y9UL8kTkIgVooqk2UjCP. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1457,7 +1470,8 @@
   121,
   122,
   123,
-  124
+  124,
+  125
  ],
  "school_history": [
   {
@@ -2687,6 +2701,18 @@
    "buffer_post_id": "6b26984971b6616dbb0021f1",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:30 slot). New topic 124: administrative pressure & teachers' time / college principals (every feature within 3 days; teacher-time theme last 12-16 21:30 Dhaka = exactly 3 days; not results (123 was marksheet)). Teachers' day lost to attendance register, fee receipts, marks/marksheet, month-end reports, same data in many registers, then one platform, student management, fingerprint machine + smart ID card, fee collection, exams/results/auto GPA/marksheet 3 steps, reports, parent communication, less manual work/teacher time/admin pressure, prices on website. Type-2 call-out 'কলেজের অধ্যক্ষ হলে এই ভিডিওটা মিস করবেন না।' (123 was type 3). 18 beats, diagrams timeline, branch, hub, flow, tree, hub, timeline + phones/cards. 70.6 s. Facebook only. Music index 0 (corporate tech). Flow SJt7limFa3RTcWsMBJxC. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 125,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/school/2026-12-20-1330-video.mp4",
+   "buffer_post_id": "6b2777f6ba690c34a1265f5e",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:30 slot). New topic 125: fee collection / fees, student info and attendance in three registers, dues known late, parents told late (fees theme last 12-17 09:30 Dhaka, outside 3 days; not results (123 was marksheet); last school was admin pressure). One platform, student management, fee collection with the profile, dues at a glance, parent communication, fee reports, 'সাথে আরও আছে' (attendance + fingerprint machine, smart ID card, results, auto GPA, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'বেশিরভাগ স্কুল ফি আদায়ে এই ভুলটা করে।' (124 was type 2). 18 beats, diagrams branch, timeline, hub, flow, flow, timeline, tree + phones/cards. 76.3 s. Facebook only. Music index 1 (upbeat piano). Flow 8On83Gck0BFUT8JrzajC. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
