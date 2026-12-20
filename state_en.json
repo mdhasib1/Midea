@@ -685,6 +685,16 @@
       "buffer_post_id": "6b2759e58853afb10b088724",
       "flow_id": "H1WSon71ICp9699fNZDm",
       "channel": "autosocialmediamarketing"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "15:00",
+      "topic_id": 2,
+      "category": "video",
+      "hook_type": 2,
+      "file": "posts/instagram/2026-12-20-15-en2.mp4",
+      "buffer_post_id": "6b279209cdca2b4c2a6ea285",
+      "flow_id": "WdXiM1cyYaLqJGoxHVT8"
     }
   ],
   "notices": {}
