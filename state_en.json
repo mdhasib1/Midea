@@ -717,6 +717,17 @@
       "buffer_post_id": "6b2802840a2e7b2b427ea93a",
       "flow_id": "6Qr6c1vmasfmxCEcSbEX",
       "channel": "autosocialmediamarketing"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "03:00",
+      "topic_id": 6,
+      "category": "software",
+      "hook_type": 3,
+      "file": "posts/instagram/2026-12-21-03-en6.mp4",
+      "buffer_post_id": "6b283aae1ade8fa540bfd371",
+      "flow_id": "szR3c2mLFhacTiTeLuzX",
+      "channel": "autosocialmediamarketing"
     }
   ],
   "notices": {}
