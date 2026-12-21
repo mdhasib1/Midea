@@ -163,6 +163,18 @@
    "buffer_asset": "6b27e12a4dca0cf1604101c0",
    "flow_id": "aO1EF4lhwK14326LwpMU",
    "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 4 complete; probashi1 needs a new story next (id 6)."
+  },
+  {
+   "story_id": 5,
+   "part": 2,
+   "track": "probashi2",
+   "slot": "2026-12-21 13:00",
+   "file": "posts/cartoon/s5p2-silent.mp4",
+   "instagram_post": "6b28c016f2c012c1b7a9ac1c",
+   "youtube_post": null,
+   "buffer_asset": "6b28c00f7d05501a253d2d04",
+   "flow_id": "LIdeLyGNxNpQMFK74lZt",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. pose lie needs x 960, y 1330, s 0.8, blanket body (off-screen otherwise); s5p3 already fixed."
   }
  ],
  "tracks": {
@@ -184,7 +196,8 @@
    "story_id": 5,
    "parts_total": 3,
    "posted": [
-    1
+    1,
+    2
    ],
    "title": "মায়ের সেমাই",
    "country": "Saudi Arabia",
