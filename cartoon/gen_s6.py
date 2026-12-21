@@ -96,7 +96,7 @@ SH1 = [
  S(9, "camp", "night", [C("babul", 340, 1.05, "smile", **W, **M), C("rashed", 760, 1.05, "smile", flip=True, prop="cash", **W, **M)], at="রুমমেট বাবুল"),
  S(10, "camp", "night", [C("rashed", 540, 1.3, "smile", **W)], zoom=TIGHT),
  S(11, "camp", "day", [C("rashed", 560, 1.15, "smile", prop="phone", **M)], inset=IN("ma", "happy", "মা")),
- S(12, "school", "day", [C("jamai", 540, 1.1, "smile", prop="book", **M)]),
+ S(12, "village_river", "day", [C("jamai", 540, 1.1, "smile", prop="book", **M)]),
  S(12, "village", "day", [C("ma", 330, 1.0, "happy", prop="phone", **M), C("rima", 760, 1.0, "smile", flip=True, **M)], at="শুধু চায়"),
  S(13, "camp", "day", [C("rashed", 560, 1.25, "happy", prop="phone")], zoom=CLOSE, inset=IN("ma", "happy", "মা")),
  S(14, "office", "day", [C("manager", 320, 1.1, "stern", **M), C("rashed", 780, 1.05, "worried", flip=True, prop="file", **W, **M)]),

@@ -1,0 +1,10 @@
+[
+ {"file": "cover_s6p1", "cover": true, "ep": "cartoon/s6p1.json", "series": "🌏 দূর পরবাসে", "bg": "village", "tint": "dusk",
+  "l1": "বোনের বিয়ে", "l2": "ভাই প্রবাসে", "l3": "ছুটি নেই 💔", "badge": "পর্ব ১",
+  "chars": [{"c": "rima", "x": 310, "y": 2120, "s": 1.4, "face": "cry", "outfit": "bride"},
+            {"c": "rashed", "x": 790, "y": 2140, "s": 1.45, "face": "cry", "flip": true, "prop": "phone", "outfit": "work"}]},
+ {"file": "thumbnail_s6p1", "ep": "cartoon/s6p1.json", "bg": "village", "tint": "dusk",
+  "l1": "বোনের বিয়ে", "l2": "ভাই প্রবাসে", "l3": "ছুটি নেই 💔", "badge": "পর্ব ১",
+  "chars": [{"c": "rima", "x": 830, "y": 900, "s": 0.7, "face": "cry", "outfit": "bride"},
+            {"c": "rashed", "x": 1090, "y": 900, "s": 0.72, "face": "cry", "flip": true, "prop": "phone", "outfit": "work"}]}
+]
