@@ -1,0 +1,914 @@
+[
+  {
+    "text": "[warm]",
+    "type": "word",
+    "start": 0,
+    "end": 0.064
+  },
+  {
+    "text": "স্কুলের",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.48
+  },
+  {
+    "text": "প্রধান",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.88
+  },
+  {
+    "text": "শিক্ষক",
+    "type": "word",
+    "start": 0.92,
+    "end": 1.28
+  },
+  {
+    "text": "হলে,",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.76
+  },
+  {
+    "text": "নতুন",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.16
+  },
+  {
+    "text": "বছরের",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.56
+  },
+  {
+    "text": "ভর্তি",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.96
+  },
+  {
+    "text": "নিয়ে",
+    "type": "word",
+    "start": 3,
+    "end": 3.28
+  },
+  {
+    "text": "এটা",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.6
+  },
+  {
+    "text": "মিস",
+    "type": "word",
+    "start": 3.64,
+    "end": 3.84
+  },
+  {
+    "text": "করবেন",
+    "type": "word",
+    "start": 3.88,
+    "end": 4.16
+  },
+  {
+    "text": "না।",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.4
+  },
+  {
+    "text": "[curious]",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.848
+  },
+  {
+    "text": "শেষ",
+    "type": "word",
+    "start": 4.864,
+    "end": 5
+  },
+  {
+    "text": "পর্যন্ত",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.36
+  },
+  {
+    "text": "দেখুন,",
+    "type": "word",
+    "start": 5.44,
+    "end": 5.96
+  },
+  {
+    "text": "সমাধান",
+    "type": "word",
+    "start": 6.08,
+    "end": 6.48
+  },
+  {
+    "text": "আছে।",
+    "type": "word",
+    "start": 6.56,
+    "end": 7.36
+  },
+  {
+    "text": "জানুয়ারি",
+    "type": "word",
+    "start": 7.44,
+    "end": 7.92
+  },
+  {
+    "text": "মানেই",
+    "type": "word",
+    "start": 7.96,
+    "end": 8.4
+  },
+  {
+    "text": "ভর্তির",
+    "type": "word",
+    "start": 8.48,
+    "end": 8.84
+  },
+  {
+    "text": "ভিড়।",
+    "type": "word",
+    "start": 8.88,
+    "end": 9.48
+  },
+  {
+    "text": "একজন",
+    "type": "word",
+    "start": 9.52,
+    "end": 9.8
+  },
+  {
+    "text": "শিক্ষার্থীর",
+    "type": "word",
+    "start": 9.84,
+    "end": 10.44
+  },
+  {
+    "text": "নাম,",
+    "type": "word",
+    "start": 10.48,
+    "end": 10.907
+  },
+  {
+    "text": "ঠিকানা",
+    "type": "word",
+    "start": 10.933,
+    "end": 11.48
+  },
+  {
+    "text": "আর",
+    "type": "word",
+    "start": 11.52,
+    "end": 11.72
+  },
+  {
+    "text": "অভিভাবকের",
+    "type": "word",
+    "start": 11.76,
+    "end": 12.4
+  },
+  {
+    "text": "নম্বর,",
+    "type": "word",
+    "start": 12.48,
+    "end": 13.08
+  },
+  {
+    "text": "প্রথমে",
+    "type": "word",
+    "start": 13.12,
+    "end": 13.48
+  },
+  {
+    "text": "লেখা",
+    "type": "word",
+    "start": 13.52,
+    "end": 13.76
+  },
+  {
+    "text": "হয়",
+    "type": "word",
+    "start": 13.84,
+    "end": 14
+  },
+  {
+    "text": "ভর্তির",
+    "type": "word",
+    "start": 14.08,
+    "end": 14.4
+  },
+  {
+    "text": "খাতায়।",
+    "type": "word",
+    "start": 14.48,
+    "end": 15.08
+  },
+  {
+    "text": "তারপর",
+    "type": "word",
+    "start": 15.12,
+    "end": 15.68
+  },
+  {
+    "text": "একই",
+    "type": "word",
+    "start": 15.76,
+    "end": 16
+  },
+  {
+    "text": "তথ্য",
+    "type": "word",
+    "start": 16.16,
+    "end": 16.56
+  },
+  {
+    "text": "আবার",
+    "type": "word",
+    "start": 16.64,
+    "end": 16.88
+  },
+  {
+    "text": "হাজিরার",
+    "type": "word",
+    "start": 16.92,
+    "end": 17.32
+  },
+  {
+    "text": "খাতায়।",
+    "type": "word",
+    "start": 17.36,
+    "end": 18
+  },
+  {
+    "text": "আবার",
+    "type": "word",
+    "start": 18.08,
+    "end": 18.4
+  },
+  {
+    "text": "বেতনের",
+    "type": "word",
+    "start": 18.48,
+    "end": 18.88
+  },
+  {
+    "text": "রেজিস্টারে।",
+    "type": "word",
+    "start": 18.92,
+    "end": 19.84
+  },
+  {
+    "text": "এক",
+    "type": "word",
+    "start": 19.92,
+    "end": 20.08
+  },
+  {
+    "text": "জায়গায়",
+    "type": "word",
+    "start": 20.16,
+    "end": 20.44
+  },
+  {
+    "text": "বানান",
+    "type": "word",
+    "start": 20.48,
+    "end": 20.8
+  },
+  {
+    "text": "ভুল",
+    "type": "word",
+    "start": 20.827,
+    "end": 21.04
+  },
+  {
+    "text": "হলে,",
+    "type": "word",
+    "start": 21.12,
+    "end": 21.56
+  },
+  {
+    "text": "সব",
+    "type": "word",
+    "start": 21.68,
+    "end": 21.88
+  },
+  {
+    "text": "খাতায়",
+    "type": "word",
+    "start": 21.92,
+    "end": 22.2
+  },
+  {
+    "text": "গরমিল।",
+    "type": "word",
+    "start": 22.24,
+    "end": 22.92
+  },
+  {
+    "text": "আর",
+    "type": "word",
+    "start": 22.96,
+    "end": 23.08
+  },
+  {
+    "text": "কিছুদিন",
+    "type": "word",
+    "start": 23.12,
+    "end": 23.52
+  },
+  {
+    "text": "পরে",
+    "type": "word",
+    "start": 23.56,
+    "end": 23.8
+  },
+  {
+    "text": "কারও",
+    "type": "word",
+    "start": 23.84,
+    "end": 24.12
+  },
+  {
+    "text": "তথ্য",
+    "type": "word",
+    "start": 24.24,
+    "end": 24.4
+  },
+  {
+    "text": "লাগলে,",
+    "type": "word",
+    "start": 24.48,
+    "end": 25.08
+  },
+  {
+    "text": "পুরো",
+    "type": "word",
+    "start": 25.12,
+    "end": 25.44
+  },
+  {
+    "text": "খাতা",
+    "type": "word",
+    "start": 25.48,
+    "end": 25.76
+  },
+  {
+    "text": "উল্টাতে",
+    "type": "word",
+    "start": 25.8,
+    "end": 26.16
+  },
+  {
+    "text": "হয়।",
+    "type": "word",
+    "start": 26.24,
+    "end": 26.8
+  },
+  {
+    "text": "এখানেই",
+    "type": "word",
+    "start": 26.88,
+    "end": 27.2
+  },
+  {
+    "text": "কাজে",
+    "type": "word",
+    "start": 27.28,
+    "end": 27.52
+  },
+  {
+    "text": "আসে",
+    "type": "word",
+    "start": 27.6,
+    "end": 27.92
+  },
+  {
+    "text": "School",
+    "type": "word",
+    "start": 28.24,
+    "end": 28.32
+  },
+  {
+    "text": "Management",
+    "type": "word",
+    "start": 28.8,
+    "end": 28.96
+  },
+  {
+    "text": "BD।",
+    "type": "word",
+    "start": 29.04,
+    "end": 29.68
+  },
+  {
+    "text": "স্কুল,",
+    "type": "word",
+    "start": 29.76,
+    "end": 30.24
+  },
+  {
+    "text": "কলেজ,",
+    "type": "word",
+    "start": 30.32,
+    "end": 30.8
+  },
+  {
+    "text": "মাদ্রাসা",
+    "type": "word",
+    "start": 30.84,
+    "end": 31.44
+  },
+  {
+    "text": "আর",
+    "type": "word",
+    "start": 31.52,
+    "end": 31.68
+  },
+  {
+    "text": "কোচিং",
+    "type": "word",
+    "start": 31.707,
+    "end": 32
+  },
+  {
+    "text": "সেন্টারের",
+    "type": "word",
+    "start": 32.04,
+    "end": 32.44
+  },
+  {
+    "text": "ব্যবস্থাপনা",
+    "type": "word",
+    "start": 32.48,
+    "end": 33.32
+  },
+  {
+    "text": "এক",
+    "type": "word",
+    "start": 33.36,
+    "end": 33.54
+  },
+  {
+    "text": "প্ল্যাটফর্মে।",
+    "type": "word",
+    "start": 33.56,
+    "end": 34.48
+  },
+  {
+    "text": "শিক্ষার্থী",
+    "type": "word",
+    "start": 34.52,
+    "end": 34.98
+  },
+  {
+    "text": "ম্যানেজমেন্টে",
+    "type": "word",
+    "start": 35,
+    "end": 35.68
+  },
+  {
+    "text": "প্রত্যেকের",
+    "type": "word",
+    "start": 35.76,
+    "end": 36.32
+  },
+  {
+    "text": "তথ্য",
+    "type": "word",
+    "start": 36.48,
+    "end": 36.64
+  },
+  {
+    "text": "থাকে",
+    "type": "word",
+    "start": 36.72,
+    "end": 37.04
+  },
+  {
+    "text": "এক",
+    "type": "word",
+    "start": 37.12,
+    "end": 37.28
+  },
+  {
+    "text": "জায়গায়।",
+    "type": "word",
+    "start": 37.36,
+    "end": 37.96
+  },
+  {
+    "text": "সেই",
+    "type": "word",
+    "start": 38,
+    "end": 38.2
+  },
+  {
+    "text": "তথ্যের",
+    "type": "word",
+    "start": 38.24,
+    "end": 38.56
+  },
+  {
+    "text": "সাথেই",
+    "type": "word",
+    "start": 38.64,
+    "end": 38.96
+  },
+  {
+    "text": "চলে",
+    "type": "word",
+    "start": 39.04,
+    "end": 39.28
+  },
+  {
+    "text": "ফি",
+    "type": "word",
+    "start": 39.36,
+    "end": 39.52
+  },
+  {
+    "text": "কালেকশন,",
+    "type": "word",
+    "start": 39.56,
+    "end": 40.293
+  },
+  {
+    "text": "হাজিরা",
+    "type": "word",
+    "start": 40.347,
+    "end": 40.84
+  },
+  {
+    "text": "আর",
+    "type": "word",
+    "start": 40.88,
+    "end": 41.04
+  },
+  {
+    "text": "পরীক্ষার",
+    "type": "word",
+    "start": 41.12,
+    "end": 41.48
+  },
+  {
+    "text": "রেজাল্ট।",
+    "type": "word",
+    "start": 41.52,
+    "end": 42.2
+  },
+  {
+    "text": "তাই",
+    "type": "word",
+    "start": 42.24,
+    "end": 42.56
+  },
+  {
+    "text": "একই",
+    "type": "word",
+    "start": 42.64,
+    "end": 42.88
+  },
+  {
+    "text": "কথা",
+    "type": "word",
+    "start": 42.96,
+    "end": 43.28
+  },
+  {
+    "text": "বারবার",
+    "type": "word",
+    "start": 43.36,
+    "end": 43.72
+  },
+  {
+    "text": "লেখার",
+    "type": "word",
+    "start": 43.76,
+    "end": 44.027
+  },
+  {
+    "text": "ঝামেলা",
+    "type": "word",
+    "start": 44.053,
+    "end": 44.48
+  },
+  {
+    "text": "কমে।",
+    "type": "word",
+    "start": 44.56,
+    "end": 45.04
+  },
+  {
+    "text": "অভিভাবকের",
+    "type": "word",
+    "start": 45.12,
+    "end": 45.64
+  },
+  {
+    "text": "সাথে",
+    "type": "word",
+    "start": 45.68,
+    "end": 46.08
+  },
+  {
+    "text": "যোগাযোগও",
+    "type": "word",
+    "start": 46.107,
+    "end": 46.64
+  },
+  {
+    "text": "সহজ",
+    "type": "word",
+    "start": 46.72,
+    "end": 47
+  },
+  {
+    "text": "হয়।",
+    "type": "word",
+    "start": 47.04,
+    "end": 47.52
+  },
+  {
+    "text": "সাথে",
+    "type": "word",
+    "start": 47.56,
+    "end": 47.88
+  },
+  {
+    "text": "আরও",
+    "type": "word",
+    "start": 47.92,
+    "end": 48.16
+  },
+  {
+    "text": "আছে।",
+    "type": "word",
+    "start": 48.24,
+    "end": 48.76
+  },
+  {
+    "text": "স্মার্ট",
+    "type": "word",
+    "start": 48.8,
+    "end": 49.12
+  },
+  {
+    "text": "আইডি",
+    "type": "word",
+    "start": 49.16,
+    "end": 49.36
+  },
+  {
+    "text": "কার্ড,",
+    "type": "word",
+    "start": 49.44,
+    "end": 49.88
+  },
+  {
+    "text": "ফিঙ্গারপ্রিন্ট",
+    "type": "word",
+    "start": 49.92,
+    "end": 50.4
+  },
+  {
+    "text": "হাজিরা",
+    "type": "word",
+    "start": 50.44,
+    "end": 50.76
+  },
+  {
+    "text": "মেশিন",
+    "type": "word",
+    "start": 50.8,
+    "end": 51.24
+  },
+  {
+    "text": "আর",
+    "type": "word",
+    "start": 51.28,
+    "end": 51.44
+  },
+  {
+    "text": "রিপোর্ট",
+    "type": "word",
+    "start": 51.48,
+    "end": 51.84
+  },
+  {
+    "text": "তৈরি।",
+    "type": "word",
+    "start": 51.92,
+    "end": 52.48
+  },
+  {
+    "text": "ফলে",
+    "type": "word",
+    "start": 52.56,
+    "end": 52.92
+  },
+  {
+    "text": "ম্যানুয়াল",
+    "type": "word",
+    "start": 52.96,
+    "end": 53.36
+  },
+  {
+    "text": "কাজ",
+    "type": "word",
+    "start": 53.4,
+    "end": 53.6
+  },
+  {
+    "text": "কমে,",
+    "type": "word",
+    "start": 53.68,
+    "end": 54.12
+  },
+  {
+    "text": "শিক্ষকের",
+    "type": "word",
+    "start": 54.16,
+    "end": 54.68
+  },
+  {
+    "text": "সময়",
+    "type": "word",
+    "start": 54.72,
+    "end": 55
+  },
+  {
+    "text": "বাঁচে,",
+    "type": "word",
+    "start": 55.04,
+    "end": 55.56
+  },
+  {
+    "text": "প্রশাসনিক",
+    "type": "word",
+    "start": 55.6,
+    "end": 56.2
+  },
+  {
+    "text": "চাপ",
+    "type": "word",
+    "start": 56.24,
+    "end": 56.52
+  },
+  {
+    "text": "কমে।",
+    "type": "word",
+    "start": 56.56,
+    "end": 57.2
+  },
+  {
+    "text": "দাম",
+    "type": "word",
+    "start": 57.28,
+    "end": 57.6
+  },
+  {
+    "text": "ও",
+    "type": "word",
+    "start": 57.68,
+    "end": 57.7
+  },
+  {
+    "text": "প্যাকেজ",
+    "type": "word",
+    "start": 57.72,
+    "end": 58.08
+  },
+  {
+    "text": "দেখুন",
+    "type": "word",
+    "start": 58.12,
+    "end": 58.52
+  },
+  {
+    "text": "আমাদের",
+    "type": "word",
+    "start": 58.56,
+    "end": 58.88
+  },
+  {
+    "text": "ওয়েবসাইটে।",
+    "type": "word",
+    "start": 58.9,
+    "end": 59.773
+  },
+  {
+    "text": "[excited]",
+    "type": "word",
+    "start": 59.787,
+    "end": 59.84
+  },
+  {
+    "text": "School",
+    "type": "word",
+    "start": 60.08,
+    "end": 60.16
+  },
+  {
+    "text": "Management",
+    "type": "word",
+    "start": 60.56,
+    "end": 60.72
+  },
+  {
+    "text": "BD,",
+    "type": "word",
+    "start": 60.8,
+    "end": 61.32
+  },
+  {
+    "text": "আপনার",
+    "type": "word",
+    "start": 61.36,
+    "end": 61.68
+  },
+  {
+    "text": "প্রতিষ্ঠান",
+    "type": "word",
+    "start": 61.707,
+    "end": 62.2
+  },
+  {
+    "text": "হোক",
+    "type": "word",
+    "start": 62.24,
+    "end": 62.44
+  },
+  {
+    "text": "স্মার্ট",
+    "type": "word",
+    "start": 62.48,
+    "end": 63.04
+  },
+  {
+    "text": "ও",
+    "type": "word",
+    "start": 63.12,
+    "end": 63.2
+  },
+  {
+    "text": "ডিজিটাল।",
+    "type": "word",
+    "start": 63.24,
+    "end": 63.947
+  },
+  {
+    "text": "বিস্তারিত",
+    "type": "word",
+    "start": 63.973,
+    "end": 64.48
+  },
+  {
+    "text": "জানতে",
+    "type": "word",
+    "start": 64.56,
+    "end": 64.84
+  },
+  {
+    "text": "ইনবক্স",
+    "type": "word",
+    "start": 64.88,
+    "end": 65.28
+  },
+  {
+    "text": "করুন,",
+    "type": "word",
+    "start": 65.36,
+    "end": 65.76
+  },
+  {
+    "text": "অথবা",
+    "type": "word",
+    "start": 65.84,
+    "end": 66.12
+  },
+  {
+    "text": "কমেন্টে",
+    "type": "word",
+    "start": 66.16,
+    "end": 66.48
+  },
+  {
+    "text": "লিখুন",
+    "type": "word",
+    "start": 66.56,
+    "end": 66.96
+  },
+  {
+    "text": "ডেমো।",
+    "type": "word",
+    "start": 67.04,
+    "end": 67.68
+  }
+]
