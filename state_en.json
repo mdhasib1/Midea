@@ -752,5 +752,7 @@
       "channel": "autosocialmediamarketing"
     }
   ],
-  "notices": {}
+  "notices": {
+    "channel_locked": "2026-12-21: Buffer channel autosocialmediamarketing isLocked=true (plan limit 3 channels). 19:00 slot not posted, no credits spent. Owner notified 2026-12-21 18:2x. Check list_channels isLocked before making a voice."
+  }
 }
