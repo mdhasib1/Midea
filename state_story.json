@@ -175,21 +175,31 @@
    "buffer_asset": "6b28c00f7d05501a253d2d04",
    "flow_id": "LIdeLyGNxNpQMFK74lZt",
    "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. pose lie needs x 960, y 1330, s 0.8, blanket body (off-screen otherwise); s5p3 already fixed."
+  },
+  {
+   "story_id": 6,
+   "part": 1,
+   "track": "probashi1",
+   "slot": "2026-12-21 21:00",
+   "file": "posts/cartoon/s6p1-silent.mp4",
+   "instagram_post": "6b2932936368d570928a5427",
+   "youtube_post": null,
+   "buffer_asset": "6b29328b22570221a8777caf",
+   "flow_id": "GhTirWwevOLVpb5dAQbB",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB: Rashed tells it in first person. Story 6 all parts written (cartoon/gen_s6.py, do not re-run: it overwrites gen/dur). bg 'school' does not exist (black); bg 'road' looks like a desert, use village_river for Bangladesh."
   }
  ],
  "tracks": {
   "probashi1": {
    "slot": "21:00",
-   "story_id": 4,
+   "story_id": 6,
    "parts_total": 3,
    "posted": [
-    1,
-    2,
-    3
+    1
    ],
-   "title": "মিতুর আব্বা",
-   "country": "Malaysia",
-   "core": "daughter / father's promise, return home"
+   "title": "লাল শাড়ি",
+   "country": "Oman",
+   "core": "brother + sister's wedding"
   },
   "probashi2": {
    "slot": "13:00",
