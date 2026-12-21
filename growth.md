@@ -231,3 +231,14 @@ Source: Buffer list_posts (both pages, sent 12-13 → 12-20 20:30, includeMetric
 - Comments (last 3 days): none. Messenger not checked (#200 as before).
 - Works / doesn't: same as morning — BA type-2 business call-outs at 13:00 get 100-250; type-3 mistake hooks at 21:00 stay under 10.
 - This run: BA 21:00 #120 payment-reminder mistake hook (type 3, alternation rule), School 21:30 #126 madrasa attendance call-out (type 2).
+
+## 2026-12-21 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages + Instagram, sent 12-14 → 12-21 08:30, includeMetrics, refreshed 12-20 20:38 Dhaka) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 12-20 13:00 clinic call-out (119) reach 135 / 137 impressions; 12-20 21:15 payment-reminder image fallback (120) no metrics yet. Late refresh: 12-19 21:00 abandoned-cart mistake hook (118) reach 135, 2 reactions (was 0 last night). 7-day best: setup myth (424), dashboard (223), coaching class-time calls (223), bilingual online-shop (214), restaurant call-out 12-15 (212). Worst: order cancellations (1), credit-sales dues (1), one-person calls (1), coaching dues (1), clinic serial 12-14 23:00 (0).
+- **Facebook Schoolmanagementbd** (last 24 h): 12-20 13:30 fees mistake hook (125) reach 2; 12-20 21:30 madrasa attendance (126) no metrics yet. 7-day best: owner's free-offer reel (20 / 76 impressions), dues list 12-17 (13), coaching results 12-16 (11). Worst: 12-15 madrasa marks (1), several at 2.
+- **Instagram** (separate tasks): 12-20 stories reach 146 and 139; 7-day best 12-18 13:00 brother/sister wedding part 2 (reach 937, 1182 views, 37 reactions).
+- Followers (Windsor page_follows): Biznessatlas 60 → 60 → 60; Schoolmanagementbd 32 → 33 → 32.
+- Comments (last 3 days): none new (14-day pull returns only 4 already handled). Buffer counts 1 comment on the 12-16 13:00 BA real-estate reel that Windsor does not return, so its text is unknown. Messenger: still #200 (pages_messaging). Errors: only the old 12-14 ones.
+- ElevenLabs: 28,271 credits left at 08:30 (210,894 of 239,165 used), resets 2027-01-02. Compare at the next checks: under ~1,900/day keeps it above the 5,000 floor until the reset.
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: BA reels in online-shop, restaurant and clinic angles (110-220). 118 shows a 21:00 type-3 hook can reach 135 once metrics refresh, so do not judge reels on first-day numbers. Doesn't: dues/payment angles on BA (1); regular school reels (under 14).
