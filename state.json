@@ -115,7 +115,8 @@
   116,
   117,
   118,
-  119
+  119,
+  121
  ],
  "history": [
   {
@@ -1367,6 +1368,18 @@
    "buffer_post_id": "6b27ecc2c7a6e541bd428c44",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:00 slot). New topic 120: payment reminder / late dues follow-up calls (payment-reminder theme last 12-17 13:00 coaching angle, outside 3 days; last BA was clinic). Type-3 mistake hook 'বকেয়ার তাগাদা দিতে দেরি করা, এই ভুলেই টাকা আটকে থাকছে।' (119 was type 2). Promo video fully made (voice 69.8 s, 17 beats, render 74.0 s, mixed in sandbox with music index 1, posts/auto/2026-12-20-21-video.mp4 silent render) but the ElevenLabs composition step (generation LOEgDoXZe6aYbsF2u25e, flow dulQa20MxRVodpCi4wZs) stayed 'generating' 30+ min, so per A3 step 6 an IMAGE post went out instead, scheduled 21:15 (15 min late). Facebook only."
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 121,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/auto/2026-12-21-13-video.mp4",
+   "buffer_post_id": "6b28c927f2c012c1b7ad5c6e",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:00 slot). New topic 121: setup / online-shop owners who don't know how to start AI calls (setup theme last dedicated 12-14, outside 3 days; last BA was payment reminder). Two ways: Excel/CSV list upload or WordPress/Shopify connect, then AI calls, says it's AI, Bangla/English, 24h many calls, live dashboard, 'সাথে আরও আছে' (payment reminder, lead follow-up, incoming calls), talk-time pricing. Type-2 call-out 'অনলাইন শপের মালিক ভাই, AI কল সেটআপ নিয়ে এটা আপনার জন্য।' (120 was type 3). 18 beats, 71.9 s. Facebook only. Music index 1 (upbeat piano). Flow Jzwski5jJ4X5b8Woh00S. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1485,7 +1498,8 @@
   123,
   124,
   125,
-  126
+  126,
+  127
  ],
  "school_history": [
   {
@@ -2739,6 +2753,18 @@
    "buffer_post_id": "6b27e8dc67ef00e858522e21",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:30 slot). New topic 126: attendance / madrasa daily roll call, month-end absence count (attendance theme last 12-17 11:30 coaching angle, outside 3 days; not results (123 last results); last school was fees). Roll call eats class time, absent days need whole month's register, parents' questions answered late, then one platform for school/college/madrasa/coaching, fingerprint attendance machine (no roll call), smart ID card, attendance in student management profile, at a glance, attendance reports, parent communication, 'সাথে আরও আছে' (fees, results, auto GPA, merit list, marksheet 3 steps), less manual work/teacher time/admin pressure, prices on website. Type-2 call-out 'মাদ্রাসা পরিচালক ভাই, প্রতিদিনের হাজিরা নিয়ে এটা আপনার জন্য।' (125 was type 3). 18 beats, diagrams timeline, branch, hub, flow, flow, timeline, tree + phones/cards. 78.4 s. Facebook only. Music index 2 (calm lo-fi). Flow gWtUrGrg1xq5jOUAJBZK. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 127,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/school/2026-12-21-1330-video.mp4",
+   "buffer_post_id": "6b28c928544619e160674dbf",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:30 slot). New topic 127: report generation / year-end reports made by hand from separate registers (report theme last 12-17 21:30 committee angle, outside 3 days; not mainly results (123 last results); last school was attendance). One platform, student info + fees + attendance in one place, reports from there, class/subject-wise analysis, 'সাথে আরও আছে' (smart ID card, fingerprint machine, parent communication), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'বছর শেষের রিপোর্ট হাতে বানানো, এই ভুলটা অনেক স্কুল করে।' (126 was type 2). 17 beats, 63.5 s. Facebook only. Music index 0 (corporate tech). Flow urlBMsbkTt4flmHn5vgi. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
