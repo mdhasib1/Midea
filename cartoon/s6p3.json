@@ -1,0 +1,873 @@
+{
+ "story_id": 6,
+ "part": 3,
+ "parts_total": 3,
+ "series": "দূর পরবাসে",
+ "title": "লাল শাড়ি",
+ "timeline_note": "Rashed b.1994, Daudkandi, Cumilla. Sister Rima b.2003 (9 years younger): in 2010 he is 16, she is 7, he walks her to school. Father Ismail (b.1965) van driver, leg broken in a road accident in 2021, cannot drive the van any more. Rashed is a paint-shop helper, 8,000 tk/month. Early 2022 dalal offers Oman building painter, 150 rial/month; cost 3,20,000 tk = NGO loan 1,20,000 (weekly kisti) + cow sold 80,000 + maternal uncle's loan 1,20,000. Leaves March 2022. Promise: will buy Rima's red wedding saree with his own money and give it with his own hand. Muscat: real salary 100 rial, room of 8, 45 degree heat. Saves 3 rial a month in a milk tin (Apr 2022-Jan 2024 = 22 months = 66 rial, about 18-19 thousand tk). Room-mate Babul bhai (48, Feni). Dec 2023: Rima (20, college) gets a proposal from a primary school teacher, no dowry; wedding Friday 16 Feb 2024, before Ramadan (12 Mar 2024). His two years are complete only in March 2024, so no leave; company salary also stopped from November. P2: P2 opens with refusal; wedding cost 1,80,000 tk. Room-mates collect 120 rial, uncle lends, father sells the broken van for 22,000. Rashed buys the red saree with the tin money; Babul goes on leave late Jan 2024 and carries it. Rima says she will not marry without her brother; he lies that he is coming. Wedding day he paints a villa on Friday overtime; video call at 1 pm Oman / 3 pm Bangladesh; at the farewell Rima hugs the phone; he sees she is wearing mother's old yellow saree, not his red one; the line drops. P3: He is ashamed and does not ask. April 2024 back salary paid; Oct 2024 NGO and uncle repaid; Nov 2024 leave of 2 months. Muscat -> Dhaka -> bus to Daudkandi. Mother opens the trunk: saree still folded, Rima's letter. Rima comes next day with her husband; he gives it with his own hand; walks her to her in-laws' house, the farewell he missed. Returns in Jan 2025 with new contract 160 rial, no debt; Rima finishes her degree and teaches; plan: own paint shop in Daudkandi.",
+ "chars": {
+  "rashed": {
+   "type": "m",
+   "skin": "#9C6644",
+   "hair": "#14100c",
+   "shirt": "#B45309",
+   "shirt2": "#92400E",
+   "low": "#1F3A5F",
+   "hairStyle": "short",
+   "mustache": true
+  },
+  "rima": {
+   "type": "f",
+   "skin": "#C08A60",
+   "hair": "#17100b",
+   "saree": "#0EA5A4",
+   "border": "#FDE68A",
+   "blouse": "#0F766E",
+   "cover": false
+  },
+  "rimaw": {
+   "type": "f",
+   "skin": "#C08A60",
+   "hair": "#17100b",
+   "saree": "#EAB308",
+   "border": "#B45309",
+   "blouse": "#A16207",
+   "cover": true
+  },
+  "rimas": {
+   "type": "g",
+   "skin": "#C08A60",
+   "hair": "#17100b",
+   "kameez": "#38BDF8",
+   "kameez2": "#0284C7",
+   "orna": "#F8FAFC",
+   "low": "#F8FAFC"
+  },
+  "ma": {
+   "type": "f",
+   "skin": "#A8744E",
+   "hair": "#6B7280",
+   "saree": "#DDD6FE",
+   "border": "#6D28D9",
+   "blouse": "#5B21B6",
+   "cover": true,
+   "age": true
+  },
+  "abba": {
+   "type": "m",
+   "skin": "#8F5E40",
+   "hair": "#A3A3A3",
+   "shirt": "#F1F5F9",
+   "shirt2": "#CBD5E1",
+   "low": "#4D7C0F",
+   "hairStyle": "short",
+   "beard": true,
+   "age": true
+  },
+  "babul": {
+   "type": "m",
+   "skin": "#A97352",
+   "hair": "#57534E",
+   "shirt": "#4D7C0F",
+   "shirt2": "#3F6212",
+   "low": "#44403C",
+   "hairStyle": "bald",
+   "mustache": true,
+   "age": true
+  },
+  "jamai": {
+   "type": "m",
+   "skin": "#B07A52",
+   "hair": "#1a130e",
+   "shirt": "#E0F2FE",
+   "shirt2": "#7DD3FC",
+   "low": "#334155",
+   "hairStyle": "back",
+   "glasses": true
+  }
+ },
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "eM84FpDatw6DWP4RF1iB"
+  },
+  "rashed": {
+   "name": "রাশেদ",
+   "voice": "eM84FpDatw6DWP4RF1iB",
+   "color": "#B45309"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[softly] আগের পর্বে, বোনের বিয়ে দেখলাম ফোনের পর্দায়। কিন্তু আমার পাঠানো লাল শাড়িটা রিমা পরেনি।"
+  },
+  {
+   "id": 2,
+   "who": "narrator",
+   "text": "কাউকে কিছু জিজ্ঞেস করিনি। ভাবলাম, শাড়িটা হয়তো সস্তা লেগেছে। হয়তো ভাইয়ের ওপর রাগ করেছে। লজ্জায় বুকটা ছোট হয়ে গেল।"
+  },
+  {
+   "id": 3,
+   "who": "narrator",
+   "text": "এপ্রিলে বকেয়া বেতন পেলাম। দিনরাত কাজ করলাম। অক্টোবরে এনজিওর শেষ কিস্তি, মামার টাকা, বাবুল ভাইদের একশো বিশ রিয়াল, সব শোধ।"
+  },
+  {
+   "id": 4,
+   "who": "narrator",
+   "text": "নভেম্বরে দুই মাসের ছুটি পেলাম। মাস্কাট থেকে ঢাকা, ঢাকা থেকে বাসে দাউদকান্দি। দুই বছর আট মাস পর বাড়ির উঠানে পা রাখলাম।"
+  },
+  {
+   "id": 5,
+   "who": "rashed",
+   "text": "[emotional] মা… আব্বা… আমি আসছি।"
+  },
+  {
+   "id": 6,
+   "who": "narrator",
+   "text": "মা অনেকক্ষণ জড়িয়ে ধরে কাঁদলেন। আব্বা ক্রাচটা ফেলে আমার কাঁধে হাত রাখলেন। বাড়িতে সবাই আছে। শুধু রিমার ঘরটা খালি।"
+  },
+  {
+   "id": 7,
+   "who": "rashed",
+   "text": "[softly] মা, রিমা শাড়িটা পরল না ক্যান? পছন্দ হয় নাই?"
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "text": "মা কিছু বললেন না। ট্রাংকটা খুলে একটা প্যাকেট বের করলেন। আমার সেই লাল শাড়ি। ভাঁজটাও খোলা হয়নি। ওপরে রিমার হাতের লেখা একটা চিঠি।"
+  },
+  {
+   "id": 9,
+   "who": "narrator",
+   "text": "ভাইয়া, তুমি কথা দিয়েছিলে শাড়িটা নিজের হাতে দেবে। তাই পরিনি। তুমি যেদিন আসবে, সেদিনই আমার আসল বিদায়।"
+  },
+  {
+   "id": 10,
+   "who": "narrator",
+   "text": "[crying] পুরুষ মানুষ নাকি কাঁদে না। সেদিন রিমার খালি ঘরে বসে আমি বাচ্চাদের মতো কেঁদেছি।"
+  },
+  {
+   "id": 11,
+   "who": "narrator",
+   "text": "পরদিন সকালে রিমা এল জামাইকে নিয়ে। উঠানে আমাকে দেখে থমকে দাঁড়াল। তারপর দৌড়ে এসে ছোটবেলার মতো আমার আঙুলটা ধরল।"
+  },
+  {
+   "id": 12,
+   "who": "rashed",
+   "text": "[crying] নে পাগলি, তোর লাল শাড়ি। এইবার ভাইয়া নিজের হাতে দিলাম।"
+  },
+  {
+   "id": 13,
+   "who": "narrator",
+   "text": "বিকেলে রিমা লাল শাড়ি পরে উঠানে এসে দাঁড়াল। আব্বা চোখ মুছলেন। আমি বোনের হাত ধরে হেঁটে হেঁটে ওকে শ্বশুরবাড়ি পৌঁছে দিলাম। যে বিদায়টা আমার পাওনা ছিল।"
+  },
+  {
+   "id": 14,
+   "who": "narrator",
+   "text": "জানুয়ারিতে আবার ওমান ফিরলাম। এবার ঋণ নেই, নতুন চুক্তিতে বেতন একশো ষাট রিয়াল। আর দুধের কৌটায় এখন জমছে দাউদকান্দিতে নিজের একটা রঙের দোকান।"
+  },
+  {
+   "id": 15,
+   "who": "rashed",
+   "text": "[happy] বাবুল ভাই, রিমা এখন স্কুলে পড়ায়! প্রথম বেতন দিয়া আমার জন্য একটা লাল শার্ট কিনছে!"
+  },
+  {
+   "id": 16,
+   "who": "narrator",
+   "text": "[softly] প্রবাসী ভাই, আপনি যে বিয়েতে থাকতে পারেননি, সেই বিয়ের প্রতিটা বাতি আপনার ঘামে জ্বলেছিল। আপনার পরিবার সেটা জানে।"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "আজই বোনকে একটা ফোন দিন। আর কমেন্টে লিখুন, প্রবাসে থেকে কার বিয়েটা দেখতে পারেননি?"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "site",
+   "tint": "sepia",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 560,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "rimaw",
+    "face": "cry",
+    "label": "রিমা",
+    "video": true
+   }
+  },
+  {
+   "line": 2,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.15,
+     "face": "sad",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "at": "হয়তো ভাইয়ের",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "headhold",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.1,
+     "face": "tired",
+     "prop": "wipe",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "at": "অক্টোবরে এনজিওর",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "babul",
+     "x": 340,
+     "s": 1.05,
+     "face": "smile",
+     "outfit": "work",
+     "mute": true
+    },
+    {
+     "c": "rashed",
+     "x": 760,
+     "s": 1.05,
+     "face": "smile",
+     "flip": true,
+     "prop": "cash",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "plane_seat",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.1,
+     "face": "smile",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "at": "দুই বছর আট",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": [
+      240,
+      520
+     ],
+     "s": 1.05,
+     "face": "happy",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry",
+     "bag": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "ma",
+     "x": 400,
+     "s": 1.05,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "rashed",
+     "x": 640,
+     "s": 1.1,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "at": "আব্বা ক্রাচটা",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "abba",
+     "x": 380,
+     "s": 1.1,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "rashed",
+     "x": 680,
+     "s": 1.1,
+     "face": "sad",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "at": "শুধু রিমার",
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 700,
+     "s": 1.05,
+     "face": "sad",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 360,
+     "s": 1.1,
+     "face": "sad"
+    },
+    {
+     "c": "ma",
+     "x": 760,
+     "s": 1.0,
+     "face": "sad",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "ma",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "prop": "box",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "at": "ওপরে রিমার",
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.2,
+     "face": "worried",
+     "prop": "file",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "bg": "bedroom",
+   "tint": "sepia",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rima",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "box",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "at": "তুমি যেদিন",
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.25,
+     "face": "cry",
+     "prop": "file",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "headhold",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "jamai",
+     "x": 280,
+     "s": 1.0,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "rima",
+     "x": 560,
+     "s": 1.0,
+     "face": "worried",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "at": "তারপর দৌড়ে",
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rima",
+     "x": 420,
+     "s": 1.1,
+     "face": "cry",
+     "mute": true
+    },
+    {
+     "c": "rashed",
+     "x": 660,
+     "s": 1.15,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 360,
+     "s": 1.15,
+     "face": "cry",
+     "prop": "box"
+    },
+    {
+     "c": "rima",
+     "x": 750,
+     "s": 1.05,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rima",
+     "x": 540,
+     "s": 1.15,
+     "face": "smile",
+     "outfit": "bride",
+     "mute": true
+    }
+   ],
+   "fx": "petals"
+  },
+  {
+   "line": 13,
+   "at": "আব্বা চোখ",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "abba",
+     "x": 340,
+     "s": 1.05,
+     "face": "cry",
+     "crutch": true,
+     "mute": true
+    },
+    {
+     "c": "ma",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "at": "আমি বোনের",
+   "bg": "road",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": [
+      240,
+      480
+     ],
+     "s": 1.05,
+     "face": "smile",
+     "pose": "walk",
+     "mute": true
+    },
+    {
+     "c": "rima",
+     "x": [
+      480,
+      720
+     ],
+     "s": 1.0,
+     "face": "smile",
+     "pose": "walk",
+     "outfit": "bride",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "bg": "airport",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": [
+      300,
+      600
+     ],
+     "s": 1.05,
+     "face": "smile",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "আর দুধের",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 540,
+     "s": 1.2,
+     "face": "smile",
+     "prop": "cash",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "bg": "camp",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 360,
+     "s": 1.1,
+     "face": "happy",
+     "prop": "phone",
+     "outfit": "work"
+    },
+    {
+     "c": "babul",
+     "x": 760,
+     "s": 1.05,
+     "face": "happy",
+     "flip": true,
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "w2",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "at": "সেই বিয়ের",
+   "bg": "wedding",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "abba",
+     "x": 340,
+     "s": 1.0,
+     "face": "smile",
+     "crutch": true,
+     "mute": true
+    },
+    {
+     "c": "ma",
+     "x": 760,
+     "s": 1.0,
+     "face": "smile",
+     "flip": true,
+     "mute": true
+    }
+   ],
+   "fx": "petals"
+  },
+  {
+   "line": 17,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "rashed",
+     "x": 380,
+     "s": 1.1,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "rima",
+     "x": 720,
+     "s": 1.05,
+     "face": "happy",
+     "flip": true,
+     "outfit": "bride",
+     "mute": true
+    }
+   ]
+  }
+ ],
+ "caption_ig": "ট্রাংক খুলে মা বের করলেন সেই লাল শাড়ি… ভাঁজটাও খোলা হয়নি ❤️\nলাল শাড়ি | পর্ব ৩/৩ (শেষ)\n\n'তুমি যেদিন আসবে, সেদিনই আমার আসল বিদায়।'\n\nপ্রবাসী ভাই, আজই বোনকে একটা ফোন দিন।\n💬 প্রবাসে থেকে কার বিয়েটা দেখতে পারেননি? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #দূর_পরবাসে #banglacartoon #probashi #emotionalstory #oman",
+ "caption_yt": "ট্রাংক খুলে মা বের করলেন সেই লাল শাড়ি… ভাঁজটাও খোলা হয়নি ❤️\nলাল শাড়ি | পর্ব ৩/৩ (শেষ)\n\n'তুমি যেদিন আসবে, সেদিনই আমার আসল বিদায়।'\n\nপ্রবাসী ভাই, আজই বোনকে একটা ফোন দিন।\n💬 প্রবাসে থেকে কার বিয়েটা দেখতে পারেননি? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\nচ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #banglacartoon #probashi #oman #shorts",
+ "yt_title": "লাল শাড়িটা বোন কেন পরেনি? ভাই ফিরে জানল 😢 | লাল শাড়ি 3 | Bangla Cartoon #shorts",
+ "note": "Single voice (eM84FpDatw6DWP4RF1iB) by scheduled-task rule: Rashed narrates in first person; others' words are reported."
+}
