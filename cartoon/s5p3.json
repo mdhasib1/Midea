@@ -208,11 +208,13 @@
    "chars": [
     {
      "c": "josna",
-     "x": 540,
-     "s": 1.0,
+     "x": 960,
+     "s": 0.8,
      "face": "tired",
      "pose": "lie",
-     "mute": true
+     "mute": true,
+     "y": 1330,
+     "blanket": "body"
     }
    ]
   },

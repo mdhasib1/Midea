@@ -6,5 +6,13 @@
  {"file": "thumbnail_s5p1", "ep": "cartoon/s5p1.json", "bg": "village", "tint": "dusk",
   "l1": "প্রবাসে প্রথম ঈদ", "l2": "মা বসে আছে", "l3": "সেমাই ঢেকে 💔", "badge": "পর্ব ১",
   "chars": [{"c": "josna", "x": 830, "y": 860, "s": 0.6, "face": "cry", "pose": "sit", "prop": "plate"},
-            {"c": "kamrul", "x": 1090, "y": 900, "s": 0.72, "face": "sad", "flip": true, "prop": "phone", "outfit": "work"}]}
+            {"c": "kamrul", "x": 1090, "y": 900, "s": 0.72, "face": "sad", "flip": true, "prop": "phone", "outfit": "work"}]},
+ {"file": "cover_s5p2", "cover": true, "ep": "cartoon/s5p2.json", "series": "🌏 দূর পরবাসে", "bg": "kitchen", "tint": "day",
+  "l1": "ফোনের পর্দায়", "l2": "মায়ের হাতের", "l3": "এক চামচ সেমাই 💔", "badge": "পর্ব ২",
+  "chars": [{"c": "josna", "x": 310, "y": 2120, "s": 1.4, "face": "cry", "prop": "plate"},
+            {"c": "kamrul", "x": 790, "y": 2140, "s": 1.45, "face": "cry", "prop": "phone", "outfit": "work"}]},
+ {"file": "thumbnail_s5p2", "ep": "cartoon/s5p2.json", "bg": "kitchen", "tint": "day",
+  "l1": "ফোনের পর্দায়", "l2": "মায়ের হাতের", "l3": "এক চামচ সেমাই 💔", "badge": "পর্ব ২",
+  "chars": [{"c": "josna", "x": 830, "y": 900, "s": 0.7, "face": "cry", "prop": "plate"},
+            {"c": "kamrul", "x": 1090, "y": 900, "s": 0.72, "face": "cry", "prop": "phone", "outfit": "work"}]}
 ]
