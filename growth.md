@@ -261,3 +261,13 @@ Source: Buffer list_posts (both pages, sent 12-15 → 12-22 08:30, includeMetric
 - ElevenLabs: 23,053 credits left (216,112 of 239,165 used), resets 2027-01-02. Used 5,218 since yesterday 08:30 (4 videos ≈ 1,300 each). At this rate the 5,000 floor is reached around 12-25 / 12-26, a week before the reset → owner notified.
 - No post this run (2 videos/day rule: only 13:00/21:00 slots).
 - Works: BA type-2 business call-outs (online shop, clinic, restaurant, setup) 110-220. Doesn't: BA dues/payment themes (1); regular school reels stay under 14.
+
+## 2026-12-22 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, sent 12-15 21:00 → 12-22 21:05, includeMetrics) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 12-22 13:00 dashboard call-out (123) reach 215 / 224 impressions; 12-21 21:00 flat-buyer mistake hook (122) reach 189. 7-day best: dashboard 12-16 (223), dashboard 12-22 (215), bilingual online-shop (214), restaurant (206), clinic (202). Worst: one-person calls (1), coaching dues (1), payment-reminder image (1).
+- **Facebook Schoolmanagementbd** (last 24 h): 12-22 13:30 parent communication (129) reach 3; 12-21 21:30 new-year admission (128) reach 6. 7-day best: owner's free-offer reel (36 / 100 impressions, 5 clicks), coaching 12-16 (14), college principal (11, 2 clicks).
+- Followers (Windsor page_follows 12-20 → 12-22): Biznessatlas 60 → 59 → 60; Schoolmanagementbd 33 → 36 → 36.
+- Comments (last 3 days): none. Messenger not checked (#200 as before).
+- ElevenLabs: 12,226 credits left after this run (226,939 of 239,165 used); about 10,800 used since 08:30 (other scheduled tasks too). At this pace the 5,000 floor is reached within 1 day, long before the 2027-01-02 reset.
+- Works: BA reels reach 180-220 regardless of hook type now (122 type 3 = 189). Doesn't: school reels stay under 15 except the owner's offer reel.
+- This run: BA 21:00 #124 order-confirmation mistake hook (type 3, scheduled 21:15 because ElevenLabs was slow), School 21:30 #130 results call-out (type 2).

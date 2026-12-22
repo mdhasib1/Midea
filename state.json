@@ -118,7 +118,8 @@
   119,
   121,
   122,
-  123
+  123,
+  124
  ],
  "history": [
   {
@@ -1405,6 +1406,18 @@
    "buffer_post_id": "6b2a1d25b3b57be55d261091",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:00 slot). New topic 123: live monitoring dashboard / owners who don't know what happened on the day's calls (dashboard theme last 12-16 21:00, outside 3 days; last BA was lead follow-up). Excel/CSV or WordPress/Shopify, AI calls, says it's AI, Bangla/English, many calls 24h, live dashboard (calls in progress, interested, confirmed), order confirm/payment reminder/appointment/lead follow-up, business types, talk-time pricing. Type-2 call-out 'ব্যবসার মালিক ভাই, কলের হিসাব নিয়ে এই ভিডিওটা শুধু আপনার জন্য।' (122 was type 3). 19 beats, 74.5 s. Facebook only. Music index 0 (corporate tech). Flow RsoNijMvvyYpJFSFONEj. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 124,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/auto/2026-12-22-21-video.mp4",
+   "buffer_post_id": "6b2a912ab973a88689645812",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:00 slot). New topic 124: order confirmation / sending parcels without confirming, returned parcels (order-confirmation theme last 12-18 13:00, outside 3 days; last BA was dashboard). WordPress/Shopify or Excel/CSV, AI calls each customer to confirm, says it's AI, Bangla/English, many calls 24h, live dashboard, 'সাথে আরও আছে' (abandoned cart, payment reminder, lead follow-up, incoming calls), talk-time pricing. Type-3 mistake hook 'কনফার্ম না করেই পার্সেল পাঠানো, এই ভুলেই অনেক অর্ডার ফেরত আসছে।' (123 was type 2). 17 beats, voice 68.1 s, video 72.4 s. Facebook only. Music index 1 (upbeat piano). Flow mjhqBY6hOCssjNFcnrmK. Uploaded to Buffer as asset 6b2a911ceafafdded34f437a. Scheduled 21:15 (15 min late: ElevenLabs TTS/transcription/composition were slow)."
   }
  ],
  "used_school_topic_ids": [
@@ -1526,7 +1539,8 @@
   126,
   127,
   128,
-  129
+  129,
+  130
  ],
  "school_history": [
   {
@@ -2815,6 +2829,18 @@
    "buffer_post_id": "6b2a1d2657f52dcb1106a582",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:30 slot). New topic 129: parent communication / office phoning parents one by one and answering parents' questions from registers (parent-communication theme last 12-18 13:30, outside 3 days; not results; last school was student management). One platform, student management with parent info, fingerprint machine + smart ID card, fees, results, parent communication easy, results reach parents, 'সাথে আরও আছে' (auto GPA, merit list, reports), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'অভিভাবককে একজন একজন করে ফোন দেওয়া, এই ভুলটা অনেক স্কুল করে।' (128 was type 2). 18 beats, 75.3 s. Facebook only. Music index 2 (calm lo-fi). Flow wnsn9jJv7qhqlAr1gm9W. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "21:30",
+   "type": "video",
+   "topic_id": 130,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/school/2026-12-22-2130-video.mp4",
+   "buffer_post_id": "6b2a916ba79ab3da20b79bfd",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:30 slot). New topic 130: results for exam-committee teachers / marks, GPA, grade and merit list by hand (results theme last 12-19 13:30, outside 3 days; last 6 school videos non-results; last school was parent communication). Exam & result creation, auto GPA/grade, merit list, class/subject-wise analysis, marksheet 3 steps + PDF/print/share, results reach parents, 'সাথে আরও আছে' (fees, attendance, fingerprint machine, smart ID card, student management, reports), less manual work/teacher time/admin pressure, prices on website. Type-2 call-out 'পরীক্ষা কমিটির শিক্ষক হলে, রেজাল্ট নিয়ে এই ভিডিওটা আপনার জন্য।' (129 was type 3). 18 beats, voice 72.1 s, video 76.4 s. Facebook only. Music index 0 (corporate tech). Flow avEPP6dsCako8zDqY2pM. Uploaded to Buffer as asset 6b2a916063480928fd3589f1."
   }
  ],
  "handled_comment_ids": [
