@@ -187,6 +187,18 @@
    "buffer_asset": "6b29328b22570221a8777caf",
    "flow_id": "GhTirWwevOLVpb5dAQbB",
    "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB: Rashed tells it in first person. Story 6 all parts written (cartoon/gen_s6.py, do not re-run: it overwrites gen/dur). bg 'school' does not exist (black); bg 'road' looks like a desert, use village_river for Bangladesh."
+  },
+  {
+   "story_id": 5,
+   "part": 3,
+   "track": "probashi2",
+   "slot": "2026-12-22 13:00",
+   "file": "posts/cartoon/s5p3-silent.mp4",
+   "instagram_post": "6b2a15658ce2727aa127209d",
+   "youtube_post": null,
+   "buffer_asset": "6b2a155d5ef6850642fcc065",
+   "flow_id": "gUJGPk0RnBsnnAmpwEzr",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 5 complete; probashi2 needs a new story next (id 7, not Oman/sister's wedding). Render takes ~14 min: run it in the background."
   }
  ],
  "tracks": {
@@ -207,7 +219,8 @@
    "parts_total": 3,
    "posted": [
     1,
-    2
+    2,
+    3
    ],
    "title": "মায়ের সেমাই",
    "country": "Saudi Arabia",
