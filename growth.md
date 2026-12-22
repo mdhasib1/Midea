@@ -251,3 +251,13 @@ Source: Buffer list_posts (both pages, sent 12-14 20:00 → 12-21 20:26, include
 - Comments (last 3 days): none. Messenger: still #200 (pages_messaging).
 - Works: BA reels calling out a business type (online shop, clinic, restaurant) at 13:00, 110-206. Doesn't: BA payment/dues themes (1).
 - This run: BA 21:00 #122 flat-buyer follow-up mistake hook (type 3), School 21:30 #128 new-year admission call-out (type 2).
+
+## 2026-12-22 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, sent 12-15 → 12-22 08:30, includeMetrics; metrics last refreshed 12-21 19:38 Dhaka) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 12-21 13:00 AI-call setup call-out (121) reach 177 / 186 impressions; 12-21 21:00 flat-buyer follow-up mistake hook (122) reach 0 (metrics taken 2 min after posting, not refreshed since). 7-day best: coaching class-time calls (223), dashboard (223), bilingual online-shop (214), restaurant call-out 12-15 (212), restaurant 12-19 (206). Worst: clinic serial 12-16 (11 → still low), one-person calls (1), coaching dues (1), credit-sales dues (1), payment-reminder image (1).
+- **Facebook Schoolmanagementbd** (last 24 h): 12-21 13:30 year-end reports (127) reach 6; 12-21 21:30 new-year admission (128) reach 0 (not refreshed). 7-day best: owner's free-offer reel (31 / 92 impressions), coaching results (13), dues list (13). Regular reels 1-11.
+- Followers (Windsor page_follows, 12-20 → 12-22): Biznessatlas 60 → 60 → 60; Schoolmanagementbd 33 → 34 → 33.
+- Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none.
+- ElevenLabs: 23,053 credits left (216,112 of 239,165 used), resets 2027-01-02. Used 5,218 since yesterday 08:30 (4 videos ≈ 1,300 each). At this rate the 5,000 floor is reached around 12-25 / 12-26, a week before the reset → owner notified.
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: BA type-2 business call-outs (online shop, clinic, restaurant, setup) 110-220. Doesn't: BA dues/payment themes (1); regular school reels stay under 14.
