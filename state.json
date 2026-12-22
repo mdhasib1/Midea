@@ -117,7 +117,8 @@
   118,
   119,
   121,
-  122
+  122,
+  123
  ],
  "history": [
   {
@@ -1393,6 +1394,17 @@
    "buffer_post_id": "6b29396b2ec477cce8dbc94c",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:00 slot). New topic 122: lead follow-up / flat buyers called back too late (lead follow-up theme last 12-17 21:00, real-estate angle last 12-16 13:00, both outside 3 days; last BA was setup). Type-3 mistake hook 'ফ্ল্যাটের ক্রেতাকে দেরিতে কল দেওয়া, এই ভুলেই বিক্রি হারাচ্ছেন।' (121 was type 2). 18 beats, 67.1 s. Facebook only. Music index 2 (calm lo-fi). Flow QfqZLyN9yOcq9gVo20mv. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 123,
+   "hook_type": 2,
+   "file": "posts/auto/2026-12-22-13-video.mp4",
+   "buffer_post_id": "6b2a1d25b3b57be55d261091",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:00 slot). New topic 123: live monitoring dashboard / owners who don't know what happened on the day's calls (dashboard theme last 12-16 21:00, outside 3 days; last BA was lead follow-up). Excel/CSV or WordPress/Shopify, AI calls, says it's AI, Bangla/English, many calls 24h, live dashboard (calls in progress, interested, confirmed), order confirm/payment reminder/appointment/lead follow-up, business types, talk-time pricing. Type-2 call-out 'ব্যবসার মালিক ভাই, কলের হিসাব নিয়ে এই ভিডিওটা শুধু আপনার জন্য।' (122 was type 3). 19 beats, 74.5 s. Facebook only. Music index 0 (corporate tech). Flow RsoNijMvvyYpJFSFONEj. Uploaded to Buffer as asset."
   }
  ],
  "used_school_topic_ids": [
@@ -1513,7 +1525,8 @@
   125,
   126,
   127,
-  128
+  128,
+  129
  ],
  "school_history": [
   {
@@ -2791,6 +2804,17 @@
    "buffer_post_id": "6b29396c644a6394c98a9bec",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:30 slot). New topic 128: student management / new-year admission data written again in many registers (student-info theme last 12-16 23:30 madrasa angle, outside 3 days; not results; last school was reports). Type-2 call-out 'স্কুলের প্রধান শিক্ষক হলে, নতুন বছরের ভর্তি নিয়ে এটা মিস করবেন না।' (127 was type 3). 19 beats, 71.9 s. Facebook only. Music index 1 (upbeat piano). Flow FzmPe9tErZcSD3hrurZf. Uploaded to Buffer as asset."
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 129,
+   "hook_type": 3,
+   "file": "posts/school/2026-12-22-1330-video.mp4",
+   "buffer_post_id": "6b2a1d2657f52dcb1106a582",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:30 slot). New topic 129: parent communication / office phoning parents one by one and answering parents' questions from registers (parent-communication theme last 12-18 13:30, outside 3 days; not results; last school was student management). One platform, student management with parent info, fingerprint machine + smart ID card, fees, results, parent communication easy, results reach parents, 'সাথে আরও আছে' (auto GPA, merit list, reports), less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'অভিভাবককে একজন একজন করে ফোন দেওয়া, এই ভুলটা অনেক স্কুল করে।' (128 was type 2). 18 beats, 75.3 s. Facebook only. Music index 2 (calm lo-fi). Flow wnsn9jJv7qhqlAr1gm9W. Uploaded to Buffer as asset."
   }
  ],
  "handled_comment_ids": [
