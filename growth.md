@@ -271,3 +271,13 @@ Source: Buffer list_posts (both pages, sent 12-15 21:00 → 12-22 21:05, include
 - ElevenLabs: 12,226 credits left after this run (226,939 of 239,165 used); about 10,800 used since 08:30 (other scheduled tasks too). At this pace the 5,000 floor is reached within 1 day, long before the 2027-01-02 reset.
 - Works: BA reels reach 180-220 regardless of hook type now (122 type 3 = 189). Doesn't: school reels stay under 15 except the owner's offer reel.
 - This run: BA 21:00 #124 order-confirmation mistake hook (type 3, scheduled 21:15 because ElevenLabs was slow), School 21:30 #130 results call-out (type 2).
+
+## 2026-12-23 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-16 → 12-23 08:30, includeMetrics; metrics last refreshed 12-22 18:38 Dhaka, so the 12-22 21:15/21:30 posts still show 0) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 12-22 21:15 order-confirmation mistake hook (124) not refreshed yet; 12-22 13:00 dashboard call-out (123) reach 215 / 224. Steady: flat-buyer (122) 189, AI-call setup (121) 180, clinic (119) 202. Worst: payment-reminder image fallback (120) reach 1.
+- **Facebook Schoolmanagementbd** (last 24 h): 12-22 21:30 results call-out (130) not refreshed; 12-22 13:30 parent communication (129) reach 3. Others 6-12.
+- Followers (Windsor page_follows 12-21 → 12-23): Biznessatlas 61 → 59 → 61; Schoolmanagementbd 36 → 37 → 36.
+- Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none.
+- ElevenLabs: 12,226 credits left (226,939 of 239,165 used), unchanged since last night; resets 2027-01-02. Today's two video runs (~5,200) leave ~7,000, so the 5,000 floor is hit at 12-24 runs (owner already notified 12-22).
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: BA reels 180-220 steadily. Doesn't: school reels stay under 15; BA image fallback (1).
