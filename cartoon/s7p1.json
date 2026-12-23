@@ -1,0 +1,927 @@
+{
+ "story_id": 7,
+ "part": 1,
+ "parts_total": 3,
+ "series": "দূর পরবাসে",
+ "title": "ফোনের আব্বা",
+ "timeline_note": "Nayan b.1998, Nabinagar, Brahmanbaria. Electrician-shop helper 9,000 tk/month. Marries Jui (b.2001) Jan 2023. Father Karim (b.1966) small farmer, mother Halima. Early 2023 dalal: Dubai AC-fitting helper, 1,200 dirham promised; cost 4,50,000 tk = father's land mortgaged 2,00,000 + NGO loan 1,50,000 (weekly kisti) + Jui's gold chain sold ~1,00,000. A week before leaving (June 2023) Jui tells him she is pregnant (~2 months). Leaves June 2023 by bus to Dhaka airport. Dubai: real salary 1,000 dirham (~30,000 tk), rooftop AC pipes in 50 degree heat, camp room of 10. Room-mate Mokbul bhai (50, Noakhali, 12 years in Dubai). Sends 25,000 tk/month. Daughter Toya born 14 Jan 2024 (about 7 months after he left, pregnancy ~9 months: possible). April 2024 (3 months old) pneumonia, district hospital, 35,000 tk needed; he has 40 dirham, salary 12 days away. P2: Mokbul gives 600 dirham (his own leave-ticket money). Toya recovers in 5 days. Overtime, Mokbul repaid in 3 months. Toya grows on the phone; first word 'আব্বা' Dec 2024 (11 months), slapping the screen. May 2025 last NGO kisti; June 2025 two years done; 45-day leave in August 2025. Dhaka -> bus to Brahmanbaria -> CNG, home 10 pm. Toya (1 yr 7 months) cries, hides on Jui's shoulder, points at the phone: 'আব্বা ওইখানে'. P3: Father: children know by habit, give time. Jui's idea: video-call from the next room, walk in while talking; Toya looks phone/him, walks three steps, holds his lungi, 'আব্বা?'. First time he holds her (~19 months). Leave ends; at the gate she holds his finger and cries at him, not the phone. Back in Dubai: 10 minutes every night, saves 8,000 tk/month for an AC repair shop in Nabinagar bazar; plans two more years then return home.",
+ "chars": {
+  "nayan": {
+   "type": "m",
+   "skin": "#A56C46",
+   "hair": "#120d0a",
+   "shirt": "#2563EB",
+   "shirt2": "#1D4ED8",
+   "low": "#374151",
+   "hairStyle": "young"
+  },
+  "jui": {
+   "type": "f",
+   "skin": "#C48D62",
+   "hair": "#120c09",
+   "saree": "#16A34A",
+   "border": "#FDE047",
+   "blouse": "#B91C1C",
+   "cover": true
+  },
+  "toya": {
+   "type": "g",
+   "skin": "#CF9469",
+   "hair": "#140d0a",
+   "kameez": "#F9A8D4",
+   "kameez2": "#EC4899",
+   "orna": "#FDF2F8",
+   "low": "#FBCFE8"
+  },
+  "abba": {
+   "type": "m",
+   "skin": "#8F5E40",
+   "hair": "#A3A3A3",
+   "shirt": "#F1F5F9",
+   "shirt2": "#CBD5E1",
+   "low": "#57534E",
+   "hairStyle": "short",
+   "beard": true,
+   "age": true,
+   "tupi": "#FFFFFF"
+  },
+  "amma": {
+   "type": "f",
+   "skin": "#A8744E",
+   "hair": "#6B7280",
+   "saree": "#FEF3C7",
+   "border": "#B45309",
+   "blouse": "#92400E",
+   "cover": true,
+   "age": true
+  },
+  "mokbul": {
+   "type": "m",
+   "skin": "#946140",
+   "hair": "#78716C",
+   "shirt": "#0F766E",
+   "shirt2": "#115E59",
+   "low": "#44403C",
+   "hairStyle": "bald",
+   "beard": true,
+   "age": true
+  }
+ },
+ "cast": {
+  "narrator": {
+   "name": "",
+   "voice": "eM84FpDatw6DWP4RF1iB"
+  },
+  "nayan": {
+   "name": "নয়ন",
+   "voice": "eM84FpDatw6DWP4RF1iB",
+   "color": "#2563EB"
+  }
+ },
+ "lines": [
+  {
+   "id": 1,
+   "who": "narrator",
+   "text": "[softly] প্রবাসী ভাই, সন্তানকে জন্মের দিন কোলে নিতে পেরেছিলেন? আমি পারিনি। আমার নাম নয়ন। বাড়ি ব্রাহ্মণবাড়িয়ার নবীনগর।"
+  },
+  {
+   "id": 2,
+   "who": "narrator",
+   "text": "দুই হাজার তেইশের জানুয়ারিতে জুঁইয়ের সাথে আমার বিয়ে হলো। আমি তখন ইলেকট্রিকের দোকানে কাজ করি। মাসে নয় হাজার টাকা। সংসার চলে না।"
+  },
+  {
+   "id": 3,
+   "who": "narrator",
+   "text": "দালাল বলল, দুবাইতে এসির কাজ, বেতন বারোশো দিরহাম। খরচ সাড়ে চার লাখ। আব্বা জমি বন্ধক দিলেন, এনজিও থেকে লোন নিলাম, জুঁই নিজের গলার চেইনটা খুলে দিল।"
+  },
+  {
+   "id": 4,
+   "who": "narrator",
+   "text": "যাওয়ার এক সপ্তাহ আগে, এক রাতে জুঁই আস্তে করে বলল, সে মা হতে যাচ্ছে। আমি হাসব না কাঁদব, বুঝতে পারলাম না।"
+  },
+  {
+   "id": 5,
+   "who": "nayan",
+   "text": "[emotional] জুঁই, আমি ঠিক সময়ে ফিরে আসব। আমাদের বাচ্চা যেন জানে, ওর আব্বা ওর জন্যই বিদেশ গেছে।"
+  },
+  {
+   "id": 6,
+   "who": "narrator",
+   "text": "জুনের এক ভোরে ঢাকার বাস ধরলাম। জুঁই দরজার চৌকাঠ ধরে দাঁড়িয়ে ছিল। যতক্ষণ দেখা যায়, হাত নাড়ছিল।"
+  },
+  {
+   "id": 7,
+   "who": "narrator",
+   "text": "দুবাই নেমে বুঝলাম, বারোশো দিরহাম ছিল শুধু দালালের মুখের কথা। বেতন এক হাজার। পঞ্চাশ ডিগ্রি রোদে ছাদের ওপর এসির পাইপ লাগাই। ক্যাম্পের এক ঘরে দশজন।"
+  },
+  {
+   "id": 8,
+   "who": "narrator",
+   "text": "রুমমেট মকবুল ভাই, বাড়ি নোয়াখালী, বারো বছর ধরে দুবাইতে। প্রথম রাতে কাঁধে হাত রেখে বললেন, কষ্ট লাগলে বাড়ির কথা ভাববা। কষ্ট কমবে না, কিন্তু সহ্য হবে।"
+  },
+  {
+   "id": 9,
+   "who": "narrator",
+   "text": "প্রতি মাসে পঁচিশ হাজার টাকা পাঠাই। এনজিওর কিস্তি, আব্বার ওষুধ, জুঁইয়ের ডাক্তার। রাতে ফোনে জুঁইকে বলতাম, ফোনটা পেটের কাছে ধরো।"
+  },
+  {
+   "id": 10,
+   "who": "nayan",
+   "text": "[happy] এই যে, আব্বা বলতেছি। শুনতে পাস? দুষ্টামি করিস না, আম্মুরে কষ্ট দিস না।"
+  },
+  {
+   "id": 11,
+   "who": "narrator",
+   "text": "চৌদ্দই জানুয়ারি, দুই হাজার চব্বিশ। সাইটে কাজের মধ্যে ফোন বাজল। আম্মা কাঁদছেন আর হাসছেন। মেয়ে হয়েছে। মা আর মেয়ে দুজনেই ভালো আছে।"
+  },
+  {
+   "id": 12,
+   "who": "narrator",
+   "text": "রাতে ক্যাম্পের ছাদে উঠে ভিডিও কল দিলাম। ফাটা স্ক্রিনে প্রথম দেখলাম ওকে। ছোট্ট লাল মুখ, চোখ বন্ধ, মুঠোয় জুঁইয়ের আঙুল।"
+  },
+  {
+   "id": 13,
+   "who": "nayan",
+   "text": "[crying] আমার মা… আমি তোর আব্বা। আমি তোকে কোলে নিতে পারলাম না রে।"
+  },
+  {
+   "id": 14,
+   "who": "narrator",
+   "text": "মকবুল ভাই পাশে এসে বসলেন। কিছু বললেন না। শুধু মানিব্যাগ থেকে নিজের মেয়ের ছোটবেলার একটা ছবি বের করে দেখালেন। আমি মেয়ের নাম রাখলাম তোয়া।"
+  },
+  {
+   "id": 15,
+   "who": "narrator",
+   "text": "[sad] তিন মাস পর, এপ্রিলের এক রাতে জুঁইয়ের ফোন। গলা কাঁপছে। তোয়ার খুব জ্বর, শ্বাস নিতে কষ্ট। ডাক্তার বলেছেন জেলা হাসপাতালে নিতে হবে। লাগবে পঁয়ত্রিশ হাজার টাকা।"
+  },
+  {
+   "id": 16,
+   "who": "narrator",
+   "text": "আর আমার পকেটে তখন মাত্র চল্লিশ দিরহাম। বেতন হতে আরও বারো দিন বাকি।"
+  },
+  {
+   "id": 17,
+   "who": "narrator",
+   "text": "পরের পর্ব কাল দুপুর একটায়। ফলো করে রাখুন।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.15,
+     "face": "sad",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "at": "আমার নাম",
+   "bg": "village_river",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.1,
+     "face": "smile",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "bg": "wedding",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 380,
+     "s": 1.0,
+     "face": "happy",
+     "outfit": "groom",
+     "mute": true
+    },
+    {
+     "c": "jui",
+     "x": 700,
+     "s": 1.0,
+     "face": "smile",
+     "outfit": "bride",
+     "flip": true,
+     "mute": true
+    }
+   ],
+   "fx": "petals"
+  },
+  {
+   "line": 2,
+   "at": "আমি তখন",
+   "bg": "shop",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.05,
+     "face": "tired",
+     "prop": "box",
+     "mute": true
+    }
+   ],
+   "sign": "ইলেকট্রিক হাউস"
+  },
+  {
+   "line": 2,
+   "at": "সংসার চলে",
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 360,
+     "s": 1.0,
+     "face": "worried",
+     "prop": "cash",
+     "mute": true
+    },
+    {
+     "c": "jui",
+     "x": 740,
+     "s": 1.0,
+     "face": "worried",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "bg": "teastall",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "dalal",
+     "x": 320,
+     "s": 1.1,
+     "face": "smile",
+     "prop": "file",
+     "mute": true
+    },
+    {
+     "c": "nayan",
+     "x": 780,
+     "s": 1.05,
+     "face": "worried",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "at": "আব্বা জমি",
+   "bg": "village",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "abba",
+     "x": 380,
+     "s": 1.05,
+     "face": "sad",
+     "prop": "file",
+     "mute": true
+    },
+    {
+     "c": "nayan",
+     "x": 720,
+     "s": 1.0,
+     "face": "sad",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "at": "জুঁই নিজের",
+   "bg": "room",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "jui",
+     "x": 540,
+     "s": 1.15,
+     "face": "sad",
+     "prop": "cash",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "jui",
+     "x": 400,
+     "s": 1.05,
+     "face": "smile",
+     "mute": true
+    },
+    {
+     "c": "nayan",
+     "x": 700,
+     "s": 1.05,
+     "face": "neutral",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "at": "আমি হাসব",
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "bg": "bedroom",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 380,
+     "s": 1.1,
+     "face": "cry"
+    },
+    {
+     "c": "jui",
+     "x": 720,
+     "s": 1.05,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "jui",
+     "x": 760,
+     "s": 1.0,
+     "face": "cry",
+     "flip": true,
+     "mute": true
+    },
+    {
+     "c": "nayan",
+     "x": [
+      520,
+      200
+     ],
+     "s": 1.0,
+     "face": "sad",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "at": "যতক্ষণ দেখা",
+   "bg": "village",
+   "tint": "dusk",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "jui",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "bg": "airport_arr",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": [
+      300,
+      620
+     ],
+     "s": 1.05,
+     "face": "worried",
+     "pose": "walk",
+     "bag": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "at": "পঞ্চাশ ডিগ্রি",
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.1,
+     "face": "tired",
+     "prop": "wipe",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "fx": "dust"
+  },
+  {
+   "line": 7,
+   "at": "ক্যাম্পের এক",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "w1",
+     "x": 250,
+     "s": 0.95,
+     "face": "tired",
+     "mute": true
+    },
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.05,
+     "face": "tired",
+     "outfit": "work",
+     "mute": true
+    },
+    {
+     "c": "w3",
+     "x": 830,
+     "s": 0.95,
+     "face": "tired",
+     "flip": true,
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mokbul",
+     "x": 360,
+     "s": 1.05,
+     "face": "smile",
+     "outfit": "work",
+     "mute": true
+    },
+    {
+     "c": "nayan",
+     "x": 740,
+     "s": 1.05,
+     "face": "sad",
+     "flip": true,
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "at": "কষ্ট লাগলে",
+   "bg": "camp",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "mokbul",
+     "x": 540,
+     "s": 1.2,
+     "face": "smile",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "bg": "payoffice",
+   "tint": "day",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.05,
+     "face": "neutral",
+     "prop": "cash",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "at": "রাতে ফোনে",
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 560,
+     "s": 1.15,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "jui",
+    "face": "smile",
+    "label": "জুঁই",
+    "video": true
+   }
+  },
+  {
+   "line": 10,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.25,
+     "face": "happy",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.1,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "amma",
+    "face": "cry",
+    "label": "আম্মা"
+   }
+  },
+  {
+   "line": 11,
+   "at": "মেয়ে হয়েছে",
+   "bg": "site",
+   "tint": "hot",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.25,
+     "face": "happy",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.1,
+     "face": "smile",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "at": "ফাটা স্ক্রিনে",
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 560,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "jui",
+    "face": "smile",
+    "label": "জুঁই",
+    "prop": "baby",
+    "video": true
+   }
+  },
+  {
+   "line": 13,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.06,
+    1.16
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.3,
+     "face": "cry",
+     "prop": "phone",
+     "outfit": "work"
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "bg": "rooftop",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "mokbul",
+     "x": 370,
+     "s": 1.05,
+     "face": "sad",
+     "prop": "photo",
+     "outfit": "work",
+     "mute": true
+    },
+    {
+     "c": "nayan",
+     "x": 730,
+     "s": 1.05,
+     "face": "cry",
+     "flip": true,
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "at": "আমি মেয়ের",
+   "bg": "bedside",
+   "tint": "day",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "jui",
+     "x": 540,
+     "s": 1.15,
+     "face": "smile",
+     "prop": "baby",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 560,
+     "s": 1.15,
+     "face": "worried",
+     "prop": "phone",
+     "outfit": "work",
+     "mute": true
+    }
+   ],
+   "inset": {
+    "c": "jui",
+    "face": "cry",
+    "label": "জুঁই"
+   }
+  },
+  {
+   "line": 15,
+   "at": "ডাক্তার বলেছেন",
+   "bg": "hospital",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "jui",
+     "x": 540,
+     "s": 1.15,
+     "face": "cry",
+     "prop": "baby",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.2,
+     "face": "cry",
+     "prop": "cash",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "bg": "camp_window",
+   "tint": "night",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chars": [
+    {
+     "c": "nayan",
+     "x": 540,
+     "s": 1.1,
+     "face": "sad",
+     "prop": "headhold",
+     "outfit": "work",
+     "mute": true
+    }
+   ]
+  }
+ ],
+ "caption_ig": "মেয়ের জন্মের দিন বাবা ছিল দুবাইয়ের এক ছাদে… ফাটা স্ক্রিনে প্রথম দেখা 💔\nফোনের আব্বা | পর্ব ১/৩\n\nতিন মাসের তোয়ার জ্বর, লাগবে ৩৫ হাজার টাকা। আর বাবার পকেটে মাত্র ৪০ দিরহাম।\n\nপরের পর্ব কাল দুপুর ১টায়। ফলো করে রাখুন 🔔\n💬 সন্তানের জন্মের দিন আপনি কোথায় ছিলেন? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\n👉 ফলো করুন @mdhasibdeveloper, প্রতিদিন নতুন গল্প।\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #দূর_পরবাসে #banglacartoon #probashi #emotionalstory #dubai",
+ "caption_yt": "মেয়ের জন্মের দিন বাবা ছিল দুবাইয়ের এক ছাদে… ফাটা স্ক্রিনে প্রথম দেখা 💔\nফোনের আব্বা | পর্ব ১/৩\n\nতিন মাসের তোয়ার জ্বর, লাগবে ৩৫ হাজার টাকা। আর বাবার পকেটে মাত্র ৪০ দিরহাম।\n\nপরের পর্ব কাল দুপুর ১টায়। ফলো করে রাখুন 🔔\n💬 সন্তানের জন্মের দিন আপনি কোথায় ছিলেন? কমেন্টে লিখুন।\n\n(গল্পটি কাল্পনিক, কিন্তু অনেক মানুষের বাস্তব জীবনের ছায়া। চরিত্রের কণ্ঠ AI দিয়ে তৈরি।)\nচ্যানেলটি সাবস্ক্রাইব করে রাখুন 🔔\n\n#প্রবাসী #প্রবাসীর_গল্প #বাংলা_কার্টুন #banglacartoon #probashi #dubai #shorts",
+ "yt_title": "মেয়ের জন্মের দিন বাবা প্রবাসে, ফোনে প্রথম দেখা 😢 | ফোনের আব্বা 1 | Bangla Cartoon #shorts",
+ "note": "Single voice (eM84FpDatw6DWP4RF1iB) by scheduled-task rule: Nayan narrates in first person; others' words are reported."
+}
