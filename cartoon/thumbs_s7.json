@@ -1,0 +1,62 @@
+[
+ {
+  "file": "cover_s7p1",
+  "cover": true,
+  "ep": "cartoon/s7p1.json",
+  "series": "🌏 দূর পরবাসে",
+  "bg": "rooftop",
+  "tint": "night",
+  "l1": "মেয়ের জন্ম",
+  "l2": "বাবা দুবাইতে",
+  "l3": "ফোনে দেখা 💔",
+  "badge": "পর্ব ১",
+  "chars": [
+   {
+    "c": "nayan",
+    "x": 540,
+    "y": 2140,
+    "s": 1.5,
+    "face": "cry",
+    "prop": "phone",
+    "outfit": "work"
+   }
+  ],
+  "inset": {
+   "c": "jui",
+   "face": "smile",
+   "label": "জুঁই",
+   "prop": "baby",
+   "video": true
+  }
+ },
+ {
+  "file": "thumbnail_s7p1",
+  "ep": "cartoon/s7p1.json",
+  "bg": "rooftop",
+  "tint": "night",
+  "l1": "মেয়ের জন্ম",
+  "l2": "বাবা দুবাইতে",
+  "l3": "ফোনে দেখা 💔",
+  "badge": "পর্ব ১",
+  "chars": [
+   {
+    "c": "jui",
+    "x": 830,
+    "y": 900,
+    "s": 0.7,
+    "face": "smile",
+    "prop": "baby"
+   },
+   {
+    "c": "nayan",
+    "x": 1090,
+    "y": 900,
+    "s": 0.72,
+    "face": "cry",
+    "flip": true,
+    "prop": "phone",
+    "outfit": "work"
+   }
+  ]
+ }
+]

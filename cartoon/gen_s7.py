@@ -89,7 +89,7 @@ SH1 = [
  S(7, "camp", "night", [C("w1", 250, 0.95, "tired", **M), C("nayan", 540, 1.05, "tired", **W, **M), C("w3", 830, 0.95, "tired", flip=True, **M)], at="ক্যাম্পের এক"),
  S(8, "camp", "night", [C("mokbul", 360, 1.05, "smile", **W, **M), C("nayan", 740, 1.05, "sad", flip=True, **W, **M)]),
  S(8, "camp", "night", [C("mokbul", 540, 1.2, "smile", **W, **M)], zoom=CLOSE, at="কষ্ট লাগলে"),
- S(9, "payoffice", "day", [C("nayan", 540, 1.05, "neutral", prop="cash", **W, **M)]),
+ S(9, "camp", "day", [C("nayan", 540, 1.05, "neutral", prop="cash", **W, **M)]),
  S(9, "camp_window", "night", [C("nayan", 560, 1.15, "smile", prop="phone", **W, **M)], inset=IN("jui", "smile", "জুঁই", video=True), at="রাতে ফোনে"),
  S(10, "camp_window", "night", [C("nayan", 540, 1.25, "happy", prop="phone", **W)], zoom=CLOSE),
  S(11, "site", "hot", [C("nayan", 540, 1.1, "worried", prop="phone", **W, **M)], inset=IN("amma", "cry", "আম্মা")),
