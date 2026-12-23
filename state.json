@@ -119,7 +119,8 @@
   121,
   122,
   123,
-  124
+  124,
+  125
  ],
  "history": [
   {
@@ -1418,6 +1419,18 @@
    "buffer_post_id": "6b2a912ab973a88689645812",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:00 slot). New topic 124: order confirmation / sending parcels without confirming, returned parcels (order-confirmation theme last 12-18 13:00, outside 3 days; last BA was dashboard). WordPress/Shopify or Excel/CSV, AI calls each customer to confirm, says it's AI, Bangla/English, many calls 24h, live dashboard, 'সাথে আরও আছে' (abandoned cart, payment reminder, lead follow-up, incoming calls), talk-time pricing. Type-3 mistake hook 'কনফার্ম না করেই পার্সেল পাঠানো, এই ভুলেই অনেক অর্ডার ফেরত আসছে।' (123 was type 2). 17 beats, voice 68.1 s, video 72.4 s. Facebook only. Music index 1 (upbeat piano). Flow mjhqBY6hOCssjNFcnrmK. Uploaded to Buffer as asset 6b2a911ceafafdded34f437a. Scheduled 21:15 (15 min late: ElevenLabs TTS/transcription/composition were slow)."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "13:00",
+   "type": "video",
+   "topic_id": 125,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/auto/2026-12-23-13-video.mp4",
+   "buffer_post_id": "6b2b6cc926d3a0dbe570a4c9",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:00 slot). New topic 125: incoming calls 24h / coaching-centre admission calls missed during class, at night and on holidays (incoming-calls theme last 12-16 19:00, coaching angle last 12-17, both outside 3 days; last BA was order confirmation). AI receives calls 24h, many at once, says it's AI, Bangla/English, Excel/CSV lead follow-up, live dashboard, 'সাথে আরও আছে' (payment reminder, appointment booking), talk-time pricing. Type-2 call-out 'কোচিং সেন্টার চালান? ভর্তির কল নিয়ে এই ভিডিওটা আপনার জন্য।' (124 was type 3). 16 beats, voice 63.4 s, video 67.6 s. Facebook only. Music index 2 (calm lo-fi). Flow Mq5HivwfuGdKSunMfQ2P. ElevenLabs upload allowance (10 GB/30 days) is full: the 1080p render (22 MB) was refused, so a 720p copy (posts/auto/2026-12-23-13-video-720.mp4, 3.9 MB) was mixed and posted (720p). Buffer asset 6b2b6cba084b6bffa11deb63."
   }
  ],
  "used_school_topic_ids": [
@@ -1540,7 +1553,8 @@
   127,
   128,
   129,
-  130
+  130,
+  131
  ],
  "school_history": [
   {
@@ -2841,6 +2855,18 @@
    "buffer_post_id": "6b2a916ba79ab3da20b79bfd",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:30 slot). New topic 130: results for exam-committee teachers / marks, GPA, grade and merit list by hand (results theme last 12-19 13:30, outside 3 days; last 6 school videos non-results; last school was parent communication). Exam & result creation, auto GPA/grade, merit list, class/subject-wise analysis, marksheet 3 steps + PDF/print/share, results reach parents, 'সাথে আরও আছে' (fees, attendance, fingerprint machine, smart ID card, student management, reports), less manual work/teacher time/admin pressure, prices on website. Type-2 call-out 'পরীক্ষা কমিটির শিক্ষক হলে, রেজাল্ট নিয়ে এই ভিডিওটা আপনার জন্য।' (129 was type 3). 18 beats, voice 72.1 s, video 76.4 s. Facebook only. Music index 0 (corporate tech). Flow avEPP6dsCako8zDqY2pM. Uploaded to Buffer as asset 6b2a916063480928fd3589f1."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "13:30",
+   "type": "video",
+   "topic_id": 131,
+   "hook_type": 3,
+   "style": "promo",
+   "file": "posts/school/2026-12-23-1330-video.mp4",
+   "buffer_post_id": "6b2b6dc0c966e5f43c14d095",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:30 slot). New topic 131: administrative pressure & teachers' time / teachers doing register work after class (teacher-time theme last 12-19 21:30, outside 3 days; not results; last school was results). One platform for school/college/madrasa/coaching, student management, fingerprint machine + smart ID card, fee collection + dues at a glance, results/auto GPA/marksheet 3 steps, reports, parent communication, less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'শিক্ষকদের দিয়ে খাতার কাজ করানো, এই ভুলটা অনেক প্রতিষ্ঠান করে।' (130 was type 2). 18 beats, voice 65.9 s, video 70.2 s. Facebook only. Music index 1 (upbeat piano). Flow EoW5He4mqhKTR0YgXDjM. ElevenLabs upload allowance full: 720p copy used; the sandbox mixed mp4 (6 MB) could not be imported, so the finished soundtrack was exported alone (school_mix.mp3, 0.8 MB, same mix_promo.sh mix) and joined with the 720p video by composition; audio checked in sandbox (aligned). Buffer asset 6b2b6db6bd43c3e6cdf82a9b."
   }
  ],
  "handled_comment_ids": [
@@ -2858,5 +2884,6 @@
   "122128515747367000_29416523591309598",
   "122128519527367000_932126209892766"
  ],
- "handled_message_ids": []
+ "handled_message_ids": [],
+ "elevenlabs_upload_quota": "2026-12-23 13:00 run: ElevenLabs upload allowance 10 GB / 30 days is full (only ~1 MB left after this run). 1080p silent renders (~22-25 MB) are refused; this run used 720p copies (~4 MB) and an audio-only mix export. Next runs will likely fail to attach any video until the owner deletes old uploaded assets in ElevenLabs or the 30-day window frees space."
 }
