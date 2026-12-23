@@ -9,7 +9,8 @@
   17,
   21,
   27,
-  120
+  120,
+  3
  ],
  "used_video_topic_ids": [
   3,
@@ -1431,6 +1432,16 @@
    "buffer_post_id": "6b2b6cc926d3a0dbe570a4c9",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:00 slot). New topic 125: incoming calls 24h / coaching-centre admission calls missed during class, at night and on holidays (incoming-calls theme last 12-16 19:00, coaching angle last 12-17, both outside 3 days; last BA was order confirmation). AI receives calls 24h, many at once, says it's AI, Bangla/English, Excel/CSV lead follow-up, live dashboard, 'সাথে আরও আছে' (payment reminder, appointment booking), talk-time pricing. Type-2 call-out 'কোচিং সেন্টার চালান? ভর্তির কল নিয়ে এই ভিডিওটা আপনার জন্য।' (124 was type 3). 16 beats, voice 63.4 s, video 67.6 s. Facebook only. Music index 2 (calm lo-fi). Flow Mq5HivwfuGdKSunMfQ2P. ElevenLabs upload allowance (10 GB/30 days) is full: the 1080p render (22 MB) was refused, so a 720p copy (posts/auto/2026-12-23-13-video-720.mp4, 3.9 MB) was mixed and posted (720p). Buffer asset 6b2b6cba084b6bffa11deb63."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "21:00",
+   "type": "image",
+   "topic_id": 3,
+   "file": "posts/auto/2026-12-23-21-image.png",
+   "buffer_post_id": "6b2bda9599c01d442d5c2b4d",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:00 slot). Video not possible: ElevenLabs upload allowance still 10.0/10 GB (4 MB 720p test attach refused), Buffer S3/uploads hosts blocked from the container, so no voiced video could be mixed; no ElevenLabs credits spent. A2 image fallback: topic 3 telecaller vs AI (telecaller/one-person theme last 12-17, outside 3 days; last BA was incoming calls). Sub/result reworded to avoid implying talk time is the only cost. Buffer asset 6b2bda8e73a2d20aa6ce2dae. Facebook only."
   }
  ],
  "used_school_topic_ids": [
@@ -2867,6 +2878,16 @@
    "buffer_post_id": "6b2b6dc0c966e5f43c14d095",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:30 slot). New topic 131: administrative pressure & teachers' time / teachers doing register work after class (teacher-time theme last 12-19 21:30, outside 3 days; not results; last school was results). One platform for school/college/madrasa/coaching, student management, fingerprint machine + smart ID card, fee collection + dues at a glance, results/auto GPA/marksheet 3 steps, reports, parent communication, less manual work/teacher time/admin pressure, prices on website. Type-3 mistake hook 'শিক্ষকদের দিয়ে খাতার কাজ করানো, এই ভুলটা অনেক প্রতিষ্ঠান করে।' (130 was type 2). 18 beats, voice 65.9 s, video 70.2 s. Facebook only. Music index 1 (upbeat piano). Flow EoW5He4mqhKTR0YgXDjM. ElevenLabs upload allowance full: 720p copy used; the sandbox mixed mp4 (6 MB) could not be imported, so the finished soundtrack was exported alone (school_mix.mp3, 0.8 MB, same mix_promo.sh mix) and joined with the 720p video by composition; audio checked in sandbox (aligned). Buffer asset 6b2b6db6bd43c3e6cdf82a9b."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "21:30",
+   "type": "skipped",
+   "topic_id": null,
+   "file": "",
+   "buffer_post_id": "",
+   "instagram_post_id": "",
+   "note": "Skipped: ElevenLabs upload allowance full (10.0/10 GB), so the silent render cannot reach the sandbox mix and a school video cannot carry the voice; no image fallback for school; no credits spent."
   }
  ],
  "handled_comment_ids": [
@@ -2885,5 +2906,5 @@
   "122128519527367000_932126209892766"
  ],
  "handled_message_ids": [],
- "elevenlabs_upload_quota": "2026-12-23 13:00 run: ElevenLabs upload allowance 10 GB / 30 days is full (only ~1 MB left after this run). 1080p silent renders (~22-25 MB) are refused; this run used 720p copies (~4 MB) and an audio-only mix export. Next runs will likely fail to attach any video until the owner deletes old uploaded assets in ElevenLabs or the 30-day window frees space."
+ "elevenlabs_upload_quota": "2026-12-23 13:00 run: ElevenLabs upload allowance 10 GB / 30 days is full (only ~1 MB left after this run). 1080p silent renders (~22-25 MB) are refused; this run used 720p copies (~4 MB) and an audio-only mix export. Next runs will likely fail to attach any video until the owner deletes old uploaded assets in ElevenLabs or the 30-day window frees space. | 2026-12-23 21:00 run: still full (4 MB 720p attach refused). BA got an image fallback, School 21:30 skipped."
 }
