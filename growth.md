@@ -301,3 +301,12 @@ Source: Buffer list_posts (both pages, 12-17 → 12-24 08:26, includeMetrics; me
 - ElevenLabs: 10,263 credits left (228,902 of 239,165 used), unchanged; resets 2027-01-02.
 - No post this run (2 videos/day rule: only 13:00/21:00 slots).
 - Works: BA reels 120-220. Doesn't: BA image posts (1); school reels under 15 except the offer reel.
+
+## 2026-12-24 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-17 20:00 → 12-24 20:45, includeMetrics) + Windsor facebook_organic comments.
+- **Facebook Biznessatlas** (last 24 h): 12-24 13:00 abandoned-cart mistake hook (126) reach 223 / 230, 2 reactions (best of the week); 12-23 21:00 telecaller image (3) reach 1. 7-day best: abandoned cart 12-24 (223), dashboard 12-22 (222), restaurant 12-19 (206). Worst: telecaller image (1), payment-reminder image (1), Excel lead list 12-17 (9).
+- **Facebook Schoolmanagementbd** (last 24 h): 12-24 13:30 ID card/fingerprint (132) reach 4 so far. 7-day best: report 12-21 (15), madrasa attendance (15), fees 12-20 (15). Worst: ID card 12-24 (4, still fresh), parent communication 12-22 (10).
+- Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none.
+- ElevenLabs: 8,174 credits left before this run, ~7,190 after (2 voices, ~985 credits).
+- This run: BA 21:00 video (127 clinic serial, type 2) + School 21:30 video (133 fee collection, type 3), both voiced via the packed-text workaround.
+- Works: BA reels 130-225 reach. Doesn't: BA image posts (1); school reels stay under 20 reach.
