@@ -122,5 +122,63 @@
     "outfit": "work"
    }
   ]
+ },
+ {
+  "file": "cover_s6p3",
+  "cover": true,
+  "ep": "cartoon/s6p3.json",
+  "series": "🌏 দূর পরবাসে",
+  "bg": "village",
+  "tint": "dusk",
+  "l1": "লাল শাড়ি",
+  "l2": "ভাঁজও খোলেনি",
+  "l3": "কেন? 💔",
+  "badge": "শেষ পর্ব",
+  "chars": [
+   {
+    "c": "rima",
+    "x": 310,
+    "y": 2120,
+    "s": 1.4,
+    "face": "cry"
+   },
+   {
+    "c": "rashed",
+    "x": 790,
+    "y": 2140,
+    "s": 1.45,
+    "face": "cry",
+    "flip": true,
+    "prop": "box"
+   }
+  ]
+ },
+ {
+  "file": "thumbnail_s6p3",
+  "ep": "cartoon/s6p3.json",
+  "bg": "village",
+  "tint": "dusk",
+  "l1": "লাল শাড়ি",
+  "l2": "ভাঁজও খোলেনি",
+  "l3": "কেন? 💔",
+  "badge": "শেষ পর্ব",
+  "chars": [
+   {
+    "c": "rima",
+    "x": 830,
+    "y": 900,
+    "s": 0.7,
+    "face": "cry"
+   },
+   {
+    "c": "rashed",
+    "x": 1090,
+    "y": 900,
+    "s": 0.72,
+    "face": "cry",
+    "flip": true,
+    "prop": "box"
+   }
+  ]
  }
 ]
