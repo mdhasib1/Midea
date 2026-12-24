@@ -291,3 +291,13 @@ Source: Buffer list_posts (both pages, sent 12-16 20:00 → 12-23 20:40, include
 - ElevenLabs: 10,263 credits left (228,902 of 239,165 used). Upload allowance still 10.0 / 10 GB (4 MB 720p test refused), so no video can reach the mix sandbox.
 - This run: BA 21:00 image fallback (topic 3, telecaller vs AI); School 21:30 skipped (no voiced video possible, no credits spent).
 - Works: BA reels 120-220. Doesn't: BA image posts and payment/fee themes (1); school reels under 15 except the offer reel.
+
+## 2026-12-24 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-17 → 12-24 08:26, includeMetrics; metrics last refreshed 12-23 17:39 Dhaka, so the 12-23 21:00 posts still show 0) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 12-23 21:00 telecaller image fallback (3) not refreshed yet; 12-23 13:00 coaching admission-call call-out (125, 720p) reach 124 / 126, 1 reaction. 7-day best: dashboard 12-22 (221), bilingual (214), restaurant (206), clinic (202), order confirmation 12-22 (199). Worst: one-person calls (1), coaching fee reminder (1), payment-reminder image (1).
+- **Facebook Schoolmanagementbd** (last 24 h): 12-23 13:30 teachers' time (131) reach 0 so far; 12-23 21:30 skipped. 7-day best: owner's free-offer reel (41 / 113), madrasa (14), new-year admission (11-12).
+- Followers (Windsor page_follows 12-22 → 12-24): Biznessatlas 60 → 60 → 60; Schoolmanagementbd 37 → 39 → 37.
+- Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none.
+- ElevenLabs: 10,263 credits left (228,902 of 239,165 used), unchanged; resets 2027-01-02.
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: BA reels 120-220. Doesn't: BA image posts (1); school reels under 15 except the offer reel.
