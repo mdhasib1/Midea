@@ -236,6 +236,18 @@
    "buffer_asset": "6b2d2552e38776fb6ffdf4a7",
    "flow_id": "C2a35xa6ubIaSBNNPCgK",
    "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. ElevenLabs attach still blocked, so: sandbox placed voices at STARTS, vo.opus 20k exported as packed text (14 bits per CJK char, 7990 chars on stdout + 7990 on stderr per call, 14 calls, md5 ok), mixed locally with tools/cartoon/mix_local.sh. Story 6 complete; probashi1 needs a new story next (id 8, not Oman/UAE, not sister's wedding/newborn)."
+  },
+  {
+   "story_id": 7,
+   "part": 2,
+   "track": "probashi2",
+   "slot": "2026-12-25 13:00",
+   "file": "posts/cartoon/s7p2-voiced.mp4",
+   "instagram_post": "6b2e058f3b7750b7ea6cfa62",
+   "youtube_post": null,
+   "buffer_asset": "6b2e05807a06cb8c397f7ee7",
+   "flow_id": "UBKfgpbd2rs95y9DqUDz",
+   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Same packed-text export (14 calls, md5 ok) + tools/cartoon/mix_local.sh (local needs pip soundfile). Caption fixed: 'দুই বছর পর' (left Jun 2023, home Aug 2025). Next probashi2 = s7p3 (story 7 final)."
   }
  ],
  "tracks": {
@@ -257,7 +269,8 @@
    "story_id": 7,
    "parts_total": 3,
    "posted": [
-    1
+    1,
+    2
    ],
    "title": "ফোনের আব্বা",
    "country": "UAE (Dubai)",
