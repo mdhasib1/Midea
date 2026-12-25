@@ -58,5 +58,61 @@
     "outfit": "work"
    }
   ]
+ },
+ {
+  "file": "cover_s7p2",
+  "cover": true,
+  "ep": "cartoon/s7p2.json",
+  "series": "🌏 দূর পরবাসে",
+  "bg": "village",
+  "tint": "night",
+  "l1": "বাবা ফিরল",
+  "l2": "মেয়ে চিনল না",
+  "l3": "আব্বা ফোনে 💔",
+  "badge": "পর্ব ২",
+  "chars": [
+   {
+    "c": "nayan",
+    "x": 540,
+    "y": 2140,
+    "s": 1.5,
+    "face": "cry",
+    "bag": true
+   }
+  ],
+  "inset": {
+   "c": "toya",
+   "face": "cry",
+   "label": "তোয়া",
+   "video": true
+  }
+ },
+ {
+  "file": "thumbnail_s7p2",
+  "ep": "cartoon/s7p2.json",
+  "bg": "village",
+  "tint": "night",
+  "l1": "বাবা ফিরল",
+  "l2": "মেয়ে চিনল না",
+  "l3": "আব্বা ফোনে 💔",
+  "badge": "পর্ব ২",
+  "chars": [
+   {
+    "c": "nayan",
+    "x": 830,
+    "y": 900,
+    "s": 0.72,
+    "face": "cry"
+   },
+   {
+    "c": "jui",
+    "x": 1090,
+    "y": 900,
+    "s": 0.7,
+    "face": "sad",
+    "prop": "baby",
+    "flip": true
+   }
+  ]
  }
 ]
