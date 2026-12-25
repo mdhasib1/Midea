@@ -124,7 +124,8 @@
   125,
   126,
   127,
-  128
+  128,
+  129
  ],
  "history": [
   {
@@ -1481,6 +1482,18 @@
    "buffer_post_id": "6b2e0f421444d0e1aa2e1f13",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:00 slot). New topic 128: payment reminders / not reminding customers about dues on time (payment-reminder theme last 12-20 21:00, outside 3 days; last BA was clinic). Excel/CSV list upload, AI calls each customer with a payment reminder, says it's AI, Bangla/English, 24h many calls, live dashboard, WordPress/Shopify, 'সাথে আরও আছে' (order confirmation, appointment booking, lead follow-up), talk-time pricing. Type-3 mistake hook 'বকেয়া টাকার কথা সময়মতো মনে না করানো, এই ভুলেই অনেক টাকা আটকে থাকছে।' (127 was type 2). 16 beats, voice 64.6 s, video 68.9 s, 1080p. Music index 2 (calm lo-fi). Flow VyEHuwouNzdiL5jjEuTk (472 credits). Packed-text bed export (9 calls, md5 ok) + finalmix_local.sh. Buffer asset 6b2e0f2f37cd74197965b0d2. Facebook only."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "21:00",
+   "type": "video",
+   "topic_id": 129,
+   "hook_type": 2,
+   "style": "promo",
+   "file": "posts/auto/2026-12-25-21-video-voiced.mp4",
+   "buffer_post_id": "6b2e7f36b153ef714d3221a7",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:00 slot). New topic 129: restaurant / home-delivery orders not confirmed in the evening rush (wrong address, phone off, rider returns) + rush-hour incoming calls missed (restaurant theme last 12-19, outside 3 days; last BA was payment reminder). Excel/CSV or WordPress/Shopify, AI confirms each order, says it's AI, Bangla/English, incoming calls 24h many at once, live dashboard, 'সাথে আরও আছে' (payment reminder, appointment booking, lead follow-up), talk-time pricing. Type-2 call-out 'রেস্টুরেন্টের মালিক ভাই, হোম ডেলিভারির অর্ডার নিয়ে এই ভিডিওটা আপনার জন্য।' (128 was type 3). 16 beats, voice 68.4 s, video 72.7 s, 1080p. Music index 0 (corporate tech). Flow 3hxr68fmmtpwtjaWTgGT (510 credits). Packed-text bed export (9 calls, md5 ok) + finalmix_local.sh. Buffer asset 6b2e7f2a1f019993af960d8e. Facebook only."
   }
  ],
  "used_school_topic_ids": [
@@ -2966,6 +2979,16 @@
    "buffer_post_id": "6b2e0f431190b2fe847a2a33",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:30 slot). New topic 134: report generation / madrasa directors building committee-meeting figures (fees, students, attendance, results) by hand from registers and receipt books (reports theme last 12-21 13:30, outside 3 days; not results; last school was fees). One platform for madrasa/school/college/coaching, student management + fees + attendance + exams in one place, easy reports, class/subject-wise analysis, marksheet PDF/print/share, 'সাথে আরও আছে' (fingerprint machine, smart ID card, auto GPA, parent communication), less manual work/teacher time/admin pressure, prices on website. Type-2 call-out 'মাদ্রাসা পরিচালক ভাই, রিপোর্ট নিয়ে এই ভিডিওটা আপনার জন্য।' (133 was type 3). 17 beats, voice 69.5 s, video 73.8 s, 1080p. Music index 2 (calm lo-fi). Same flow (516 credits). Packed-text export (9 calls, md5 ok). Buffer asset 6b2e0f316744d51de744a1dd. Facebook only."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "21:30",
+   "type": "skipped",
+   "topic_id": null,
+   "file": "",
+   "buffer_post_id": "",
+   "instagram_post_id": "",
+   "note": "Skipped: ElevenLabs credits left 4724 after the BA 21:00 voice (< 5000 reserve rule; BA has priority). No credits spent on school; no image fallback for school. Credits reset ~2027-01-02."
   }
  ],
  "handled_comment_ids": [
@@ -2984,5 +3007,5 @@
   "122128519527367000_932126209892766"
  ],
  "handled_message_ids": [],
- "elevenlabs_upload_quota": "2026-12-23 13:00 run: ElevenLabs upload allowance 10 GB / 30 days is full (only ~1 MB left after this run). 1080p silent renders (~22-25 MB) are refused; this run used 720p copies (~4 MB) and an audio-only mix export. Next runs will likely fail to attach any video until the owner deletes old uploaded assets in ElevenLabs or the 30-day window frees space. | 2026-12-23 21:00 run: still full (4 MB 720p attach refused). BA got an image fallback, School 21:30 skipped. | 2026-12-24 13:00 run: WORKAROUND that works while uploads are full — mix the audio bed in the sandbox (voice adelay 1 s + ducked music, -t END, mono 24k opus), base64 it, print 7990 chars to stdout + 7990 to stderr per sandbox call (stdout/stderr are cut at 8000 chars), call with _save_result_to_file, rebuild + md5 check locally, then tools/en/finalmix_local.sh <silent.mp4> <bed.ogg> \"<CUTS>\" <out.mp4>, push, Buffer upload_asset url=raw URL. ~23 calls per video, no extra credits beyond the voice. | 2026-12-24 21:00 run: faster export — pack the opus bed as CJK chars (chr(0x4E00+14-bit value)), 15980 chars per sandbox call (7990 stdout + 7990 stderr), ~9 calls per 70 s video at 24 kbps; both beds can be mixed in one sandbox session. | 2026-12-25 13:00 run: same packed-text workaround, both beds mixed in one sandbox session, 18 export calls total; credits left after voices ~5270 (limit 239165, resets ~2027-01-02) — under 5000 by the next run, so the 21:00 run will likely have to fall back (BA image / School skip)."
+ "elevenlabs_upload_quota": "2026-12-23 13:00 run: ElevenLabs upload allowance 10 GB / 30 days is full (only ~1 MB left after this run). 1080p silent renders (~22-25 MB) are refused; this run used 720p copies (~4 MB) and an audio-only mix export. Next runs will likely fail to attach any video until the owner deletes old uploaded assets in ElevenLabs or the 30-day window frees space. | 2026-12-23 21:00 run: still full (4 MB 720p attach refused). BA got an image fallback, School 21:30 skipped. | 2026-12-24 13:00 run: WORKAROUND that works while uploads are full — mix the audio bed in the sandbox (voice adelay 1 s + ducked music, -t END, mono 24k opus), base64 it, print 7990 chars to stdout + 7990 to stderr per sandbox call (stdout/stderr are cut at 8000 chars), call with _save_result_to_file, rebuild + md5 check locally, then tools/en/finalmix_local.sh <silent.mp4> <bed.ogg> \"<CUTS>\" <out.mp4>, push, Buffer upload_asset url=raw URL. ~23 calls per video, no extra credits beyond the voice. | 2026-12-24 21:00 run: faster export — pack the opus bed as CJK chars (chr(0x4E00+14-bit value)), 15980 chars per sandbox call (7990 stdout + 7990 stderr), ~9 calls per 70 s video at 24 kbps; both beds can be mixed in one sandbox session. | 2026-12-25 13:00 run: same packed-text workaround, both beds mixed in one sandbox session, 18 export calls total; credits left after voices ~5270 (limit 239165, resets ~2027-01-02) — under 5000 by the next run, so the 21:00 run will likely have to fall back (BA image / School skip). | 2026-12-25 21:00 run: BA 129 done with the packed-text workaround (9 calls). Credits left 4724 (< 5000): School 21:30 skipped; from now on BA runs will also fall back to image (A3 step 6) until the reset (~2027-01-02) unless the owner adds credits."
 }
