@@ -11,7 +11,8 @@
   27,
   120,
   3,
-  4
+  4,
+  9
  ],
  "used_video_topic_ids": [
   3,
@@ -1505,6 +1506,16 @@
    "buffer_post_id": "6b2f5e3873b72b98a4fdc870",
    "instagram_post_id": "",
    "note": "2-videos/day rule (13:00 slot). Video not made: ElevenLabs credits left 4724 (< 5000, A3 step 6), no credits spent. A2 image fallback: topic 4 easy setup (Excel/CSV or WordPress/Shopify, live dashboard; setup theme not in last 3 days; last BA was restaurant/order confirmation). Sub/result reworded to Allowed facts only. Buffer asset 6b2f5e3037cd741979672fd3. Facebook only."
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "21:00",
+   "type": "image",
+   "topic_id": 9,
+   "file": "posts/auto/2026-12-26-21-image.png",
+   "buffer_post_id": "6b2fcea6b240e18b87f90299",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (21:00 slot). Video not made: ElevenLabs credits left 4724 (< 5000, A3 step 6), no credits spent. A2 image fallback: topic 9 lead follow-up (topics 5/6/8 skipped: payment reminder 12-25, 24h/night calls in clinic 12-24, many-calls/telecaller 12-23; last BA was setup). Caption rewritten to Allowed facts + CTA. Buffer asset 6b2fce9e514d5c2662e4d420. Facebook only."
   }
  ],
  "used_school_topic_ids": [
@@ -3010,6 +3021,16 @@
    "buffer_post_id": "",
    "instagram_post_id": "",
    "note": "Skipped: ElevenLabs credits left 4724 (< 5000 reserve rule). No credits spent; no image fallback for school. Credits reset ~2027-01-02."
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "21:30",
+   "type": "skipped",
+   "topic_id": null,
+   "file": "",
+   "buffer_post_id": "",
+   "instagram_post_id": "",
+   "note": "Skipped: ElevenLabs credits left 4724 (< 5000 reserve rule). No credits spent; no image fallback for school. Credits reset ~2027-01-02."
   }
  ],
  "handled_comment_ids": [
@@ -3028,5 +3049,5 @@
   "122128519527367000_932126209892766"
  ],
  "handled_message_ids": [],
- "elevenlabs_upload_quota": "2026-12-23 13:00 run: ElevenLabs upload allowance 10 GB / 30 days is full (only ~1 MB left after this run). 1080p silent renders (~22-25 MB) are refused; this run used 720p copies (~4 MB) and an audio-only mix export. Next runs will likely fail to attach any video until the owner deletes old uploaded assets in ElevenLabs or the 30-day window frees space. | 2026-12-23 21:00 run: still full (4 MB 720p attach refused). BA got an image fallback, School 21:30 skipped. | 2026-12-24 13:00 run: WORKAROUND that works while uploads are full — mix the audio bed in the sandbox (voice adelay 1 s + ducked music, -t END, mono 24k opus), base64 it, print 7990 chars to stdout + 7990 to stderr per sandbox call (stdout/stderr are cut at 8000 chars), call with _save_result_to_file, rebuild + md5 check locally, then tools/en/finalmix_local.sh <silent.mp4> <bed.ogg> \"<CUTS>\" <out.mp4>, push, Buffer upload_asset url=raw URL. ~23 calls per video, no extra credits beyond the voice. | 2026-12-24 21:00 run: faster export — pack the opus bed as CJK chars (chr(0x4E00+14-bit value)), 15980 chars per sandbox call (7990 stdout + 7990 stderr), ~9 calls per 70 s video at 24 kbps; both beds can be mixed in one sandbox session. | 2026-12-25 13:00 run: same packed-text workaround, both beds mixed in one sandbox session, 18 export calls total; credits left after voices ~5270 (limit 239165, resets ~2027-01-02) — under 5000 by the next run, so the 21:00 run will likely have to fall back (BA image / School skip). | 2026-12-25 21:00 run: BA 129 done with the packed-text workaround (9 calls). Credits left 4724 (< 5000): School 21:30 skipped; from now on BA runs will also fall back to image (A3 step 6) until the reset (~2027-01-02) unless the owner adds credits. | 2026-12-26 13:00 run: credits still 4724: BA image fallback (topic 4), School 13:30 skipped."
+ "elevenlabs_upload_quota": "2026-12-23 13:00 run: ElevenLabs upload allowance 10 GB / 30 days is full (only ~1 MB left after this run). 1080p silent renders (~22-25 MB) are refused; this run used 720p copies (~4 MB) and an audio-only mix export. Next runs will likely fail to attach any video until the owner deletes old uploaded assets in ElevenLabs or the 30-day window frees space. | 2026-12-23 21:00 run: still full (4 MB 720p attach refused). BA got an image fallback, School 21:30 skipped. | 2026-12-24 13:00 run: WORKAROUND that works while uploads are full — mix the audio bed in the sandbox (voice adelay 1 s + ducked music, -t END, mono 24k opus), base64 it, print 7990 chars to stdout + 7990 to stderr per sandbox call (stdout/stderr are cut at 8000 chars), call with _save_result_to_file, rebuild + md5 check locally, then tools/en/finalmix_local.sh <silent.mp4> <bed.ogg> \"<CUTS>\" <out.mp4>, push, Buffer upload_asset url=raw URL. ~23 calls per video, no extra credits beyond the voice. | 2026-12-24 21:00 run: faster export — pack the opus bed as CJK chars (chr(0x4E00+14-bit value)), 15980 chars per sandbox call (7990 stdout + 7990 stderr), ~9 calls per 70 s video at 24 kbps; both beds can be mixed in one sandbox session. | 2026-12-25 13:00 run: same packed-text workaround, both beds mixed in one sandbox session, 18 export calls total; credits left after voices ~5270 (limit 239165, resets ~2027-01-02) — under 5000 by the next run, so the 21:00 run will likely have to fall back (BA image / School skip). | 2026-12-25 21:00 run: BA 129 done with the packed-text workaround (9 calls). Credits left 4724 (< 5000): School 21:30 skipped; from now on BA runs will also fall back to image (A3 step 6) until the reset (~2027-01-02) unless the owner adds credits. | 2026-12-26 13:00 run: credits still 4724: BA image fallback (topic 4), School 13:30 skipped. | 2026-12-26 21:00 run: credits still 4724: BA image fallback (topic 9), School 21:30 skipped."
 }

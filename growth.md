@@ -329,3 +329,12 @@ Source: Buffer list_posts (both pages, 12-19 08:00 → 12-29, includeMetrics; me
 - ElevenLabs: 4,724 credits left (234,441 of 239,165), under the 5,000 threshold; resets ~2027-01-02. So the 13:00/21:00 runs will give BA image fallbacks and skip School until then.
 - No post this run (2 videos/day rule: only 13:00/21:00 slots).
 - Works: BA reels 95-230 reach. Doesn't: BA image posts (1); school reels stay under 20 reach.
+
+## 2026-12-26 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-19 20:00 → 12-26 21:00, includeMetrics; metrics last refreshed 12-26 14:39 Dhaka) + Windsor facebook_organic comments.
+- **Facebook Biznessatlas** (last 24 h): 12-25 21:00 restaurant home-delivery call-out (129) reach 138; 12-26 13:00 setup image (4) reach 0 so far. 7-day best: abandoned cart 12-24 (230), dashboard 12-22 (222), clinic 12-20 (202). Worst: setup image 12-26 (0), telecaller image 12-23 (1), payment-reminder image 12-20 (1).
+- **Facebook Schoolmanagementbd**: 12-25 13:30 madrasa report (134) now reach 127 (school record; earlier school reels 6-18). Worst: fees 12-24 (6), teachers' time 12-23 (7).
+- Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none.
+- ElevenLabs: 4,724 credits left (< 5,000), resets ~2027-01-02.
+- This run: BA 21:00 image fallback (topic 9 lead follow-up, FB 6b2fcea6b240e18b87f90299); School 21:30 skipped (credits).
+- Works: reels (BA 107-230; school madrasa report 127). Doesn't: image posts (0-1 reach).
