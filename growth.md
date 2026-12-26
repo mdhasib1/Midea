@@ -319,3 +319,13 @@ Source: Buffer list_posts (both pages, 12-18 08:00 → 12-26, includeMetrics; me
 - Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none. Nothing scheduled ahead.
 - No post this run (2 videos/day rule: only 13:00/21:00 slots).
 - Works: BA reels 110-225 reach. Doesn't: BA image posts (1); school reels stay under 20 reach.
+
+## 2026-12-26 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-19 08:00 → 12-29, includeMetrics; metrics last refreshed 12-25 15:39 Dhaka, so the 12-25 21:00 post still shows 0) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 12-25 21:00 restaurant home-delivery call-out (129) not refreshed yet; 12-25 13:00 payment-reminder mistake hook reach 94 / 96. 7-day best: abandoned cart 12-24 (229), dashboard 12-22 (222), restaurant 12-19 (206), clinic 12-20 (202), order confirmation 12-22 (199). Worst: telecaller image 12-23 (1), payment-reminder 12-20 (1), clinic 12-24 21:00 (116).
+- **Facebook Schoolmanagementbd** (last 24 h): 12-25 13:30 madrasa report (134) reach 1 / 7; 12-25 21:30 skipped (credits). 7-day best: fees 12-20 (17), report 12-21 (16), madrasa attendance (16). Worst: madrasa report 12-25 (1), fees 12-24 (5), teachers' time 12-23 (7).
+- Followers (Windsor page_follows 12-24 → 12-26): Biznessatlas 60 → 59 → 60; Schoolmanagementbd 41 → 41 → 41.
+- Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none. Nothing scheduled ahead.
+- ElevenLabs: 4,724 credits left (234,441 of 239,165), under the 5,000 threshold; resets ~2027-01-02. So the 13:00/21:00 runs will give BA image fallbacks and skip School until then.
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: BA reels 95-230 reach. Doesn't: BA image posts (1); school reels stay under 20 reach.
