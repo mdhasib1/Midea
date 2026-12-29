@@ -1,303 +1,303 @@
 {
- "history": [
-  {
-   "date": "2026-12-15",
-   "slot": "22:00",
-   "story_id": 1,
-   "part": 1,
-   "file": "posts/story/2026-12-15-s1-p1.mp4",
-   "buffer_post_id": "6b215a75a5adad9cf725adb1",
-   "flow_id": "0ObRTA1ZWuY6ezKzmPjD",
-   "status": "sent 2026-12-15 21:32 Dhaka (owner unhappy)"
+  "history": [
+    {
+      "date": "2026-12-15",
+      "slot": "22:00",
+      "story_id": 1,
+      "part": 1,
+      "file": "posts/story/2026-12-15-s1-p1.mp4",
+      "buffer_post_id": "6b215a75a5adad9cf725adb1",
+      "flow_id": "0ObRTA1ZWuY6ezKzmPjD",
+      "status": "sent 2026-12-15 21:32 Dhaka (owner unhappy)"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "13:00",
+      "story_id": 1,
+      "part": 2,
+      "file": "posts/story/2026-12-16-s1-p2.mp4",
+      "buffer_post_id": "6b215f4f9e475a81e1ab6310",
+      "flow_id": "HuJekjx4qjkSIxDqyq1w",
+      "status": "draft (owner: do not publish)"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "17:00",
+      "story_id": 1,
+      "part": 3,
+      "file": "posts/story/2026-12-16-s1-p3.mp4",
+      "buffer_post_id": "6b2163af5ba3092c1b71e741",
+      "flow_id": "Y28mSGTEbHGcFffTSJsJ",
+      "status": "draft (owner: do not publish)"
+    }
+  ],
+  "notices": {
+    "resumed": "2026-12-16 owner: hold lifted; 3 parallel tracks (13:00 probashi2, 17:00 business, 21:00 probashi1), cartoon engine only",
+    "business_slot_skipped": "2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22 and 2026-12-25 17:00: skipped by IG probashi task (task allows only probashi stories on IG 6b168bdc...; business track not allowed there); owner to decide",
+    "elevenlabs_upload_quota": "2026-12-23 13:00 slot: s7p1 NOT posted. creative_attach_reference_file refused: ElevenLabs upload allowance 10 GB / 30 days used up, so the silent mp4 cannot reach the sandbox mix. Voices (gen ids in cartoon/s7p1.json, flow hWy6QJPI3r4GpnP6ds9I) and posts/cartoon/s7p1-silent.mp4 are ready: next probashi2 run should reuse them (no new voice generation) once uploads work. Owner must free space (delete old uploaded assets in ElevenLabs) or wait for the 30-day window. | 2026-12-23 17:00 slot: tried s7p1 again (full mp4 and a 4 MB 720p copy posts/cartoon/s7p1-silent-720.mp4): still refused (10.0/10 GB). Nothing posted, no credits spent. elevenlabsusercontent.com is blocked from the cloud container, so a local mix is not possible either. | 2026-12-23 21:00 slot (probashi1 s6p3): skipped before voice generation (no credits spent). Upload test: 250 KB png accepted, 4 MB mp4 refused (10.0/10 GB). Test flow QvpfXZuFgFXx4jVybz64 can be reused for s6p3 voices. | 2026-12-24 13:00 slot (probashi2 s7p1): attach of 4 MB 720p mp4 still refused (10.0/10 GB). Nothing posted, no credits spent; credits left 10263. | 2026-12-24 17:00 slot: s7p1 POSTED via text-export workaround (no ElevenLabs attach needed). Use the same workaround while attaches are refused. | 2026-12-24 21:00 slot: s6p3 POSTED with the packed-text export (tools/cartoon/mix_local.sh): output limit is 8000 chars per stream and the tail is kept, so print exactly 7990-char chunks.",
+    "low_credits": "2026-12-29 (13:00 slot: probashi2 s7p3 skipped, credits left 4635 < 6000; 17:00 slot skipped too, 4635 left; 21:00 slot (probashi1 s8p1) skipped too, 4635 left; reset 2027-01-02); 2026-12-28 (13:00 slot: probashi2 s7p3 skipped, credits left 4635 < 6000; 17:00 slot skipped too, 4635 left; 21:00 slot (probashi1 s8p1) skipped too, 4635 left; reset 2027-01-02); 2026-12-27 (13:00 slot: probashi2 s7p3 skipped, credits left 4635 < 6000; 17:00 slot skipped too, 4635 left; 21:00 slot (probashi1 s8p1) skipped too, 4635 left; reset 2027-01-02); 2026-12-26 (13:00 slot: probashi2 s7p3 skipped, credits left 4724 < 6000; 17:00 slot skipped too, 4724 left; 21:00 slot (probashi1 s8p1) skipped too, 4724 left; reset 2027-01-02); 2026-12-25 (21:00 slot: probashi1 s8p1 skipped, 5248 left)"
   },
-  {
-   "date": "2026-12-16",
-   "slot": "13:00",
-   "story_id": 1,
-   "part": 2,
-   "file": "posts/story/2026-12-16-s1-p2.mp4",
-   "buffer_post_id": "6b215f4f9e475a81e1ab6310",
-   "flow_id": "HuJekjx4qjkSIxDqyq1w",
-   "status": "draft (owner: do not publish)"
+  "youtube": [
+    {
+      "date": "2026-12-16",
+      "channel": "6b217f26b77058c040d5046f",
+      "video": "cartoon s1p1 v2",
+      "buffer_post_id": "6b218564701e6e971ebacc5c",
+      "url": "https://www.youtube.com/watch?v=n_OCD-CgJYo"
+    }
+  ],
+  "cartoon": [
+    {
+      "story_id": 1,
+      "part": 1,
+      "posted": "2026-12-16 00:37 Dhaka (shareNow)",
+      "youtube_post": "6b2188ce8d03dfd0b2206b86",
+      "instagram_post": "6b2188c3701e6e971ebc226c",
+      "note": "old YouTube copy without cover: 6b218564701e6e971ebacc5c (owner asked to delete in Studio)"
+    },
+    {
+      "story_id": 1,
+      "part": 2,
+      "slot": "2026-12-16 20:00",
+      "youtube_post": "6b21929e93c5b5ab8e49c262",
+      "instagram_post": "6b21929f775bf43bef05f2dd",
+      "file": "posts/cartoon/s1p2-cover.mp4"
+    },
+    {
+      "story_id": 1,
+      "part": 3,
+      "slot": "2026-12-17 20:00",
+      "youtube_post": "6b2192a0775bf43bef05f2de",
+      "instagram_post": "6b2192a08d03dfd0b223bed3",
+      "file": "posts/cartoon/s1p3-cover.mp4"
+    },
+    {
+      "story_id": 2,
+      "part": 1,
+      "track": "business",
+      "posted": "2026-12-16 22:08 Dhaka (shareNow, owner asked: YouTube only)",
+      "youtube_post": "6b22b77c0a4169127f204a4e",
+      "instagram_post": null,
+      "buffer_asset": "6b22b773e17edbf579106c04",
+      "file": "posts/cartoon/s2p1-silent.mp4",
+      "flow_id": "7s5KzRzHseteohacGSId"
+    },
+    {
+      "story_id": 3,
+      "part": 1,
+      "track": "probashi2",
+      "slot": "2026-12-17 13:00",
+      "file": "posts/cartoon/s3p1-silent.mp4",
+      "instagram_post": "6b237ea87f34d5a51fddb4ec",
+      "youtube_post": null,
+      "buffer_asset": "6b237e9e7b9b6b6731b7724f",
+      "flow_id": "DjG477kdsaSzvgCVKZYE",
+      "note": "YouTube skipped: scheduled-task prompt allows only the Instagram channel"
+    },
+    {
+      "story_id": 3,
+      "part": 2,
+      "track": "probashi2",
+      "slot": "2026-12-18 13:00",
+      "file": "posts/cartoon/s3p2-silent.mp4",
+      "instagram_post": "6b24cdf04242b7afb62f0387",
+      "youtube_post": null,
+      "buffer_asset": "6b24cde26101bd9cd014f705",
+      "flow_id": "YDrA1oeAQqXH1Ksliw8q",
+      "note": "YouTube skipped: task allows only the Instagram channel. Line 9 dropped: its voice generation was blocked in this run."
+    },
+    {
+      "story_id": 4,
+      "part": 1,
+      "track": "probashi1",
+      "slot": "2026-12-18 21:00",
+      "file": "posts/cartoon/s4p1-silent.mp4",
+      "instagram_post": "6b253f56faa313b240f1676d",
+      "youtube_post": null,
+      "buffer_asset": "6b253f4de2fe7efc0ea2d52c",
+      "flow_id": "uAXvOhuI0KnB41ZgFHO2",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB for all lines (task rule): Aziz tells it in first person."
+    },
+    {
+      "story_id": 3,
+      "part": 3,
+      "track": "probashi2",
+      "slot": "2026-12-19 13:00",
+      "file": "posts/cartoon/s3p3-silent.mp4",
+      "instagram_post": "6b261cb887352906be028090",
+      "youtube_post": null,
+      "buffer_asset": "6b261cae443dbef9c09aa24b",
+      "flow_id": "GvsGvnUWKw3KnGLoT6nH",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB (task rule): dialogue retold by narrator, Haroon line direct. Story 3 complete."
+    },
+    {
+      "story_id": 4,
+      "part": 2,
+      "track": "probashi1",
+      "slot": "2026-12-19 21:00",
+      "file": "posts/cartoon/s4p2-silent.mp4",
+      "instagram_post": "6b268cc84100e28c116117ff",
+      "youtube_post": null,
+      "buffer_asset": "6b268cc1c4a862433b97b9e3",
+      "flow_id": "7NYrRTFE3gcHYseh5N6L",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Rooftop shot swapped to site (rooftop bg is always night)."
+    },
+    {
+      "story_id": 5,
+      "part": 1,
+      "track": "probashi2",
+      "slot": "2026-12-20 13:00",
+      "file": "posts/cartoon/s5p1-silent.mp4",
+      "instagram_post": "6b276f2a544619e160e7801a",
+      "youtube_post": null,
+      "buffer_asset": "6b276f1e4068b6b35bd38235",
+      "flow_id": "IfwHqM29i3QlnV5MgVFm",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB: Kamrul tells it in first person. Story 5 all parts written (cartoon/gen_s5.py)."
+    },
+    {
+      "story_id": 4,
+      "part": 3,
+      "track": "probashi1",
+      "slot": "2026-12-20 21:00",
+      "file": "posts/cartoon/s4p3-silent.mp4",
+      "instagram_post": "6b27e131544619e16011aaea",
+      "youtube_post": null,
+      "buffer_asset": "6b27e12a4dca0cf1604101c0",
+      "flow_id": "aO1EF4lhwK14326LwpMU",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 4 complete; probashi1 needs a new story next (id 6)."
+    },
+    {
+      "story_id": 5,
+      "part": 2,
+      "track": "probashi2",
+      "slot": "2026-12-21 13:00",
+      "file": "posts/cartoon/s5p2-silent.mp4",
+      "instagram_post": "6b28c016f2c012c1b7a9ac1c",
+      "youtube_post": null,
+      "buffer_asset": "6b28c00f7d05501a253d2d04",
+      "flow_id": "LIdeLyGNxNpQMFK74lZt",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. pose lie needs x 960, y 1330, s 0.8, blanket body (off-screen otherwise); s5p3 already fixed."
+    },
+    {
+      "story_id": 6,
+      "part": 1,
+      "track": "probashi1",
+      "slot": "2026-12-21 21:00",
+      "file": "posts/cartoon/s6p1-silent.mp4",
+      "instagram_post": "6b2932936368d570928a5427",
+      "youtube_post": null,
+      "buffer_asset": "6b29328b22570221a8777caf",
+      "flow_id": "GhTirWwevOLVpb5dAQbB",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB: Rashed tells it in first person. Story 6 all parts written (cartoon/gen_s6.py, do not re-run: it overwrites gen/dur). bg 'school' does not exist (black); bg 'road' looks like a desert, use village_river for Bangladesh."
+    },
+    {
+      "story_id": 5,
+      "part": 3,
+      "track": "probashi2",
+      "slot": "2026-12-22 13:00",
+      "file": "posts/cartoon/s5p3-silent.mp4",
+      "instagram_post": "6b2a15658ce2727aa127209d",
+      "youtube_post": null,
+      "buffer_asset": "6b2a155d5ef6850642fcc065",
+      "flow_id": "gUJGPk0RnBsnnAmpwEzr",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 5 complete; probashi2 needs a new story next (id 7, not Oman/sister's wedding). Render takes ~14 min: run it in the background."
+    },
+    {
+      "story_id": 6,
+      "part": 2,
+      "track": "probashi1",
+      "slot": "2026-12-22 21:00",
+      "file": "posts/cartoon/s6p2-silent.mp4",
+      "instagram_post": "6b2a83d61ecaf665dc46a3c9",
+      "youtube_post": null,
+      "buffer_asset": "6b2a83ce3d9f5fe32fe338c6",
+      "flow_id": "53qboB7uW2ZSG8Q75t5t",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 6 part 3 next (2026-12-23 21:00)."
+    },
+    {
+      "story_id": 7,
+      "part": 1,
+      "track": "probashi2",
+      "slot": "2026-12-24 17:00",
+      "file": "posts/cartoon/s7p1-voiced.mp4",
+      "instagram_post": "6b2ceabdcf4001168b6b494c",
+      "youtube_post": null,
+      "buffer_asset": "6b2ceaada058d7495b468701",
+      "flow_id": "hWy6QJPI3r4GpnP6ds9I",
+      "note": "Posted in the 17:00 slot (business track not allowed on IG by the task). Upload-full workaround: existing voice gens placed at STARTS in the sandbox, 20k opus exported as base64 via stdout+stderr (34 calls, md5 ok), music bed + ducking + loudnorm done locally (same code as mix_cartoon.sh), muxed with s7p1-silent.mp4. No new voice credits. Next probashi2 (13:00) = s7p2."
+    },
+    {
+      "story_id": 6,
+      "part": 3,
+      "track": "probashi1",
+      "slot": "2026-12-24 21:00",
+      "file": "posts/cartoon/s6p3-voiced.mp4",
+      "instagram_post": "6b2d255acf4001168b7f8b34",
+      "youtube_post": null,
+      "buffer_asset": "6b2d2552e38776fb6ffdf4a7",
+      "flow_id": "C2a35xa6ubIaSBNNPCgK",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. ElevenLabs attach still blocked, so: sandbox placed voices at STARTS, vo.opus 20k exported as packed text (14 bits per CJK char, 7990 chars on stdout + 7990 on stderr per call, 14 calls, md5 ok), mixed locally with tools/cartoon/mix_local.sh. Story 6 complete; probashi1 needs a new story next (id 8, not Oman/UAE, not sister's wedding/newborn)."
+    },
+    {
+      "story_id": 7,
+      "part": 2,
+      "track": "probashi2",
+      "slot": "2026-12-25 13:00",
+      "file": "posts/cartoon/s7p2-voiced.mp4",
+      "instagram_post": "6b2e058f3b7750b7ea6cfa62",
+      "youtube_post": null,
+      "buffer_asset": "6b2e05807a06cb8c397f7ee7",
+      "flow_id": "UBKfgpbd2rs95y9DqUDz",
+      "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Same packed-text export (14 calls, md5 ok) + tools/cartoon/mix_local.sh (local needs pip soundfile). Caption fixed: 'দুই বছর পর' (left Jun 2023, home Aug 2025). Next probashi2 = s7p3 (story 7 final)."
+    }
+  ],
+  "tracks": {
+    "probashi1": {
+      "slot": "21:00",
+      "story_id": 6,
+      "parts_total": 3,
+      "posted": [
+        1,
+        2,
+        3
+      ],
+      "title": "লাল শাড়ি",
+      "country": "Oman",
+      "core": "brother + sister's wedding"
+    },
+    "probashi2": {
+      "slot": "13:00",
+      "story_id": 7,
+      "parts_total": 3,
+      "posted": [
+        1,
+        2
+      ],
+      "title": "ফোনের আব্বা",
+      "country": "UAE (Dubai)",
+      "core": "newborn daughter, father known only on the phone"
+    },
+    "business": {
+      "slot": "17:00",
+      "story_id": 2,
+      "parts_total": 3,
+      "posted": [
+        1
+      ]
+    }
   },
-  {
-   "date": "2026-12-16",
-   "slot": "17:00",
-   "story_id": 1,
-   "part": 3,
-   "file": "posts/story/2026-12-16-s1-p3.mp4",
-   "buffer_post_id": "6b2163af5ba3092c1b71e741",
-   "flow_id": "Y28mSGTEbHGcFffTSJsJ",
-   "status": "draft (owner: do not publish)"
-  }
- ],
- "notices": {
-  "resumed": "2026-12-16 owner: hold lifted; 3 parallel tracks (13:00 probashi2, 17:00 business, 21:00 probashi1), cartoon engine only",
-  "business_slot_skipped": "2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22 and 2026-12-25 17:00: skipped by IG probashi task (task allows only probashi stories on IG 6b168bdc...; business track not allowed there); owner to decide",
-  "elevenlabs_upload_quota": "2026-12-23 13:00 slot: s7p1 NOT posted. creative_attach_reference_file refused: ElevenLabs upload allowance 10 GB / 30 days used up, so the silent mp4 cannot reach the sandbox mix. Voices (gen ids in cartoon/s7p1.json, flow hWy6QJPI3r4GpnP6ds9I) and posts/cartoon/s7p1-silent.mp4 are ready: next probashi2 run should reuse them (no new voice generation) once uploads work. Owner must free space (delete old uploaded assets in ElevenLabs) or wait for the 30-day window. | 2026-12-23 17:00 slot: tried s7p1 again (full mp4 and a 4 MB 720p copy posts/cartoon/s7p1-silent-720.mp4): still refused (10.0/10 GB). Nothing posted, no credits spent. elevenlabsusercontent.com is blocked from the cloud container, so a local mix is not possible either. | 2026-12-23 21:00 slot (probashi1 s6p3): skipped before voice generation (no credits spent). Upload test: 250 KB png accepted, 4 MB mp4 refused (10.0/10 GB). Test flow QvpfXZuFgFXx4jVybz64 can be reused for s6p3 voices. | 2026-12-24 13:00 slot (probashi2 s7p1): attach of 4 MB 720p mp4 still refused (10.0/10 GB). Nothing posted, no credits spent; credits left 10263. | 2026-12-24 17:00 slot: s7p1 POSTED via text-export workaround (no ElevenLabs attach needed). Use the same workaround while attaches are refused. | 2026-12-24 21:00 slot: s6p3 POSTED with the packed-text export (tools/cartoon/mix_local.sh): output limit is 8000 chars per stream and the tail is kept, so print exactly 7990-char chunks.",
-  "low_credits": "2026-12-29 (13:00 slot: probashi2 s7p3 skipped, credits left 4635 < 6000; 17:00 slot skipped too, 4635 left; reset 2027-01-02); 2026-12-28 (13:00 slot: probashi2 s7p3 skipped, credits left 4635 < 6000; 17:00 slot skipped too, 4635 left; 21:00 slot (probashi1 s8p1) skipped too, 4635 left; reset 2027-01-02); 2026-12-27 (13:00 slot: probashi2 s7p3 skipped, credits left 4635 < 6000; 17:00 slot skipped too, 4635 left; 21:00 slot (probashi1 s8p1) skipped too, 4635 left; reset 2027-01-02); 2026-12-26 (13:00 slot: probashi2 s7p3 skipped, credits left 4724 < 6000; 17:00 slot skipped too, 4724 left; 21:00 slot (probashi1 s8p1) skipped too, 4724 left; reset 2027-01-02); 2026-12-25 (21:00 slot: probashi1 s8p1 skipped, 5248 left)"
- },
- "youtube": [
-  {
-   "date": "2026-12-16",
-   "channel": "6b217f26b77058c040d5046f",
-   "video": "cartoon s1p1 v2",
-   "buffer_post_id": "6b218564701e6e971ebacc5c",
-   "url": "https://www.youtube.com/watch?v=n_OCD-CgJYo"
-  }
- ],
- "cartoon": [
-  {
-   "story_id": 1,
-   "part": 1,
-   "posted": "2026-12-16 00:37 Dhaka (shareNow)",
-   "youtube_post": "6b2188ce8d03dfd0b2206b86",
-   "instagram_post": "6b2188c3701e6e971ebc226c",
-   "note": "old YouTube copy without cover: 6b218564701e6e971ebacc5c (owner asked to delete in Studio)"
-  },
-  {
-   "story_id": 1,
-   "part": 2,
-   "slot": "2026-12-16 20:00",
-   "youtube_post": "6b21929e93c5b5ab8e49c262",
-   "instagram_post": "6b21929f775bf43bef05f2dd",
-   "file": "posts/cartoon/s1p2-cover.mp4"
-  },
-  {
-   "story_id": 1,
-   "part": 3,
-   "slot": "2026-12-17 20:00",
-   "youtube_post": "6b2192a0775bf43bef05f2de",
-   "instagram_post": "6b2192a08d03dfd0b223bed3",
-   "file": "posts/cartoon/s1p3-cover.mp4"
-  },
-  {
-   "story_id": 2,
-   "part": 1,
-   "track": "business",
-   "posted": "2026-12-16 22:08 Dhaka (shareNow, owner asked: YouTube only)",
-   "youtube_post": "6b22b77c0a4169127f204a4e",
-   "instagram_post": null,
-   "buffer_asset": "6b22b773e17edbf579106c04",
-   "file": "posts/cartoon/s2p1-silent.mp4",
-   "flow_id": "7s5KzRzHseteohacGSId"
-  },
-  {
-   "story_id": 3,
-   "part": 1,
-   "track": "probashi2",
-   "slot": "2026-12-17 13:00",
-   "file": "posts/cartoon/s3p1-silent.mp4",
-   "instagram_post": "6b237ea87f34d5a51fddb4ec",
-   "youtube_post": null,
-   "buffer_asset": "6b237e9e7b9b6b6731b7724f",
-   "flow_id": "DjG477kdsaSzvgCVKZYE",
-   "note": "YouTube skipped: scheduled-task prompt allows only the Instagram channel"
-  },
-  {
-   "story_id": 3,
-   "part": 2,
-   "track": "probashi2",
-   "slot": "2026-12-18 13:00",
-   "file": "posts/cartoon/s3p2-silent.mp4",
-   "instagram_post": "6b24cdf04242b7afb62f0387",
-   "youtube_post": null,
-   "buffer_asset": "6b24cde26101bd9cd014f705",
-   "flow_id": "YDrA1oeAQqXH1Ksliw8q",
-   "note": "YouTube skipped: task allows only the Instagram channel. Line 9 dropped: its voice generation was blocked in this run."
-  },
-  {
-   "story_id": 4,
-   "part": 1,
-   "track": "probashi1",
-   "slot": "2026-12-18 21:00",
-   "file": "posts/cartoon/s4p1-silent.mp4",
-   "instagram_post": "6b253f56faa313b240f1676d",
-   "youtube_post": null,
-   "buffer_asset": "6b253f4de2fe7efc0ea2d52c",
-   "flow_id": "uAXvOhuI0KnB41ZgFHO2",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB for all lines (task rule): Aziz tells it in first person."
-  },
-  {
-   "story_id": 3,
-   "part": 3,
-   "track": "probashi2",
-   "slot": "2026-12-19 13:00",
-   "file": "posts/cartoon/s3p3-silent.mp4",
-   "instagram_post": "6b261cb887352906be028090",
-   "youtube_post": null,
-   "buffer_asset": "6b261cae443dbef9c09aa24b",
-   "flow_id": "GvsGvnUWKw3KnGLoT6nH",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB (task rule): dialogue retold by narrator, Haroon line direct. Story 3 complete."
-  },
-  {
-   "story_id": 4,
-   "part": 2,
-   "track": "probashi1",
-   "slot": "2026-12-19 21:00",
-   "file": "posts/cartoon/s4p2-silent.mp4",
-   "instagram_post": "6b268cc84100e28c116117ff",
-   "youtube_post": null,
-   "buffer_asset": "6b268cc1c4a862433b97b9e3",
-   "flow_id": "7NYrRTFE3gcHYseh5N6L",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Rooftop shot swapped to site (rooftop bg is always night)."
-  },
-  {
-   "story_id": 5,
-   "part": 1,
-   "track": "probashi2",
-   "slot": "2026-12-20 13:00",
-   "file": "posts/cartoon/s5p1-silent.mp4",
-   "instagram_post": "6b276f2a544619e160e7801a",
-   "youtube_post": null,
-   "buffer_asset": "6b276f1e4068b6b35bd38235",
-   "flow_id": "IfwHqM29i3QlnV5MgVFm",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB: Kamrul tells it in first person. Story 5 all parts written (cartoon/gen_s5.py)."
-  },
-  {
-   "story_id": 4,
-   "part": 3,
-   "track": "probashi1",
-   "slot": "2026-12-20 21:00",
-   "file": "posts/cartoon/s4p3-silent.mp4",
-   "instagram_post": "6b27e131544619e16011aaea",
-   "youtube_post": null,
-   "buffer_asset": "6b27e12a4dca0cf1604101c0",
-   "flow_id": "aO1EF4lhwK14326LwpMU",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 4 complete; probashi1 needs a new story next (id 6)."
-  },
-  {
-   "story_id": 5,
-   "part": 2,
-   "track": "probashi2",
-   "slot": "2026-12-21 13:00",
-   "file": "posts/cartoon/s5p2-silent.mp4",
-   "instagram_post": "6b28c016f2c012c1b7a9ac1c",
-   "youtube_post": null,
-   "buffer_asset": "6b28c00f7d05501a253d2d04",
-   "flow_id": "LIdeLyGNxNpQMFK74lZt",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. pose lie needs x 960, y 1330, s 0.8, blanket body (off-screen otherwise); s5p3 already fixed."
-  },
-  {
-   "story_id": 6,
-   "part": 1,
-   "track": "probashi1",
-   "slot": "2026-12-21 21:00",
-   "file": "posts/cartoon/s6p1-silent.mp4",
-   "instagram_post": "6b2932936368d570928a5427",
-   "youtube_post": null,
-   "buffer_asset": "6b29328b22570221a8777caf",
-   "flow_id": "GhTirWwevOLVpb5dAQbB",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB: Rashed tells it in first person. Story 6 all parts written (cartoon/gen_s6.py, do not re-run: it overwrites gen/dur). bg 'school' does not exist (black); bg 'road' looks like a desert, use village_river for Bangladesh."
-  },
-  {
-   "story_id": 5,
-   "part": 3,
-   "track": "probashi2",
-   "slot": "2026-12-22 13:00",
-   "file": "posts/cartoon/s5p3-silent.mp4",
-   "instagram_post": "6b2a15658ce2727aa127209d",
-   "youtube_post": null,
-   "buffer_asset": "6b2a155d5ef6850642fcc065",
-   "flow_id": "gUJGPk0RnBsnnAmpwEzr",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 5 complete; probashi2 needs a new story next (id 7, not Oman/sister's wedding). Render takes ~14 min: run it in the background."
-  },
-  {
-   "story_id": 6,
-   "part": 2,
-   "track": "probashi1",
-   "slot": "2026-12-22 21:00",
-   "file": "posts/cartoon/s6p2-silent.mp4",
-   "instagram_post": "6b2a83d61ecaf665dc46a3c9",
-   "youtube_post": null,
-   "buffer_asset": "6b2a83ce3d9f5fe32fe338c6",
-   "flow_id": "53qboB7uW2ZSG8Q75t5t",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Story 6 part 3 next (2026-12-23 21:00)."
-  },
-  {
-   "story_id": 7,
-   "part": 1,
-   "track": "probashi2",
-   "slot": "2026-12-24 17:00",
-   "file": "posts/cartoon/s7p1-voiced.mp4",
-   "instagram_post": "6b2ceabdcf4001168b6b494c",
-   "youtube_post": null,
-   "buffer_asset": "6b2ceaada058d7495b468701",
-   "flow_id": "hWy6QJPI3r4GpnP6ds9I",
-   "note": "Posted in the 17:00 slot (business track not allowed on IG by the task). Upload-full workaround: existing voice gens placed at STARTS in the sandbox, 20k opus exported as base64 via stdout+stderr (34 calls, md5 ok), music bed + ducking + loudnorm done locally (same code as mix_cartoon.sh), muxed with s7p1-silent.mp4. No new voice credits. Next probashi2 (13:00) = s7p2."
-  },
-  {
-   "story_id": 6,
-   "part": 3,
-   "track": "probashi1",
-   "slot": "2026-12-24 21:00",
-   "file": "posts/cartoon/s6p3-voiced.mp4",
-   "instagram_post": "6b2d255acf4001168b7f8b34",
-   "youtube_post": null,
-   "buffer_asset": "6b2d2552e38776fb6ffdf4a7",
-   "flow_id": "C2a35xa6ubIaSBNNPCgK",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. ElevenLabs attach still blocked, so: sandbox placed voices at STARTS, vo.opus 20k exported as packed text (14 bits per CJK char, 7990 chars on stdout + 7990 on stderr per call, 14 calls, md5 ok), mixed locally with tools/cartoon/mix_local.sh. Story 6 complete; probashi1 needs a new story next (id 8, not Oman/UAE, not sister's wedding/newborn)."
-  },
-  {
-   "story_id": 7,
-   "part": 2,
-   "track": "probashi2",
-   "slot": "2026-12-25 13:00",
-   "file": "posts/cartoon/s7p2-voiced.mp4",
-   "instagram_post": "6b2e058f3b7750b7ea6cfa62",
-   "youtube_post": null,
-   "buffer_asset": "6b2e05807a06cb8c397f7ee7",
-   "flow_id": "UBKfgpbd2rs95y9DqUDz",
-   "note": "YouTube skipped: task allows only the Instagram channel. Single voice eM84FpDatw6DWP4RF1iB. Same packed-text export (14 calls, md5 ok) + tools/cartoon/mix_local.sh (local needs pip soundfile). Caption fixed: 'দুই বছর পর' (left Jun 2023, home Aug 2025). Next probashi2 = s7p3 (story 7 final)."
-  }
- ],
- "tracks": {
-  "probashi1": {
-   "slot": "21:00",
-   "story_id": 6,
-   "parts_total": 3,
-   "posted": [
-    1,
-    2,
-    3
-   ],
-   "title": "লাল শাড়ি",
-   "country": "Oman",
-   "core": "brother + sister's wedding"
-  },
-  "probashi2": {
-   "slot": "13:00",
-   "story_id": 7,
-   "parts_total": 3,
-   "posted": [
-    1,
-    2
-   ],
-   "title": "ফোনের আব্বা",
-   "country": "UAE (Dubai)",
-   "core": "newborn daughter, father known only on the phone"
-  },
-  "business": {
-   "slot": "17:00",
-   "story_id": 2,
-   "parts_total": 3,
-   "posted": [
-    1
-   ]
-  }
- },
- "review": [
-  {
-   "date": "2026-12-16",
-   "story_id": 2,
-   "part": 1,
-   "title": "এক কাপ চায়ের স্বপ্ন",
-   "series": "ব্যবসার গল্প",
-   "flow_id": "7s5KzRzHseteohacGSId",
-   "mixed_node": "RLAEBBRXfyFRY1eYyWpo",
-   "composition_generation": "fmdF7nRJCGR7Gu5n8p3v",
-   "status": "published on YouTube 2026-12-16 (6b22b77c0a4169127f204a4e); not on Instagram"
-  }
- ],
- "pending": []
+  "review": [
+    {
+      "date": "2026-12-16",
+      "story_id": 2,
+      "part": 1,
+      "title": "এক কাপ চায়ের স্বপ্ন",
+      "series": "ব্যবসার গল্প",
+      "flow_id": "7s5KzRzHseteohacGSId",
+      "mixed_node": "RLAEBBRXfyFRY1eYyWpo",
+      "composition_generation": "fmdF7nRJCGR7Gu5n8p3v",
+      "status": "published on YouTube 2026-12-16 (6b22b77c0a4169127f204a4e); not on Instagram"
+    }
+  ],
+  "pending": []
 }
