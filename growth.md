@@ -436,3 +436,13 @@ Source: Buffer list_posts (both pages, 12-24 20:00 → 01-03, includeMetrics) + 
 - ElevenLabs: 4,339 credits left (234,826 of 239,165), under 5,000; resets 2027-01-02.
 - This run: BA 21:00 image fallback (topic 27 business types, FB 6b36662b2d966fc1e339f098); School 21:30 skipped (credits).
 - Works: reels. Doesn't: image posts (0-2 reach) — videos resume when credits reset.
+
+## 2027-01-01 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-25 08:00 → 01-04, includeMetrics; metrics refreshed 12-31 21:01 Dhaka) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 12-31 21:00 business types image (27) reach 0; 12-31 13:00 talk-time pricing image (28) reach 0. 7-day best: restaurant reel 12-25 21:00 (141), payment reminder reel 12-25 13:00 (108), bilingual image 12-27 21:00 (2). Worst: all images 12-29 → 12-31 (0).
+- **Facebook Schoolmanagementbd**: no posts since 12-25 (skipped, credits). Best: madrasa report reel 12-25 (133).
+- Followers (Windsor page_follows 12-30 → 01-01): Biznessatlas 58 flat; Schoolmanagementbd 42 flat.
+- Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none. Nothing scheduled ahead.
+- ElevenLabs: 4,339 credits left (234,826 of 239,165), under 5,000; resets 2027-01-02.
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: reels. Doesn't: image posts (0-2 reach) — videos resume when credits reset.
