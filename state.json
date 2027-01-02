@@ -24,7 +24,8 @@
   28,
   27,
   19,
-  20
+  20,
+  16
  ],
  "used_video_topic_ids": [
   3,
@@ -1648,6 +1649,16 @@
    "buffer_post_id": "6b37b7a5392b2fb2d3baabdf",
    "instagram_post_id": "",
    "note": "2-videos/day rule (21:00 slot). Video not made: ElevenLabs credits left 4339 (< 5000, A3 step 6), no credits spent. A2 image fallback: topic 20 real-estate site-visit appointment (topic 16 skipped: incoming-calls theme 12-29 21:00 within 3 days of slot). Bullet 'lead follow-up' replaced by 'Bangla & English' (lead follow-up 12-30 within 3 days); caption adds AI disclosure. Buffer asset 6b37b79d4d8747557a1bdadf. Facebook only. No new comments."
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "13:00",
+   "type": "image",
+   "topic_id": 16,
+   "file": "posts/auto/2027-01-02-13-image.png",
+   "buffer_post_id": "6b3898a8392b2fb2d31dfe5c",
+   "instagram_post_id": "",
+   "note": "2-videos/day rule (13:00 slot). Video not made: ElevenLabs credits left 4339 (< 5000, A3 step 6); expected reset at 12:22 did not happen, subscription status 'past_due'. No credits spent. A2 image fallback: topic 16 coaching centre admission incoming calls (bullet 'lead follow-up' replaced by '24 hours', lead follow-up 12-30 13:00 at the 3-day edge). Buffer asset 6b38989fab26feef8bb5ba70. Facebook only. No new comments."
   }
  ],
  "used_school_topic_ids": [
@@ -3283,6 +3294,16 @@
    "buffer_post_id": "",
    "instagram_post_id": "",
    "note": "Skipped: ElevenLabs credits left 4339 (< 5000 reserve rule). No credits spent; no image fallback for school. Credits reset 2027-01-02 ~12:22 Dhaka."
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "13:30",
+   "type": "skipped",
+   "topic_id": null,
+   "file": "",
+   "buffer_post_id": "",
+   "instagram_post_id": "",
+   "note": "Skipped: ElevenLabs credits left 4339 (< 5000 reserve rule); credits did not reset, subscription status past_due. No credits spent; no image fallback for school."
   }
  ],
  "handled_comment_ids": [
