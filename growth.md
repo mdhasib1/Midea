@@ -455,3 +455,13 @@ Source: Buffer list_posts (both pages, last 24 h, includeMetrics) + Windsor face
 - ElevenLabs: 4,339 credits left, under 5,000; resets 2027-01-02 ~12:22 Dhaka (before the 12:25 run).
 - This run: BA 21:00 image fallback (topic 20 site-visit appointment, FB 6b37b7a5392b2fb2d3baabdf); School 21:30 skipped (credits).
 - Works: reels. Doesn't: image posts (0 reach) — videos resume when credits reset.
+
+## 2027-01-02 08:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-26 08:00 → 01-05, includeMetrics) + Windsor facebook_organic.
+- **Facebook Biznessatlas** (last 24 h): 01-01 21:00 site-visit appointment image (20) reach 0; 01-01 13:00 school payment reminder image (19) reach 0. 7-day: all image fallbacks 12-26 → 01-01, reach 0-3 (best: clinic serial image 12-29 13:00, 3). Reels from 12-24/12-25 (141, 108) still the best format.
+- **Facebook Schoolmanagementbd**: no posts since 12-25 (skipped, credits).
+- Followers (Windsor page_follows 12-31 → 01-02): Biznessatlas 58 flat; Schoolmanagementbd 42 flat.
+- Comments (last 3 days): none. Messenger not checked (#200 as before). Errors: none. Nothing scheduled ahead.
+- ElevenLabs: 4,339 credits left (234,826 of 239,165); reset due 2027-01-02 12:22 Dhaka, before the 12:25 run — videos should resume at 13:00/13:30.
+- No post this run (2 videos/day rule: only 13:00/21:00 slots).
+- Works: reels. Doesn't: image posts (0-3 reach).
