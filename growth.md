@@ -465,3 +465,12 @@ Source: Buffer list_posts (both pages, 12-26 08:00 → 01-05, includeMetrics) + 
 - ElevenLabs: 4,339 credits left (234,826 of 239,165); reset due 2027-01-02 12:22 Dhaka, before the 12:25 run — videos should resume at 13:00/13:30.
 - No post this run (2 videos/day rule: only 13:00/21:00 slots).
 - Works: reels. Doesn't: image posts (0-3 reach).
+
+## 2027-01-02 20:25 (Asia/Dhaka) check
+Source: Buffer list_posts (both pages, 12-26 20:00 → 01-02 20:30, includeMetrics) + Windsor facebook_organic comments.
+- **Facebook Biznessatlas** (last 24 h): 01-02 13:00 coaching incoming-calls image (16) reach 0; 01-01 21:00 site-visit image (20) reach 0. 7-day: all image fallbacks, reach 0-3 (best: clinic serial 12-29 13:00, 3 reach, 1 click). Reels (12-24/12-25) remain the best format.
+- **Facebook Schoolmanagementbd**: no posts since 12-25 (skipped, credits).
+- Comments (last 3 days): none. Messenger not checked (#200). Errors: none.
+- ElevenLabs: 4,339 credits left (234,826 of 239,165); subscription status **past_due** — the 01-02 reset did not happen; next reset shown as 2027-01-02 ~12:22 Dhaka (already passed). Videos cannot resume until the owner settles the ElevenLabs payment.
+- This run: BA 21:00 image fallback (topic 24 Bangla+English calls, FB 6b3909297dc5efb273d92c6c); School 21:30 skipped (credits).
+- Works: reels. Doesn't: image posts (0-3 reach).
